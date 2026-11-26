@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795723567487,
+      "tag": "0000_create_dermatology_editorial_data",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795723785332,
+      "tag": "0001_require_medical_review_before_publish",
+      "breakpoints": true
+    }
+  ]
+}
