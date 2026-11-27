@@ -14,6 +14,9 @@ export type Article = {
   category: string;
   sections: { id: string; title: string; paragraphs: string[]; quote?: string }[];
   references: string[];
+  author?: string;
+  authorCredentials?: string;
+  reviewedDate?: string;
 };
 
 export const credentials =

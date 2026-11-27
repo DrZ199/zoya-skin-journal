@@ -1,20 +1,26 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useState, type FormEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
 import { ArrowLeft, ArrowRight, Check, Instagram, ShieldCheck } from "lucide-react";
 import { Eyebrow } from "@/components/editorial";
 import { instagramUrl, medicalNotice } from "@/data/editorial";
 
+import { submitConsultation } from "@/features/journal.functions";
+
 type Inquiry = {
+  date: string;
+  time: "Morning" | "Afternoon" | "Evening" | "Any time";
   name: string;
   email: string;
   phone: string;
-  concern: string;
+  concern: Parameters<typeof submitConsultation>[0]["data"]["concern"] | "";
   skinType: string;
   treatments: string;
-  contact: string;
+  contact: Parameters<typeof submitConsultation>[0]["data"]["contact"];
   note: string;
 };
 const emptyInquiry: Inquiry = {
+  date: "",
+  time: "Any time",
   name: "",
   email: "",
   phone: "",
@@ -49,12 +55,47 @@ function ConsultationPage() {
   const [step, setStep] = useState(1);
   const [inquiry, setInquiry] = useState(emptyInquiry);
   const [ready, setReady] = useState(false);
-  const update = (key: keyof Inquiry, value: string) =>
+  const [pending, setPending] = useState(false);
+  const [feedback, setFeedback] = useState("");
+  const requestId = useRef<string>(null);
+  const busy = useRef(false);
+  const update = <K extends keyof Inquiry>(key: K, value: Inquiry[K]) =>
     setInquiry((current) => ({ ...current, [key]: value }));
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (step === 1) setStep(2);
-    else setReady(true);
+    setFeedback("");
+    if (step === 1) {
+      setStep(2);
+      return;
+    }
+    if (busy.current || !inquiry.concern) return;
+    if (inquiry.contact !== "Email" && inquiry.phone.replace(/\D/g, "").length < 7) {
+      setFeedback("Add a valid phone number on the previous step or choose email.");
+      return;
+    }
+    if (
+      !inquiry.date ||
+      inquiry.date < new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Karachi" }).format()
+    ) {
+      setFeedback("Choose today or a future date.");
+      return;
+    }
+    busy.current = true;
+    setPending(true);
+    try {
+      requestId.current ??= crypto.randomUUID();
+      await submitConsultation({
+        data: { ...inquiry, concern: inquiry.concern, id: requestId.current },
+      });
+      setInquiry(emptyInquiry);
+      setReady(true);
+    } catch {
+      setFeedback("We couldn’t save your enquiry. Check your answers and try again.");
+    } finally {
+      busy.current = false;
+      setPending(false);
+    }
   }
   return (
     <div className="consultation-page page-wrap">
@@ -102,35 +143,15 @@ function ConsultationPage() {
               <span className="confirmation-mark">
                 <Check aria-hidden="true" />
               </span>
-              <Eyebrow>ENQUIRY PREPARED</Eyebrow>
-              <h2>
-                Your next step,
-                <br />
-                when you’re ready.
-              </h2>
+              <Eyebrow>ENQUIRY RECEIVED</Eyebrow>
+              <h2>Thank you for getting in touch.</h2>
               <p>
-                Your details have not been sent or saved. This preview isn’t connected to a secure
-                booking service, so please contact the practice directly to continue.
+                The practice has received your request and will contact you about availability. Your
+                appointment is confirmed once the practice agrees a time with you.
               </p>
-              <a
-                href={instagramUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="button button-dark"
-              >
-                <Instagram aria-hidden="true" /> Contact @drzoyaaesthtics{" "}
-                <ArrowRight aria-hidden="true" />
-              </a>
-              <button
-                className="text-button"
-                type="button"
-                onClick={() => {
-                  setReady(false);
-                  setStep(1);
-                }}
-              >
-                Review my answers
-              </button>
+              <Link to="/articles" className="button button-dark">
+                Back to the journal
+              </Link>
             </div>
           ) : (
             <>
@@ -145,7 +166,7 @@ function ConsultationPage() {
               </div>
               <form onSubmit={handleSubmit}>
                 {step === 1 ? (
-                  <fieldset className="form-step">
+                  <fieldset className="form-step" disabled={pending}>
                     <legend>First, a little about you</legend>
                     <p className="form-hint">
                       We’ll start with the basics and what brings you here.
@@ -185,7 +206,9 @@ function ConsultationPage() {
                       <select
                         required
                         value={inquiry.concern}
-                        onChange={(event) => update("concern", event.target.value)}
+                        onChange={(event) =>
+                          update("concern", event.target.value as Inquiry["concern"])
+                        }
                       >
                         <option value="" disabled>
                           Select a concern
@@ -213,7 +236,7 @@ function ConsultationPage() {
                     </label>
                   </fieldset>
                 ) : (
-                  <fieldset className="form-step">
+                  <fieldset className="form-step" disabled={pending}>
                     <legend>Help us understand a little more</legend>
                     <p className="form-hint">Only share what feels useful to your enquiry.</p>
                     <label className="form-field">
@@ -238,27 +261,60 @@ function ConsultationPage() {
                       Preferred way to continue
                       <select
                         value={inquiry.contact}
-                        onChange={(event) => update("contact", event.target.value)}
+                        onChange={(event) =>
+                          update("contact", event.target.value as Inquiry["contact"])
+                        }
                       >
                         <option>Email</option>
                         <option>Phone call</option>
                         <option>WhatsApp</option>
                       </select>
                     </label>
+                    <div className="form-two-col">
+                      <label className="form-field">
+                        Preferred date
+                        <input
+                          type="date"
+                          required
+                          value={inquiry.date}
+                          onChange={(event) => update("date", event.target.value)}
+                        />
+                      </label>
+                      <label className="form-field">
+                        Preferred time (Pakistan time)
+                        <select
+                          value={inquiry.time}
+                          onChange={(event) =>
+                            update("time", event.target.value as Inquiry["time"])
+                          }
+                        >
+                          <option>Any time</option>
+                          <option>Morning</option>
+                          <option>Afternoon</option>
+                          <option>Evening</option>
+                        </select>
+                      </label>
+                    </div>
                     <p className="privacy-reminder">
                       <ShieldCheck aria-hidden="true" /> Please avoid sharing urgent or highly
-                      sensitive medical details in this preview form.
+                      sensitive medical details in this enquiry.
                     </p>
                   </fieldset>
                 )}
+                {feedback && <p role="alert">{feedback}</p>}
                 <div className="form-actions">
                   {step === 2 && (
-                    <button className="back-step" type="button" onClick={() => setStep(1)}>
+                    <button
+                      className="back-step"
+                      disabled={pending}
+                      type="button"
+                      onClick={() => setStep(1)}
+                    >
                       <ArrowLeft aria-hidden="true" /> Back
                     </button>
                   )}
-                  <button className="button button-dark" type="submit">
-                    {step === 1 ? "Continue" : "Review next steps"}
+                  <button className="button button-dark" disabled={pending} type="submit">
+                    {step === 1 ? "Continue" : pending ? "Sending…" : "Send enquiry"}
                     <ArrowRight aria-hidden="true" />
                   </button>
                 </div>

@@ -1,13 +1,18 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, ChevronDown, ShieldAlert } from "lucide-react";
 import { ArticleCard, AuthorLine, Eyebrow } from "@/components/editorial";
-import { articles, medicalNotice } from "@/data/editorial";
+import { medicalNotice } from "@/data/editorial";
+
+import { listArticles, readArticle } from "@/features/journal.functions";
 
 export const Route = createFileRoute("/articles/$slug")({
-  loader: ({ params }) => {
-    const article = articles.find((item) => item.slug === params.slug);
+  loader: async ({ params }) => {
+    const [article, articles] = await Promise.all([
+      readArticle({ data: params.slug }),
+      listArticles(),
+    ]);
     if (!article) throw notFound();
-    return { article };
+    return { article, articles };
   },
   head: ({ loaderData }) => ({
     meta: [
@@ -24,6 +29,15 @@ export const Route = createFileRoute("/articles/$slug")({
           loaderData?.article.excerpt ??
           "Thoughtful reading for a more informed relationship with your skin.",
       },
+      { property: "og:type", content: "article" },
+      ...(loaderData
+        ? [
+            { property: "og:image", content: loaderData.article.image },
+            { name: "author", content: loaderData.article.author ?? "Dr. Zoya Arshad" },
+            { name: "twitter:title", content: loaderData.article.title },
+            { name: "twitter:description", content: loaderData.article.excerpt },
+          ]
+        : [{ name: "robots", content: "noindex" }]),
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
@@ -31,7 +45,7 @@ export const Route = createFileRoute("/articles/$slug")({
 });
 
 function ArticleDetail() {
-  const { article } = Route.useLoaderData();
+  const { article, articles } = Route.useLoaderData();
   const related = articles
     .filter((item) => item.slug !== article.slug && item.topic === article.topic)
     .slice(0, 2);
@@ -53,12 +67,17 @@ function ArticleDetail() {
         <h1>{article.title}</h1>
         <p className="article-deck">{article.excerpt}</p>
         <div className="article-meta">
-          <AuthorLine />
+          <AuthorLine name={article.author} qualification={article.authorCredentials} />
           <span className="review-badge">
-            <ShieldAlert aria-hidden="true" /> Medical review required
+            <ShieldAlert aria-hidden="true" />{" "}
+            {article.reviewedDate ? "Medically reviewed" : "Medical review required"}
           </span>
         </div>
-        <p className="review-date">No clinical review date is recorded in this preview.</p>
+        <p className="review-date">
+          {article.reviewedDate
+            ? `Reviewed ${article.reviewedDate}`
+            : "Clinical review date unavailable."}
+        </p>
       </header>
       <img className="article-hero-image" src={article.image} alt="" />
       <aside className="medical-note">
@@ -104,14 +123,7 @@ function ArticleDetail() {
             </ol>
           </details>
           <div className="article-signoff">
-            <AuthorLine />
-            <p>
-              Dr. Zoya Arshad · MBBS, RMP
-              <br />
-              UK-certified Aesthetic Physician & Laser Specialist
-              <br />
-              Certified Holistic Nutrition (LUMS)
-            </p>
+            <AuthorLine name={article.author} qualification={article.authorCredentials} />
           </div>
         </div>
       </div>

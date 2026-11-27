@@ -202,15 +202,22 @@ export function ArticleCard({
   );
 }
 
-export function AuthorLine() {
+export function AuthorLine({
+  name = "Dr. Zoya Arshad",
+  qualification = "MBBS, RMP · UK-certified Aesthetic Physician & Laser Specialist",
+}: { name?: string | undefined; qualification?: string | undefined } = {}) {
   return (
     <div className="author-line">
       <span className="author-monogram" aria-hidden="true">
-        ZA
+        {name
+          .split(/\s+/)
+          .slice(-2)
+          .map((part) => part[0])
+          .join("")}
       </span>
       <span>
-        <strong>Dr. Zoya Arshad</strong>
-        <small>{"MBBS, RMP · UK-certified Aesthetic Physician & Laser Specialist"}</small>
+        <strong>{name}</strong>
+        <small>{qualification}</small>
       </span>
     </div>
   );
