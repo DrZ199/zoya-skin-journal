@@ -1,8 +1,8 @@
 # Build roadmap
 
-- [ ] Create the visual system, homepage, and responsive shared navigation.
-- [ ] Add searchable public articles, article detail, condition library, treatment guides, and Dr. Zoya’s profile.
-- [ ] Implement a consultation request flow with confirmation and persistent storage.
-- [ ] Implement secure login-only editorial tools and article review/publishing workflow.
-- [ ] Add route-specific SEO metadata and future ad-placement readiness.
-- [ ] Verify public and protected journeys, mobile layout, tests, and preview diagnostics.
+- [ ] Upgrade the homepage with an accessible, rotating photo cover while preserving the editorial design.
+- [ ] Connect published Cloud articles to the public library, search, and article reading pages.
+- [ ] Save validated consultation requests and provide a clear confirmation state.
+- [ ] Add login-only, role-checked editorial tools for drafts, medical review, publishing, and enquiry status.
+- [ ] Complete unique page metadata and keep the existing conditions, treatments, profile, and ad-placement views polished.
+- [ ] Verify the public and protected journeys, desktop/mobile layouts, tests, and preview diagnostics.

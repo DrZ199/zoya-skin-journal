@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep public article reads narrow and role-protected editorial reads or writes in authenticated server functions, backed by database row policies so UI gates never act as the security boundary.
