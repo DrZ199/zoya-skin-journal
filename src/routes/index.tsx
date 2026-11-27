@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowDown, ArrowRight, Check, Instagram, Search, Sparkles } from "lucide-react";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import barrierImage from "@/assets/barrier-story.png";
+import sunImage from "@/assets/sun-care-story.png";
 import heroImage from "@/assets/skincare-journal-hero.png";
 import nutritionImage from "@/assets/nutrition-story.png";
 import {
@@ -10,9 +12,12 @@ import {
   Eyebrow,
   SectionHeading,
 } from "@/components/editorial";
-import { articles, conditions, credentials, instagramUrl } from "@/data/editorial";
+import { conditions, credentials, instagramUrl } from "@/data/editorial";
+
+import { listArticles } from "@/features/journal.functions";
 
 export const Route = createFileRoute("/")({
+  loader: () => listArticles(),
   head: () => ({
     meta: [
       { title: "Dr. Zoya | A Thoughtful Journal for Skin & Aesthetics" },
@@ -33,7 +38,40 @@ export const Route = createFileRoute("/")({
   component: HomePage,
 });
 
+const covers = [
+  { src: heroImage, alt: "Botanical skincare in sunlight" },
+  { src: barrierImage, alt: "Skincare editorial on the skin barrier" },
+  { src: nutritionImage, alt: "Editorial photograph on skin and nutrition" },
+  { src: sunImage, alt: "Editorial photograph on sun care" },
+];
+
 function HomePage() {
+  const [cover, setCover] = useState(0);
+  const [rotating, setRotating] = useState(false);
+  const [hovered, setHovered] = useState(false);
+  useEffect(() => {
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const stopForReducedMotion = () => {
+      if (motion.matches) setRotating(false);
+    };
+    setRotating(!motion.matches);
+    motion.addEventListener("change", stopForReducedMotion);
+    return () => motion.removeEventListener("change", stopForReducedMotion);
+  }, []);
+  useEffect(() => {
+    if (!rotating || hovered) return;
+    const timer = window.setInterval(
+      () => setCover((current) => (current + 1) % covers.length),
+      6500,
+    );
+    return () => window.clearInterval(timer);
+  }, [rotating, hovered]);
+  function changeCover(direction: number) {
+    setRotating(false);
+    setCover((current) => (current + direction + covers.length) % covers.length);
+  }
+  const photo = covers[cover] ?? { src: heroImage, alt: "Botanical skincare in sunlight" };
+  const articles = Route.useLoaderData();
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState("All topics");
   const topics = ["All topics", ...Array.from(new Set(articles.map((article) => article.topic)))];
@@ -46,7 +84,7 @@ function HomePage() {
           .includes(query.toLowerCase());
         return matchesTopic && matchesQuery;
       }),
-    [query, topic],
+    [articles, query, topic],
   );
   const matchingConditions = useMemo(
     () =>
@@ -62,11 +100,17 @@ function HomePage() {
 
   return (
     <div className="home-page">
-      <section className="hero-cover">
-        <img
-          src={heroImage}
-          alt="A quiet editorial still life of botanical skincare and sunlight"
-        />
+      <section
+        className="hero-cover"
+        aria-label="Journal photo cover"
+        onPointerEnter={() => setHovered(true)}
+        onPointerLeave={() => setHovered(false)}
+        onFocusCapture={(event) => {
+          if (event.target instanceof HTMLElement && event.target.matches(":focus-visible"))
+            setRotating(false);
+        }}
+      >
+        <img src={photo.src} alt={photo.alt} fetchPriority={cover === 0 ? "high" : "auto"} />
         <div className="hero-overlay" />
         <div className="hero-copy">
           <p className="hero-kicker">
@@ -93,7 +137,18 @@ function HomePage() {
           </div>
         </div>
         <div className="hero-index">
-          01 <span /> 04
+          <button type="button" onClick={() => setRotating(!rotating)}>
+            {rotating ? "Pause photos" : "Play photos"}
+          </button>
+          <button type="button" aria-label="Previous photo" onClick={() => changeCover(-1)}>
+            ‹
+          </button>
+          <output aria-live={rotating ? "off" : "polite"} aria-label="Cover photo">
+            {cover + 1} / {covers.length}
+          </output>
+          <button type="button" aria-label="Next photo" onClick={() => changeCover(1)}>
+            ›
+          </button>
         </div>
       </section>
 

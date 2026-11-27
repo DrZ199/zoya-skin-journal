@@ -461,10 +461,21 @@ html {
   font-size: 10px;
   letter-spacing: 0.12em;
 }
-.hero-index span {
-  width: 54px;
-  height: 1px;
-  background: #e4d7b5;
+.hero-index button,
+.hero-index output {
+  background: #282219;
+  color: white;
+  border-radius: 4px;
+  padding: 8px;
+}
+.hero-index button {
+  cursor: pointer;
+  min-height: 44px;
+  min-width: 44px;
+}
+.hero-index button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
 }
 .ticker-strip {
   display: flex;
@@ -2532,4 +2543,30 @@ html {
   .access-card {
     padding: 31px 22px;
   }
+}
+
+.editorial-workspace {
+  max-width: 900px;
+  margin-inline: auto;
+  overflow-wrap: anywhere;
+}
+.editorial-workspace header,
+.editorial-workspace section {
+  margin-block: 32px;
+}
+.editorial-workspace details {
+  margin-block: 16px;
+  border: 1px solid #ded5c1;
+  background: #fffdf7;
+  padding: 16px;
+}
+.editorial-workspace summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.editorial-workspace form {
+  margin-block: 16px;
+}
+.editorial-story-body {
+  white-space: pre-wrap;
 }

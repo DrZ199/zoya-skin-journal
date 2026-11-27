@@ -1,9 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { ArticleCard, PageIntro } from "@/components/editorial";
-import { articles, medicalNotice } from "@/data/editorial";
+import { medicalNotice } from "@/data/editorial";
+
+import { listArticles } from "@/features/journal.functions";
 
 export const Route = createFileRoute("/articles/")({
+  loader: () => listArticles(),
   head: () => ({
     meta: [
       { title: "The Journal | Dr. Zoya Skin & Aesthetics" },
@@ -24,6 +27,7 @@ export const Route = createFileRoute("/articles/")({
 });
 
 function ArticleLibrary() {
+  const articles = Route.useLoaderData();
   const [search, setSearch] = useState("");
   const [topic, setTopic] = useState("All topics");
   const topics = ["All topics", ...Array.from(new Set(articles.map((article) => article.topic)))];
@@ -36,7 +40,7 @@ function ArticleLibrary() {
             .toLowerCase()
             .includes(search.toLowerCase()),
       ),
-    [search, topic],
+    [articles, search, topic],
   );
 
   return (
