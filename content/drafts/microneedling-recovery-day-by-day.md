@@ -1,6 +1,10 @@
 # Microneedling Recovery Day by Day: What to Expect
 
-**Status:** Draft. Clinician review required before publication.
+**Status:** Draft. Clinician review required before publication. Add the verified byline, reviewer and review date after review.
+
+![Moisturizer, a towel, a hat and an aftercare card](../../public/images/journal/microneedling-recovery-day-by-day.webp)
+
+*AI-generated editorial illustration.*
 
 
 **SEO title and H1:** Microneedling Recovery Day by Day: What to Expect  
@@ -47,7 +51,17 @@ Keep your treatment date, the name of the procedure, the products you applied an
 
 Before leaving the clinic, check that you know which products to use that evening and which to set aside. Take a photo of the written instructions so you can find them easily. If you work outdoors, have a long commute in the sun or need to wear makeup for work, explain that before the session. You may need to adjust the appointment or modify your plans while the skin settles. Keep the clinic number handy and check how out-of-hours calls are handled. This is especially useful before weekends or holidays, when the person who treated you might be harder to reach.
 
+### Keep track of the direction of change
+
+Notice whether the treated area is getting more comfortable as the days pass. Take a photograph in similar lighting if you want to show the clinic a change. A note about when warmth, soreness or swelling began is also useful, especially if you started using a product around the same time. Tell the clinician if discomfort eased and then returned. They can advise you on whether to send photos, arrange a check or seek urgent care. [2,3]
+
+### Plan your return to your routine
+
+Ask for separate instructions for the products you use in the morning and at night. If a clinician prescribed acne treatment, ask when to restart it before you schedule your procedure. If you have a makeup trial or work event, share the date in advance. A first session can be easier to plan when your schedule has room for changes. Ask when you should expect the clinician to check pigment or texture and whether an earlier appointment is needed if healing slows. Take your aftercare instructions with you if you will be away from home.
+
 ### Frequently asked questions
+
+**Can I tell if my skin is healing by looking for redness alone?** Redness may be hard to see on deeper skin tones. Track discomfort, warmth and swelling, and contact the clinic if they get worse instead of improving. Share any new discharge or blisters.
 
 **Is peeling necessary for good results?** Some patients flake and others see little peeling. Flaking by itself gives little information about eventual results.
 
@@ -65,4 +79,4 @@ Before booking a session, ask for a written recovery plan, including who to call
 2. [FDA · Microneedling devices and safety](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices)
 3. [Safety profile for microneedling · Systematic review](https://pubmed.ncbi.nlm.nih.gov/34448760/)
 
-**Image plan:** Lead with `microneedling-recovery-timeline.webp`. Alt text “Illustrated timeline showing possible warmth, dryness and flaking after microneedling.” Place a simple “call the clinic” symptom card beside the escalation section and an illustration of clean makeup tools beside the makeup section.
+**Image plan:** Use `microneedling-recovery-day-by-day.webp` at the top. Alt text “Moisturizer, a towel, a hat and an aftercare card.”

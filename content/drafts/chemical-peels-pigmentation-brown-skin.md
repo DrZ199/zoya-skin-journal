@@ -1,6 +1,10 @@
 # Chemical Peels for Pigmentation on Brown Skin
 
-**Status:** Draft. Clinician review required before publication.
+**Status:** Draft. Clinician review required before publication. Add the verified byline, reviewer and review date after review.
+
+![Clinician examining cheek pigmentation during a skin consultation](../../public/images/journal/chemical-peels-pigmentation-brown-skin.webp)
+
+*AI-generated editorial illustration.*
 
 
 **SEO title:** Chemical Peels for Pigmentation on Brown Skin: Safety  
@@ -48,7 +52,17 @@ A peel may lighten some marks gradually. Results depend on the type and depth of
 
 A good consultation should leave you with a clear diagnosis, a plan for the first treatment and a date to review the result. Ask what the clinician would consider enough improvement to continue. Ask how to handle a reaction if you travel or live far from the clinic. If you have several kinds of discoloration, ask which area the provider plans to treat first and why. That gives you a practical way to compare proposed plans.
 
-### Common questions
+### What if the marks came from acne or irritation?
+
+A peel can only address part of the problem if new pimples, friction or skincare irritation keep producing more marks. Keep a short record of when new marks appear and what happened to the skin first. Tell the clinician whether the spots started after breakouts, threading or a new product. That timeline can help guide the assessment and tell you whether a simpler skincare plan is worth trying before a procedure. [1,3]
+
+### How to review your results
+
+Agree on which patches you want to track and take a baseline photo in steady light. At follow-up, describe both the color change and any burning or sensitivity that lingered. This matters even if the photo looks slightly better. Ask whether the skin has settled enough to continue and what to do if pigment comes back between visits. If you are planning a wedding, bring the date of your earliest makeup trial as well as the ceremony. A clinician can use those dates to discuss whether your skin will have enough time to settle or whether a later appointment would better fit your plans.
+
+### Frequently asked questions
+
+**What if the pigmentation gets darker after a peel?** Contact the treating clinician and explain when the change appeared. Take a photograph in natural light if you can. Ask before adding exfoliants or lightening products.
 
 **Can a stronger peel clear dark marks faster?** A deeper peel can increase the risk of pigment changes and scarring. Treatment strength should follow the assessment and the goals your clinician thinks are attainable.
 
@@ -67,4 +81,4 @@ If you have tried several products for dark marks, bring their names and any pho
 3. [Management of facial hyperpigmentation in skin of color](https://pmc.ncbi.nlm.nih.gov/articles/PMC9165630/)
 4. [FDA · Safety warning on unsupervised chemical peels](https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-against-purchasing-or-using-chemical-peel-skin-products-without-professional-supervision)
 
-**Image plan:** Open with `chemical-peel-brown-skin-assessment.webp`, a consultation photo. Alt text “Clinician examining uneven cheek pigmentation on brown skin.” Show a labeled peel-depth illustration after the depth section and a sun protection visual beside recovery. Keep pigment drawings illustrative and clearly labeled.
+**Image plan:** Use `chemical-peels-pigmentation-brown-skin.webp` at the top. Alt text “Clinician examining cheek pigmentation during a skin consultation.” Keep pigment drawings illustrative and clearly labeled.

@@ -1,6 +1,10 @@
 # Microneedling for Acne Scars: How Many Sessions?
 
-**Status:** Draft. Clinician review required before publication.
+**Status:** Draft. Clinician review required before publication. Add the verified byline, reviewer and review date after review.
+
+![Illustrative close-up of shallow cheek texture on brown skin](../../public/images/journal/microneedling-sessions-acne-scars.webp)
+
+*AI-generated editorial illustration.*
 
 
 **SEO title and H1:** Microneedling for Acne Scars: How Many Sessions?  
@@ -44,7 +48,17 @@ Ask whether the provider is offering conventional or radiofrequency microneedlin
 
 Ask the clinician to name the scars they expect to improve, then discuss what you would consider a worthwhile change. You might care most about shadows you can see in daylight or texture you notice when applying makeup. Ask how and when the clinician will check those goals. Also discuss what would make them stop or change course. Persistent irritation, more breakouts or an unexpected pigment change can all be reasons to reassess. If you are considering more than one type of scar treatment, ask which procedure addresses each scar and how much recovery time the combination may require.
 
+### How to judge improvement without relying on a selfie
+
+Choose the feature that bothers you most before treatment. You may want a particular cheek shadow to look softer or find it easier to apply makeup over an uneven area. At follow-up, compare photographs taken from the same side with the same light. A close-up taken under a bright bathroom light can make texture look different from a photo taken beside a window. Let the clinician assess the surface as well as the photographs. [1,3]
+
+### What to do when the scars improve unevenly
+
+One cheek may have a mix of shallow dents, deep pits and flat marks. After several sessions, the shallow dents may look less prominent while deeper scars remain visible. Ask which scars improved and which should be reviewed for a different approach. A plan can also pause while you deal with recurrent breakouts or persistent dark marks. If the cost of further sessions matters, ask what additional change the clinician considers realistic and how long you should wait before judging it. Compare that expected change with the downtime and cost of another series. You can decide together whether further treatment is worthwhile.
+
 ### Frequently asked questions
+
+**Can I compare prices per session?** Ask what is included in the quote, how large an area will be treated, and whether the clinic charges separately for follow-up. The number of visits and the type of scars being treated also affect the total cost.
 
 **Will one session erase acne scars?** People often need several sessions and may see partial improvement. A plan that makes deep scars less visible can still leave texture.
 
@@ -62,4 +76,4 @@ A skin assessment with Dr. Zoya can help you identify your scar types and discus
 2. [FDA · Microneedling devices and safety](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices)
 3. [Cosmetic procedures in patients with skin of color · Clinical review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10027327/)
 
-**Image plan:** Lead with `acne-scar-types-microneedling.webp`, an original illustration. Alt text “Illustration comparing rolling, boxcar and narrow deep acne scars.” Place a matched-lighting photo setup diagram after the comparison guidance and a session assessment timeline before the FAQs. Show no simulated treatment outcomes.
+**Image plan:** Use `microneedling-sessions-acne-scars.webp` at the top. Alt text “Illustrative close-up of shallow cheek texture on brown skin.” Show no simulated treatment outcomes.

@@ -1,6 +1,10 @@
 # Laser Hair Removal for Brown Skin in Pakistan
 
-**Status:** Draft. Clinician review required before publication.
+**Status:** Draft. Clinician review required before publication. Add the verified byline, reviewer and review date after review.
+
+![Clinician examining lower arm hair during a laser hair reduction consultation](../../public/images/journal/laser-hair-removal-brown-skin-pakistan.webp)
+
+*AI-generated editorial illustration.*
 
 
 **SEO title and H1:** Laser Hair Removal for Brown Skin in Pakistan  
@@ -47,7 +51,15 @@ Expect a series of visits and ask how the clinic will measure hair reduction. Ha
 
 Tell the clinician how often you remove the hair and whether it grows back thick or fine. If you normally remove it before appointments, ask the clinic how they prefer to assess it. Mention any brown or pale patches that appeared after previous sessions. These details help the clinician assess both whether you are likely to benefit and where to be especially cautious.
 
-### Common questions
+### What a test spot can tell you
+
+Ask the clinic to explain what they are looking for after a test spot. The assessment can include how the skin feels, whether it blisters, and whether it changes color as the area settles. Show the clinician the exact spot if a reaction develops and share a photo taken in ordinary daylight. If the clinician recommends waiting before treating a larger area, ask when to check back. [5]
+
+### Compare the plan before comparing the price
+
+Two quotes for “full face” treatment may refer to different areas. Ask whether the quote includes cheeks, upper lip and neck, and which of those areas actually have hair likely to respond. A plan limited to coarse hairs may be more appropriate than treating a wide area of fine hair. Ask who will reassess your progress and what would lead the clinician to change the plan. If you are considering a package, find out what happens to unused visits if your skin reacts or the clinician advises stopping. Bring any previous treatment records you have, including the device name, area treated and any reaction. The records give your clinician a starting point for a safer discussion.
+
+### Frequently asked questions
 
 **Is Nd:YAG always the best laser for brown skin?** It is often considered for deeper tones. The hair thickness, area, skin response and clinician’s experience still guide the choice.
 
@@ -64,4 +76,6 @@ If you are comparing clinics, bring a list of the areas you want treated and des
 3. [Laser-assisted hair removal for darker skin types](https://pubmed.ncbi.nlm.nih.gov/15113285/)
 4. [Methods to overcome poor response and challenges of facial laser hair reduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC9239120/)
 
-**Image plan:** Open with `laser-hair-removal-brown-skin-consultation.webp`, an educational consultation photo with the treatment area at rest. Alt text “Clinician examining hair on a patient’s forearm before laser hair reduction.” After the mechanism section, show a labeled skin-and-follicle diagram. Beside the table, use a device-neutral consultation checklist graphic.
+5. [American Academy of Dermatology · Preparing for laser hair removal](https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-preparation)
+
+**Image plan:** Use `laser-hair-removal-brown-skin-pakistan.webp` at the top. Alt text “Clinician examining lower arm hair during a laser hair reduction consultation.” Beside the table, use a device-neutral consultation checklist graphic.

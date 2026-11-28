@@ -1,6 +1,10 @@
 # How Long Before a Wedding Should You Get Microneedling?
 
-**Status:** Draft. Clinician review required before publication.
+**Status:** Draft. Clinician review required before publication. Add the verified byline, reviewer and review date after review.
+
+![Bride beside a planner and calendar while preparing for wedding events](../../public/images/journal/microneedling-before-wedding.webp)
+
+*AI-generated editorial illustration.*
 
 
 **SEO title:** Microneedling Before a Wedding: When Should You Start?  
@@ -52,7 +56,17 @@ Bring up any recent infection or rash, a tendency to form keloids, difficulties 
 
 Ask how the clinician would change the plan if you develop acne, irritation or a cold sore before your appointment. Check who you can contact if you are travelling when symptoms appear. If you have another procedure booked, give both providers the dates so they can discuss the order and recovery time.
 
+### Plan for travel and outdoor events
+
+Write down when you are travelling and how much time you expect to spend outdoors. If your wedding schedule includes daytime photos or several events outside, ask how to protect healing skin and whether those plans affect your appointment. If you will leave town after treatment, check how to reach the clinician and what to do if you notice pain, swelling or pigment changes on the trip. [1,2]
+
+### Make a plan if you postpone treatment
+
+You can still prepare for the wedding if there is little time for a procedure. Keep a simple routine with products you know your skin tolerates and give your makeup artist a chance to test the makeup ahead of the event. If the main issue is a deep breakout, contact a clinician about acne care. If texture is the main concern, ask about taking baseline photos and booking a scar assessment after the wedding. Bring a list of treatments you have already tried and explain how your skin responded. Those details help the clinician build a plan without working around a fixed event date.
+
 ### Frequently asked questions
+
+**Can I plan around my mehndi and other wedding events?** Use the earliest event that involves makeup, travel or sun exposure. Include rehearsals and photos as well as the ceremony so the clinician can see how much time you actually have to recover.
 
 **Can I get microneedling a few days before the wedding if I want a glow?** A first session close to the event gives you little room for a longer reaction. For a short deadline, stick with skincare and makeup that have already worked for you.
 
@@ -71,4 +85,4 @@ At a bridal skin consultation with Dr. Zoya, bring your event dates and the name
 3. [Safety profile for microneedling · Systematic review](https://pubmed.ncbi.nlm.nih.gov/34448760/)
 4. [American Academy of Dermatology · Acne clinical guideline](https://www.aad.org/member/clinical-quality/guidelines/acne)
 
-**Image plan:** Open with `microneedling-before-wedding-planner.webp`. Alt text “Wedding planner marking a skin consultation, makeup trial and first event.” Add a relative timeline beside the planning table and an illustration that distinguishes active acne, a flat mark and a scar beside the goals section.
+**Image plan:** Use `microneedling-before-wedding.webp` at the top. Alt text “Bride beside a planner and calendar while preparing for wedding events.”
