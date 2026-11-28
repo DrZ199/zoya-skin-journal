@@ -1,6 +1,6 @@
 # Build roadmap
 
-- [x] Upgrade the homepage with an accessible, rotating photo cover while preserving the editorial design.
+- [x] Upgrade the homepage with an accessible, reader-controlled photo cover while preserving the editorial design.
 - [x] Connect published Cloud articles to the public library, search, and article reading pages.
 - [x] Save validated consultation requests and provide a clear confirmation state.
 - [x] Add login-only, role-checked editorial tools for drafts, medical review, publishing, and enquiry status.

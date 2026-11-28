@@ -1,9 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDown, ArrowRight, Check, Instagram, Search, Sparkles } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
-import barrierImage from "@/assets/barrier-story.png";
-import sunImage from "@/assets/sun-care-story.png";
-import heroImage from "@/assets/skincare-journal-hero.png";
+import { ArrowDown, ArrowRight, Check, Instagram, Search } from "lucide-react";
+import { useMemo, useState } from "react";
+import portraitCover from "@/assets/home-cover-portrait.webp";
+import studioCover from "@/assets/home-cover-studio.webp";
 import nutritionImage from "@/assets/nutrition-story.png";
 import {
   ArticleCard,
@@ -39,38 +38,13 @@ export const Route = createFileRoute("/")({
 });
 
 const covers = [
-  { src: heroImage, alt: "Botanical skincare in sunlight" },
-  { src: barrierImage, alt: "Skincare editorial on the skin barrier" },
-  { src: nutritionImage, alt: "Editorial photograph on skin and nutrition" },
-  { src: sunImage, alt: "Editorial photograph on sun care" },
-];
+  { src: portraitCover, alt: "Side profile of a woman in soft window light" },
+  { src: studioCover, alt: "Frosted skincare bottle on a limestone tray" },
+] as const;
 
 function HomePage() {
   const [cover, setCover] = useState(0);
-  const [rotating, setRotating] = useState(false);
-  const [hovered, setHovered] = useState(false);
-  useEffect(() => {
-    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const stopForReducedMotion = () => {
-      if (motion.matches) setRotating(false);
-    };
-    setRotating(!motion.matches);
-    motion.addEventListener("change", stopForReducedMotion);
-    return () => motion.removeEventListener("change", stopForReducedMotion);
-  }, []);
-  useEffect(() => {
-    if (!rotating || hovered) return;
-    const timer = window.setInterval(
-      () => setCover((current) => (current + 1) % covers.length),
-      6500,
-    );
-    return () => window.clearInterval(timer);
-  }, [rotating, hovered]);
-  function changeCover(direction: number) {
-    setRotating(false);
-    setCover((current) => (current + direction + covers.length) % covers.length);
-  }
-  const photo = covers[cover] ?? { src: heroImage, alt: "Botanical skincare in sunlight" };
+  const photo = covers[cover] ?? covers[0];
   const articles = Route.useLoaderData();
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState("All topics");
@@ -100,67 +74,42 @@ function HomePage() {
 
   return (
     <div className="home-page">
-      <section
-        className="hero-cover"
-        aria-label="Journal photo cover"
-        onPointerEnter={() => setHovered(true)}
-        onPointerLeave={() => setHovered(false)}
-        onFocusCapture={(event) => {
-          if (event.target instanceof HTMLElement && event.target.matches(":focus-visible"))
-            setRotating(false);
-        }}
-      >
-        <img src={photo.src} alt={photo.alt} fetchPriority={cover === 0 ? "high" : "auto"} />
+      <section className="hero-cover" aria-labelledby="cover-title">
+        <img
+          key={photo.alt}
+          src={photo.src}
+          alt={photo.alt}
+          fetchPriority={cover === 0 ? "high" : "auto"}
+        />
         <div className="hero-overlay" />
         <div className="hero-copy">
-          <p className="hero-kicker">
-            <span>THE SKIN JOURNAL</span>
-            <span>ISSUE NO. 01 · WINTER 2026</span>
-          </p>
-          <p className="hero-label">
-            <Sparkles aria-hidden="true" /> A MORE THOUGHTFUL APPROACH TO SKIN
-          </p>
-          <h1>
-            Good skin begins
-            <br />
-            with <em>understanding.</em>
+          <p className="hero-kicker">THE SKIN JOURNAL</p>
+          <h1 id="cover-title">
+            Good skin begins with <em>understanding.</em>
           </h1>
           <p className="hero-description">
             A considered guide to skin health, aesthetic medicine and the small rituals that help
             you feel at home in your skin.
           </p>
           <div className="hero-cta-row">
-            <Link to="/articles" className="button button-dark">
+            <Link to="/articles" className="button button-ivory">
               Explore the journal <ArrowRight aria-hidden="true" />
             </Link>
             <span className="hero-byline">Curated by Dr. Zoya Arshad</span>
           </div>
         </div>
-        <div className="hero-index">
-          <button type="button" onClick={() => setRotating(!rotating)}>
-            {rotating ? "Pause photos" : "Play photos"}
-          </button>
-          <button type="button" aria-label="Previous photo" onClick={() => changeCover(-1)}>
-            ‹
-          </button>
-          <output aria-live={rotating ? "off" : "polite"} aria-label="Cover photo">
-            {cover + 1} / {covers.length}
-          </output>
-          <button type="button" aria-label="Next photo" onClick={() => changeCover(1)}>
-            ›
-          </button>
+        <div className="hero-photo-picker" role="group" aria-label="Cover photos">
+          {covers.map((item, index) => (
+            <button
+              key={item.alt}
+              type="button"
+              aria-label={item.alt}
+              aria-pressed={cover === index}
+              onClick={() => setCover(index)}
+            />
+          ))}
         </div>
       </section>
-
-      <div className="ticker-strip">
-        <span>SKIN, WITHOUT THE NOISE</span>
-        <i aria-hidden="true">✳</i>
-        <span>SCIENCE WITH SENSITIVITY</span>
-        <i aria-hidden="true">✳</i>
-        <span>CARE, CONSIDERED</span>
-        <i aria-hidden="true">✳</i>
-        <span>SKIN, WITHOUT THE NOISE</span>
-      </div>
 
       <section className="section-shell editorial-intro">
         <div>
