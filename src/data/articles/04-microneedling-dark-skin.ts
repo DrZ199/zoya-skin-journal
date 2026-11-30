@@ -1,0 +1,85 @@
+import fallbackImage from "@/assets/skincare-journal-hero.png";
+import type { Article } from "@/data/editorial";
+import {
+  credentials,
+  authorName,
+  publishDate,
+  microneedlingTopic,
+  sharedReferences,
+} from "@/data/article-shared";
+
+const article: Article = {
+    slug: "is-microneedling-safe-for-dark-skin",
+    title: "Is Microneedling Safe for Dark Skin? The Honest Answer for Brown and South Asian Skin",
+    excerpt:
+      "Yes — microneedling is safe for dark and brown skin when done right. Learn pigmentation risks, safe depths, and how Pakistani skin tones can get glowing results safely.",
+    topic: microneedlingTopic,
+    image: fallbackImage,
+    readMinutes: 7,
+    date: publishDate,
+    category: microneedlingTopic,
+    author: authorName,
+    authorCredentials: credentials,
+    reviewedDate: publishDate,
+    sections: [
+      {
+        id: "why-dark-skin-needs-care",
+        title: "Why dark skin needs special care",
+        paragraphs: [
+          "If you have brown, wheatish, or deeply melanated skin, you've probably heard the warning: don't get skin treatments, they'll leave dark marks. That fear is valid. Many popular treatments — aggressive lasers, deep peels — genuinely do cause hyperpigmentation in melanin-rich skin.",
+          "So where does microneedling stand? Here is the honest, dermatology-backed answer: yes, microneedling is considered one of the safest skin renewal treatments for dark skin, when performed correctly by a qualified provider.",
+          "Dermatologists classify skin into Fitzpatrick types one to six. Pakistani and most South Asian skin falls into types three to five, meaning more melanin (natural pigment), melanin that responds strongly to injury or inflammation, higher risk of post-inflammatory hyperpigmentation (dark marks left after irritation), and also a higher tendency to keloids (raised scars) in some families. This is why aggressive treatments like certain ablative lasers carry real pigmentation risk for brown skin — the heat and trauma overstimulate pigment cells.",
+        ],
+      },
+      {
+        id: "why-microneedling-is-different",
+        title: "Why microneedling is different",
+        paragraphs: [
+          "Microneedling doesn't use heat or light — it uses tiny mechanical punctures that trigger healing without burning pigment cells. Dermatology research consistently shows microneedling is safe and effective for skin of color, with low PIH risk when done properly.",
+          "In fact, for brown skin it is often the preferred resurfacing treatment over lasers because there is no heat (so no burn-triggered pigmentation), needle depth is adjustable for your skin's needs, it works on acne scars, pores, and texture in melanin-rich skin, and it can safely be combined with PRP.",
+        ],
+      },
+      {
+        id: "real-risks",
+        title: "The real risks and how to avoid them",
+        paragraphs: [
+          "Microneedling is safe for dark skin — but bad microneedling isn't. Here is what causes dark marks after microneedling. First, aggressive needle depth — deep needling on brown skin inflames pigment cells; safe cosmetic depths are typically 0.5 to 1.5mm, adjusted per area. Second, treating active acne — needling over pimples spreads bacteria and causes both new breakouts and dark marks. Third, no sun protection after treatment — freshly healing skin tans and darkens fast; SPF 50 daily is non-negotiable, especially under Pakistan's sun. Fourth, unsterile devices — shared or dirty rollers cause infections and scarring; insist on sterile, single-use needle cartridges. Fifth, DIY deep needling at home — home rollers over 0.3mm without training risk real damage.",
+        ],
+      },
+      {
+        id: "choose-safe-clinic",
+        title: "How to choose a safe clinic in Pakistan",
+        paragraphs: [
+          "Before booking in Lahore, Karachi, Islamabad — or anywhere — prefer a certified dermatologist or licensed aesthetician. Ask which device they use (SkinPen, dermapen with sterile cartridges). Confirm they adjust needle depth for Fitzpatrick three to five skin. Confirm they refuse treatment over active acne or infections. Ask to see before and after photos of brown-skinned patients specifically.",
+          "A red flag is any clinic that promises one session and brand-new skin, or pressures you into deep needling packages.",
+        ],
+      },
+      {
+        id: "aftercare-for-brown-skin",
+        title: "Aftercare for melanin-rich skin",
+        paragraphs: [
+          "Your first week decides your results. Priorities for brown skin: SPF 50 daily, reapply every three to four hours outdoors. No whitening or bleaching creams during healing (irritation leads to PIH). Gentle cleanser and plain moisturizer only for five to seven days. No gym, sauna, or heavy sweating for forty-eight to seventy-two hours. If your doctor prescribes a mild pigment-controlling serum, start only when they advise.",
+        ],
+      },
+      {
+        id: "who-should-still-avoid",
+        title: "Who with dark skin should still avoid microneedling?",
+        paragraphs: [
+          "Safety for brown skin doesn't mean safety for everyone. Avoid microneedling if you have keloid-prone skin, active acne or infection, recent isotretinoin use, or certain blood conditions. If you have any of these, a dermatologist's assessment comes first.",
+        ],
+      },
+      {
+        id: "faqs",
+        title: "Frequently asked questions",
+        paragraphs: [
+          "Will microneedling darken my face? Correct microneedling doesn't darken skin. Darkening happens from aggressive needling, sun exposure during healing, or treating active acne — all avoidable with a qualified provider.",
+          "Is microneedling better than laser for brown skin? For most pigmentation-prone skin, yes — microneedling avoids heat-related pigmentation risk. Some lasers (non-ablative fractional) are still usable under specialist care.",
+          "Can I microneedle if I'm using skin-lightening creams? Stop active-lightening ingredients (hydroquinone, retinoids) five to seven days before and during early healing, as advised by your doctor.",
+          "Bottom line: microneedling is one of the smartest, safest choices for Pakistani and South Asian skin — as long as you choose expertise over bargains.",
+        ],
+      },
+    ],
+    references: sharedReferences,
+  };
+
+export default article;

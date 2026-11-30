@@ -1,3 +1,13 @@
+import microneedlingPillar from "@/data/articles/01-microneedling-pillar";
+import microneedlingAcneScars from "@/data/articles/02-microneedling-acne-scars";
+import microneedlingBeforeAfter from "@/data/articles/03-microneedling-before-after";
+import microneedlingDarkSkin from "@/data/articles/04-microneedling-dark-skin";
+import microneedlingAftercare from "@/data/articles/05-microneedling-aftercare";
+import microneedlingContraindications from "@/data/articles/06-microneedling-contraindications";
+import bbGlowVsMicroneedling from "@/data/articles/07-bb-glow-vs-microneedling";
+
+import { credentials, instagramUrl } from "@/data/article-shared";
+
 export type Article = {
   slug: string;
   title: string;
@@ -14,11 +24,18 @@ export type Article = {
   reviewedDate?: string;
 };
 
-export const credentials =
-  "MBBS, RMP · UK-certified Aesthetic Physician & Laser Specialist · Certified Holistic Nutrition (LUMS)";
-export const instagramUrl = "https://www.instagram.com/drzoyaaesthtics/";
+// Re-export shared constants for backwards compatibility with existing imports
+export { credentials, instagramUrl };
 
-export const articles: Article[] = [];
+export const articles: Article[] = [
+  microneedlingPillar,
+  microneedlingAcneScars,
+  microneedlingBeforeAfter,
+  microneedlingDarkSkin,
+  microneedlingAftercare,
+  microneedlingContraindications,
+  bbGlowVsMicroneedling,
+];
 
 export const conditions = [
   {
@@ -32,7 +49,7 @@ export const conditions = [
     name: "Barrier dysfunction",
     letter: "B",
     description:
-      "When the skin’s protective function is unsettled, dryness and sensitivity may follow.",
+      "When the skin's protective function is unsettled, dryness and sensitivity may follow.",
     topic: "Skin health",
   },
   {
