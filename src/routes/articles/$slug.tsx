@@ -44,6 +44,42 @@ export const Route = createFileRoute("/articles/$slug")({
   component: ArticleDetail,
 });
 
+function articleText(text: string) {
+  const links = /\[([^\]\n]+)\]\((https:\/\/[^\s)]+|\/articles\/[a-z0-9-]+|\/consultation)\)/g;
+  const parts = [];
+  let start = 0;
+  for (const match of text.matchAll(links)) {
+    const offset = match.index;
+    parts.push(text.slice(start, offset));
+    parts.push(<a key={offset} href={match[2]}>{match[1]}</a>);
+    start = offset + match[0].length;
+  }
+  parts.push(text.slice(start));
+  return parts;
+}
+
+function articleParagraph(paragraph: string) {
+  const rows = paragraph.split("\n");
+  if (rows.every((row) => row.startsWith("- "))) {
+    return <ul key={paragraph}>{rows.map((row) => <li key={row}>{articleText(row.slice(2))}</li>)}</ul>;
+  }
+  if (rows.every((row) => /^\d+\. /.test(row))) {
+    return <ol key={paragraph}>{rows.map((row) => <li key={row}>{articleText(row.replace(/^\d+\. /, ""))}</li>)}</ol>;
+  }
+  if (rows.length > 2 && rows.every((row) => row.startsWith("|") && row.endsWith("|")) && /^\|[\s|:-]+\|$/.test(rows[1])) {
+    const cells = (row: string) => row.slice(1, -1).split("|").map((cell) => cell.trim());
+    return (
+      <div key={paragraph} style={{ overflowX: "auto" }}>
+        <table>
+          <thead><tr>{cells(rows[0]).map((cell, index) => <th key={index} scope="col">{articleText(cell)}</th>)}</tr></thead>
+          <tbody>{rows.slice(2).map((row, index) => <tr key={index}>{cells(row).map((cell, column) => <td key={column}>{articleText(cell)}</td>)}</tr>)}</tbody>
+        </table>
+      </div>
+    );
+  }
+  return <p key={paragraph}>{articleText(paragraph)}</p>;
+}
+
 function ArticleDetail() {
   const { article, articles } = Route.useLoaderData();
   const related = articles
@@ -100,9 +136,7 @@ function ArticleDetail() {
           {article.sections.map((section) => (
             <section id={section.id} key={section.id}>
               <h2>{section.title}</h2>
-              {section.paragraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
+              {section.paragraphs.map(articleParagraph)}
               {section.quote && (
                 <blockquote>
                   {section.quote}
