@@ -1,13 +1,10 @@
 // DrZoyaPortrait — reusable physician portrait component.
-// Uses a luxury SVG placeholder until the real photograph is placed at
-// src/assets/dr-zoya-portrait.jpg. Once the image exists, uncomment the
-// JPEG import and remove the SVG import.
+// Uses Dr. Zoya's real photograph. SVG placeholder remains as fallback.
 
+import portraitJpg from "@/assets/718fc302-8089-4676-bf91-f2db44295b76.jpeg";
 import portraitSvg from "@/assets/dr-zoya-portrait.svg";
-// import portraitJpg from "@/assets/dr-zoya-portrait.jpg";
 
-const portraitSrc = portraitSvg;
-// const portraitSrc = portraitJpg;
+const portraitSrc = portraitJpg;
 
 export interface DrZoyaPortraitProps {
   size?: "small" | "medium" | "large" | "hero";
