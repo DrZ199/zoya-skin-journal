@@ -41,6 +41,7 @@ export const Route = createFileRoute("/articles/$slug")({
         : [{ name: "robots", content: "noindex" }]),
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: loaderData ? [{ rel: "canonical", href: `https://drzoyaskinaesthetics.com/articles/${loaderData.article.slug}` }] : [],
     scripts: loaderData ? [{
       type: "application/ld+json",
       children: JSON.stringify({
