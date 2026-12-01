@@ -17,6 +17,7 @@ import { Route as LoginRouteImport } from './routes/login'
 import { Route as ArticlesIndexRouteImport } from './routes/articles/index'
 import { Route as ArticlesSlugRouteImport } from './routes/articles/$slug'
 import { Route as ConditionsIndexRouteImport } from './routes/conditions/index'
+import { Route as ConditionsSlugRouteImport } from './routes/conditions/$slug'
 import { Route as TreatmentsIndexRouteImport } from './routes/treatments/index'
 
 const IndexRoute = IndexRouteImport.update({
@@ -59,6 +60,11 @@ const ConditionsIndexRoute = ConditionsIndexRouteImport.update({
   path: '/conditions/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ConditionsSlugRoute = ConditionsSlugRouteImport.update({
+  id: '/conditions/$slug',
+  path: '/conditions/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TreatmentsIndexRoute = TreatmentsIndexRouteImport.update({
   id: '/treatments/',
   path: '/treatments/',
@@ -74,6 +80,7 @@ export interface FileRoutesByFullPath {
   '/articles/$slug': typeof ArticlesSlugRoute
   '/articles/': typeof ArticlesIndexRoute
   '/conditions/': typeof ConditionsIndexRoute
+  '/conditions/$slug': typeof ConditionsSlugRoute
   '/treatments/': typeof TreatmentsIndexRoute
 }
 export interface FileRoutesByTo {
@@ -85,6 +92,7 @@ export interface FileRoutesByTo {
   '/articles/$slug': typeof ArticlesSlugRoute
   '/articles': typeof ArticlesIndexRoute
   '/conditions': typeof ConditionsIndexRoute
+  '/conditions/$slug': typeof ConditionsSlugRoute
   '/treatments': typeof TreatmentsIndexRoute
 }
 export interface FileRoutesById {
@@ -97,6 +105,7 @@ export interface FileRoutesById {
   '/articles/$slug': typeof ArticlesSlugRoute
   '/articles/': typeof ArticlesIndexRoute
   '/conditions/': typeof ConditionsIndexRoute
+  '/conditions/$slug': typeof ConditionsSlugRoute
   '/treatments/': typeof TreatmentsIndexRoute
 }
 export interface FileRouteTypes {
@@ -110,6 +119,7 @@ export interface FileRouteTypes {
     | '/articles/$slug'
     | '/articles/'
     | '/conditions/'
+    | '/conditions/$slug'
     | '/treatments/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -144,6 +154,7 @@ export interface RootRouteChildren {
   ArticlesSlugRoute: typeof ArticlesSlugRoute
   ArticlesIndexRoute: typeof ArticlesIndexRoute
   ConditionsIndexRoute: typeof ConditionsIndexRoute
+  ConditionsSlugRoute: typeof ConditionsSlugRoute
   TreatmentsIndexRoute: typeof TreatmentsIndexRoute
 }
 
@@ -198,6 +209,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArticlesSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/conditions/$slug': {
+      id: '/conditions/$slug'
+      path: '/conditions/$slug'
+      fullPath: '/conditions/$slug'
+      preLoaderRoute: typeof ConditionsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/conditions/': {
       id: '/conditions/'
       path: '/conditions'
@@ -224,6 +242,7 @@ const rootRouteChildren: RootRouteChildren = {
   ArticlesSlugRoute: ArticlesSlugRoute,
   ArticlesIndexRoute: ArticlesIndexRoute,
   ConditionsIndexRoute: ConditionsIndexRoute,
+  ConditionsSlugRoute: ConditionsSlugRoute,
   TreatmentsIndexRoute: TreatmentsIndexRoute,
 }
 export const routeTree = rootRouteImport
