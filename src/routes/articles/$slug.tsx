@@ -36,6 +36,7 @@ export const Route = createFileRoute("/articles/$slug")({
             { name: "author", content: loaderData.article.author ?? "Dr. Zoya Arshad" },
             { name: "twitter:title", content: loaderData.article.title },
             { name: "twitter:description", content: loaderData.article.excerpt },
+            { name: "twitter:image", content: loaderData.article.image },
           ]
         : [{ name: "robots", content: "noindex" }]),
       { name: "twitter:card", content: "summary_large_image" },
