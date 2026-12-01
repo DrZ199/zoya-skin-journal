@@ -41,6 +41,33 @@ export const Route = createFileRoute("/articles/$slug")({
         : [{ name: "robots", content: "noindex" }]),
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    scripts: loaderData ? [{
+      type: "application/ld+json",
+      children: JSON.stringify({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "MedicalWebPage",
+            name: loaderData.article.title,
+            description: loaderData.article.excerpt,
+            datePublished: loaderData.article.date,
+            dateModified: loaderData.article.reviewedDate ?? loaderData.article.date,
+            author: { "@type": "Person", name: loaderData.article.author ?? "Dr. Zoya Arshad", jobTitle: loaderData.article.authorCredentials },
+            reviewedBy: { "@type": "Person", name: "Dr. Zoya Arshad", jobTitle: "MBBS, RMP, UK Certified Aesthetic Physician & Laser Specialist, Certified Holistic Nutrition (LUMS)" },
+            image: loaderData.article.image,
+            about: { "@type": "MedicalProcedure", name: "Microneedling" }
+          },
+          ...(loaderData.article.faqs?.length ? [{
+            "@type": "FAQPage",
+            mainEntity: loaderData.article.faqs.map((faq) => ({
+              "@type": "Question",
+              name: faq.question,
+              acceptedAnswer: { "@type": "Answer", text: faq.answer }
+            }))
+          }] : [])
+        ]
+      })
+    }] : [],
   }),
   component: ArticleDetail,
 });
