@@ -5,6 +5,11 @@ import microneedlingDarkSkin from "@/data/articles/04-microneedling-dark-skin";
 import microneedlingAftercare from "@/data/articles/05-microneedling-aftercare";
 import microneedlingContraindications from "@/data/articles/06-microneedling-contraindications";
 import bbGlowVsMicroneedling from "@/data/articles/07-bb-glow-vs-microneedling";
+import chemicalPeelsBrownSkin from "@/data/articles/08-chemical-peels-brown-skin";
+import laserHairRemovalBrownSkin from "@/data/articles/09-laser-hair-removal-brown-skin";
+import microneedlingBeforeWedding from "@/data/articles/10-microneedling-before-wedding";
+import microneedlingRecoveryDayByDay from "@/data/articles/11-microneedling-recovery-day-by-day";
+import microneedlingSessionsAcneScars from "@/data/articles/12-microneedling-sessions-acne-scars";
 
 import { credentials, instagramUrl } from "@/data/article-shared";
 
@@ -41,6 +46,11 @@ export const articles: Article[] = [
   microneedlingAftercare,
   microneedlingContraindications,
   bbGlowVsMicroneedling,
+  chemicalPeelsBrownSkin,
+  laserHairRemovalBrownSkin,
+  microneedlingBeforeWedding,
+  microneedlingRecoveryDayByDay,
+  microneedlingSessionsAcneScars,
 ];
 
 export const conditions = [
