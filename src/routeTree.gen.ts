@@ -14,6 +14,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as ConsultationRouteImport } from './routes/consultation'
 import { Route as EditorialRouteImport } from './routes/editorial'
 import { Route as LoginRouteImport } from './routes/login'
+import { Route as CheckerRouteImport } from './routes/checker'
 import { Route as ArticlesIndexRouteImport } from './routes/articles/index'
 import { Route as ArticlesSlugRouteImport } from './routes/articles/$slug'
 import { Route as ConditionsIndexRouteImport } from './routes/conditions/index'
@@ -45,6 +46,7 @@ const LoginRoute = LoginRouteImport.update({
   path: '/login',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CheckerRoute = CheckerRouteImport.update({ id: '/checker', path: '/checker', getParentRoute: () => rootRouteImport } as any)
 const ArticlesIndexRoute = ArticlesIndexRouteImport.update({
   id: '/articles/',
   path: '/articles/',
@@ -77,6 +79,7 @@ export interface FileRoutesByFullPath {
   '/consultation': typeof ConsultationRoute
   '/editorial': typeof EditorialRoute
   '/login': typeof LoginRoute
+  '/checker': typeof CheckerRoute
   '/articles/$slug': typeof ArticlesSlugRoute
   '/articles/': typeof ArticlesIndexRoute
   '/conditions/': typeof ConditionsIndexRoute
@@ -116,6 +119,7 @@ export interface FileRouteTypes {
     | '/consultation'
     | '/editorial'
     | '/login'
+    | '/checker'
     | '/articles/$slug'
     | '/articles/'
     | '/conditions/'
@@ -151,6 +155,7 @@ export interface RootRouteChildren {
   ConsultationRoute: typeof ConsultationRoute
   EditorialRoute: typeof EditorialRoute
   LoginRoute: typeof LoginRoute
+  CheckerRoute: typeof CheckerRoute
   ArticlesSlugRoute: typeof ArticlesSlugRoute
   ArticlesIndexRoute: typeof ArticlesIndexRoute
   ConditionsIndexRoute: typeof ConditionsIndexRoute
@@ -188,6 +193,7 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EditorialRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/checker': { id: '/checker', path: '/checker', fullPath: '/checker', preLoaderRoute: typeof CheckerRouteImport, parentRoute: typeof rootRouteImport }
     '/login': {
       id: '/login'
       path: '/login'
@@ -239,6 +245,7 @@ const rootRouteChildren: RootRouteChildren = {
   ConsultationRoute: ConsultationRoute,
   EditorialRoute: EditorialRoute,
   LoginRoute: LoginRoute,
+  CheckerRoute: CheckerRoute,
   ArticlesSlugRoute: ArticlesSlugRoute,
   ArticlesIndexRoute: ArticlesIndexRoute,
   ConditionsIndexRoute: ConditionsIndexRoute,
