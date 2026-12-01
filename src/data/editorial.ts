@@ -16,6 +16,10 @@ export type Article = {
   image: string;
   imageAlt?: string;
   keyTakeaways?: string[];
+  directAnswer?: string;
+  decisionRows?: { concern: string; typicalPlan: string; clinicalNote: string }[];
+  clinicalWarning?: string;
+  faqs?: { question: string; answer: string }[];
   readMinutes: number;
   date: string;
   category: string;
