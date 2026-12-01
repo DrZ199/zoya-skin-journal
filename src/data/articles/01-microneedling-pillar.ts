@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -14,7 +13,8 @@ const article: Article = {
     excerpt:
       "Discover how microneedling works, its benefits, how many sessions you need, recovery time, costs in Pakistan, and real results. A complete guide for glowing, scar-free skin.",
     topic: microneedlingTopic,
-    image: fallbackImage,
+    image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=82",
+    imageAlt: "Dermatology treatment room prepared for a professional microneedling session",
     readMinutes: 9,
     date: publishDate,
     category: microneedlingTopic,
