@@ -7,6 +7,7 @@ const navigation = [
   { label: "Journal", to: "/articles" },
   { label: "Conditions Library", to: "/conditions" },
   { label: "Treatments", to: "/treatments" },
+  { label: "Ingredient checker", to: "/checker" },
   { label: "Skin Quiz", to: "/quiz" },
   { label: "About Dr. Zoya", to: "/about" },
 ];
@@ -198,6 +199,7 @@ export function SiteFooter() {
           <Link to="/articles">The journal</Link>
           <Link to="/conditions">Skin conditions</Link>
           <Link to="/treatments">Treatments</Link>
+          <Link to="/checker">Ingredient checker</Link>
           <Link to="/quiz">Skin type quiz</Link>
           <Link to="/about">Meet Dr. Zoya</Link>
         </div>

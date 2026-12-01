@@ -29,7 +29,7 @@ export interface SkinCondition {
   relatedTreatments: string[];
   relatedArticleSlugs: string[];
   whatToAvoid?: string[];
-  differentialDiagnosis?: { comparison: string; distinction: string }[];
+  differentialDiagnosis?: { condition: string; distinction: string }[];
   clinicalPathway?: { step: string; detail: string }[];
   citations?: { label: string; url: string }[];
 }
@@ -217,9 +217,9 @@ export const skinConditions: SkinCondition[] = [
       "Cosmetic procedures that promise to erase the cause without metabolic assessment",
     ],
     differentialDiagnosis: [
-      { comparison: "Acanthosis nigricans vs friction pigment", distinction: "Acanthosis nigricans is typically velvety and thickened in symmetric folds; friction-related darkening may lack the characteristic texture and warrants an examination when uncertain." },
-      { comparison: "Acanthosis nigricans vs post-inflammatory pigmentation", distinction: "PIH usually follows visible inflammation or injury, whereas acanthosis nigricans often develops gradually in folds and may point to metabolic or endocrine factors." },
-      { comparison: "Benign pattern vs urgent change", distinction: "Sudden, rapidly spreading, extensive disease, unexplained weight loss, or new symptoms requires prompt medical evaluation." },
+      { condition: "Acanthosis nigricans vs friction pigment", distinction: "Acanthosis nigricans is typically velvety and thickened in symmetric folds; friction-related darkening may lack the characteristic texture and warrants an examination when uncertain." },
+      { condition: "Acanthosis nigricans vs post-inflammatory pigmentation", distinction: "PIH usually follows visible inflammation or injury, whereas acanthosis nigricans often develops gradually in folds and may point to metabolic or endocrine factors." },
+      { condition: "Benign pattern vs urgent change", distinction: "Sudden, rapidly spreading, extensive disease, unexplained weight loss, or new symptoms requires prompt medical evaluation." },
     ],
     clinicalPathway: [
       { step: "1. Confirm the pattern and assess metabolic risk", detail: "A clinician can review onset, medicines, family history, blood-pressure and metabolic history, and decide whether glucose, HbA1c, lipids or other tests are appropriate." },

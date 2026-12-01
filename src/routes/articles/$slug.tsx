@@ -95,11 +95,12 @@ function articleParagraph(paragraph: string) {
     return <ol key={paragraph}>{rows.map((row) => <li key={row}>{articleText(row.replace(/^\d+\. /, ""))}</li>)}</ol>;
   }
   if (rows.length > 2 && rows.every((row) => row.startsWith("|") && row.endsWith("|")) && /^\|[\s|:-]+\|$/.test(rows[1])) {
-    const cells = (row: string) => row.slice(1, -1).split("|").map((cell) => cell.trim());
+    const cells = (row: string | undefined) => (row ?? "").slice(1, -1).split("|").map((cell) => cell.trim());
+    const firstRow = rows[0] ?? "";
     return (
       <div key={paragraph} style={{ overflowX: "auto" }}>
         <table>
-          <thead><tr>{cells(rows[0]).map((cell, index) => <th key={index} scope="col">{articleText(cell)}</th>)}</tr></thead>
+          <thead><tr>{cells(firstRow).map((cell, index) => <th key={index} scope="col">{articleText(cell)}</th>)}</tr></thead>
           <tbody>{rows.slice(2).map((row, index) => <tr key={index}>{cells(row).map((cell, column) => <td key={column}>{articleText(cell)}</td>)}</tr>)}</tbody>
         </table>
       </div>
