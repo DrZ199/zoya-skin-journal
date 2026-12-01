@@ -21,6 +21,7 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    keyTakeaways: ["Redness and dryness are common immediately after treatment; collagen-related changes take longer to develop.","Consistent photos in the same lighting can make gradual changes easier to assess.","Your provider should set expectations around downtime, skincare, and the number of sessions for your concern."],
     sections: [
       {
         id: "before-preparing",
@@ -95,6 +96,11 @@ const article: Article = {
           "Does the microneedling glow last? The immediate glow lasts one to two weeks; the structural results last months and improve with each session.",
           "When can I wear makeup after microneedling? Wait twenty-four to forty-eight hours minimum; seventy-two hours is safer for acne-prone skin.",
         ],
+      },
+      {
+        id: "related-reading",
+        title: "Related microneedling guidance",
+        paragraphs: ["Plan your recovery with [microneedling aftercare for the first seven days](/articles/microneedling-aftercare-first-7-days), understand [acne-scar session planning](/articles/microneedling-for-acne-scars-how-many-sessions), and start with the [complete microneedling guide](/articles/microneedling-benefits-sessions-recovery-results)."],
       },
     ],
     references: sharedReferences,
