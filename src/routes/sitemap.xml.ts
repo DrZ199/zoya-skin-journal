@@ -117,7 +117,7 @@ function buildSitemapXml(): string {
   ].join("\n");
 }
 
-const serveSitemap = createServerFn("GET", async () => {
+const serveSitemap = createServerFn({ method: "GET" }).handler(async () => {
   const xml = buildSitemapXml();
   return new Response(xml, {
     status: 200,
