@@ -21,6 +21,7 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    keyTakeaways: ["Microneedling is a clinician-led collagen-induction treatment; results build gradually rather than overnight.","Suitability, needle depth, session count, and downtime depend on the concern, skin type, and medical history.","Protecting healing skin from sun and following aftercare are central to reducing avoidable irritation and pigmentation risk."],
     sections: [
       {
         id: "what-is-microneedling",
@@ -115,6 +116,11 @@ const article: Article = {
           "How long do microneedling results last? With a full course and good skincare, results last twelve to eighteen months; yearly maintenance sessions keep skin glowing.",
           "Can I do microneedling at home? Home dermarollers (0.2 to 0.3mm) offer mild results, but professional microneedling with sterile, medical-grade devices is far safer and more effective.",
         ],
+      },
+      {
+        id: "related-reading",
+        title: "Related microneedling guidance",
+        paragraphs: ["For specific decisions, use the focused guides on [microneedling for acne scars](/articles/microneedling-for-acne-scars-how-many-sessions), [microneedling safety for brown and South Asian skin](/articles/is-microneedling-safe-for-dark-skin), and [your first seven days of aftercare](/articles/microneedling-aftercare-first-7-days)."],
       },
     ],
     references: sharedReferences,
