@@ -4,18 +4,20 @@ import { z } from "zod";
 import fallbackImage from "@/assets/skincare-journal-hero.png";
 import { articles, type Article } from "@/data/editorial";
 import type { Database } from "@/integrations/supabase/types";
+import { canRequestConsultationOn } from "@/lib/consultation-date";
 
-function publicClient() {
-  const url = process.env["SUPABASE_URL"];
-  const key = process.env["SUPABASE_PUBLISHABLE_KEY"];
-  if (!url || !key) throw new Error("Cloud connection is unavailable.");
+function publicClient(url: string, key: string) {
   return createClient<Database>(url, key, {
     global: {
       fetch: (input, init) => {
-        const headers = new Headers(init?.headers);
-        if (key.startsWith("sb_publishable_") && headers.get("Authorization") === `Bearer ${key}`) {
+        const headers = new Headers(input instanceof Request ? input.headers : undefined);
+        if (init?.headers) {
+          new Headers(init.headers).forEach((value, header) => headers.set(header, value));
+        }
+        if (key.startsWith("sb_") && headers.get("Authorization") === `Bearer ${key}`) {
           headers.delete("Authorization");
         }
+        headers.set("apikey", key);
         return fetch(input, { ...init, headers });
       },
     },
@@ -55,7 +57,10 @@ function summary(row: Summary): Article {
 
 export const listArticles = createServerFn().handler(async () => {
   try {
-    const client = publicClient();
+    const url = process.env["SUPABASE_URL"];
+    const key = process.env["SUPABASE_PUBLISHABLE_KEY"];
+    if (!url || !key) throw new Error("Cloud connection is unavailable.");
+    const client = publicClient(url, key);
     const published: Article[] = [];
     const pageSize = 200;
     for (let offset = 0; ; offset += pageSize) {
@@ -83,7 +88,10 @@ export const readArticle = createServerFn()
   .handler(async ({ data: slug }) => {
     const archived = articles.find((article) => article.slug === slug);
     try {
-      const { data, error } = await publicClient()
+      const url = process.env["SUPABASE_URL"];
+      const key = process.env["SUPABASE_PUBLISHABLE_KEY"];
+      if (!url || !key) throw new Error("Cloud connection is unavailable.");
+      const { data, error } = await publicClient(url, key)
         .from("articles")
         .select(
           `${fields},body_markdown,source_references,author_name,author_credentials,reviewed_at`,
@@ -150,8 +158,13 @@ export const submitConsultation = createServerFn({ method: "POST" })
   .validator(consultationSchema)
   .handler(async ({ data }) => {
     const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Karachi" }).format();
-    if (data.date < today) throw new Error("Choose today or a future date.");
-    const { error } = await publicClient()
+    if (!canRequestConsultationOn(data.date, today)) {
+      throw new Error("Choose today or a future date.");
+    }
+    const url = process.env["SUPABASE_URL"];
+    const key = process.env["SUPABASE_PUBLISHABLE_KEY"];
+    if (!url || !key) throw new Error("Your enquiry could not be saved.");
+    const { error } = await publicClient(url, key)
       .from("consultation_requests")
       .insert({
         id: data.id,

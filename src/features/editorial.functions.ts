@@ -1,6 +1,13 @@
 import { createMiddleware, createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
+import {
+  canAccessEditorial,
+  canManageEditorial,
+  canReviewArticles,
+  canSubmitArticleForReview,
+  isReviewDecisionValid,
+} from "@/lib/editorial-rules";
 
 const editorialAccess = createMiddleware({ type: "function" })
   .middleware([requireSupabaseAuth])
@@ -10,11 +17,12 @@ const editorialAccess = createMiddleware({ type: "function" })
       .select("role")
       .eq("user_id", context.userId);
     if (error) throw new Error("Editorial access could not be verified.");
-    const admin = data.some(({ role }) => role === "admin");
-    if (!admin && !data.some(({ role }) => role === "reviewer")) {
+    const roles = data.map(({ role }) => role);
+    const admin = canManageEditorial(roles);
+    if (!canAccessEditorial(roles)) {
       throw new Error("Editorial access is restricted to authorised staff.");
     }
-    return next({ context: { admin } });
+    return next({ context: { admin, roles } });
   });
 
 export const loadWorkspace = createServerFn({ method: "POST" })
@@ -65,12 +73,17 @@ const draft = z.object({
 const actionSchema = z.discriminatedUnion("action", [
   draft,
   z.object({ action: z.enum(["submit", "publish"]), id: z.uuid(), version: z.string() }),
-  z.object({
-    action: z.literal("review"),
-    id: z.uuid(),
-    decision: z.enum(["approved", "changes_requested"]),
-    notes: z.string().trim().max(4000),
-  }),
+  z
+    .object({
+      action: z.literal("review"),
+      id: z.uuid(),
+      decision: z.enum(["approved", "changes_requested"]),
+      notes: z.string().trim().max(4000),
+    })
+    .refine(({ decision, notes }) => isReviewDecisionValid(decision, notes), {
+      path: ["notes"],
+      message: "Add a useful note before requesting changes.",
+    }),
   z.object({
     action: z.literal("enquiry"),
     id: z.uuid(),
@@ -82,8 +95,9 @@ const actionSchema = z.discriminatedUnion("action", [
 export const saveEditorialAction = createServerFn({ method: "POST" })
   .middleware([editorialAccess])
   .validator(actionSchema)
-  .handler(async ({ context: { supabase, admin, userId }, data }) => {
+  .handler(async ({ context: { supabase, admin, userId, roles }, data }) => {
     if (data.action === "review") {
+      if (!canReviewArticles(roles)) throw new Error("Reviewer access is required.");
       const { error } = await supabase.rpc("review_article", {
         p_article_id: data.id,
         p_decision: data.decision,
@@ -106,6 +120,22 @@ export const saveEditorialAction = createServerFn({ method: "POST" })
       return;
     }
     const now = new Date().toISOString();
+    if (data.action === "submit") {
+      const { data: article, error } = await supabase
+        .from("articles")
+        .select("title,excerpt,body_markdown,source_references,status")
+        .eq("id", data.id)
+        .maybeSingle();
+      if (error || !article) {
+        throw new Error("Draft could not be found. Refresh the workspace and try again.");
+      }
+      if (
+        !canSubmitArticleForReview(article) ||
+        (article.status !== "draft" && article.status !== "changes_requested")
+      ) {
+        throw new Error("Add article text and at least one source reference before medical review.");
+      }
+    }
     if (data.action === "draft") {
       const { action: _action, id, version, ...fields } = data;
       const values = { ...fields, updated_at: now, updated_by: userId };
