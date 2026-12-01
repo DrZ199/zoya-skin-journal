@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -14,7 +13,8 @@ const article: Article = {
     excerpt:
       "Is microneedling safe for you? See the full list of microneedling contraindications — medical conditions, medications, and skin situations where you should say no.",
     topic: microneedlingTopic,
-    image: fallbackImage,
+    image: "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1600&q=82",
+    imageAlt: "Dermatology consultation illustrating a safety assessment before microneedling",
     readMinutes: 7,
     date: publishDate,
     category: microneedlingTopic,
