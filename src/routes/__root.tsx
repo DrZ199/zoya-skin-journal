@@ -96,7 +96,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Clinical perspective, considered care, and a more thoughtful relationship with your skin.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://drzoyaskinaesthetics.com/" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:url", content: "https://drzoyaskinaesthetics.com/" },
       { name: "twitter:site", content: "@drzoyaaesthtics" },
     ],
     links: [
