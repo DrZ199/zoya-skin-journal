@@ -28,6 +28,10 @@ export interface SkinCondition {
   whenToSeeDoctor: string;
   relatedTreatments: string[];
   relatedArticleSlugs: string[];
+  whatToAvoid?: string[];
+  differentialDiagnosis?: { comparison: string; distinction: string }[];
+  clinicalPathway?: { step: string; detail: string }[];
+  citations?: { label: string; url: string }[];
 }
 
 export const categoryOrder: ConditionCategory[] = [
@@ -206,7 +210,28 @@ export const skinConditions: SkinCondition[] = [
     whenToSeeDoctor:
       "Acanthosis nigricans warrants a medical evaluation for insulin resistance, diabetes, and metabolic syndrome. Book a doctor's appointment for blood glucose, insulin, and lipid testing. Sudden, rapidly progressing, or widespread onset (especially with weight loss) needs urgent assessment to rule out underlying malignancy.",
     relatedTreatments: ["Chemical peels"],
-    relatedArticleSlugs: [],
+    relatedArticleSlugs: ["is-microneedling-safe-for-dark-skin", "microneedling-aftercare-first-7-days"],
+    whatToAvoid: [
+      "Scrubbing, loofahs, lemon, baking soda, or unverified bleaching mixtures",
+      "Potent steroid creams or combination creams without a clinician's direction",
+      "Cosmetic procedures that promise to erase the cause without metabolic assessment",
+    ],
+    differentialDiagnosis: [
+      { comparison: "Acanthosis nigricans vs friction pigment", distinction: "Acanthosis nigricans is typically velvety and thickened in symmetric folds; friction-related darkening may lack the characteristic texture and warrants an examination when uncertain." },
+      { comparison: "Acanthosis nigricans vs post-inflammatory pigmentation", distinction: "PIH usually follows visible inflammation or injury, whereas acanthosis nigricans often develops gradually in folds and may point to metabolic or endocrine factors." },
+      { comparison: "Benign pattern vs urgent change", distinction: "Sudden, rapidly spreading, extensive disease, unexplained weight loss, or new symptoms requires prompt medical evaluation." },
+    ],
+    clinicalPathway: [
+      { step: "1. Confirm the pattern and assess metabolic risk", detail: "A clinician can review onset, medicines, family history, blood-pressure and metabolic history, and decide whether glucose, HbA1c, lipids or other tests are appropriate." },
+      { step: "2. Treat the driver before the appearance", detail: "Where insulin resistance, PCOS, a medicine effect or another condition is present, management of that cause is the central treatment plan." },
+      { step: "3. Address texture and appearance cautiously", detail: "After assessment, a clinician may discuss keratolytics or topical retinoids for selected patients; cosmetic procedures are secondary and should not replace medical evaluation." },
+      { step: "4. Maintain and monitor", detail: "Avoid friction and harsh products, follow the agreed metabolic plan, and return if the pattern changes or progresses." },
+    ],
+    citations: [
+      { label: "Acanthosis Nigricans: An Updated Review · PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/36698243/" },
+      { label: "Current treatment options for acanthosis nigricans · PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/30122971/" },
+      { label: "Acanthosis nigricans and insulin resistance in young people · PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/36645747/" },
+    ],
   },
   {
     slug: "periorbital-hyperpigmentation",
