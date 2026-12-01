@@ -18,7 +18,6 @@ const mobileNavCredentials =
 export function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  // Lock body scroll when mobile menu is open
   useEffect(() => {
     if (mobileOpen) {
       document.body.style.overflow = "hidden";
@@ -30,7 +29,6 @@ export function SiteHeader() {
     };
   }, [mobileOpen]);
 
-  // Close on Escape
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setMobileOpen(false);
@@ -47,23 +45,17 @@ export function SiteHeader() {
       </div>
       <header className="site-header">
         <Link to="/" className="brand-lockup" aria-label="Dr. Zoya Skin & Aesthetics home">
-          <span className="brand-mark" aria-hidden="true">
-            Z
-          </span>
+          <span className="brand-mark" aria-hidden="true">Z</span>
           <span className="brand-text">
             <strong>DR. ZOYA</strong>
             <small>SKIN & AESTHETICS</small>
           </span>
         </Link>
-
         <nav className="desktop-nav" aria-label="Main navigation">
           {navigation.map((item) => (
-            <Link key={item.to} to={item.to}>
-              {item.label}
-            </Link>
+            <Link key={item.to} to={item.to}>{item.label}</Link>
           ))}
         </nav>
-
         <div className="header-actions">
           <Link to="/articles" className="search-link" aria-label="Search the journal">
             <Search aria-hidden="true" />
@@ -83,28 +75,18 @@ export function SiteHeader() {
           </button>
         </div>
       </header>
-
-      {/* Mobile drawer */}
       {mobileOpen && (
         <div
           className="mobile-nav-overlay"
           role="dialog"
           aria-modal="true"
           aria-label="Navigation menu"
-          onClick={(e) => {
-            if (e.target === e.currentTarget) setMobileOpen(false);
-          }}
+          onClick={(e) => { if (e.target === e.currentTarget) setMobileOpen(false); }}
         >
           <div id="mobile-nav-drawer" className="mobile-nav-drawer">
             <div className="mobile-nav-header">
-              <Link
-                to="/"
-                className="brand-lockup"
-                onClick={() => setMobileOpen(false)}
-              >
-                <span className="brand-mark" aria-hidden="true">
-                  Z
-                </span>
+              <Link to="/" className="brand-lockup" onClick={() => setMobileOpen(false)}>
+                <span className="brand-mark" aria-hidden="true">Z</span>
                 <span className="brand-text">
                   <strong>DR. ZOYA</strong>
                   <small>SKIN & AESTHETICS</small>
@@ -119,49 +101,28 @@ export function SiteHeader() {
                 <X aria-hidden="true" />
               </button>
             </div>
-
             <nav className="mobile-nav-links" aria-label="Mobile navigation">
               {navigation.map((item) => (
-                <Link
-                  key={item.to}
-                  to={item.to}
-                  onClick={() => setMobileOpen(false)}
-                >
+                <Link key={item.to} to={item.to} onClick={() => setMobileOpen(false)}>
                   {item.label}
                   <ArrowRight aria-hidden="true" size={18} />
                 </Link>
               ))}
             </nav>
-
             <div className="mobile-nav-divider" />
-
             <div className="mobile-nav-actions">
-              <Link
-                to="/consultation"
-                className="button button-dark"
-                onClick={() => setMobileOpen(false)}
-              >
+              <Link to="/consultation" className="button button-dark" onClick={() => setMobileOpen(false)}>
                 Book a consultation <ArrowRight aria-hidden="true" />
               </Link>
-              <Link
-                to="/articles"
-                className="text-link"
-                onClick={() => setMobileOpen(false)}
-              >
+              <Link to="/articles" className="text-link" onClick={() => setMobileOpen(false)}>
                 <Search aria-hidden="true" size={16} /> Search the journal
               </Link>
             </div>
-
             <div className="mobile-nav-credentials">
               <p className="eyebrow">YOUR EDITOR</p>
               <p className="mobile-nav-name">Dr. Zoya Arshad</p>
               <p className="mobile-nav-creds">{mobileNavCredentials}</p>
-              <a
-                className="instagram-link"
-                href={instagramUrl}
-                target="_blank"
-                rel="noreferrer"
-              >
+              <a className="instagram-link" href={instagramUrl} target="_blank" rel="noreferrer">
                 <Instagram aria-hidden="true" /> @drzoyaaesthtics
               </a>
             </div>
@@ -178,17 +139,14 @@ export function SiteFooter() {
       <div className="footer-main">
         <div className="footer-brand">
           <Link to="/" className="brand-lockup">
-            <span className="brand-mark" aria-hidden="true">
-              Z
-            </span>
+            <span className="brand-mark" aria-hidden="true">Z</span>
             <span className="brand-text">
               <strong>DR. ZOYA</strong>
               <small>SKIN & AESTHETICS</small>
             </span>
           </Link>
           <p>
-            Clinical perspective, considered care, and a more thoughtful relationship with your
-            skin.
+            Clinical perspective, considered care, and a more thoughtful relationship with your skin.
           </p>
           <a className="instagram-link" href={instagramUrl} target="_blank" rel="noreferrer">
             <Instagram aria-hidden="true" /> @drzoyaaesthtics
@@ -202,6 +160,13 @@ export function SiteFooter() {
           <Link to="/checker">Ingredient checker</Link>
           <Link to="/quiz">Skin type quiz</Link>
           <Link to="/about">Meet Dr. Zoya</Link>
+        </div>
+        <div className="footer-links">
+          <h2>About & Medical Authority</h2>
+          <Link to="/about">About Dr. Zoya</Link>
+          <Link to="/about/qualifications">Qualifications & Registration</Link>
+          <Link to="/consultation/process">Online Consultation Process</Link>
+          <Link to="/about/medical-review">Medical Review Process</Link>
         </div>
         <div className="footer-links">
           <h2>Get in touch</h2>
@@ -231,15 +196,7 @@ export function SiteFooter() {
   );
 }
 
-export function PageIntro({
-  eyebrow,
-  title,
-  description,
-}: {
-  eyebrow: string;
-  title: string;
-  description: string;
-}) {
+export function PageIntro({ eyebrow, title, description }: { eyebrow: string; title: string; description: string; }) {
   return (
     <section className="page-intro">
       <p className="eyebrow">{eyebrow}</p>
@@ -253,17 +210,7 @@ export function Eyebrow({ children }: { children: ReactNode }) {
   return <p className="eyebrow">{children}</p>;
 }
 
-export function SectionHeading({
-  eyebrow,
-  title,
-  linkTo,
-  linkText,
-}: {
-  eyebrow: string;
-  title: string;
-  linkTo?: string;
-  linkText?: string;
-}) {
+export function SectionHeading({ eyebrow, title, linkTo, linkText }: { eyebrow: string; title: string; linkTo?: string; linkText?: string; }) {
   return (
     <div className="section-heading">
       <div>
@@ -280,21 +227,10 @@ export function SectionHeading({
   );
 }
 
-export function ArticleCard({
-  article,
-  featured = false,
-}: {
-  article: import("@/data/editorial").Article;
-  featured?: boolean;
-}) {
+export function ArticleCard({ article, featured = false }: { article: import("@/data/editorial").Article; featured?: boolean; }) {
   return (
     <article className={`article-card${featured ? " article-card-featured" : ""}`}>
-      <Link
-        to="/articles/$slug"
-        params={{ slug: article.slug }}
-        className="article-image-link"
-        aria-label={`Read ${article.title}`}
-      >
+      <Link to="/articles/$slug" params={{ slug: article.slug }} className="article-image-link" aria-label={`Read ${article.title}`}>
         <img src={article.image} alt={article.imageAlt ?? ""} loading="lazy" />
       </Link>
       <div className="article-card-copy">
@@ -302,9 +238,7 @@ export function ArticleCard({
           {article.topic} <span aria-hidden="true">·</span> {article.readMinutes} min read
         </p>
         <h3>
-          <Link to="/articles/$slug" params={{ slug: article.slug }}>
-            {article.title}
-          </Link>
+          <Link to="/articles/$slug" params={{ slug: article.slug }}>{article.title}</Link>
         </h3>
         <p>{article.excerpt}</p>
         <Link to="/articles/$slug" params={{ slug: article.slug }} className="text-link">
@@ -321,15 +255,13 @@ export function AuthorLine({
 }: { name?: string | undefined; qualification?: string | undefined } = {}) {
   return (
     <div className="author-line">
-      <span className="author-monogram" aria-hidden="true">
-        {name
-          .split(/\s+/)
-          .slice(-2)
-          .map((part) => part[0])
-          .join("")}
-      </span>
+      <Link to="/about" aria-label={`Learn more about ${name}`} className="author-monogram-link">
+        <span className="author-monogram" aria-hidden="true">
+          {name.split(/\s+/).slice(-2).map((part) => part[0]).join("")}
+        </span>
+      </Link>
       <span>
-        <strong>{name}</strong>
+        <strong><Link to="/about" className="author-name-link">{name}</Link></strong>
         <small>{qualification}</small>
       </span>
     </div>
