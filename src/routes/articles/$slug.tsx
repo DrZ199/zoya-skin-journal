@@ -115,7 +115,7 @@ function ArticleDetail() {
             : "Clinical review date unavailable."}
         </p>
       </header>
-      <img className="article-hero-image" src={article.image} alt="" />
+      <img className="article-hero-image" src={article.image} alt={article.imageAlt ?? ""} />
       <aside className="medical-note">
         <strong>A note on medical information</strong>
         <p>{medicalNotice}</p>
