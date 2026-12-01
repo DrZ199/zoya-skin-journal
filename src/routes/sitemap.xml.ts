@@ -1,18 +1,3 @@
-// ─────────────────────────────────────────────────────────────────────────
-// /sitemap.xml
-// Dynamic XML sitemap served by TanStack Start.
-//
-// Pattern: a createServerFn ("GET") builds the XML and returns it as a
-// Response with Content-Type: application/xml. The route's loader invokes
-// the server function; when a loader returns a Response, TanStack Start
-// streams it through verbatim (no HTML document wrapping), which is what
-// we need for a raw XML asset at a clean URL.
-//
-// If your TanStack Start version prefers dedicated API routes, move the
-// createServerFn body into src/routes/api/sitemap.xml.ts using
-// createAPIFileRoute instead — the XML builder below is reusable.
-// ─────────────────────────────────────────────────────────────────────────
-
 import { createFileRoute } from "@tanstack/react-router";
 import { createServerFn } from "@tanstack/react-start";
 import { articles } from "@/data/editorial";
@@ -26,11 +11,15 @@ const STATIC_ROUTES: ReadonlyArray<{
   changefreq: string;
 }> = [
   { path: "", priority: "1.0", changefreq: "weekly" },
-  { path: "/about", priority: "0.8", changefreq: "monthly" },
+  { path: "/about", priority: "0.9", changefreq: "monthly" },
+  { path: "/about/qualifications", priority: "0.8", changefreq: "monthly" },
+  { path: "/about/medical-review", priority: "0.8", changefreq: "monthly" },
+  { path: "/consultation", priority: "0.8", changefreq: "monthly" },
+  { path: "/consultation/process", priority: "0.8", changefreq: "monthly" },
   { path: "/articles", priority: "0.9", changefreq: "weekly" },
   { path: "/conditions", priority: "0.8", changefreq: "weekly" },
   { path: "/treatments", priority: "0.8", changefreq: "monthly" },
-  { path: "/consultation", priority: "0.8", changefreq: "monthly" },
+  { path: "/quiz", priority: "0.7", changefreq: "monthly" },
   { path: "/checker", priority: "0.7", changefreq: "monthly" },
 ];
 
