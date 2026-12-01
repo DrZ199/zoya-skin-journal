@@ -1,0 +1,359 @@
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import {
+  ArrowLeft,
+  ArrowRight,
+  Calendar,
+  CheckCircle,
+  Clock,
+  Activity,
+  Layers,
+  Shield,
+  AlertTriangle,
+  BookOpen,
+} from "lucide-react";
+import type { ReactNode } from "react";
+import { medicalNotice } from "@/data/editorial";
+import { skinConditions } from "@/data/conditions";
+import { treatmentsData, type Treatment } from "@/data/treatments";
+import treatmentsCss from "../../treatments.css?url";
+
+export const Route = createFileRoute("/treatments/$slug")({
+  loader: ({ params }) => {
+    const treatment = treatmentsData.find((t) => t.slug === params.slug);
+    if (!treatment) {
+      throw notFound();
+    }
+    return { treatment };
+  },
+  head: ({ loaderData }) => {
+    if (!loaderData) {
+      return {
+        meta: [
+          { title: "Treatment not found | Dr. Zoya Skin & Aesthetics" },
+          {
+            name: "description",
+            content:
+              "The treatment you are looking for could not be found. Browse the full in-clinic treatment catalogue for Fitzpatrick III–VI skin at Dr. Zoya Skin & Aesthetics.",
+          },
+          { property: "og:title", content: "Treatment not found | Dr. Zoya Skin" },
+        ],
+        links: [{ rel: "stylesheet", href: treatmentsCss }],
+      };
+    }
+    const { treatment } = loaderData;
+    const title = `${treatment.name} | Dr. Zoya Skin & Aesthetics`;
+    const description = treatment.shortDescription;
+    return {
+      meta: [
+        { title },
+        { name: "description", content: description },
+        { property: "og:title", content: `${treatment.name} | Dr. Zoya` },
+        { property: "og:description", content: description },
+        { property: "og:type", content: "article" },
+        { name: "twitter:card", content: "summary_large_image" },
+      ],
+      links: [{ rel: "stylesheet", href: treatmentsCss }],
+    };
+  },
+  component: TreatmentDetailPage,
+});
+
+function TreatmentDetailPage() {
+  const { treatment } = Route.useLoaderData();
+
+  return (
+    <div className="page-wrap treatment-detail">
+      <nav className="treatment-back" aria-label="Back to treatments">
+        <Link to="/treatments" className="treatment-back-link">
+          <ArrowLeft aria-hidden="true" size={16} /> All treatments
+        </Link>
+      </nav>
+
+      <TreatmentHeader treatment={treatment} />
+      <TreatmentMetrics treatment={treatment} />
+      <ClinicalOverview treatment={treatment} />
+      <PreTreatmentPriming treatment={treatment} />
+      <PostTreatmentCare treatment={treatment} />
+      <ContraindicatedIngredients treatment={treatment} />
+      <ConditionsTreated treatment={treatment} />
+      <RelatedArticles treatment={treatment} />
+      <ConsultationCta treatment={treatment} />
+      <TreatmentDisclaimer treatment={treatment} />
+    </div>
+  );
+}
+
+// ───────────────────────── Header ─────────────────────────
+
+function TreatmentHeader({ treatment }: { treatment: Treatment }) {
+  return (
+    <header className="treatment-header">
+      <p className="eyebrow treatment-category-badge">{treatment.category}</p>
+      <h1>{treatment.name}</h1>
+      <p className="treatment-short-description">{treatment.shortDescription}</p>
+    </header>
+  );
+}
+
+// ───────────────────────── At-a-glance metrics ─────────────────────────
+
+function TreatmentMetrics({ treatment }: { treatment: Treatment }) {
+  return (
+    <section
+      className="treatment-metrics"
+      aria-label="At-a-glance clinical metrics"
+    >
+      <MetricCard
+        icon={<Clock aria-hidden="true" />}
+        label="Downtime"
+        value={treatment.downtime}
+      />
+      <MetricCard
+        icon={<Activity aria-hidden="true" />}
+        label="Discomfort Level"
+        value={`${treatment.discomfortLevel}/10`}
+        bar={treatment.discomfortLevel}
+      />
+      <MetricCard
+        icon={<Layers aria-hidden="true" />}
+        label="Recommended Sessions"
+        value={treatment.recommendedSessions}
+      />
+      <MetricCard
+        icon={<Shield aria-hidden="true" />}
+        label="Ideal Fitzpatrick Types"
+        value={treatment.idealFitzpatrick}
+      />
+    </section>
+  );
+}
+
+function MetricCard({
+  icon,
+  label,
+  value,
+  bar = null,
+}: {
+  icon: ReactNode;
+  label: string;
+  value: string;
+  bar?: number | null;
+}) {
+  return (
+    <div className="metric-card">
+      <div className="metric-icon" aria-hidden="true">
+        {icon}
+      </div>
+      <p className="metric-label">{label}</p>
+      <p className="metric-value">{value}</p>
+      {bar !== null && <DiscomfortBar value={bar} />}
+    </div>
+  );
+}
+
+function DiscomfortBar({ value }: { value: number }) {
+  return (
+    <div
+      className="discomfort-bar"
+      role="img"
+      aria-label={`Discomfort level: ${value} out of 10`}
+    >
+      {Array.from({ length: 10 }, (_, i) => (
+        <span
+          key={i}
+          className={`discomfort-segment${i < value ? " filled" : ""}`}
+        />
+      ))}
+    </div>
+  );
+}
+
+// ───────────────────────── Clinical overview ─────────────────────────
+
+function ClinicalOverview({ treatment }: { treatment: Treatment }) {
+  return (
+    <section
+      className="treatment-section treatment-overview-section"
+      aria-labelledby="overview-heading"
+    >
+      <h2 id="overview-heading">Clinical Overview</h2>
+      <p className="treatment-overview">{treatment.clinicalOverview}</p>
+    </section>
+  );
+}
+
+// ───────────────────────── Pre-treatment priming ─────────────────────────
+
+function PreTreatmentPriming({ treatment }: { treatment: Treatment }) {
+  return (
+    <section className="treatment-section" aria-labelledby="pre-heading">
+      <h2 id="pre-heading">Pre-Treatment Priming Protocol</h2>
+      <p className="treatment-section-intro">
+        Begin these steps 2–4 weeks before your first session. Priming reduces
+        complication risk and improves outcomes — especially in melanin-rich
+        skin.
+      </p>
+      <ol className="treatment-checklist treatment-checklist-numbered">
+        {treatment.preTreatmentPriming.map((item, index) => (
+          <li key={item} className="checklist-item">
+            <span className="checklist-number" aria-hidden="true">
+              {index + 1}
+            </span>
+            <span className="checklist-text">{item}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+// ───────────────────────── Post-treatment care ─────────────────────────
+
+function PostTreatmentCare({ treatment }: { treatment: Treatment }) {
+  return (
+    <section className="treatment-section" aria-labelledby="post-heading">
+      <h2 id="post-heading">Post-Treatment Care Checklist</h2>
+      <p className="treatment-section-intro">
+        Follow these steps for the duration advised — typically 5–7 days — to
+        protect the barrier and prevent post-inflammatory hyperpigmentation.
+      </p>
+      <ul className="treatment-checklist treatment-checklist-checks">
+        {treatment.postTreatmentCare.map((item) => (
+          <li key={item} className="checklist-item">
+            <CheckCircle
+              aria-hidden="true"
+              size={18}
+              className="checklist-icon"
+            />
+            <span className="checklist-text">{item}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+// ───────────────────────── Contraindicated ingredients ─────────────────────────
+
+function ContraindicatedIngredients({ treatment }: { treatment: Treatment }) {
+  return (
+    <aside
+      className="treatment-warning"
+      aria-labelledby="warning-heading"
+      role="note"
+    >
+      <div className="warning-header">
+        <AlertTriangle aria-hidden="true" size={20} />
+        <h2 id="warning-heading" className="warning-title">
+          Contraindicated Active Ingredients
+        </h2>
+      </div>
+      <p className="warning-intro">
+        Avoid the following before and between sessions. They increase
+        irritation, photosensitivity, or the risk of post-inflammatory
+        hyperpigmentation in melanin-rich skin. Resume each only after your
+        clinician confirms barrier recovery at the follow-up review.
+      </p>
+      <ul className="warning-list">
+        {treatment.contraindicatedIngredients.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+    </aside>
+  );
+}
+
+// ───────────────────────── Conditions treated ─────────────────────────
+
+function ConditionsTreated({ treatment }: { treatment: Treatment }) {
+  if (treatment.conditionsTreated.length === 0) {
+    return null;
+  }
+  return (
+    <section className="treatment-section" aria-labelledby="conditions-heading">
+      <h2 id="conditions-heading">Conditions Treated</h2>
+      <p className="treatment-section-intro">
+        This treatment is clinically appropriate for the following skin
+        concerns. Tap a pill to read its clinical brief.
+      </p>
+      <ul className="condition-pills">
+        {treatment.conditionsTreated.map((slug) => {
+          const condition = skinConditions.find((c) => c.slug === slug);
+          const label = condition?.name ?? slug;
+          return (
+            <li key={slug}>
+              <Link to="/conditions/$slug" params={{ slug }}>
+                {label}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
+// ───────────────────────── Related journal articles ─────────────────────────
+
+function RelatedArticles({ treatment }: { treatment: Treatment }) {
+  if (treatment.relatedArticleSlugs.length === 0) {
+    return null;
+  }
+  return (
+    <section className="treatment-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Journal Articles</h2>
+      <ul className="related-articles">
+        {treatment.relatedArticleSlugs.map((slug) => (
+          <li key={slug}>
+            <Link to="/articles/$slug" params={{ slug }}>
+              <BookOpen aria-hidden="true" size={16} />
+              <span>Read the journal guide</span>
+              <ArrowRight aria-hidden="true" size={15} />
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+// ───────────────────────── Consultation CTA ─────────────────────────
+
+function ConsultationCta({ treatment }: { treatment: Treatment }) {
+  return (
+    <section
+      className="consultation-cta treatment-cta"
+      aria-labelledby="cta-heading"
+    >
+      <div className="treatment-cta-copy">
+        <p className="eyebrow">YOUR NEXT STEP</p>
+        <h2 id="cta-heading">Book a {treatment.name} consultation</h2>
+        <p>
+          An individualised clinical assessment confirms whether this treatment
+          is appropriate for your skin type, history, and goals — and tailors
+          depth, settings, and session cadence accordingly.
+        </p>
+      </div>
+      <Link to="/consultation" className="button button-dark">
+        <Calendar aria-hidden="true" size={16} /> Book consultation
+      </Link>
+    </section>
+  );
+}
+
+// ───────────────────────── Disclaimer ─────────────────────────
+
+function TreatmentDisclaimer({ treatment }: { treatment: Treatment }) {
+  return (
+    <>
+      <aside className="medical-note">
+        <strong>Medical disclaimer</strong>
+        <p>{medicalNotice}</p>
+      </aside>
+      <p className="treatment-reviewer">
+        Clinically reviewed by {treatment.medicalReviewer.name},{" "}
+        {treatment.medicalReviewer.credentials}.
+      </p>
+    </>
+  );
+}
