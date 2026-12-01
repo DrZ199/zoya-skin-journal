@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -20,7 +19,8 @@ const article: Article = {
   excerpt:
     "Not all acne scars respond to the same treatment. Learn to identify your scar type, what each type needs, and how many microneedling sessions are realistic for brown skin.",
   topic: "Microneedling",
-  image: fallbackImage,
+  image: "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1600&q=82",
+  imageAlt: "Close-up healthy facial skin representing an individual acne-scar treatment plan",
   readMinutes: 8,
   date: publishDate,
   category: "Microneedling",

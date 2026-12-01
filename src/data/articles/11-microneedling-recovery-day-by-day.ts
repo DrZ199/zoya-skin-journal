@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -13,7 +12,8 @@ const article: Article = {
   excerpt:
     "See what may happen in the first seven days after microneedling, when to ask about restarting makeup, and which changes should prompt a call to your clinic.",
   topic: "Microneedling",
-  image: fallbackImage,
+  image: "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1600&q=82",
+  imageAlt: "Gentle skincare essentials for the first days of microneedling recovery",
   readMinutes: 7,
   date: publishDate,
   category: "Microneedling",

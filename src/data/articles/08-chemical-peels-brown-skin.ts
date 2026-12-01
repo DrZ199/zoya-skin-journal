@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -20,7 +19,8 @@ const article: Article = {
   excerpt:
     "Salicylic vs. glycolic vs. TCA safety on melanin-rich skin, pre-priming protocols to prevent PIH, and what to ask before booking a peel in Pakistan.",
   topic: "Chemical Peels",
-  image: fallbackImage,
+  image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=82",
+  imageAlt: "Aesthetic clinician preparing a skin treatment for chemical peel consultation",
   readMinutes: 8,
   date: publishDate,
   category: "Chemical Peels",

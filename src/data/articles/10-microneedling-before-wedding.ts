@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -19,7 +18,8 @@ const article: Article = {
   excerpt:
     "Planning microneedling before your wedding? See the month-by-month timeline, what to consider if you have active acne, and how to leave time for your skin to heal before the ceremony.",
   topic: "Bridal Skincare",
-  image: fallbackImage,
+  image: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=82",
+  imageAlt: "Bride in soft natural light preparing for a wedding skincare timeline",
   readMinutes: 7,
   date: publishDate,
   category: "Bridal Skincare",

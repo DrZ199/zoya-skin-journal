@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -20,7 +19,8 @@ const article: Article = {
   excerpt:
     "How clinics in Pakistan choose laser hair removal for brown skin, why long-pulsed 1064nm Nd:YAG is preferred for deeper tones, and how to lower the risk of burns and dark marks.",
   topic: "Laser Hair Reduction",
-  image: fallbackImage,
+  image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1600&q=82",
+  imageAlt: "Woman with smooth skin in soft natural light, representing melanin-safe laser hair reduction",
   readMinutes: 8,
   date: publishDate,
   category: "Laser Hair Reduction",
