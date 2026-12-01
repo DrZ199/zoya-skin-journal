@@ -1,14 +1,15 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/(.*)",
+      "source": "/:path*",
       "has": [
         {
           "type": "host",
           "value": "drzoyaskinaesthetics.com"
         }
       ],
-      "destination": "https://www.drzoyaskinaesthetics.com/$1",
+      "destination": "https://www.drzoyaskinaesthetics.com/:path*",
       "permanent": true
     }
   ]
