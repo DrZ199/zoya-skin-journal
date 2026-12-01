@@ -18,7 +18,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { articles } from "@/data/editorial";
 import { skinConditions } from "@/data/conditions";
 
-const BASE_URL = "https://zoya-skin-journal.lovable.app";
+const BASE_URL = "https://drzoyaskinaesthetics.com";
 
 const STATIC_ROUTES: ReadonlyArray<{
   path: string;
