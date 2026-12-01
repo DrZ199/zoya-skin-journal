@@ -189,7 +189,7 @@ function QuizPage() {
   }, [phase, current]);
 
   const totalQuestions = QUESTIONS.length;
-  const activeQuestion = QUESTIONS[current];
+  const activeQuestion = QUESTIONS[current] ?? QUESTIONS[0];
   const selectedForCurrent = answers[current];
   const isLastQuestion = current === totalQuestions - 1;
 
