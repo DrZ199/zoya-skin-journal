@@ -182,7 +182,7 @@ export function ArticleCard({
         className="article-image-link"
         aria-label={`Read ${article.title}`}
       >
-        <img src={article.image} alt="" loading="lazy" />
+        <img src={article.image} alt={article.imageAlt ?? ""} loading="lazy" />
       </Link>
       <div className="article-card-copy">
         <p className="eyebrow">
