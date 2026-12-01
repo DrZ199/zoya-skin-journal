@@ -63,7 +63,10 @@ export const Route = createFileRoute("/conditions/$slug")({
         { property: "og:type", content: "article" },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [{ rel: "stylesheet", href: conditionsCss }],
+      links: [
+        { rel: "stylesheet", href: conditionsCss },
+        { rel: "canonical", href: `https://drzoyaskinaesthetics.com/conditions/${condition.slug}` },
+      ],
     };
   },
   component: ConditionDetailPage,
