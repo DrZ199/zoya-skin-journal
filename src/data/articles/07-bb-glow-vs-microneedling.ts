@@ -9,9 +9,9 @@ import {
 
 const article: Article = {
     slug: "bb-glow-vs-microneedling",
-    title: "BB Glow vs Microneedling: Which Treatment Is Right for You?",
+    title: "BB Glow vs Microneedling 2026: Physician Explains",
     excerpt:
-      "BB glow vs microneedling compared — results, safety for brown skin, cost in Pakistan, and which treatment gives lasting glow vs instant brightness. Full guide.",
+      "BB Glow vs microneedling: a physician-led comparison of goals, pigment risks and safer decision-making for brown skin.",
     topic: microneedlingTopic,
     image: "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=1600&q=82",
     imageAlt: "Skincare treatment tools representing a comparison between BB Glow and microneedling",
@@ -21,6 +21,15 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    directAnswer: "BB Glow and medical microneedling are not interchangeable treatments. BB Glow introduces tinted products during a needling procedure, while microneedling is intended to create controlled micro-injury; long-term pigment behaviour, ingredient safety and complication management should be discussed before either procedure.",
+    decisionRows: [{"concern":"Primary goal","typicalPlan":"BB Glow: cosmetic tint; microneedling: remodelling","clinicalNote":"Clarify whether tone, scars or texture are the concern."},{"concern":"Pigment risk","typicalPlan":"Tinted products can fade unpredictably","clinicalNote":"Patch testing and product provenance matter."},{"concern":"Safety decision","typicalPlan":"Choose trained medical assessment","clinicalNote":"Avoid permanent-result or zero-risk claims."}],
+    clinicalWarning: "Seek urgent clinical advice for worsening pain, spreading redness, pus, blistering, fever, facial swelling, an allergic reaction, or a herpes/cold-sore flare after treatment.",
+    faqs: [
+      { question: "How many microneedling sessions will I need?", answer: "Session number depends on the concern, diagnosis, device and response. Your clinician should set expectations after assessing your skin rather than promising a fixed result." },
+      { question: "Is microneedling safe for brown or dark skin?", answer: "It can be considered with a tailored plan, careful inflammation control and pigmentation-risk counselling. A history of PIH or keloid scarring should be discussed before treatment." },
+      { question: "When should I contact my clinician after microneedling?", answer: "Contact the treating clinic promptly for symptoms that are worsening rather than settling, including spreading redness, pus, blisters, fever, severe swelling or a herpes flare." },
+      { question: "Can I use active skincare after microneedling?", answer: "Avoid retinoids, exfoliating acids and other potentially irritating actives until your treating clinician says it is appropriate to restart them." }
+    ],
     keyTakeaways: ["BB Glow and microneedling have different aims: cosmetic tone enhancement versus collagen-focused skin remodelling.","Treatment choice should reflect the concern, expected downtime, skin tone, and the clinician's assessment.","Claims of permanent results or a one-size-fits-all treatment plan deserve careful scrutiny."],
     sections: [
       {
