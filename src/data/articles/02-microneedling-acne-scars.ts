@@ -21,6 +21,7 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    keyTakeaways: ["Acne-scar treatment plans depend on scar type, skin health, and whether acne is active.","Sessions are normally spaced to allow healing and collagen remodeling, rather than rushed together.","A qualified clinician can help decide whether microneedling, subcision, peels, or a combination is appropriate."],
     sections: [
       {
         id: "why-it-works",
@@ -86,6 +87,11 @@ const article: Article = {
           "Does microneedling make acne worse first? Some purging or small breakouts can occur in week one, but it is temporary. Never treat skin with active inflamed acne.",
           "Ready to start? Read the complete guide — Microneedling: Benefits, Sessions, Recovery and Results — then book a consultation at a certified clinic near you.",
         ],
+      },
+      {
+        id: "related-reading",
+        title: "Related microneedling guidance",
+        paragraphs: ["Before treatment, review the [complete microneedling guide](/articles/microneedling-benefits-sessions-recovery-results), the [week-by-week results timeline](/articles/microneedling-before-and-after-week-by-week), and [who should postpone microneedling](/articles/who-should-not-have-microneedling)."],
       },
     ],
     references: sharedReferences,

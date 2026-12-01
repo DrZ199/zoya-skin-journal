@@ -15,6 +15,7 @@ export type Article = {
   topic: string;
   image: string;
   imageAlt?: string;
+  keyTakeaways?: string[];
   readMinutes: number;
   date: string;
   category: string;

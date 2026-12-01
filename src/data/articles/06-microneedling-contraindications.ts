@@ -21,6 +21,7 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    keyTakeaways: ["Microneedling is not suitable for every skin condition, medication, or stage of healing.","Active infection, inflammation, certain medicines, and a history of poor healing require clinical assessment first.","Pausing or choosing another option is a safety decision, not a setback."],
     sections: [
       {
         id: "introduction",
@@ -142,6 +143,11 @@ const article: Article = {
           "Can teenagers get microneedling? Reputable clinics generally treat scars in older teens only with parental consent and dermatologist approval, and never over active acne.",
           "What if I have a small pimple on treatment day? Providers typically reschedule or simply avoid needling directly over it — ask rather than hope they'll skip it.",
         ],
+      },
+      {
+        id: "related-reading",
+        title: "Related microneedling guidance",
+        paragraphs: ["Use the [complete microneedling guide](/articles/microneedling-benefits-sessions-recovery-results) for treatment basics, review [brown-skin safety considerations](/articles/is-microneedling-safe-for-dark-skin), and learn the [first-week aftercare plan](/articles/microneedling-aftercare-first-7-days)."],
       },
     ],
     references: sharedReferences,

@@ -36,6 +36,7 @@ export const Route = createFileRoute("/articles/$slug")({
             { name: "author", content: loaderData.article.author ?? "Dr. Zoya Arshad" },
             { name: "twitter:title", content: loaderData.article.title },
             { name: "twitter:description", content: loaderData.article.excerpt },
+            { name: "twitter:image", content: loaderData.article.image },
           ]
         : [{ name: "robots", content: "noindex" }]),
       { name: "twitter:card", content: "summary_large_image" },
@@ -116,6 +117,16 @@ function ArticleDetail() {
         </p>
       </header>
       <img className="article-hero-image" src={article.image} alt={article.imageAlt ?? ""} />
+      {article.keyTakeaways?.length ? (
+        <aside className="key-takeaways" aria-label="Key takeaways">
+          <strong>Key takeaways</strong>
+          <ul>
+            {article.keyTakeaways.map((takeaway) => (
+              <li key={takeaway}>{takeaway}</li>
+            ))}
+          </ul>
+        </aside>
+      ) : null}
       <aside className="medical-note">
         <strong>A note on medical information</strong>
         <p>{medicalNotice}</p>
