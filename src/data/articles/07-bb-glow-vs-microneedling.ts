@@ -21,6 +21,7 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    keyTakeaways: ["BB Glow and microneedling have different aims: cosmetic tone enhancement versus collagen-focused skin remodelling.","Treatment choice should reflect the concern, expected downtime, skin tone, and the clinician's assessment.","Claims of permanent results or a one-size-fits-all treatment plan deserve careful scrutiny."],
     sections: [
       {
         id: "what-is-bb-glow",
@@ -99,6 +100,11 @@ const article: Article = {
         paragraphs: [
           "Want instant glow for an event? BB Glow — with shade-matching expertise. Want real, lasting skin improvement? Microneedling — a three to six session course. Want both? Complete microneedling first, then BB Glow as the finishing touch.",
         ],
+      },
+      {
+        id: "related-reading",
+        title: "Related microneedling guidance",
+        paragraphs: ["Start with the [complete microneedling guide](/articles/microneedling-benefits-sessions-recovery-results), review [safety for brown and South Asian skin](/articles/is-microneedling-safe-for-dark-skin), and compare the [week-by-week microneedling timeline](/articles/microneedling-before-and-after-week-by-week)."],
       },
     ],
     references: sharedReferences,
