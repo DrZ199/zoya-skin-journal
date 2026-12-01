@@ -21,6 +21,7 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    keyTakeaways: ["Microneedling can be considered for melanin-rich skin when the treatment plan is individualized and performed safely.","Depth, sterile technique, active acne, and sun protection all matter when managing pigmentation risk.","A consultation should cover your history of dark marks, scarring, medications, and current skin inflammation."],
     sections: [
       {
         id: "why-dark-skin-needs-care",
@@ -77,6 +78,11 @@ const article: Article = {
           "Can I microneedle if I'm using skin-lightening creams? Stop active-lightening ingredients (hydroquinone, retinoids) five to seven days before and during early healing, as advised by your doctor.",
           "Bottom line: microneedling is one of the smartest, safest choices for Pakistani and South Asian skin — as long as you choose expertise over bargains.",
         ],
+      },
+      {
+        id: "related-reading",
+        title: "Related microneedling guidance",
+        paragraphs: ["Read the [complete microneedling guide](/articles/microneedling-benefits-sessions-recovery-results), follow the [first-week aftercare plan](/articles/microneedling-aftercare-first-7-days), and check [situations when treatment should wait](/articles/who-should-not-have-microneedling)."],
       },
     ],
     references: sharedReferences,
