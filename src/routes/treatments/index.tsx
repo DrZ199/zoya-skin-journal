@@ -1,58 +1,155 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, CircleHelp } from "lucide-react";
-import { ConsultationCta, PageIntro } from "@/components/editorial";
-import { medicalNotice, treatments } from "@/data/editorial";
+import {
+  ArrowRight,
+  Calendar,
+  Droplets,
+  Sparkles,
+  Zap,
+  ScanLine,
+} from "lucide-react";
+import type { ReactNode } from "react";
+import { PageIntro } from "@/components/editorial";
+import { medicalNotice } from "@/data/editorial";
+import {
+  treatmentsData,
+  treatmentsNotice,
+  treatmentsReviewer,
+  type Treatment,
+} from "@/data/treatments";
 
 export const Route = createFileRoute("/treatments/")({
   head: () => ({
     meta: [
-      { title: "Aesthetic Treatment Guides | Dr. Zoya Skin & Aesthetics" },
+      { title: "Treatments | Dr. Zoya Skin & Aesthetics" },
       {
         name: "description",
         content:
-          "Understand aesthetic treatments with balanced guides on chemical peels, laser resurfacing and microneedling.",
+          "A focused portfolio of evidence-informed in-clinic treatments — chemical peels, microneedling, Nd:YAG laser, and medical-grade hydrafacials — calibrated for Fitzpatrick III–VI skin.",
       },
-      { property: "og:title", content: "Aesthetic Treatment Guides | Dr. Zoya" },
+      { property: "og:title", content: "Treatments | Dr. Zoya Skin & Aesthetics" },
       {
         property: "og:description",
-        content: "Balanced introductions to aesthetic procedures, risks and questions to ask.",
+        content:
+          "Chemical peels, collagen induction therapy, 1064nm Nd:YAG laser, and barrier-infusion hydrafacials — each calibrated for melanin-rich skin.",
       },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
-  component: TreatmentsPage,
+  component: TreatmentsIndexPage,
 });
 
-function TreatmentsPage() {
+// Per-treatment icons keyed by slug — kept in sync with treatmentsData.
+// A Sparkles fallback is used if a slug is not yet mapped.
+const treatmentIcons: Record<string, ReactNode> = {
+  "chemical-peels": <Droplets aria-hidden="true" />,
+  "microneedling-cit": <Sparkles aria-hidden="true" />,
+  "ndyag-laser": <Zap aria-hidden="true" />,
+  "hydrafacial-barrier-infusion": <ScanLine aria-hidden="true" />,
+};
+
+function TreatmentsIndexPage() {
   return (
     <div className="page-wrap">
       <PageIntro
-        eyebrow="TREATMENT GUIDES"
-        title="Informed, never rushed."
-        description="A calm, balanced introduction to aesthetic procedures—so you can ask better questions and make choices that feel right for you."
+        eyebrow="IN-CLINIC TREATMENTS"
+        title="Treatments, considered."
+        description="A focused portfolio of evidence-informed in-clinic treatments, calibrated for South Asian, olive, and brown skin (Fitzpatrick III–VI). Every protocol is reviewed by Dr. Zoya Arshad and tailored to your skin type, history, and goals in a one-to-one consultation."
       />
-      <section className="treatment-list">
-        {treatments.map((treatment, index) => (
-          <article key={treatment.name} className="treatment-card">
-            <span className="treatment-number">0{index + 1}</span>
-            <div>
-              <p className="eyebrow">AESTHETIC MEDICINE</p>
-              <h2>{treatment.name}</h2>
-              <p className="treatment-description">{treatment.description}</p>
-              <p className="treatment-detail">{treatment.detail}</p>
-              <Link to="/consultation" className="text-link">
-                Questions to discuss <ArrowRight aria-hidden="true" />
-              </Link>
-            </div>
-            <CircleHelp aria-hidden="true" className="treatment-icon" />
-          </article>
+
+      {/* ── Treatment catalogue ── */}
+      <section className="treatment-list" aria-label="Treatment catalogue">
+        {treatmentsData.map((treatment, index) => (
+          <TreatmentCard
+            key={treatment.slug}
+            treatment={treatment}
+            number={String(index + 1).padStart(2, "0")}
+          />
         ))}
       </section>
+
+      {/* ── Authorship ── */}
+      <section className="treatments-authorship" aria-label="Clinical authorship">
+        <p className="eyebrow">CLINICAL AUTHORSHIP</p>
+        <h2>Reviewed by {treatmentsReviewer.name}</h2>
+        <p className="authorship-credentials">{treatmentsReviewer.credentials}</p>
+        <p className="authorship-note">
+          This treatment library is written for general educational purposes and focuses
+          on the considerations of Fitzpatrick skin types III–VI, including South Asian,
+          olive, and brown skin. It is not a prescription and not a substitute for an
+          individual medical consultation.
+        </p>
+      </section>
+
+      {/* ── Consultation CTA ── */}
+      <section className="consultation-cta">
+        <div>
+          <p className="eyebrow">YOUR NEXT STEP</p>
+          <h2>Not sure which treatment is right for you?</h2>
+          <p>
+            Book a clinical consultation and Dr. Zoya will map a personalised treatment
+            plan to your skin type, concerns, and timeline — selecting depth, settings,
+            and session cadence for safe, lasting results.
+          </p>
+        </div>
+        <Link to="/consultation" className="button button-dark">
+          <Calendar aria-hidden="true" size={16} /> Book a consultation
+        </Link>
+      </section>
+
+      {/* ── Medical disclaimer ── */}
       <aside className="medical-note">
-        <strong>Before considering a procedure</strong>
-        <p>{medicalNotice}</p>
+        <strong>Every treatment is individual</strong>
+        <p>{treatmentsNotice}</p>
       </aside>
-      <ConsultationCta />
+
+      {/* ── Reused journal disclaimer for compatibility ── */}
+      <p className="treatment-disclaimer">{medicalNotice}</p>
     </div>
+  );
+}
+
+// ───────────────────────── Treatment Card ─────────────────────────
+
+function TreatmentCard({
+  treatment,
+  number,
+}: {
+  treatment: Treatment;
+  number: string;
+}) {
+  return (
+    <article className="treatment-card">
+      <div className="treatment-number" aria-hidden="true">
+        {number}
+      </div>
+      <div className="treatment-icon" aria-hidden="true">
+        {treatmentIcons[treatment.slug] ?? <Sparkles aria-hidden="true" />}
+      </div>
+      <p className="eyebrow">{treatment.category}</p>
+      <h2 className="treatment-name">
+        <Link to="/treatments/$slug" params={{ slug: treatment.slug }}>
+          {treatment.name}
+        </Link>
+      </h2>
+      <p className="treatment-description">{treatment.shortDescription}</p>
+      <p className="treatment-detail">
+        <span className="treatment-detail-pair">
+          Downtime · {treatment.downtime}
+        </span>
+        <span className="treatment-detail-pair">
+          Sessions · {treatment.recommendedSessions}
+        </span>
+        <span className="treatment-detail-pair">
+          Discomfort · {treatment.discomfortLevel}/10
+        </span>
+      </p>
+      <Link
+        to="/treatments/$slug"
+        params={{ slug: treatment.slug }}
+        className="text-link treatment-card-link"
+      >
+        Read the clinical brief <ArrowRight aria-hidden="true" size={15} />
+      </Link>
+    </article>
   );
 }

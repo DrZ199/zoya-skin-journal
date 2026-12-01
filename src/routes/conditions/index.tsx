@@ -1,5 +1,14 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, BookOpen, Calendar, Fingerprint, Search, Stethoscope, X } from "lucide-react";
+import {
+  ArrowRight,
+  BookOpen,
+  Calendar,
+  Eye,
+  Fingerprint,
+  Search,
+  Stethoscope,
+  X,
+} from "lucide-react";
 import { type MouseEvent, type ReactNode, useEffect, useMemo, useState } from "react";
 import { PageIntro } from "@/components/editorial";
 import { medicalNotice } from "@/data/editorial";
@@ -8,9 +17,9 @@ import {
   categoryTabs,
   type ConditionCategory,
   type SkinCondition,
-  skinConditions,
   conditionsAuthor,
   conditionsNotice,
+  skinConditions,
 } from "@/data/conditions";
 import conditionsCss from "../../conditions.css?url";
 
@@ -164,7 +173,7 @@ function ConditionsPage() {
         <p>{conditionsNotice}</p>
       </aside>
 
-      {/* ── Detail modal ── */}
+      {/* ── Detail modal (quick view) ── */}
       {selected && (
         <ConditionDialog
           condition={selected}
@@ -191,16 +200,35 @@ function ConditionCard({
         <Fingerprint aria-hidden="true" />
       </div>
       <p className="eyebrow">{condition.category}</p>
-      <h2>{condition.name}</h2>
+      <h2 className="condition-card-title">
+        <Link
+          to="/conditions/$slug"
+          params={{ slug: condition.slug }}
+          aria-label={`Read the full guide to ${condition.name}`}
+        >
+          {condition.name}
+        </Link>
+      </h2>
       <p className="condition-medical-term">{condition.medicalTerm}</p>
       <p>{condition.shortDescription}</p>
       <div className="condition-card-actions">
-        <button className="text-link condition-open-btn" onClick={onOpen}>
-          Read clinical brief <ArrowRight aria-hidden="true" />
+        <button
+          className="text-link condition-open-btn"
+          onClick={onOpen}
+          aria-label={`Quick view ${condition.name}`}
+        >
+          <Eye aria-hidden="true" size={15} /> Quick view
         </button>
-        <Link to="/conditions/$slug" params={{ slug: condition.slug }} className="text-link">
-          View full clinical guide <ArrowRight aria-hidden="true" />
+        <Link
+          to="/conditions/$slug"
+          params={{ slug: condition.slug }}
+          className="text-link condition-guide-btn"
+          aria-label={`Read the full clinical guide to ${condition.name}`}
+        >
+          Read full guide <ArrowRight aria-hidden="true" size={15} />
         </Link>
+      </div>
+      <div className="condition-card-footer">
         <Link to="/consultation" className="text-link condition-consult-btn">
           <Calendar aria-hidden="true" size={15} /> Consult
         </Link>
@@ -209,7 +237,7 @@ function ConditionCard({
   );
 }
 
-// ───────────────────────── Detail Dialog ─────────────────────────
+// ───────────────────────── Detail Dialog (quick view) ─────────────────────────
 
 function ConditionDialog({
   condition,
@@ -325,11 +353,15 @@ function ConditionDialog({
         </div>
 
         <footer className="dialog-footer">
-          <Link to="/consultation" className="button button-dark">
-            <Calendar aria-hidden="true" size={16} /> Book a clinical consultation
+          <Link
+            to="/conditions/$slug"
+            params={{ slug: condition.slug }}
+            className="button button-dark"
+          >
+            Read the full guide <ArrowRight aria-hidden="true" size={16} />
           </Link>
-          <Link to="/articles" className="text-link">
-            Explore the journal <ArrowRight aria-hidden="true" />
+          <Link to="/consultation" className="text-link">
+            <Calendar aria-hidden="true" size={16} /> Book a consultation
           </Link>
         </footer>
 

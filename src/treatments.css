@@ -1,0 +1,551 @@
+/* ═══════════════════════════════════════════════════════════════
+   TREATMENT DETAIL PAGES — styles scoped to /treatments/$slug
+   Palette: warm ivory #FDFCF7, champagne gold #b89b5e,
+            espresso #2c2c2c, sage/forest #2d4a3e
+   Typography: Playfair Display (serif) for headings,
+               DM Sans for body (inherited from global sheet)
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Page wrapper (scoped overrides for treatment pages) ── */
+.treatment-detail.page-wrap {
+  max-width: 880px;
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+/* ── Back link ── */
+.treatment-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: #5a5a52;
+  text-decoration: none;
+  text-transform: uppercase;
+  margin-bottom: 1.75rem;
+  transition: color 0.2s;
+}
+
+.treatment-back-link:hover {
+  color: #8a7444;
+}
+
+/* ── Header ── */
+.treatment-header {
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid rgba(122, 99, 60, 0.18);
+}
+
+.treatment-category-badge {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a7444;
+  background: rgba(184, 155, 94, 0.12);
+  border-radius: 2px;
+  margin-bottom: 1rem;
+}
+
+.treatment-header h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(1.85rem, 4vw, 2.6rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: #2c2c2c;
+  margin: 0 0 0.75rem 0;
+}
+
+.treatment-short-description {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #4a4a44;
+  margin: 0;
+  max-width: 60ch;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   AT-A-GLANCE METRICS GRID
+   2x2 on desktop, 1 column on mobile
+   ═══════════════════════════════════════════════════════════════ */
+.treatment-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 2.5rem 0;
+}
+
+.metric-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1.5rem 1.4rem;
+  background: #ffffff;
+  border: 1px solid rgba(122, 99, 60, 0.18);
+  border-left: 3px solid #b89b5e;
+  border-radius: 2px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.metric-card:hover {
+  border-left-color: #2d4a3e;
+  box-shadow: 0 4px 18px rgba(44, 44, 44, 0.06);
+}
+
+.metric-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  margin-bottom: 0.4rem;
+  background: rgba(184, 155, 94, 0.12);
+  color: #8a7444;
+  border-radius: 50%;
+}
+
+.metric-icon svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.metric-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #5a5a52;
+  margin: 0;
+}
+
+.metric-value {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #2c2c2c;
+  margin: 0;
+}
+
+/* ── Discomfort level bar (10 segments, filled = gold) ── */
+.discomfort-bar {
+  display: flex;
+  gap: 3px;
+  margin-top: 0.6rem;
+}
+
+.discomfort-segment {
+  flex: 1;
+  height: 6px;
+  background: rgba(122, 99, 60, 0.15);
+  border-radius: 1px;
+  transition: background 0.2s;
+}
+
+.discomfort-segment.filled {
+  background: linear-gradient(
+    to right,
+    #b89b5e 0%,
+    #d4b878 100%
+  );
+}
+
+/* Low discomfort (1-3): forest-leaning fill
+   Mid discomfort (4-6): gold fill
+   High discomfort (7-10): warm amber fill */
+.metric-card .discomfort-bar[data-level="low"] .discomfort-segment.filled {
+  background: #2d4a3e;
+}
+.metric-card .discomfort-bar[data-level="mid"] .discomfort-segment.filled {
+  background: #b89b5e;
+}
+.metric-card .discomfort-bar[data-level="high"] .discomfort-segment.filled {
+  background: #b06434;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   TREATMENT SECTIONS
+   ═══════════════════════════════════════════════════════════════ */
+.treatment-section {
+  margin: 2.5rem 0;
+}
+
+.treatment-overview-section {
+  padding: 1.75rem;
+  background: rgba(45, 74, 62, 0.04);
+  border-left: 3px solid #2d4a3e;
+  border-radius: 2px;
+}
+
+.treatment-section h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #2c2c2c;
+  margin: 0 0 1rem 0;
+  letter-spacing: -0.005em;
+}
+
+.treatment-section-intro {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #5a5a52;
+  margin: 0 0 1.25rem 0;
+  max-width: 65ch;
+}
+
+.treatment-overview {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #3a3a32;
+  margin: 0;
+}
+
+/* ── Checklists (pre + post) ── */
+.treatment-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.checklist-item {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  padding: 0.8rem 1rem;
+  background: #ffffff;
+  border: 1px solid rgba(122, 99, 60, 0.14);
+  border-radius: 2px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.checklist-item:hover {
+  border-color: rgba(184, 155, 94, 0.4);
+}
+
+/* Numbered checklist (pre-treatment) */
+.treatment-checklist-numbered .checklist-number {
+  flex-shrink: 0;
+  width: 1.85rem;
+  height: 1.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #8a7444;
+  background: rgba(184, 155, 94, 0.12);
+  border-radius: 50%;
+}
+
+/* Check-circle checklist (post-treatment) */
+.treatment-checklist-checks .checklist-icon {
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+  color: #2d4a3e;
+}
+
+.checklist-text {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: #3a3a32;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   CONTRAINDICATED INGREDIENTS WARNING
+   Amber border, subtle red-tinted background
+   ═══════════════════════════════════════════════════════════════ */
+.treatment-warning {
+  margin: 2.5rem 0;
+  padding: 1.75rem 1.85rem;
+  background: rgba(176, 100, 52, 0.05);
+  border: 1px solid rgba(176, 100, 52, 0.25);
+  border-left: 4px solid #b06434;
+  border-radius: 2px;
+}
+
+.warning-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.85rem;
+}
+
+.warning-header svg {
+  color: #b06434;
+  flex-shrink: 0;
+}
+
+.warning-header h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #2c2c2c;
+  margin: 0;
+}
+
+.warning-intro {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #4a4a44;
+  margin: 0 0 1rem 0;
+}
+
+.warning-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem 1.25rem;
+}
+
+.warning-list li {
+  position: relative;
+  padding-left: 1.4rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #3a3a32;
+}
+
+.warning-list li::before {
+  content: "×";
+  position: absolute;
+  left: 0;
+  top: -0.05rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #b06434;
+  line-height: 1;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   CONDITION PILLS
+   ═══════════════════════════════════════════════════════════════ */
+.condition-pills {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.condition-pills li a {
+  display: inline-block;
+  padding: 0.45rem 0.95rem;
+  font-size: 0.85rem;
+  color: #2d4a3e;
+  background: rgba(45, 74, 62, 0.08);
+  border: 1px solid rgba(45, 74, 62, 0.18);
+  border-radius: 2px;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.condition-pills li a:hover {
+  background: #2d4a3e;
+  color: #fdfcf7;
+  border-color: #2d4a3e;
+}
+
+/* ── Related articles ── */
+.related-articles {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.related-articles li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+  color: #2d4a3e;
+  text-decoration: none;
+  padding: 0.7rem 1rem;
+  background: #ffffff;
+  border: 1px solid rgba(122, 99, 60, 0.16);
+  border-radius: 2px;
+  transition: all 0.2s;
+}
+
+.related-articles li a:hover {
+  border-color: #b89b5e;
+  color: #8a7444;
+}
+
+.related-articles li a svg:first-child {
+  color: #8a7444;
+}
+
+.related-articles li a span {
+  flex: 1;
+}
+
+.related-articles li a svg:last-child {
+  color: #8a7444;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   CONSULTATION CTA
+   ═══════════════════════════════════════════════════════════════ */
+.treatment-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 2rem 2.25rem;
+  margin: 3rem 0 2rem 0;
+  background: #2d4a3e;
+  color: #fdfcf7;
+  border-radius: 2px;
+}
+
+.treatment-cta .eyebrow {
+  color: #d4b878;
+  margin: 0 0 0.4rem 0;
+}
+
+.treatment-cta-copy h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #fdfcf7;
+  margin: 0 0 0.45rem 0;
+}
+
+.treatment-cta-copy p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: rgba(253, 252, 247, 0.85);
+  margin: 0;
+  max-width: 52ch;
+}
+
+.treatment-cta .button {
+  flex-shrink: 0;
+  background: #b89b5e;
+  color: #fdfcf7;
+  border-color: #b89b5e;
+}
+
+.treatment-cta .button:hover {
+  background: #d4b878;
+  border-color: #d4b878;
+  color: #2c2c2c;
+}
+
+/* ── Medical reviewer line ── */
+.treatment-reviewer {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: rgba(90, 90, 82, 0.75);
+  font-style: italic;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RESPONSIVE BREAKPOINTS
+   ═══════════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  .treatment-detail.page-wrap {
+    padding-top: 1.5rem;
+  }
+
+  .treatment-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1.4rem;
+  }
+
+  .treatment-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .treatment-short-description {
+    font-size: 0.98rem;
+  }
+
+  /* Metrics: 1 column on mobile */
+  .treatment-metrics {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    margin: 2rem 0;
+  }
+
+  .metric-card {
+    padding: 1.25rem 1.1rem;
+  }
+
+  /* Warning list: 1 column on mobile */
+  .warning-list {
+    grid-template-columns: 1fr;
+  }
+
+  /* CTA: stacked on mobile */
+  .treatment-cta {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.5rem 1.5rem;
+    text-align: left;
+  }
+
+  .treatment-cta .button {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .treatment-section {
+    margin: 2rem 0;
+  }
+
+  .treatment-overview-section {
+    padding: 1.4rem 1.25rem;
+  }
+
+  .checklist-item {
+    padding: 0.7rem 0.85rem;
+  }
+
+  .checklist-text {
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .treatment-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .treatment-section h2,
+  .warning-header h2,
+  .treatment-cta-copy h2 {
+    font-size: 1.15rem;
+  }
+
+  .discomfort-segment {
+    height: 5px;
+  }
+}
+
+/* ── Reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  .metric-card,
+  .checklist-item,
+  .condition-pills li a,
+  .related-articles li a,
+  .treatment-back-link {
+    transition: none;
+  }
+}
