@@ -198,6 +198,9 @@ function ConditionCard({
         <button className="text-link condition-open-btn" onClick={onOpen}>
           Read clinical brief <ArrowRight aria-hidden="true" />
         </button>
+        <Link to="/conditions/$slug" params={{ slug: condition.slug }} className="text-link">
+          View full clinical guide <ArrowRight aria-hidden="true" />
+        </Link>
         <Link to="/consultation" className="text-link condition-consult-btn">
           <Calendar aria-hidden="true" size={15} /> Consult
         </Link>
