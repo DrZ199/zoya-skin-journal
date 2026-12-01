@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowDown, ArrowRight, Check, Instagram, Search } from "lucide-react";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import portraitCover from "@/assets/home-cover-portrait.webp";
 import studioCover from "@/assets/home-cover-studio.webp";
 import nutritionImage from "@/assets/nutrition-story.png";
@@ -38,13 +38,25 @@ export const Route = createFileRoute("/")({
 });
 
 const covers = [
-  { src: portraitCover, alt: "Side profile of a woman in soft window light" },
-  { src: studioCover, alt: "Frosted skincare bottle on a limestone tray" },
+  { src: portraitCover, alt: "Side profile of a woman in soft window light", caption: "Clinical Dermatology & Laser Aesthetics" },
+  { src: studioCover, alt: "Frosted skincare bottle on a limestone tray", caption: "Precision Melanin-Safe Protocols" },
+  { src: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=2200&q=85", alt: "Calm editorial still life of premium skincare bottles", caption: "Evidence-Led Skin Health" },
+  { src: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=2200&q=85", alt: "Refined clinical treatment room prepared for an aesthetic consultation", caption: "Considered, Personalised Care" },
 ] as const;
 
 function HomePage() {
   const [cover, setCover] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+  const swipeStart = useRef<number | null>(null);
   const photo = covers[cover] ?? covers[0];
+
+  useEffect(() => {
+    if (isPaused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timer = window.setInterval(() => setCover((current) => (current + 1) % covers.length), 6000);
+    return () => window.clearInterval(timer);
+  }, [isPaused]);
+
+  const moveCover = (direction: 1 | -1) => setCover((current) => (current + direction + covers.length) % covers.length);
   const articles = Route.useLoaderData();
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState("All topics");
@@ -74,16 +86,11 @@ function HomePage() {
 
   return (
     <div className="home-page">
-      <section className="hero-cover" aria-labelledby="cover-title">
-        <img
-          key={photo.alt}
-          src={photo.src}
-          alt={photo.alt}
-          fetchPriority={cover === 0 ? "high" : "auto"}
-        />
+      <section className="hero-cover hero-carousel" aria-labelledby="cover-title" aria-roledescription="carousel" onMouseEnter={() => setIsPaused(true)} onMouseLeave={() => setIsPaused(false)} onFocusCapture={() => setIsPaused(true)} onBlurCapture={() => setIsPaused(false)} onTouchStart={(event) => { swipeStart.current = event.touches[0]?.clientX ?? null; }} onTouchEnd={(event) => { const start = swipeStart.current; const end = event.changedTouches[0]?.clientX; if (start !== null && end !== undefined && Math.abs(end - start) > 40) moveCover(end < start ? 1 : -1); swipeStart.current = null; }}>
+        {covers.map((item, index) => <img key={item.alt} className={`hero-carousel-slide${cover === index ? " is-active" : ""}`} src={item.src} alt={cover === index ? item.alt : ""} aria-hidden={cover !== index} fetchPriority={index === 0 ? "high" : "auto"} />)}
         <div className="hero-overlay" />
         <div className="hero-copy">
-          <p className="hero-kicker">THE SKIN JOURNAL</p>
+          <p className="hero-kicker">{photo.caption}</p>
           <h1 id="cover-title">
             Good skin begins with <em>understanding.</em>
           </h1>
@@ -98,13 +105,14 @@ function HomePage() {
             <span className="hero-byline">Curated by Dr. Zoya Arshad</span>
           </div>
         </div>
-        <div className="hero-photo-picker" role="group" aria-label="Cover photos">
+        <div className="hero-photo-picker" role="tablist" aria-label="Hero slides">
           {covers.map((item, index) => (
             <button
               key={item.alt}
               type="button"
-              aria-label={item.alt}
-              aria-pressed={cover === index}
+              role="tab"
+              aria-label={`Show slide ${index + 1}: ${item.caption}`}
+              aria-selected={cover === index}
               onClick={() => setCover(index)}
             />
           ))}
