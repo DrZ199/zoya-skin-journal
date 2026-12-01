@@ -2557,3 +2557,30 @@ html {
 .editorial-story-body {
   white-space: pre-wrap;
 }
+
+
+.key-takeaways {
+  margin: 0 auto 1.25rem;
+  max-width: 48rem;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 0.75rem;
+  background: var(--surface);
+  padding: 1.25rem 1.5rem;
+}
+
+.key-takeaways strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+}
+
+.key-takeaways ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.key-takeaways li + li {
+  margin-top: 0.5rem;
+}
