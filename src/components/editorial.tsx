@@ -1,16 +1,43 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Instagram, Menu, Search, Sparkles } from "lucide-react";
-import type { ReactNode } from "react";
+import { ArrowRight, Instagram, Menu, Search, Sparkles, X } from "lucide-react";
+import { useEffect, useState, type ReactNode } from "react";
 import { instagramUrl, medicalNotice } from "@/data/editorial";
 
 const navigation = [
-  { label: "The journal", to: "/articles" },
-  { label: "Skin conditions", to: "/conditions" },
+  { label: "Journal", to: "/articles" },
+  { label: "Conditions Library", to: "/conditions" },
   { label: "Treatments", to: "/treatments" },
+  { label: "Skin Quiz", to: "/quiz" },
   { label: "About Dr. Zoya", to: "/about" },
 ];
 
+const mobileNavCredentials =
+  "MBBS, RMP · UK-certified Aesthetic Physician & Laser Specialist";
+
 export function SiteHeader() {
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  // Lock body scroll when mobile menu is open
+  useEffect(() => {
+    if (mobileOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileOpen]);
+
+  // Close on Escape
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
+
   return (
     <>
       <div className="announcement">
@@ -27,6 +54,7 @@ export function SiteHeader() {
             <small>SKIN & AESTHETICS</small>
           </span>
         </Link>
+
         <nav className="desktop-nav" aria-label="Main navigation">
           {navigation.map((item) => (
             <Link key={item.to} to={item.to}>
@@ -34,6 +62,7 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
+
         <div className="header-actions">
           <Link to="/articles" className="search-link" aria-label="Search the journal">
             <Search aria-hidden="true" />
@@ -41,22 +70,103 @@ export function SiteHeader() {
           <Link to="/consultation" className="button button-dark header-cta">
             Book a consultation <ArrowRight aria-hidden="true" />
           </Link>
-          <details className="mobile-menu">
-            <summary aria-label="Open navigation menu">
-              <Menu aria-hidden="true" />
-            </summary>
-            <nav aria-label="Mobile navigation">
-              {navigation.map((item) => (
-                <Link key={item.to} to={item.to}>
-                  {item.label}
-                </Link>
-              ))}
-              <Link to="/articles">Search the journal</Link>
-              <Link to="/consultation">Book a consultation</Link>
-            </nav>
-          </details>
+          <button
+            type="button"
+            className="mobile-menu-trigger"
+            aria-label="Open navigation menu"
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-nav-drawer"
+            onClick={() => setMobileOpen(true)}
+          >
+            <Menu aria-hidden="true" />
+          </button>
         </div>
       </header>
+
+      {/* Mobile drawer */}
+      {mobileOpen && (
+        <div
+          className="mobile-nav-overlay"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Navigation menu"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setMobileOpen(false);
+          }}
+        >
+          <div id="mobile-nav-drawer" className="mobile-nav-drawer">
+            <div className="mobile-nav-header">
+              <Link
+                to="/"
+                className="brand-lockup"
+                onClick={() => setMobileOpen(false)}
+              >
+                <span className="brand-mark" aria-hidden="true">
+                  Z
+                </span>
+                <span className="brand-text">
+                  <strong>DR. ZOYA</strong>
+                  <small>SKIN & AESTHETICS</small>
+                </span>
+              </Link>
+              <button
+                type="button"
+                className="mobile-nav-close"
+                aria-label="Close navigation menu"
+                onClick={() => setMobileOpen(false)}
+              >
+                <X aria-hidden="true" />
+              </button>
+            </div>
+
+            <nav className="mobile-nav-links" aria-label="Mobile navigation">
+              {navigation.map((item) => (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  onClick={() => setMobileOpen(false)}
+                >
+                  {item.label}
+                  <ArrowRight aria-hidden="true" size={18} />
+                </Link>
+              ))}
+            </nav>
+
+            <div className="mobile-nav-divider" />
+
+            <div className="mobile-nav-actions">
+              <Link
+                to="/consultation"
+                className="button button-dark"
+                onClick={() => setMobileOpen(false)}
+              >
+                Book a consultation <ArrowRight aria-hidden="true" />
+              </Link>
+              <Link
+                to="/articles"
+                className="text-link"
+                onClick={() => setMobileOpen(false)}
+              >
+                <Search aria-hidden="true" size={16} /> Search the journal
+              </Link>
+            </div>
+
+            <div className="mobile-nav-credentials">
+              <p className="eyebrow">YOUR EDITOR</p>
+              <p className="mobile-nav-name">Dr. Zoya Arshad</p>
+              <p className="mobile-nav-creds">{mobileNavCredentials}</p>
+              <a
+                className="instagram-link"
+                href={instagramUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Instagram aria-hidden="true" /> @drzoyaaesthtics
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
     </>
   );
 }
@@ -88,6 +198,7 @@ export function SiteFooter() {
           <Link to="/articles">The journal</Link>
           <Link to="/conditions">Skin conditions</Link>
           <Link to="/treatments">Treatments</Link>
+          <Link to="/quiz">Skin type quiz</Link>
           <Link to="/about">Meet Dr. Zoya</Link>
         </div>
         <div className="footer-links">
@@ -230,7 +341,7 @@ export function ConsultationCta() {
         <p className="eyebrow">YOUR SKIN, YOUR QUESTIONS</p>
         <h2>Good care begins with a conversation.</h2>
         <p>
-          Share what’s on your mind and take the first step towards considered, individual guidance.
+          Share what's on your mind and take the first step towards considered, individual guidance.
         </p>
       </div>
       <Link to="/consultation" className="button button-ivory">
