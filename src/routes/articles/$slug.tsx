@@ -116,6 +116,7 @@ function ArticleDetail() {
             : "Clinical review date unavailable."}
         </p>
       </header>
+      {article.directAnswer ? <p className="article-direct-answer">{article.directAnswer}</p> : null}
       <img className="article-hero-image" src={article.image} alt={article.imageAlt ?? ""} />
       {article.keyTakeaways?.length ? (
         <aside className="key-takeaways" aria-label="Key takeaways">
@@ -127,6 +128,18 @@ function ArticleDetail() {
           </ul>
         </aside>
       ) : null}
+      {article.decisionRows?.length ? (
+        <section className="clinical-decision-table" aria-labelledby="decision-guide">
+          <h2 id="decision-guide">Quick clinical decision guide</h2>
+          <div style={{ overflowX: "auto" }}>
+            <table>
+              <thead><tr><th scope="col">Concern</th><th scope="col">Typical plan</th><th scope="col">Clinical note</th></tr></thead>
+              <tbody>{article.decisionRows.map((row) => <tr key={row.concern}><td>{row.concern}</td><td>{row.typicalPlan}</td><td>{row.clinicalNote}</td></tr>)}</tbody>
+            </table>
+          </div>
+        </section>
+      ) : null}
+      {article.clinicalWarning ? <aside className="clinical-warning"><strong>When to contact an aesthetic physician</strong><p>{article.clinicalWarning}</p></aside> : null}
       <aside className="medical-note">
         <strong>A note on medical information</strong>
         <p>{medicalNotice}</p>
@@ -156,6 +169,8 @@ function ArticleDetail() {
               )}
             </section>
           ))}
+          {article.faqs?.length ? <section className="article-faqs" aria-labelledby="faqs"><h2 id="faqs">Frequently asked questions</h2>{article.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</section> : null}
+          <aside className="consultation-callout"><strong>Need a personalised skin analysis?</strong><p>Microneedling suitability depends on your skin, history and treatment goal. <Link to="/consultation">Book a consultation with Dr. Zoya Arshad</Link>.</p></aside>
           <details className="references-details" id="references">
             <summary>
               <span>Evidence & further reading</span>
