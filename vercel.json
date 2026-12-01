@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "drzoyaskinaesthetics.com"
+        }
+      ],
+      "destination": "https://www.drzoyaskinaesthetics.com/$1",
+      "permanent": true
+    }
+  ]
+}
