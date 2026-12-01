@@ -9,9 +9,9 @@ import {
 
 const article: Article = {
     slug: "who-should-not-have-microneedling",
-    title: "Who Should Not Have Microneedling? 12 Situations Where You Should Wait or Say No",
+    title: "Microneedling Contraindications 2026: Physician Explains",
     excerpt:
-      "Is microneedling safe for you? See the full list of microneedling contraindications — medical conditions, medications, and skin situations where you should say no.",
+      "Who cannot get microneedling? A clinically reviewed guide to contraindications, temporary pauses and physician referral.",
     topic: microneedlingTopic,
     image: "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1600&q=82",
     imageAlt: "Dermatology consultation illustrating a safety assessment before microneedling",
@@ -21,6 +21,15 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    directAnswer: "Microneedling is not appropriate for everyone or every stage of skin healing. Active infection, inflamed disease, certain medicines, abnormal scarring history and uncontrolled medical conditions need clinical assessment; the safest plan may be to postpone, modify or choose an alternative treatment.",
+    decisionRows: [{"concern":"Absolute concern","typicalPlan":"Active infection or suspicious lesion","clinicalNote":"Do not needle; arrange medical assessment."},{"concern":"Relative concern","typicalPlan":"Eczema flare, pregnancy, uncontrolled diabetes","clinicalNote":"Individual risk–benefit discussion is needed."},{"concern":"Temporary pause","typicalPlan":"Recent procedures or barrier injury","clinicalNote":"Resume only after clinician clearance."}],
+    clinicalWarning: "Seek urgent clinical advice for worsening pain, spreading redness, pus, blistering, fever, facial swelling, an allergic reaction, or a herpes/cold-sore flare after treatment.",
+    faqs: [
+      { question: "How many microneedling sessions will I need?", answer: "Session number depends on the concern, diagnosis, device and response. Your clinician should set expectations after assessing your skin rather than promising a fixed result." },
+      { question: "Is microneedling safe for brown or dark skin?", answer: "It can be considered with a tailored plan, careful inflammation control and pigmentation-risk counselling. A history of PIH or keloid scarring should be discussed before treatment." },
+      { question: "When should I contact my clinician after microneedling?", answer: "Contact the treating clinic promptly for symptoms that are worsening rather than settling, including spreading redness, pus, blisters, fever, severe swelling or a herpes flare." },
+      { question: "Can I use active skincare after microneedling?", answer: "Avoid retinoids, exfoliating acids and other potentially irritating actives until your treating clinician says it is appropriate to restart them." }
+    ],
     keyTakeaways: ["Microneedling is not suitable for every skin condition, medication, or stage of healing.","Active infection, inflammation, certain medicines, and a history of poor healing require clinical assessment first.","Pausing or choosing another option is a safety decision, not a setback."],
     sections: [
       {
