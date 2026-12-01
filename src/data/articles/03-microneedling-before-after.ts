@@ -9,9 +9,9 @@ import {
 
 const article: Article = {
     slug: "microneedling-before-and-after-week-by-week",
-    title: "Microneedling Before and After: Your Week-by-Week Glow Timeline",
+    title: "Microneedling Timeline 2026: Physician Explains",
     excerpt:
-      "See the real microneedling before and after timeline — what happens day 1, week 1, month 1 and beyond. Results, photo expectations and how to glow faster.",
+      "A microneedling before-and-after timeline with recovery expectations and photo-tracking guidance, reviewed by Dr. Zoya Arshad.",
     topic: microneedlingTopic,
     image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1600&q=82",
     imageAlt: "Woman examining her skin in a mirror during a gradual skincare-results journey",
@@ -21,6 +21,15 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    directAnswer: "Microneedling results are not immediate: short-term redness and tightness are common, while collagen-related changes develop over weeks to months. A week-by-week timeline helps you distinguish expected recovery from warning signs and assess progress with consistent, unfiltered photographs.",
+    decisionRows: [{"concern":"Days 1–3","typicalPlan":"Redness, tightness, sensitivity","clinicalNote":"Follow the clinician's aftercare plan."},{"concern":"Days 4–7","typicalPlan":"Dryness or light flaking may occur","clinicalNote":"Avoid picking and harsh actives."},{"concern":"Weeks 2–12","typicalPlan":"Gradual change may become more visible","clinicalNote":"Use standardised photos, not filters."}],
+    clinicalWarning: "Seek urgent clinical advice for worsening pain, spreading redness, pus, blistering, fever, facial swelling, an allergic reaction, or a herpes/cold-sore flare after treatment.",
+    faqs: [
+      { question: "How many microneedling sessions will I need?", answer: "Session number depends on the concern, diagnosis, device and response. Your clinician should set expectations after assessing your skin rather than promising a fixed result." },
+      { question: "Is microneedling safe for brown or dark skin?", answer: "It can be considered with a tailored plan, careful inflammation control and pigmentation-risk counselling. A history of PIH or keloid scarring should be discussed before treatment." },
+      { question: "When should I contact my clinician after microneedling?", answer: "Contact the treating clinic promptly for symptoms that are worsening rather than settling, including spreading redness, pus, blisters, fever, severe swelling or a herpes flare." },
+      { question: "Can I use active skincare after microneedling?", answer: "Avoid retinoids, exfoliating acids and other potentially irritating actives until your treating clinician says it is appropriate to restart them." }
+    ],
     keyTakeaways: ["Redness and dryness are common immediately after treatment; collagen-related changes take longer to develop.","Consistent photos in the same lighting can make gradual changes easier to assess.","Your provider should set expectations around downtime, skincare, and the number of sessions for your concern."],
     sections: [
       {
