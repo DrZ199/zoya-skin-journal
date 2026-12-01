@@ -399,41 +399,22 @@ function ConsultationCta({ condition }: { condition: SkinCondition }) {
             Explore the full library <ArrowRight aria-hidden="true" size={16} />
           </Link>
         </div>
-      </div>
-    </section>
-  );
-}
-
-// ───────────────────────── Disclaimer ─────────────────────────
-
-function ConditionDisclaimer() {
-  return (
-    <aside className="medical-note condition-disclaimer">
-      <strong>Medical disclaimer</strong>
-      <p>{medicalNotice}</p>
-    </aside>
-  );
-}
-
-// ───────────────────────── Section wrapper helper ─────────────────────────
-
-// Reusable section wrapper for the simpler list-based blocks (key triggers,
-// at-home management). Sections that need bespoke structure (header, avoid
-// callout, differential grid, pathway, CTA) render their own <section> markup
-// directly so that aria-labelledby wiring stays explicit.
-export function ConditionSection({
-  title,
-  highlight = false,
-  children,
-}: {
-  title: string;
-  highlight?: boolean;
-  children: ReactNode;
-}) {
-  return (
-    <section className={highlight ? "condition-section condition-highlight" : "condition-section"}>
-      <h2 className="condition-section-title">{title}</h2>
-      {children}
-    </section>
+        <aside className="condition-warning"><strong>What to avoid</strong><ul>{condition.whatToAvoid?.map((item) => <li key={item}>{item}</li>) ?? <li>Avoid harsh scrubs, unverified bleaching mixtures, potent topical steroid creams without medical direction, picking, and any procedure during active inflammation or infection.</li>}</ul></aside>
+      </section>
+      <section className="condition-pathway">
+        <h2>Clinical treatment pathway</h2>
+        {condition.clinicalPathway ? <ol>{condition.clinicalPathway.map((item) => <li key={item.step}><strong>{item.step}:</strong> {item.detail}</li>)}</ol> : <ol>
+          <li><strong>First-line barrier and topical preparation:</strong> {condition.atHomeManagement.slice(0, 2).join("; ")}.</li>
+          <li><strong>In-clinic medical aesthetics:</strong> {condition.inClinicTreatments.join("; ")}.</li>
+          <li><strong>Maintenance and recurrence prevention:</strong> protect against relevant triggers, maintain sun protection, and review a changing treatment plan with a clinician.</li>
+        </ol>}
+      </section>
+      <section className="condition-differential"><h2>Could it be something else?</h2>{condition.differentialDiagnosis ? <dl>{condition.differentialDiagnosis.map((item) => <div key={item.comparison}><dt>{item.comparison}</dt><dd>{item.distinction}</dd></div>)}</dl> : <p>Several conditions can look similar. A changing, painful, bleeding, widespread, or treatment-resistant presentation needs an in-person assessment rather than self-diagnosis.</p>}</section>
+      <section><h2>When to seek medical care</h2><p>{condition.whenToSeeDoctor}</p></section>
+      {condition.citations?.length ? <section className="condition-citations"><h2>Clinical references</h2><ol>{condition.citations.map((citation) => <li key={citation.url}><a href={citation.url} target="_blank" rel="noreferrer">{citation.label}</a></li>)}</ol></section> : null}
+      {related.length ? <section><h2>Related journal guidance</h2><ul>{related.map((slug) => <li key={slug}><Link to="/articles/$slug" params={{ slug }}>Read the related clinical guide <ArrowRight aria-hidden="true" /></Link></li>)}</ul></section> : null}
+      <aside className="consultation-callout"><strong>Personalised skin analysis</strong><p>For a plan tailored to your skin, history and concern, <Link to="/consultation">book a consultation with Dr. Zoya Arshad</Link>.</p></aside>
+      <aside className="medical-note"><strong>Medical information notice</strong><p>{medicalNotice}</p></aside>
+    </article>
   );
 }
