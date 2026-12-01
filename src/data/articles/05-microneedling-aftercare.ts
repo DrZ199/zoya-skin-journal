@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -14,7 +13,8 @@ const article: Article = {
     excerpt:
       "The complete microneedling aftercare plan for your first 7 days — what to do and avoid each day, best products, and mistakes that ruin results.",
     topic: microneedlingTopic,
-    image: fallbackImage,
+    image: "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1600&q=82",
+    imageAlt: "Gentle skincare products for the first week of microneedling aftercare",
     readMinutes: 7,
     date: publishDate,
     category: microneedlingTopic,

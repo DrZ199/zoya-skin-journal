@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -14,7 +13,8 @@ const article: Article = {
     excerpt:
       "BB glow vs microneedling compared — results, safety for brown skin, cost in Pakistan, and which treatment gives lasting glow vs instant brightness. Full guide.",
     topic: microneedlingTopic,
-    image: fallbackImage,
+    image: "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=1600&q=82",
+    imageAlt: "Skincare treatment tools representing a comparison between BB Glow and microneedling",
     readMinutes: 6,
     date: publishDate,
     category: microneedlingTopic,

@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -14,7 +13,8 @@ const article: Article = {
     excerpt:
       "Yes — microneedling is safe for dark and brown skin when done right. Learn pigmentation risks, safe depths, and how Pakistani skin tones can get glowing results safely.",
     topic: microneedlingTopic,
-    image: fallbackImage,
+    image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1600&q=82",
+    imageAlt: "South Asian woman with healthy brown skin, representing personalized microneedling care",
     readMinutes: 7,
     date: publishDate,
     category: microneedlingTopic,

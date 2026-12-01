@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -14,7 +13,8 @@ const article: Article = {
     excerpt:
       "How many microneedling sessions do you need for acne scars? See session counts by scar type, results timeline, and cost in Pakistan — plus tips to heal faster.",
     topic: microneedlingTopic,
-    image: fallbackImage,
+    image: "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1600&q=82",
+    imageAlt: "Close-up of clear facial skin representing acne-scar treatment and collagen renewal",
     readMinutes: 7,
     date: publishDate,
     category: microneedlingTopic,

@@ -1,4 +1,3 @@
-import fallbackImage from "@/assets/skincare-journal-hero.png";
 import type { Article } from "@/data/editorial";
 import {
   credentials,
@@ -14,7 +13,8 @@ const article: Article = {
     excerpt:
       "See the real microneedling before and after timeline — what happens day 1, week 1, month 1 and beyond. Results, photo expectations and how to glow faster.",
     topic: microneedlingTopic,
-    image: fallbackImage,
+    image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1600&q=82",
+    imageAlt: "Woman examining her skin in a mirror during a gradual skincare-results journey",
     readMinutes: 6,
     date: publishDate,
     category: microneedlingTopic,
