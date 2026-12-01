@@ -9,9 +9,9 @@ import {
 
 const article: Article = {
     slug: "microneedling-for-acne-scars-how-many-sessions",
-    title: "Microneedling for Acne Scars: How Many Sessions Do You Really Need?",
+    title: "Acne-Scar Microneedling 2026: Physician Explains",
     excerpt:
-      "How many microneedling sessions do you need for acne scars? See session counts by scar type, results timeline, and cost in Pakistan — plus tips to heal faster.",
+      "Microneedling for acne scars sessions, scar-type planning and recovery guidance, clinically reviewed for darker skin by Dr. Zoya Arshad.",
     topic: microneedlingTopic,
     image: "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1600&q=82",
     imageAlt: "Close-up of clear facial skin representing acne-scar treatment and collagen renewal",
@@ -21,6 +21,15 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    directAnswer: "Microneedling for atrophic acne scars is usually planned as a series, not a one-session fix. Rolling, boxcar and ice-pick scars respond differently, so a physician should assess scar morphology, active acne, pigment risk and whether another procedure should be added or chosen instead.",
+    decisionRows: [{"concern":"Rolling scars","typicalPlan":"Often assessed for subcision plus resurfacing","clinicalNote":"Tethering can limit needling-only results."},{"concern":"Boxcar scars","typicalPlan":"May suit a resurfacing-based plan","clinicalNote":"Depth and edge shape guide selection."},{"concern":"Ice-pick scars","typicalPlan":"Often need a different focal approach","clinicalNote":"Ask about scar-specific options."}],
+    clinicalWarning: "Seek urgent clinical advice for worsening pain, spreading redness, pus, blistering, fever, facial swelling, an allergic reaction, or a herpes/cold-sore flare after treatment.",
+    faqs: [
+      { question: "How many microneedling sessions will I need?", answer: "Session number depends on the concern, diagnosis, device and response. Your clinician should set expectations after assessing your skin rather than promising a fixed result." },
+      { question: "Is microneedling safe for brown or dark skin?", answer: "It can be considered with a tailored plan, careful inflammation control and pigmentation-risk counselling. A history of PIH or keloid scarring should be discussed before treatment." },
+      { question: "When should I contact my clinician after microneedling?", answer: "Contact the treating clinic promptly for symptoms that are worsening rather than settling, including spreading redness, pus, blisters, fever, severe swelling or a herpes flare." },
+      { question: "Can I use active skincare after microneedling?", answer: "Avoid retinoids, exfoliating acids and other potentially irritating actives until your treating clinician says it is appropriate to restart them." }
+    ],
     keyTakeaways: ["Acne-scar treatment plans depend on scar type, skin health, and whether acne is active.","Sessions are normally spaced to allow healing and collagen remodeling, rather than rushed together.","A qualified clinician can help decide whether microneedling, subcision, peels, or a combination is appropriate."],
     sections: [
       {
