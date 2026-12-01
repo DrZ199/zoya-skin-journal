@@ -9,9 +9,9 @@ import {
 
 const article: Article = {
     slug: "microneedling-benefits-sessions-recovery-results",
-    title: "Microneedling: Benefits, Sessions, Recovery and Results",
+    title: "Microneedling Benefits 2026: Physician Explains",
     excerpt:
-      "Discover how microneedling works, its benefits, how many sessions you need, recovery time, costs in Pakistan, and real results. A complete guide for glowing, scar-free skin.",
+      "Microneedling benefits, session expectations, recovery and Pakistan cost guidance, medically reviewed by Dr. Zoya Arshad for Fitzpatrick III–VI skin.",
     topic: microneedlingTopic,
     image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=82",
     imageAlt: "Dermatology treatment room prepared for a professional microneedling session",
@@ -21,6 +21,15 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    directAnswer: "Microneedling is a medical aesthetic procedure that uses controlled needle punctures to support collagen remodelling. For acne scars, texture, pores or fine lines, the right session plan depends on diagnosis, skin type, device, depth, healing history and sun exposure, particularly for Fitzpatrick III–VI skin.",
+    decisionRows: [{"concern":"Acne scars","typicalPlan":"A staged, clinician-led plan","clinicalNote":"Scar subtype may change the treatment plan."},{"concern":"Texture and pores","typicalPlan":"Conservative serial sessions","clinicalNote":"Progress is gradual and varies by baseline skin."},{"concern":"Pigmentation-prone skin","typicalPlan":"Risk-managed treatment plan","clinicalNote":"PIH prevention and sun protection are central."}],
+    clinicalWarning: "Seek urgent clinical advice for worsening pain, spreading redness, pus, blistering, fever, facial swelling, an allergic reaction, or a herpes/cold-sore flare after treatment.",
+    faqs: [
+      { question: "How many microneedling sessions will I need?", answer: "Session number depends on the concern, diagnosis, device and response. Your clinician should set expectations after assessing your skin rather than promising a fixed result." },
+      { question: "Is microneedling safe for brown or dark skin?", answer: "It can be considered with a tailored plan, careful inflammation control and pigmentation-risk counselling. A history of PIH or keloid scarring should be discussed before treatment." },
+      { question: "When should I contact my clinician after microneedling?", answer: "Contact the treating clinic promptly for symptoms that are worsening rather than settling, including spreading redness, pus, blisters, fever, severe swelling or a herpes flare." },
+      { question: "Can I use active skincare after microneedling?", answer: "Avoid retinoids, exfoliating acids and other potentially irritating actives until your treating clinician says it is appropriate to restart them." }
+    ],
     keyTakeaways: ["Microneedling is a clinician-led collagen-induction treatment; results build gradually rather than overnight.","Suitability, needle depth, session count, and downtime depend on the concern, skin type, and medical history.","Protecting healing skin from sun and following aftercare are central to reducing avoidable irritation and pigmentation risk."],
     sections: [
       {

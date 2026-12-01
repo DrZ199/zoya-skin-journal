@@ -9,9 +9,9 @@ import {
 
 const article: Article = {
     slug: "microneedling-aftercare-first-7-days",
-    title: "Microneedling Aftercare: The First 7 Days (Day-by-Day Plan)",
+    title: "Microneedling Aftercare 2026: Physician Explains",
     excerpt:
-      "The complete microneedling aftercare plan for your first 7 days — what to do and avoid each day, best products, and mistakes that ruin results.",
+      "A clinically careful microneedling aftercare timeline: cleansing, sunscreen, makeup and ingredients to avoid, reviewed by Dr. Zoya Arshad.",
     topic: microneedlingTopic,
     image: "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1600&q=82",
     imageAlt: "Gentle skincare products for the first week of microneedling aftercare",
@@ -21,6 +21,15 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    directAnswer: "The first week after microneedling is about protecting a temporarily sensitive skin barrier. Use only the products and timing advised by your treating clinician, avoid friction and strong actives, and seek help for worsening pain, spreading redness, blistering, pus, fever or a cold-sore flare.",
+    decisionRows: [{"concern":"Day 0–1","typicalPlan":"Do not touch or add unapproved products","clinicalNote":"Follow your clinic's written instructions."},{"concern":"Days 2–3","typicalPlan":"Gentle barrier-focused care","clinicalNote":"Avoid retinoids, acids and scrubs."},{"concern":"Days 4–7","typicalPlan":"Reintroduce only when cleared","clinicalNote":"Sun protection remains essential."}],
+    clinicalWarning: "Seek urgent clinical advice for worsening pain, spreading redness, pus, blistering, fever, facial swelling, an allergic reaction, or a herpes/cold-sore flare after treatment.",
+    faqs: [
+      { question: "How many microneedling sessions will I need?", answer: "Session number depends on the concern, diagnosis, device and response. Your clinician should set expectations after assessing your skin rather than promising a fixed result." },
+      { question: "Is microneedling safe for brown or dark skin?", answer: "It can be considered with a tailored plan, careful inflammation control and pigmentation-risk counselling. A history of PIH or keloid scarring should be discussed before treatment." },
+      { question: "When should I contact my clinician after microneedling?", answer: "Contact the treating clinic promptly for symptoms that are worsening rather than settling, including spreading redness, pus, blisters, fever, severe swelling or a herpes flare." },
+      { question: "Can I use active skincare after microneedling?", answer: "Avoid retinoids, exfoliating acids and other potentially irritating actives until your treating clinician says it is appropriate to restart them." }
+    ],
     keyTakeaways: ["Keep the first week simple: gentle cleansing, bland moisturising, sun protection, and the plan given by your clinician.","Avoid heat, friction, strong actives, and picking while the skin barrier recovers.","Contact your treating clinic if symptoms feel more severe than the expected short-term redness, tenderness, or dryness."],
     sections: [
       {

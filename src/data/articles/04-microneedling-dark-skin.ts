@@ -9,9 +9,9 @@ import {
 
 const article: Article = {
     slug: "is-microneedling-safe-for-dark-skin",
-    title: "Is Microneedling Safe for Dark Skin? The Honest Answer for Brown and South Asian Skin",
+    title: "Microneedling for Dark Skin 2026: Physician Explains",
     excerpt:
-      "Yes — microneedling is safe for dark and brown skin when done right. Learn pigmentation risks, safe depths, and how Pakistani skin tones can get glowing results safely.",
+      "Microneedling dark-skin safety and PIH-risk guidance for Fitzpatrick III–VI, medically reviewed by Dr. Zoya Arshad.",
     topic: microneedlingTopic,
     image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1600&q=82",
     imageAlt: "South Asian woman with healthy brown skin, representing personalized microneedling care",
@@ -21,6 +21,15 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    directAnswer: "Microneedling can be considered for brown and dark skin, but safety depends on diagnosis, inflammation control, technique, device settings and aftercare. Fitzpatrick III–VI skin can develop post-inflammatory pigment change after injury, so treatment should be tailored rather than copied from a generic protocol.",
+    decisionRows: [{"concern":"Fitzpatrick III–IV","typicalPlan":"Assess PIH history and active inflammation","clinicalNote":"Use individualised treatment settings."},{"concern":"Fitzpatrick V–VI","typicalPlan":"Prioritise pigment-risk planning","clinicalNote":"Avoid unnecessary trauma and heat exposure."},{"concern":"Any tone with active acne","typicalPlan":"Pause and assess first","clinicalNote":"Treating inflamed lesions can increase risk."}],
+    clinicalWarning: "Seek urgent clinical advice for worsening pain, spreading redness, pus, blistering, fever, facial swelling, an allergic reaction, or a herpes/cold-sore flare after treatment.",
+    faqs: [
+      { question: "How many microneedling sessions will I need?", answer: "Session number depends on the concern, diagnosis, device and response. Your clinician should set expectations after assessing your skin rather than promising a fixed result." },
+      { question: "Is microneedling safe for brown or dark skin?", answer: "It can be considered with a tailored plan, careful inflammation control and pigmentation-risk counselling. A history of PIH or keloid scarring should be discussed before treatment." },
+      { question: "When should I contact my clinician after microneedling?", answer: "Contact the treating clinic promptly for symptoms that are worsening rather than settling, including spreading redness, pus, blisters, fever, severe swelling or a herpes flare." },
+      { question: "Can I use active skincare after microneedling?", answer: "Avoid retinoids, exfoliating acids and other potentially irritating actives until your treating clinician says it is appropriate to restart them." }
+    ],
     keyTakeaways: ["Microneedling can be considered for melanin-rich skin when the treatment plan is individualized and performed safely.","Depth, sterile technique, active acne, and sun protection all matter when managing pigmentation risk.","A consultation should cover your history of dark marks, scarring, medications, and current skin inflammation."],
     sections: [
       {

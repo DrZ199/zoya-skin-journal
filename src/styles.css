@@ -2584,3 +2584,43 @@ html {
 .key-takeaways li + li {
   margin-top: 0.5rem;
 }
+
+
+.article-direct-answer,
+.clinical-decision-table,
+.clinical-warning,
+.consultation-callout,
+.article-faqs {
+  max-width: 48rem;
+  margin: 1.25rem auto;
+}
+
+.article-direct-answer {
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--accent);
+  background: var(--surface);
+  font-size: 1.05rem;
+}
+
+.clinical-decision-table,
+.clinical-warning,
+.consultation-callout {
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--surface);
+}
+
+.clinical-warning {
+  border-left: 4px solid #8b5e3c;
+}
+
+.article-faqs details {
+  border-top: 1px solid var(--border);
+  padding: 0.9rem 0;
+}
+
+.article-faqs summary {
+  cursor: pointer;
+  font-weight: 600;
+}

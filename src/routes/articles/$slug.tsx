@@ -41,6 +41,33 @@ export const Route = createFileRoute("/articles/$slug")({
         : [{ name: "robots", content: "noindex" }]),
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    scripts: loaderData ? [{
+      type: "application/ld+json",
+      children: JSON.stringify({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "MedicalWebPage",
+            name: loaderData.article.title,
+            description: loaderData.article.excerpt,
+            datePublished: loaderData.article.date,
+            dateModified: loaderData.article.reviewedDate ?? loaderData.article.date,
+            author: { "@type": "Person", name: loaderData.article.author ?? "Dr. Zoya Arshad", jobTitle: loaderData.article.authorCredentials },
+            reviewedBy: { "@type": "Person", name: "Dr. Zoya Arshad", jobTitle: "MBBS, RMP, UK Certified Aesthetic Physician & Laser Specialist, Certified Holistic Nutrition (LUMS)" },
+            image: loaderData.article.image,
+            about: { "@type": "MedicalProcedure", name: "Microneedling" }
+          },
+          ...(loaderData.article.faqs?.length ? [{
+            "@type": "FAQPage",
+            mainEntity: loaderData.article.faqs.map((faq) => ({
+              "@type": "Question",
+              name: faq.question,
+              acceptedAnswer: { "@type": "Answer", text: faq.answer }
+            }))
+          }] : [])
+        ]
+      })
+    }] : [],
   }),
   component: ArticleDetail,
 });
@@ -116,6 +143,7 @@ function ArticleDetail() {
             : "Clinical review date unavailable."}
         </p>
       </header>
+      {article.directAnswer ? <p className="article-direct-answer">{article.directAnswer}</p> : null}
       <img className="article-hero-image" src={article.image} alt={article.imageAlt ?? ""} />
       {article.keyTakeaways?.length ? (
         <aside className="key-takeaways" aria-label="Key takeaways">
@@ -127,6 +155,18 @@ function ArticleDetail() {
           </ul>
         </aside>
       ) : null}
+      {article.decisionRows?.length ? (
+        <section className="clinical-decision-table" aria-labelledby="decision-guide">
+          <h2 id="decision-guide">Quick clinical decision guide</h2>
+          <div style={{ overflowX: "auto" }}>
+            <table>
+              <thead><tr><th scope="col">Concern</th><th scope="col">Typical plan</th><th scope="col">Clinical note</th></tr></thead>
+              <tbody>{article.decisionRows.map((row) => <tr key={row.concern}><td>{row.concern}</td><td>{row.typicalPlan}</td><td>{row.clinicalNote}</td></tr>)}</tbody>
+            </table>
+          </div>
+        </section>
+      ) : null}
+      {article.clinicalWarning ? <aside className="clinical-warning"><strong>When to contact an aesthetic physician</strong><p>{article.clinicalWarning}</p></aside> : null}
       <aside className="medical-note">
         <strong>A note on medical information</strong>
         <p>{medicalNotice}</p>
@@ -156,6 +196,8 @@ function ArticleDetail() {
               )}
             </section>
           ))}
+          {article.faqs?.length ? <section className="article-faqs" aria-labelledby="faqs"><h2 id="faqs">Frequently asked questions</h2>{article.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</section> : null}
+          <aside className="consultation-callout"><strong>Need a personalised skin analysis?</strong><p>Microneedling suitability depends on your skin, history and treatment goal. <Link to="/consultation">Book a consultation with Dr. Zoya Arshad</Link>.</p></aside>
           <details className="references-details" id="references">
             <summary>
               <span>Evidence & further reading</span>
