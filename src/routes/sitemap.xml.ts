@@ -31,6 +31,7 @@ const STATIC_ROUTES: ReadonlyArray<{
   { path: "/conditions", priority: "0.8", changefreq: "weekly" },
   { path: "/treatments", priority: "0.8", changefreq: "monthly" },
   { path: "/consultation", priority: "0.8", changefreq: "monthly" },
+  { path: "/checker", priority: "0.7", changefreq: "monthly" },
 ];
 
 const TREATMENT_SLUGS: ReadonlyArray<string> = [
