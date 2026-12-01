@@ -1,0 +1,404 @@
+/* ═══════════════════════════════════════════════════════════════
+   EVOLUTION 2 — UI polish additions
+   Hero carousel + mobile nav drawer + header refinements
+   Palette: warm ivory #FDFCF7, champagne gold #b89b5e,
+            espresso #2c2c2c, forest green #2d4a3e
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ─────────────────────────── HERO CAROUSEL ─────────────────────────── */
+
+.hero-carousel {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Override existing hero-cover img styles — slides are now layered */
+.hero-carousel .hero-slides {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out;
+}
+
+.hero-slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.hero-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Caption overlay — bottom left, above the dots */
+.hero-caption-overlay {
+  position: absolute;
+  bottom: 3.5rem;
+  left: 0;
+  z-index: 3;
+  width: 100%;
+  pointer-events: none;
+  padding: 0 2rem;
+}
+
+.hero-caption-inner {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  background: rgba(44, 44, 44, 0.55);
+  backdrop-filter: blur(8px);
+  border-left: 2px solid #b89b5e;
+  border-radius: 2px;
+  animation: hero-caption-in 0.8s ease both;
+}
+
+@keyframes hero-caption-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-caption-title {
+  margin: 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #fdfcf7;
+  line-height: 1.3;
+}
+
+.hero-caption-sub {
+  margin: 0.15rem 0 0 0;
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: rgba(253, 252, 247, 0.85);
+}
+
+/* Dot indicators */
+.hero-dots {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.hero-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(253, 252, 247, 0.4);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-dot:hover {
+  background: rgba(253, 252, 247, 0.7);
+}
+
+.hero-dot.active {
+  width: 28px;
+  border-radius: 4px;
+  background: #b89b5e;
+}
+
+/* Hide the old photo picker buttons (replaced by dots) */
+.hero-carousel .hero-photo-picker {
+  display: none;
+}
+
+/* ─────────────────────────── MOBILE NAV DRAWER ─────────────────────────── */
+
+.mobile-menu-trigger {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: transparent;
+  border: 1px solid rgba(122, 99, 60, 0.2);
+  border-radius: 2px;
+  cursor: pointer;
+  color: #2c2c2c;
+  transition: border-color 0.2s;
+}
+
+.mobile-menu-trigger:hover {
+  border-color: #b89b5e;
+}
+
+.mobile-nav-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: rgba(44, 44, 44, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: flex-end;
+  animation: nav-overlay-in 0.3s ease both;
+}
+
+@keyframes nav-overlay-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.mobile-nav-drawer {
+  width: 100%;
+  max-width: 380px;
+  height: 100%;
+  background: #fdfcf7;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  overflow-y: auto;
+  animation: nav-drawer-in 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+  box-shadow: -10px 0 40px rgba(44, 44, 44, 0.15);
+}
+
+@keyframes nav-drawer-in {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.mobile-nav-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(122, 99, 60, 0.15);
+}
+
+.mobile-nav-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: transparent;
+  border: 1px solid rgba(122, 99, 60, 0.2);
+  border-radius: 50%;
+  cursor: pointer;
+  color: #5a5a52;
+  transition: all 0.2s;
+}
+
+.mobile-nav-close:hover {
+  background: #2d4a3e;
+  color: #fdfcf7;
+  border-color: #2d4a3e;
+}
+
+.mobile-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.mobile-nav-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.95rem 0.5rem;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #2c2c2c;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(122, 99, 60, 0.1);
+  transition: color 0.2s, padding-left 0.2s;
+}
+
+.mobile-nav-links a:hover {
+  color: #8a7444;
+  padding-left: 1rem;
+}
+
+.mobile-nav-links a svg {
+  color: #b89b5e;
+}
+
+.mobile-nav-divider {
+  height: 1px;
+  background: rgba(122, 99, 60, 0.15);
+  margin: 1.5rem 0;
+}
+
+.mobile-nav-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 2rem;
+}
+
+.mobile-nav-actions .button {
+  text-align: center;
+  justify-content: center;
+}
+
+.mobile-nav-actions .text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  justify-content: center;
+  font-size: 0.9rem;
+  color: #5a5a52;
+}
+
+.mobile-nav-credentials {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(122, 99, 60, 0.15);
+}
+
+.mobile-nav-credentials .eyebrow {
+  margin: 0 0 0.4rem 0;
+}
+
+.mobile-nav-name {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c2c2c;
+  margin: 0 0 0.2rem 0;
+}
+
+.mobile-nav-creds {
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #5a5a52;
+  margin: 0 0 0.75rem 0;
+}
+
+.mobile-nav-credentials .instagram-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  color: #8a7444;
+  text-decoration: none;
+}
+
+/* Hide the old details-based mobile menu (replaced by drawer) */
+.mobile-menu {
+  display: none !important;
+}
+
+/* ─────────────────────────── HEADER REFINEMENTS ─────────────────────────── */
+
+/* Desktop nav: slightly more spacing, serif for elegance */
+.desktop-nav {
+  gap: 2rem;
+}
+
+.desktop-nav a {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: #2c2c2c;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.2s;
+}
+
+.desktop-nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: #b89b5e;
+  transition: width 0.3s ease;
+}
+
+.desktop-nav a:hover {
+  color: #8a7444;
+}
+
+.desktop-nav a:hover::after {
+  width: 100%;
+}
+
+/* ─────────────────────────── RESPONSIVE ─────────────────────────── */
+
+@media (max-width: 900px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-menu-trigger {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-caption-overlay {
+    bottom: 3rem;
+    padding: 0 1.25rem;
+  }
+
+  .hero-caption-title {
+    font-size: 0.95rem;
+  }
+
+  .hero-caption-sub {
+    font-size: 0.72rem;
+  }
+
+  .hero-dots {
+    bottom: 1rem;
+    gap: 0.4rem;
+  }
+
+  .hero-dot.active {
+    width: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mobile-nav-drawer {
+    padding: 1.25rem 1rem;
+  }
+
+  .hero-caption-overlay {
+    bottom: 2.75rem;
+  }
+
+  .hero-caption-inner {
+    padding: 0.55rem 0.9rem;
+  }
+
+  .hero-caption-title {
+    font-size: 0.85rem;
+  }
+}
+
+/* ─────────────────────────── REDUCED MOTION ─────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide {
+    transition: opacity 0.3s;
+  }
+
+  .hero-caption-inner,
+  .mobile-nav-overlay,
+  .mobile-nav-drawer {
+    animation: none;
+  }
+
+  .desktop-nav a::after {
+    transition: none;
+  }
+}
