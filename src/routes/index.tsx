@@ -1,9 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowDown, ArrowRight, Check, Instagram, Search } from "lucide-react";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import portraitCover from "@/assets/home-cover-portrait.webp";
 import studioCover from "@/assets/home-cover-studio.webp";
-import nutritionImage from "@/assets/nutrition-story.png";
+import barrierImage from "@/assets/barrier-story.png";
 import {
   ArticleCard,
   AuthorLine,
@@ -33,31 +33,85 @@ export const Route = createFileRoute("/")({
       },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://drzoyaskinaesthetics.com/" }],
   }),
   component: HomePage,
 });
 
-const covers = [
-  { src: portraitCover, alt: "Side profile of a woman in soft window light", caption: "Clinical Dermatology & Laser Aesthetics" },
-  { src: studioCover, alt: "Frosted skincare bottle on a limestone tray", caption: "Precision Melanin-Safe Protocols" },
-  { src: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=2200&q=85", alt: "Calm editorial still life of premium skincare bottles", caption: "Evidence-Led Skin Health" },
-  { src: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=2200&q=85", alt: "Refined clinical treatment room prepared for an aesthetic consultation", caption: "Considered, Personalised Care" },
-] as const;
+type Slide = {
+  src: string;
+  alt: string;
+  caption: string;
+  subcaption: string;
+};
+
+const slides: ReadonlyArray<Slide> = [
+  {
+    src: portraitCover,
+    alt: "Side profile of a woman in soft window light",
+    caption: "Clinical Dermatology & Laser Aesthetics",
+    subcaption: "Evidence-informed care for every skin tone",
+  },
+  {
+    src: studioCover,
+    alt: "Frosted skincare bottle on a limestone tray",
+    caption: "Precision Melanin-Safe Protocols",
+    subcaption: "Fitzpatrick III–VI specialist approach",
+  },
+  {
+    src: barrierImage,
+    alt: "Warm botanical still life in natural light",
+    caption: "Holistic Skin & Barrier Health",
+    subcaption: "Where nutrition meets dermatology",
+  },
+];
+
+const SLIDE_INTERVAL = 6000;
 
 function HomePage() {
-  const [cover, setCover] = useState(0);
+  const [currentSlide, setCurrentSlide] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
-  const swipeStart = useRef<number | null>(null);
-  const photo = covers[cover] ?? covers[0];
+  const touchStartX = useRef<number | null>(null);
 
+  const nextSlide = useCallback(() => {
+    setCurrentSlide((prev) => (prev + 1) % slides.length);
+  }, []);
+
+  const prevSlide = useCallback(() => {
+    setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length);
+  }, []);
+
+  // Auto-advance
   useEffect(() => {
-    if (isPaused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = window.setInterval(() => setCover((current) => (current + 1) % covers.length), 6000);
+    if (isPaused) return;
+    const timer = window.setInterval(nextSlide, SLIDE_INTERVAL);
     return () => window.clearInterval(timer);
-  }, [isPaused]);
+  }, [isPaused, nextSlide]);
 
-  const moveCover = (direction: 1 | -1) => setCover((current) => (current + direction + covers.length) % covers.length);
+  // Keyboard navigation
+  const handleKeyDown = useCallback(
+    (e: React.KeyboardEvent) => {
+      if (e.key === "ArrowRight") nextSlide();
+      if (e.key === "ArrowLeft") prevSlide();
+    },
+    [nextSlide, prevSlide],
+  );
+
+  // Touch / swipe
+  const handleTouchStart = (e: React.TouchEvent) => {
+    touchStartX.current = e.touches[0]?.clientX ?? null;
+  };
+
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    if (touchStartX.current === null) return;
+    const endX = e.changedTouches[0]?.clientX ?? touchStartX.current;
+    const diff = touchStartX.current - endX;
+    if (Math.abs(diff) > 50) {
+      if (diff > 0) nextSlide();
+      else prevSlide();
+    }
+    touchStartX.current = null;
+  };
+
   const articles = Route.useLoaderData();
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState("All topics");
@@ -87,11 +141,43 @@ function HomePage() {
 
   return (
     <div className="home-page">
-      <section className="hero-cover hero-carousel" aria-labelledby="cover-title" aria-roledescription="carousel" onMouseEnter={() => setIsPaused(true)} onMouseLeave={() => setIsPaused(false)} onFocusCapture={() => setIsPaused(true)} onBlurCapture={() => setIsPaused(false)} onTouchStart={(event) => { swipeStart.current = event.touches[0]?.clientX ?? null; }} onTouchEnd={(event) => { const start = swipeStart.current; const end = event.changedTouches[0]?.clientX; if (start !== null && end !== undefined && Math.abs(end - start) > 40) moveCover(end < start ? 1 : -1); swipeStart.current = null; }}>
-        {covers.map((item, index) => <img key={item.alt} className={`hero-carousel-slide${cover === index ? " is-active" : ""}`} src={item.src} alt={cover === index ? item.alt : ""} aria-hidden={cover !== index} fetchPriority={index === 0 ? "high" : "auto"} />)}
+      {/* ── Hero carousel ── */}
+      <section
+        className="hero-cover hero-carousel"
+        aria-labelledby="cover-title"
+        aria-roledescription="carousel"
+        onMouseEnter={() => setIsPaused(true)}
+        onMouseLeave={() => setIsPaused(false)}
+        onFocus={() => setIsPaused(true)}
+        onBlur={() => setIsPaused(false)}
+        onKeyDown={handleKeyDown}
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+        tabIndex={0}
+      >
+        <div className="hero-slides">
+          {slides.map((slide, index) => (
+            <div
+              key={slide.alt}
+              className={`hero-slide${index === currentSlide ? " active" : ""}`}
+              aria-hidden={index !== currentSlide}
+              role="group"
+              aria-roledescription="slide"
+              aria-label={`${index + 1} of ${slides.length}`}
+            >
+              <img
+                src={slide.src}
+                alt={slide.alt}
+                fetchPriority={index === 0 ? "high" : "auto"}
+                loading={index === 0 ? "eager" : "lazy"}
+              />
+            </div>
+          ))}
+        </div>
         <div className="hero-overlay" />
+
         <div className="hero-copy">
-          <p className="hero-kicker">{photo.caption}</p>
+          <p className="hero-kicker">THE SKIN JOURNAL</p>
           <h1 id="cover-title">
             Good skin begins with <em>understanding.</em>
           </h1>
@@ -106,15 +192,26 @@ function HomePage() {
             <span className="hero-byline">Curated by Dr. Zoya Arshad</span>
           </div>
         </div>
-        <div className="hero-photo-picker" role="tablist" aria-label="Hero slides">
-          {covers.map((item, index) => (
+
+        {/* Caption overlay */}
+        <div className="hero-caption-overlay" aria-live="polite">
+          <div key={currentSlide} className="hero-caption-inner">
+            <p className="hero-caption-title">{slides[currentSlide]?.caption}</p>
+            <p className="hero-caption-sub">{slides[currentSlide]?.subcaption}</p>
+          </div>
+        </div>
+
+        {/* Dot indicators */}
+        <div className="hero-dots" role="tablist" aria-label="Choose hero slide">
+          {slides.map((slide, index) => (
             <button
-              key={item.alt}
+              key={slide.alt}
               type="button"
               role="tab"
-              aria-label={`Show slide ${index + 1}: ${item.caption}`}
-              aria-selected={cover === index}
-              onClick={() => setCover(index)}
+              aria-selected={index === currentSlide}
+              aria-label={`Go to slide ${index + 1}: ${slide.caption}`}
+              className={`hero-dot${index === currentSlide ? " active" : ""}`}
+              onClick={() => setCurrentSlide(index)}
             />
           ))}
         </div>
@@ -152,7 +249,7 @@ function HomePage() {
       <section className="section-shell discovery-section" id="discover">
         <SectionHeading
           eyebrow="A PLACE TO BEGIN"
-          title="What’s on your mind?"
+          title="What's on your mind?"
           linkTo="/conditions"
           linkText="Browse all concerns"
         />
@@ -249,7 +346,7 @@ function HomePage() {
 
       <section className="doctor-feature">
         <div className="doctor-photo">
-          <img src={nutritionImage} alt="Warm, natural light across a calm botanical still life" />
+          <img src={barrierImage} alt="Warm, natural light across a calm botanical still life" />
           <span className="photo-caption">A considered approach to skin health</span>
         </div>
         <div className="doctor-copy">
