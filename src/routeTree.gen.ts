@@ -92,6 +92,7 @@ export interface FileRoutesByTo {
   '/consultation': typeof ConsultationRoute
   '/editorial': typeof EditorialRoute
   '/login': typeof LoginRoute
+  '/checker': typeof CheckerRoute
   '/articles/$slug': typeof ArticlesSlugRoute
   '/articles': typeof ArticlesIndexRoute
   '/conditions': typeof ConditionsIndexRoute
@@ -105,6 +106,7 @@ export interface FileRoutesById {
   '/consultation': typeof ConsultationRoute
   '/editorial': typeof EditorialRoute
   '/login': typeof LoginRoute
+  '/checker': typeof CheckerRoute
   '/articles/$slug': typeof ArticlesSlugRoute
   '/articles/': typeof ArticlesIndexRoute
   '/conditions/': typeof ConditionsIndexRoute
@@ -132,6 +134,7 @@ export interface FileRouteTypes {
     | '/consultation'
     | '/editorial'
     | '/login'
+    | '/checker'
     | '/articles/$slug'
     | '/articles'
     | '/conditions'
@@ -143,6 +146,7 @@ export interface FileRouteTypes {
     | '/consultation'
     | '/editorial'
     | '/login'
+    | '/checker'
     | '/articles/$slug'
     | '/articles/'
     | '/conditions/'
