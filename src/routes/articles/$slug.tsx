@@ -116,6 +116,16 @@ function ArticleDetail() {
         </p>
       </header>
       <img className="article-hero-image" src={article.image} alt={article.imageAlt ?? ""} />
+      {article.keyTakeaways?.length ? (
+        <aside className="key-takeaways" aria-label="Key takeaways">
+          <strong>Key takeaways</strong>
+          <ul>
+            {article.keyTakeaways.map((takeaway) => (
+              <li key={takeaway}>{takeaway}</li>
+            ))}
+          </ul>
+        </aside>
+      ) : null}
       <aside className="medical-note">
         <strong>A note on medical information</strong>
         <p>{medicalNotice}</p>
