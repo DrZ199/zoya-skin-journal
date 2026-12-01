@@ -1,218 +1,163 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  ArrowRight,
-  Award,
-  BookOpen,
-  Calendar,
-  ClipboardCheck,
-  FlaskConical,
-  GraduationCap,
-  Instagram,
-  Layers,
-  ShieldCheck,
-  Sparkles,
-  Stethoscope,
-  Sun,
-} from "lucide-react";
 import { DrZoyaPortrait } from "@/components/dr-zoya-portrait";
 import { medicalNotice } from "@/data/editorial";
 import { instagramUrl } from "@/data/article-shared";
 import cluster0Css from "../cluster0.css?url";
 
+const canonical = "https://drzoyaskinaesthetics.com/about";
+const title = "About Dr. Zoya Arshad | Zoya Skin Journal";
+const description = "Meet Dr. Zoya Arshad, a medical doctor with training in aesthetic medicine, laser treatments and nutrition. Learn about her approach to skin health and online consultations.";
+
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "Dr. Zoya Arshad | Aesthetic Physician & Laser Specialist" },
-      {
-        name: "description",
-        content:
-          "Dr. Zoya Arshad — MBBS, RMP, UK-certified Aesthetic Physician & Laser Specialist. Evidence-based dermatology for Fitzpatrick III–VI skin, holistic nutrition, and 100% online consultations.",
-      },
-      { property: "og:title", content: "Dr. Zoya Arshad | Aesthetic Physician & Laser Specialist" },
-      {
-        property: "og:description",
-        content:
-          "Meet Dr. Zoya Arshad — physician-authored, evidence-based skin health for South Asian, olive, and brown skin.",
-      },
+      { title },
+      { name: "description", content: description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:url", content: canonical },
       { property: "og:type", content: "profile" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: title },
+      { name: "twitter:description", content: description },
     ],
-    links: [{ rel: "stylesheet", href: cluster0Css }],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": ["Person", "Physician"],
+    links: [
+      { rel: "stylesheet", href: cluster0Css },
+      { rel: "canonical", href: canonical },
+    ],
+    scripts: [{
+      type: "application/ld+json",
+      children: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        url: canonical,
+        mainEntity: {
+          "@type": "Person",
           name: "Dr. Zoya Arshad",
-          jobTitle: "Aesthetic Physician & Laser Specialist",
-          medicalSpecialty: ["Dermatology", "Aesthetic Medicine"],
-          alumniOf: [
-            {
-              "@type": "EducationalOrganization",
-              name: "LUMS (Lahore University of Management Sciences)",
-            },
-          ],
-          hasCredential: [
-            {
-              "@type": "EducationalOccupationalCredential",
-              credentialCategory: "degree",
-              name: "MBBS",
-            },
-            {
-              "@type": "EducationalOccupationalCredential",
-              name: "RMP (Registered Medical Practitioner)",
-            },
-            {
-              "@type": "EducationalOccupationalCredential",
-              name: "UK-Certified Aesthetic Physician & Laser Specialist",
-            },
-          ],
-          sameAs: [
-            "https://www.instagram.com/drzoyaaesthtics/",
-            "https://zoya-skin-journal.lovable.app",
-          ],
-        }),
-      },
-    ],
+          jobTitle: "Medical doctor",
+          url: canonical,
+          knowsAbout: ["Aesthetic medicine", "Laser treatments", "Skin health"],
+          sameAs: [instagramUrl],
+        },
+      }),
+    }],
   }),
   component: AboutPage,
 });
 
-const credentialsShort =
-  "MBBS, RMP · UK-certified Aesthetic Physician & Laser Specialist · Certified Holistic Nutrition (LUMS)";
-
 function AboutPage() {
   return (
-    <div className="page-wrap about-hub">
-      <section className="about-hero">
-        <DrZoyaPortrait size="hero" />
-        <div className="about-hero-text">
-          <p className="eyebrow">MEET YOUR PHYSICIAN</p>
+    <div className="page-wrap about-editorial">
+      <header className="about-editorial-hero">
+        <DrZoyaPortrait size="hero" alt="Portrait of Dr. Zoya Arshad" />
+        <div className="about-editorial-intro">
           <h1>Dr. Zoya Arshad</h1>
-          <p className="about-hero-title-credentials">{credentialsShort}</p>
-          <p className="about-hero-philosophy">
-            I believe skin health is never just skin-deep. It reflects your hormones, your
-            nutrition, your stress, and the products you trust. My practice blends clinical
-            dermatology with holistic, evidence-based aesthetics — with a special focus on the
-            safety of South Asian, olive, and brown skin (Fitzpatrick III–VI), where the wrong
-            treatment can cause more harm than the original concern.
-          </p>
-        </div>
-      </section>
-
-      <section aria-labelledby="authority-heading">
-        <p className="eyebrow" id="authority-heading">EVIDENCE · EXPERTISE · TRUST</p>
-        <div className="authority-cards">
-          <Link to="/about/qualifications" className="authority-card">
-            <span className="authority-card-icon" aria-hidden="true"><GraduationCap size={20} /></span>
-            <p className="eyebrow">CREDENTIALS</p>
-            <h3>Qualifications & Registration</h3>
-            <p>Verified MBBS, RMP, UK-certified aesthetic and laser credentials, and LUMS holistic nutrition certification.</p>
-            <span className="authority-card-arrow">View credentials <ArrowRight aria-hidden="true" size={14} /></span>
-          </Link>
-          <Link to="/consultation/process" className="authority-card">
-            <span className="authority-card-icon" aria-hidden="true"><Calendar size={20} /></span>
-            <p className="eyebrow">CONSULTATION</p>
-            <h3>100% Online Consultation</h3>
-            <p>Virtual skin consultations worldwide — clinical evaluation, bespoke protocols, and in-clinic referrals without traveling.</p>
-            <span className="authority-card-arrow">How it works <ArrowRight aria-hidden="true" size={14} /></span>
-          </Link>
-          <Link to="/about/medical-review" className="authority-card">
-            <span className="authority-card-icon" aria-hidden="true"><ClipboardCheck size={20} /></span>
-            <p className="eyebrow">EDITORIAL</p>
-            <h3>Medical Review Process</h3>
-            <p>Our 5-pillar editorial integrity framework — physician-authored, evidence-based, Fitzpatrick III–VI audited, zero commercial bias.</p>
-            <span className="authority-card-arrow">Read the policy <ArrowRight aria-hidden="true" size={14} /></span>
-          </Link>
-        </div>
-      </section>
-
-      <section style={{ margin: "2.5rem 0" }}>
-        <p className="eyebrow">CLINICAL PHILOSOPHY</p>
-        <h2 style={{ fontFamily: '"Playfair Display", Georgia, serif', fontSize: "1.5rem", fontWeight: 500, color: "#2C2C2C", margin: "0.3rem 0 1rem" }}>
-          Whole-person skin health, evidence-based aesthetics.
-        </h2>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "1.25rem" }}>
-          <div style={{ padding: "1.25rem", background: "#fdfcf7", border: "1px solid rgba(122,99,60,0.15)", borderRadius: "2px" }}>
-            <ShieldCheck size={22} style={{ color: "#2D4A3E", marginBottom: "0.5rem" }} aria-hidden="true" />
-            <h3 style={{ fontFamily: '"Playfair Display", serif', fontSize: "1rem", fontWeight: 500, color: "#2C2C2C", margin: "0 0 0.4rem" }}>Fitzpatrick III–VI first</h3>
-            <p style={{ fontSize: "0.88rem", lineHeight: 1.6, color: "#5A5A52", margin: 0 }}>Every protocol is evaluated for melanin-rich skin safety. Treatments that risk post-inflammatory hyperpigmentation are flagged — not hidden.</p>
-          </div>
-          <div style={{ padding: "1.25rem", background: "#fdfcf7", border: "1px solid rgba(122,99,60,0.15)", borderRadius: "2px" }}>
-            <Stethoscope size={22} style={{ color: "#2D4A3E", marginBottom: "0.5rem" }} aria-hidden="true" />
-            <h3 style={{ fontFamily: '"Playfair Display", serif', fontSize: "1rem", fontWeight: 500, color: "#2C2C2C", margin: "0 0 0.4rem" }}>Physician-led, always</h3>
-            <p style={{ fontSize: "0.88rem", lineHeight: 1.6, color: "#5A5A52", margin: 0 }}>No aesthetic trend drives clinical recommendations. Every piece of guidance is backed by peer-reviewed dermatology literature and Dr. Zoya's clinical experience.</p>
-          </div>
-          <div style={{ padding: "1.25rem", background: "#fdfcf7", border: "1px solid rgba(122,99,60,0.15)", borderRadius: "2px" }}>
-            <Sparkles size={22} style={{ color: "#2D4A3E", marginBottom: "0.5rem" }} aria-hidden="true" />
-            <h3 style={{ fontFamily: '"Playfair Display", serif', fontSize: "1rem", fontWeight: 500, color: "#2C2C2C", margin: "0 0 0.4rem" }}>Holistic, not just topical</h3>
-            <p style={{ fontSize: "0.88rem", lineHeight: 1.6, color: "#5A5A52", margin: 0 }}>The gut-skin axis, hormonal balance, and nutrition are part of every protocol. Skin health starts from within — creams are only one tool.</p>
-          </div>
-        </div>
-      </section>
-
-      <section className="pillar-directory" aria-labelledby="pillars-heading">
-        <h2 id="pillars-heading">Explore Dr. Zoya's Clinical Guides</h2>
-        <div className="pillar-grid">
-          <Link to="/articles" className="pillar-tile">
-            <span aria-hidden="true"><BookOpen size={18} style={{ color: "#8A7444" }} /></span>
-            <p className="eyebrow">THE JOURNAL</p>
-            <h3>Evidence-informed articles</h3>
-            <p>Microneedling, chemical peels, laser safety, bridal timelines, and more.</p>
-          </Link>
-          <Link to="/conditions" className="pillar-tile">
-            <span aria-hidden="true"><Layers size={18} style={{ color: "#8A7444" }} /></span>
-            <p className="eyebrow">SKIN LIBRARY</p>
-            <h3>Conditions A–Z</h3>
-            <p>22 conditions with Fitzpatrick safety ratings and tiered clinical pathways.</p>
-          </Link>
-          <Link to="/treatments" className="pillar-tile">
-            <span aria-hidden="true"><FlaskConical size={18} style={{ color: "#8A7444" }} /></span>
-            <p className="eyebrow">TREATMENTS</p>
-            <h3>In-clinic protocols</h3>
-            <p>Chemical peels, microneedling, Nd:YAG laser, and barrier-infusion hydrafacials.</p>
-          </Link>
-          <Link to="/checker" className="pillar-tile">
-            <span aria-hidden="true"><Award size={18} style={{ color: "#8A7444" }} /></span>
-            <p className="eyebrow">CLINICAL TOOL</p>
-            <h3>Ingredient checker</h3>
-            <p>Check if two skincare actives can be safely combined in your routine.</p>
-          </Link>
-          <Link to="/quiz" className="pillar-tile">
-            <span aria-hidden="true"><Sun size={18} style={{ color: "#8A7444" }} /></span>
-            <p className="eyebrow">SKIN QUIZ</p>
-            <h3>Fitzpatrick assessment</h3>
-            <p>Discover your phototype and PIH risk profile in under two minutes.</p>
-          </Link>
-          <Link to="/consultation" className="pillar-tile">
-            <span aria-hidden="true"><Calendar size={18} style={{ color: "#8A7444" }} /></span>
-            <p className="eyebrow">CONSULT</p>
-            <h3>Book a consultation</h3>
-            <p>Start a personalised skin journey with Dr. Zoya — 100% online.</p>
-          </Link>
-        </div>
-      </section>
-
-      <section className="social-verification" aria-label="Official social verification">
-        <span className="social-verification-badge" aria-hidden="true"><Instagram size={24} /></span>
-        <div className="social-verification-text">
-          <p className="eyebrow">VERIFIED OFFICIAL</p>
+          <p className="about-editorial-role">Medical doctor · MBBS, RMP</p>
           <p>
-            Follow Dr. Zoya on Instagram at{" "}
-            <a href={instagramUrl} target="_blank" rel="noreferrer">@drzoyaaesthtics</a>{" "}
-            for clinical skin tips, patient results, and evidence-based skincare guidance.
+            I’m a medical doctor with training in aesthetic medicine and laser treatments.
+            My interests include acne, pigmentation, acne scarring and the care of skin
+            that is easily irritated.
+          </p>
+          <p>
+            I take particular care when considering treatments for South Asian skin.
+            Inflammation from a peel or laser can leave dark marks that take months
+            to fade. It is worth taking the time to decide whether a procedure is
+            suitable before going ahead with it.
+          </p>
+        </div>
+      </header>
+
+      <section className="about-editorial-section" aria-labelledby="approach-heading">
+        <h2 id="approach-heading">My approach to skin health</h2>
+        <div>
+          <p>
+            Before recommending treatment, I want to understand what is happening
+            with your skin. That includes how long the problem has been present,
+            what you have already tried and whether any products or medicines
+            might be contributing to it.
+          </p>
+          <p>
+            With acne, for example, controlling active breakouts may need to come
+            before treating the scars. With pigmentation, it is important to
+            identify the likely cause and consider how your skin responds to
+            irritation. Sometimes a simpler skincare routine is a sensible starting point.
+          </p>
+          <p>
+            I also consider nutrition and other aspects of medical history when
+            they are relevant. Procedures have limitations and risks, and I think
+            patients should understand those before deciding on treatment.
           </p>
         </div>
       </section>
 
-      <section className="cluster0-cta" aria-labelledby="about-cta-heading">
+      <section className="about-editorial-section" aria-labelledby="training-heading">
+        <h2 id="training-heading">Qualifications and training</h2>
         <div>
-          <p className="eyebrow">YOUR SKIN, YOUR QUESTIONS</p>
-          <h2 id="about-cta-heading">Begin a conversation with Dr. Zoya.</h2>
-          <p>Every consultation starts with listening. Share your concerns, and receive a personalised, evidence-informed plan — no pressure, no one-size-fits-all protocols.</p>
+          <dl className="about-editorial-credentials">
+            <div><dt>MBBS</dt><dd>Bachelor of Medicine, Bachelor of Surgery</dd></div>
+            <div><dt>RMP</dt><dd>Registered Medical Practitioner (Pakistan)</dd></div>
+            <div><dt>Aesthetic medicine and lasers</dt><dd>UK-certified training</dd></div>
+            <div><dt>Holistic nutrition</dt><dd>Certification from Lahore University of Management Sciences (LUMS)</dd></div>
+          </dl>
+          <Link to="/about/qualifications" className="about-editorial-link">Qualifications and registration details</Link>
         </div>
-        <Link to="/consultation" className="button">Book a consultation <ArrowRight aria-hidden="true" size={16} /></Link>
+      </section>
+
+      <section className="about-editorial-section" aria-labelledby="journal-heading">
+        <h2 id="journal-heading">Why this journal exists</h2>
+        <div>
+          <p>
+            It can be difficult to judge which skincare advice applies to you,
+            particularly when a treatment is promoted without much discussion of
+            its risks. Advice that suits one person may be unsuitable for someone
+            whose skin is prone to dark marks after inflammation.
+          </p>
+          <p>
+            I want this journal to help you understand common skin concerns and
+            what treatments such as microneedling, chemical peels and lasers can
+            reasonably achieve. You can use the articles to prepare questions
+            for a consultation, whether that is with me or another clinician.
+          </p>
+          <Link to="/about/medical-review" className="about-editorial-link">Read the medical review policy</Link>
+          {" · "}
+          <Link to="/editorial" className="about-editorial-link">Editorial information</Link>
+        </div>
+      </section>
+
+      <section className="about-editorial-section" aria-labelledby="consultation-heading">
+        <h2 id="consultation-heading">Online consultations</h2>
+        <div>
+          <p>
+            An online consultation can be useful for discussing acne, pigmentation
+            and skincare routines. We can review your history and photographs,
+            discuss possible options and decide whether an in-person assessment is needed.
+          </p>
+          <p>
+            Some skin problems cannot be assessed reliably from photographs.
+            A new or changing mole, for example, may require a physical examination.
+            Procedures such as peels, lasers and microneedling must be performed
+            in person by an appropriately qualified practitioner. If you have
+            a rapidly spreading infection or a severe reaction, seek urgent local medical care.
+          </p>
+          <div className="about-editorial-actions">
+            <Link to="/consultation" className="button about-editorial-button">Book a consultation</Link>
+            <Link to="/consultation/process" className="about-editorial-link">How consultations work</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="about-editorial-section" aria-labelledby="reading-heading">
+        <h2 id="reading-heading">Further reading and contact</h2>
+        <nav aria-label="Further reading and contact">
+          <ul className="about-editorial-links">
+            <li><Link to="/articles">Journal articles</Link></li>
+            <li><Link to="/conditions">Skin conditions</Link></li>
+            <li><Link to="/treatments">Treatment guides</Link></li>
+            <li><Link to="/checker">Ingredient checker</Link></li>
+            <li><Link to="/quiz">Skin phototype quiz</Link></li>
+            <li><a href={instagramUrl} target="_blank" rel="noopener noreferrer">Instagram: @drzoyaaesthtics</a></li>
+          </ul>
+        </nav>
       </section>
 
       <aside className="medical-note">
