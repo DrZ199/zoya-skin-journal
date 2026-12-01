@@ -21,6 +21,7 @@ const article: Article = {
     author: authorName,
     authorCredentials: credentials,
     reviewedDate: publishDate,
+    keyTakeaways: ["Keep the first week simple: gentle cleansing, bland moisturising, sun protection, and the plan given by your clinician.","Avoid heat, friction, strong actives, and picking while the skin barrier recovers.","Contact your treating clinic if symptoms feel more severe than the expected short-term redness, tenderness, or dryness."],
     sections: [
       {
         id: "why-7-days-matter",
@@ -105,6 +106,11 @@ const article: Article = {
           "Can I use aloe vera after microneedling? Pure, sterile aloe gel can soothe from day one — but avoid colored or fragranced gels.",
           "When can I exercise after microneedling? Light walking is fine; avoid sweating workouts for forty-eight to seventy-two hours.",
         ],
+      },
+      {
+        id: "related-reading",
+        title: "Related microneedling guidance",
+        paragraphs: ["For realistic healing expectations, see the [microneedling week-by-week timeline](/articles/microneedling-before-and-after-week-by-week), the [brown-skin safety guide](/articles/is-microneedling-safe-for-dark-skin), and the [complete microneedling guide](/articles/microneedling-benefits-sessions-recovery-results)."],
       },
     ],
     references: sharedReferences,
