@@ -4,14 +4,14 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import portraitCover from "@/assets/home-cover-portrait.webp";
 import studioCover from "@/assets/home-cover-studio.webp";
 import barrierImage from "@/assets/barrier-story.png";
+import { DrZoyaPortrait } from "@/components/dr-zoya-portrait";
 import {
   ArticleCard,
-  AuthorLine,
   ConsultationCta,
   Eyebrow,
   SectionHeading,
 } from "@/components/editorial";
-import { conditions, credentials, instagramUrl } from "@/data/editorial";
+import { conditions, instagramUrl } from "@/data/editorial";
 
 import { listArticles } from "@/features/journal.functions";
 
@@ -80,14 +80,12 @@ function HomePage() {
     setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length);
   }, []);
 
-  // Auto-advance
   useEffect(() => {
     if (isPaused) return;
     const timer = window.setInterval(nextSlide, SLIDE_INTERVAL);
     return () => window.clearInterval(timer);
   }, [isPaused, nextSlide]);
 
-  // Keyboard navigation
   const handleKeyDown = useCallback(
     (e: React.KeyboardEvent) => {
       if (e.key === "ArrowRight") nextSlide();
@@ -96,7 +94,6 @@ function HomePage() {
     [nextSlide, prevSlide],
   );
 
-  // Touch / swipe
   const handleTouchStart = (e: React.TouchEvent) => {
     touchStartX.current = e.touches[0]?.clientX ?? null;
   };
@@ -193,7 +190,6 @@ function HomePage() {
           </div>
         </div>
 
-        {/* Caption overlay */}
         <div className="hero-caption-overlay" aria-live="polite">
           <div key={currentSlide} className="hero-caption-inner">
             <p className="hero-caption-title">{slides[currentSlide]?.caption}</p>
@@ -201,7 +197,6 @@ function HomePage() {
           </div>
         </div>
 
-        {/* Dot indicators */}
         <div className="hero-dots" role="tablist" aria-label="Choose hero slide">
           {slides.map((slide, index) => (
             <button
@@ -344,32 +339,31 @@ function HomePage() {
         </div>
       </section>
 
+      {/* ── Doctor feature with real portrait ── */}
       <section className="doctor-feature">
         <div className="doctor-photo">
-          <img src={barrierImage} alt="Warm, natural light across a calm botanical still life" />
-          <span className="photo-caption">A considered approach to skin health</span>
+          <DrZoyaPortrait size="large" alt="Dr. Zoya Arshad — Aesthetic Physician & Laser Specialist" />
+          <span className="photo-caption">Dr. Zoya Arshad · MBBS, RMP, UK Certified</span>
         </div>
         <div className="doctor-copy">
-          <Eyebrow>A NOTE FROM YOUR EDITOR</Eyebrow>
+          <Eyebrow>CLINICAL DIRECTION</Eyebrow>
           <h2>
-            Care starts with
-            <br />
-            <em>being understood.</em>
+            Skin health demands patience, precision, and medical honesty.
           </h2>
           <p>
-            Dr. Zoya Arshad brings together clinical practice, aesthetic medicine and a holistic
-            view of wellbeing. This journal is a place for clear answers, thoughtful questions and
-            care that feels like your own.
+            Trained in general medicine, advanced UK aesthetic dermatology, and holistic nutrition at
+            LUMS, Dr. Zoya Arshad helps patients navigate acne, pigmentation, and barrier recovery
+            with measured, evidence-informed care. No aggressive upselling — just physician-guided
+            clarity.
           </p>
-          <AuthorLine />
-          <p className="credentials">{credentials}</p>
+          <p className="credentials">Dr. Zoya Arshad · MBBS, RMP, UK Certified</p>
           <div className="doctor-links">
             <Link to="/about" className="button button-dark">
               Meet Dr. Zoya <ArrowRight aria-hidden="true" />
             </Link>
-            <a className="social-link" href={instagramUrl} target="_blank" rel="noreferrer">
-              <Instagram aria-hidden="true" /> Follow along
-            </a>
+            <Link to="/consultation" className="button button-ivory">
+              Book Consultation <ArrowRight aria-hidden="true" />
+            </Link>
           </div>
         </div>
       </section>

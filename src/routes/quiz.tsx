@@ -189,7 +189,7 @@ function QuizPage() {
   }, [phase, current]);
 
   const totalQuestions = QUESTIONS.length;
-  const activeQuestion = QUESTIONS[current] ?? QUESTIONS[0];
+  const activeQuestion = QUESTIONS[current];
   const selectedForCurrent = answers[current];
   const isLastQuestion = current === totalQuestions - 1;
 
@@ -349,6 +349,14 @@ function QuizPage() {
             <span>{QUIZ_DISCLAIMER}</span>
           </p>
         </section>
+      </div>
+    );
+  }
+
+  if (!activeQuestion) {
+    return (
+      <div className="page-wrap quiz-wrap">
+        <p role="status">The assessment is temporarily unavailable.</p>
       </div>
     );
   }

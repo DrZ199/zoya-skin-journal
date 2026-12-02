@@ -23,6 +23,7 @@ export type Database = {
           notes: string
           reviewer_id: string
         }
+        ComputedFields: never
         Insert: {
           article_id: string
           created_at?: string
@@ -72,6 +73,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           author_credentials?: string
           author_name?: string
@@ -131,6 +133,7 @@ export type Database = {
           preferred_time_window: string
           status: Database["public"]["Enums"]["consultation_status"]
         }
+        ComputedFields: never
         Insert: {
           consultation_type: string
           contact_email: string
@@ -163,6 +166,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]

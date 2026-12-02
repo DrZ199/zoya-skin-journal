@@ -12,7 +12,7 @@
 import { useState } from "react";
 import { MessageCircle } from "lucide-react";
 
-const WHATSAPP_NUMBER = import.meta.env.VITE_CLINIC_WHATSAPP_NUMBER?.replace(/\D/g, "") || "923000000000";
+const WHATSAPP_NUMBER = import.meta.env["VITE_CLINIC_WHATSAPP_NUMBER"]?.replace(/\D/g, "") || "923000000000";
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   "Hello Dr. Zoya's team, I would like to enquire about a skin consultation at your clinic.",
 )}`;

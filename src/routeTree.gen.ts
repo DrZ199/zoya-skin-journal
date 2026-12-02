@@ -11,15 +11,21 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as CheckerRouteImport } from './routes/checker'
 import { Route as ConsultationRouteImport } from './routes/consultation'
 import { Route as EditorialRouteImport } from './routes/editorial'
 import { Route as LoginRouteImport } from './routes/login'
-import { Route as CheckerRouteImport } from './routes/checker'
+import { Route as QuizRouteImport } from './routes/quiz'
+import { Route as AboutMedicalReviewRouteImport } from './routes/about/medical-review'
+import { Route as AboutQualificationsRouteImport } from './routes/about/qualifications'
 import { Route as ArticlesIndexRouteImport } from './routes/articles/index'
 import { Route as ArticlesSlugRouteImport } from './routes/articles/$slug'
 import { Route as ConditionsIndexRouteImport } from './routes/conditions/index'
 import { Route as ConditionsSlugRouteImport } from './routes/conditions/$slug'
+import { Route as ConsultationProcessRouteImport } from './routes/consultation/process'
+import { Route as SitemapXmlRouteImport } from './routes/sitemap.xml'
 import { Route as TreatmentsIndexRouteImport } from './routes/treatments/index'
+import { Route as TreatmentsSlugRouteImport } from './routes/treatments/$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -29,6 +35,11 @@ const IndexRoute = IndexRouteImport.update({
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CheckerRoute = CheckerRouteImport.update({
+  id: '/checker',
+  path: '/checker',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ConsultationRoute = ConsultationRouteImport.update({
@@ -46,7 +57,21 @@ const LoginRoute = LoginRouteImport.update({
   path: '/login',
   getParentRoute: () => rootRouteImport,
 } as any)
-const CheckerRoute = CheckerRouteImport.update({ id: '/checker', path: '/checker', getParentRoute: () => rootRouteImport } as any)
+const QuizRoute = QuizRouteImport.update({
+  id: '/quiz',
+  path: '/quiz',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutMedicalReviewRoute = AboutMedicalReviewRouteImport.update({
+  id: '/medical-review',
+  path: '/medical-review',
+  getParentRoute: () => AboutRoute,
+} as any)
+const AboutQualificationsRoute = AboutQualificationsRouteImport.update({
+  id: '/qualifications',
+  path: '/qualifications',
+  getParentRoute: () => AboutRoute,
+} as any)
 const ArticlesIndexRoute = ArticlesIndexRouteImport.update({
   id: '/articles/',
   path: '/articles/',
@@ -67,50 +92,83 @@ const ConditionsSlugRoute = ConditionsSlugRouteImport.update({
   path: '/conditions/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ConsultationProcessRoute = ConsultationProcessRouteImport.update({
+  id: '/process',
+  path: '/process',
+  getParentRoute: () => ConsultationRoute,
+} as any)
+const SitemapXmlRoute = SitemapXmlRouteImport.update({
+  id: '/sitemap/xml',
+  path: '/sitemap/xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TreatmentsIndexRoute = TreatmentsIndexRouteImport.update({
   id: '/treatments/',
   path: '/treatments/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TreatmentsSlugRoute = TreatmentsSlugRouteImport.update({
+  id: '/treatments/$slug',
+  path: '/treatments/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/consultation': typeof ConsultationRoute
+  '/about': typeof AboutRouteWithChildren
+  '/checker': typeof CheckerRoute
+  '/consultation': typeof ConsultationRouteWithChildren
   '/editorial': typeof EditorialRoute
   '/login': typeof LoginRoute
-  '/checker': typeof CheckerRoute
+  '/quiz': typeof QuizRoute
+  '/about/medical-review': typeof AboutMedicalReviewRoute
+  '/about/qualifications': typeof AboutQualificationsRoute
   '/articles/$slug': typeof ArticlesSlugRoute
+  '/conditions/$slug': typeof ConditionsSlugRoute
+  '/consultation/process': typeof ConsultationProcessRoute
+  '/sitemap/xml': typeof SitemapXmlRoute
+  '/treatments/$slug': typeof TreatmentsSlugRoute
   '/articles/': typeof ArticlesIndexRoute
   '/conditions/': typeof ConditionsIndexRoute
-  '/conditions/$slug': typeof ConditionsSlugRoute
   '/treatments/': typeof TreatmentsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/consultation': typeof ConsultationRoute
+  '/about': typeof AboutRouteWithChildren
+  '/checker': typeof CheckerRoute
+  '/consultation': typeof ConsultationRouteWithChildren
   '/editorial': typeof EditorialRoute
   '/login': typeof LoginRoute
-  '/checker': typeof CheckerRoute
+  '/quiz': typeof QuizRoute
+  '/about/medical-review': typeof AboutMedicalReviewRoute
+  '/about/qualifications': typeof AboutQualificationsRoute
   '/articles/$slug': typeof ArticlesSlugRoute
+  '/conditions/$slug': typeof ConditionsSlugRoute
+  '/consultation/process': typeof ConsultationProcessRoute
+  '/sitemap/xml': typeof SitemapXmlRoute
+  '/treatments/$slug': typeof TreatmentsSlugRoute
   '/articles': typeof ArticlesIndexRoute
   '/conditions': typeof ConditionsIndexRoute
-  '/conditions/$slug': typeof ConditionsSlugRoute
   '/treatments': typeof TreatmentsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/consultation': typeof ConsultationRoute
+  '/about': typeof AboutRouteWithChildren
+  '/checker': typeof CheckerRoute
+  '/consultation': typeof ConsultationRouteWithChildren
   '/editorial': typeof EditorialRoute
   '/login': typeof LoginRoute
-  '/checker': typeof CheckerRoute
+  '/quiz': typeof QuizRoute
+  '/about/medical-review': typeof AboutMedicalReviewRoute
+  '/about/qualifications': typeof AboutQualificationsRoute
   '/articles/$slug': typeof ArticlesSlugRoute
+  '/conditions/$slug': typeof ConditionsSlugRoute
+  '/consultation/process': typeof ConsultationProcessRoute
+  '/sitemap/xml': typeof SitemapXmlRoute
+  '/treatments/$slug': typeof TreatmentsSlugRoute
   '/articles/': typeof ArticlesIndexRoute
   '/conditions/': typeof ConditionsIndexRoute
-  '/conditions/$slug': typeof ConditionsSlugRoute
   '/treatments/': typeof TreatmentsIndexRoute
 }
 export interface FileRouteTypes {
@@ -118,24 +176,37 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about'
+    | '/checker'
     | '/consultation'
     | '/editorial'
     | '/login'
-    | '/checker'
+    | '/quiz'
+    | '/about/medical-review'
+    | '/about/qualifications'
     | '/articles/$slug'
+    | '/conditions/$slug'
+    | '/consultation/process'
+    | '/sitemap/xml'
+    | '/treatments/$slug'
     | '/articles/'
     | '/conditions/'
-    | '/conditions/$slug'
     | '/treatments/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
+    | '/checker'
     | '/consultation'
     | '/editorial'
     | '/login'
-    | '/checker'
+    | '/quiz'
+    | '/about/medical-review'
+    | '/about/qualifications'
     | '/articles/$slug'
+    | '/conditions/$slug'
+    | '/consultation/process'
+    | '/sitemap/xml'
+    | '/treatments/$slug'
     | '/articles'
     | '/conditions'
     | '/treatments'
@@ -143,11 +214,18 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about'
+    | '/checker'
     | '/consultation'
     | '/editorial'
     | '/login'
-    | '/checker'
+    | '/quiz'
+    | '/about/medical-review'
+    | '/about/qualifications'
     | '/articles/$slug'
+    | '/conditions/$slug'
+    | '/consultation/process'
+    | '/sitemap/xml'
+    | '/treatments/$slug'
     | '/articles/'
     | '/conditions/'
     | '/treatments/'
@@ -155,15 +233,18 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  AboutRoute: typeof AboutRoute
-  ConsultationRoute: typeof ConsultationRoute
+  AboutRoute: typeof AboutRouteWithChildren
+  CheckerRoute: typeof CheckerRoute
+  ConsultationRoute: typeof ConsultationRouteWithChildren
   EditorialRoute: typeof EditorialRoute
   LoginRoute: typeof LoginRoute
-  CheckerRoute: typeof CheckerRoute
+  QuizRoute: typeof QuizRoute
   ArticlesSlugRoute: typeof ArticlesSlugRoute
+  ConditionsSlugRoute: typeof ConditionsSlugRoute
+  SitemapXmlRoute: typeof SitemapXmlRoute
+  TreatmentsSlugRoute: typeof TreatmentsSlugRoute
   ArticlesIndexRoute: typeof ArticlesIndexRoute
   ConditionsIndexRoute: typeof ConditionsIndexRoute
-  ConditionsSlugRoute: typeof ConditionsSlugRoute
   TreatmentsIndexRoute: typeof TreatmentsIndexRoute
 }
 
@@ -183,6 +264,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/checker': {
+      id: '/checker'
+      path: '/checker'
+      fullPath: '/checker'
+      preLoaderRoute: typeof CheckerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/consultation': {
       id: '/consultation'
       path: '/consultation'
@@ -197,13 +285,33 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EditorialRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/checker': { id: '/checker', path: '/checker', fullPath: '/checker', preLoaderRoute: typeof CheckerRouteImport, parentRoute: typeof rootRouteImport }
     '/login': {
       id: '/login'
       path: '/login'
       fullPath: '/login'
       preLoaderRoute: typeof LoginRouteImport
       parentRoute: typeof rootRouteImport
+    }
+    '/quiz': {
+      id: '/quiz'
+      path: '/quiz'
+      fullPath: '/quiz'
+      preLoaderRoute: typeof QuizRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about/medical-review': {
+      id: '/about/medical-review'
+      path: '/medical-review'
+      fullPath: '/about/medical-review'
+      preLoaderRoute: typeof AboutMedicalReviewRouteImport
+      parentRoute: typeof AboutRoute
+    }
+    '/about/qualifications': {
+      id: '/about/qualifications'
+      path: '/qualifications'
+      fullPath: '/about/qualifications'
+      preLoaderRoute: typeof AboutQualificationsRouteImport
+      parentRoute: typeof AboutRoute
     }
     '/articles/': {
       id: '/articles/'
@@ -219,6 +327,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArticlesSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/conditions/': {
+      id: '/conditions/'
+      path: '/conditions'
+      fullPath: '/conditions/'
+      preLoaderRoute: typeof ConditionsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/conditions/$slug': {
       id: '/conditions/$slug'
       path: '/conditions/$slug'
@@ -226,11 +341,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ConditionsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/conditions/': {
-      id: '/conditions/'
-      path: '/conditions'
-      fullPath: '/conditions/'
-      preLoaderRoute: typeof ConditionsIndexRouteImport
+    '/consultation/process': {
+      id: '/consultation/process'
+      path: '/process'
+      fullPath: '/consultation/process'
+      preLoaderRoute: typeof ConsultationProcessRouteImport
+      parentRoute: typeof ConsultationRoute
+    }
+    '/sitemap/xml': {
+      id: '/sitemap/xml'
+      path: '/sitemap/xml'
+      fullPath: '/sitemap/xml'
+      preLoaderRoute: typeof SitemapXmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/treatments/': {
@@ -240,20 +362,54 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TreatmentsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/treatments/$slug': {
+      id: '/treatments/$slug'
+      path: '/treatments/$slug'
+      fullPath: '/treatments/$slug'
+      preLoaderRoute: typeof TreatmentsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
+interface AboutRouteChildren {
+  AboutMedicalReviewRoute: typeof AboutMedicalReviewRoute
+  AboutQualificationsRoute: typeof AboutQualificationsRoute
+}
+
+const AboutRouteChildren: AboutRouteChildren = {
+  AboutMedicalReviewRoute: AboutMedicalReviewRoute,
+  AboutQualificationsRoute: AboutQualificationsRoute,
+}
+
+const AboutRouteWithChildren = AboutRoute._addFileChildren(AboutRouteChildren)
+
+interface ConsultationRouteChildren {
+  ConsultationProcessRoute: typeof ConsultationProcessRoute
+}
+
+const ConsultationRouteChildren: ConsultationRouteChildren = {
+  ConsultationProcessRoute: ConsultationProcessRoute,
+}
+
+const ConsultationRouteWithChildren = ConsultationRoute._addFileChildren(
+  ConsultationRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  AboutRoute: AboutRoute,
-  ConsultationRoute: ConsultationRoute,
+  AboutRoute: AboutRouteWithChildren,
+  CheckerRoute: CheckerRoute,
+  ConsultationRoute: ConsultationRouteWithChildren,
   EditorialRoute: EditorialRoute,
   LoginRoute: LoginRoute,
-  CheckerRoute: CheckerRoute,
+  QuizRoute: QuizRoute,
   ArticlesSlugRoute: ArticlesSlugRoute,
+  ConditionsSlugRoute: ConditionsSlugRoute,
+  SitemapXmlRoute: SitemapXmlRoute,
+  TreatmentsSlugRoute: TreatmentsSlugRoute,
   ArticlesIndexRoute: ArticlesIndexRoute,
   ConditionsIndexRoute: ConditionsIndexRoute,
-  ConditionsSlugRoute: ConditionsSlugRoute,
   TreatmentsIndexRoute: TreatmentsIndexRoute,
 }
 export const routeTree = rootRouteImport

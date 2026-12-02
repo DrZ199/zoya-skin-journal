@@ -629,7 +629,7 @@ function CheckerPage() {
             label="First ingredient"
             value={first}
             onChange={setFirst}
-            excludeId={second || undefined}
+            {...(second ? { excludeId: second } : {})}
           />
           <div className="checker-plus" aria-hidden="true">
             +
@@ -638,7 +638,7 @@ function CheckerPage() {
             label="Second ingredient"
             value={second}
             onChange={setSecond}
-            excludeId={first || undefined}
+            {...(first ? { excludeId: first } : {})}
           />
         </div>
 

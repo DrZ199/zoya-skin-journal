@@ -119,7 +119,7 @@ const serveSitemap = createServerFn({ method: "GET" }).handler(async () => {
   });
 });
 
-export const Route = createFileRoute("/sitemap.xml")({
+export const Route = createFileRoute("/sitemap/xml")({
   head: () => ({
     meta: [{ name: "content-type", content: "application/xml; charset=utf-8" }],
   }),

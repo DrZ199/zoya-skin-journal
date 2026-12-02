@@ -79,9 +79,13 @@ function articleText(text: string) {
   let start = 0;
   for (const match of text.matchAll(links)) {
     const offset = match.index;
+    const fullMatch = match[0];
+    const label = match[1];
+    const href = match[2];
+    if (offset === undefined || fullMatch === undefined || label === undefined || href === undefined) continue;
     parts.push(text.slice(start, offset));
-    parts.push(<a key={offset} href={match[2]}>{match[1]}</a>);
-    start = offset + match[0].length;
+    parts.push(<a key={offset} href={href}>{label}</a>);
+    start = offset + fullMatch.length;
   }
   parts.push(text.slice(start));
   return parts;
@@ -89,13 +93,14 @@ function articleText(text: string) {
 
 function articleParagraph(paragraph: string) {
   const rows = paragraph.split("\n");
+  const separatorRow = rows[1];
   if (rows.every((row) => row.startsWith("- "))) {
     return <ul key={paragraph}>{rows.map((row) => <li key={row}>{articleText(row.slice(2))}</li>)}</ul>;
   }
   if (rows.every((row) => /^\d+\. /.test(row))) {
     return <ol key={paragraph}>{rows.map((row) => <li key={row}>{articleText(row.replace(/^\d+\. /, ""))}</li>)}</ol>;
   }
-  if (rows.length > 2 && rows.every((row) => row.startsWith("|") && row.endsWith("|")) && /^\|[\s|:-]+\|$/.test(rows[1])) {
+  if (rows.length > 2 && rows.every((row) => row.startsWith("|") && row.endsWith("|")) && separatorRow !== undefined && /^\|[\s|:-]+\|$/.test(separatorRow)) {
     const cells = (row: string | undefined) => (row ?? "").slice(1, -1).split("|").map((cell) => cell.trim());
     const firstRow = rows[0] ?? "";
     return (
