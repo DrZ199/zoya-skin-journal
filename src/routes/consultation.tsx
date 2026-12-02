@@ -50,6 +50,7 @@ export const Route = createFileRoute("/consultation")({
         content: "A thoughtful first step towards individual skin guidance.",
       },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "referrer", content: "no-referrer" },
     ],
   }),
   component: ConsultationPage,
