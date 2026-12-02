@@ -77,7 +77,7 @@ export const listArticles = createServerFn().handler(async () => {
       if (data.length < pageSize) break;
     }
     const slugs = new Set(published.map((article) => article.slug));
-    return [...published, ...articles.filter((article) => !slugs.has(article.slug))];
+    return [...published.map((article) => articles.find((entry) => entry.primaryKeyword && entry.slug === article.slug) ?? article), ...articles.filter((article) => !slugs.has(article.slug))];
   } catch {
     console.warn("Published Cloud journal is unavailable. Showing the journal archive.");
     return articles;
@@ -88,6 +88,8 @@ export const readArticle = createServerFn()
   .validator(z.string().min(1).max(200))
   .handler(async ({ data: slug }) => {
     const archived = articles.find((article) => article.slug === slug);
+    // Version-controlled clinical cluster is the authoritative source until CMS parity is approved.
+    if (archived?.primaryKeyword) return archived;
     try {
       const url = process.env["SUPABASE_URL"];
       const key = process.env["SUPABASE_PUBLISHABLE_KEY"];

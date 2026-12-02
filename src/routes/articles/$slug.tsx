@@ -19,7 +19,7 @@ export const Route = createFileRoute("/articles/$slug")({
   },
   head: ({ loaderData }) => ({
     meta: [
-      { title: `${loaderData?.article.title ?? "Article"} | Dr. Zoya Journal` },
+      { title: loaderData?.article.primaryKeyword ? loaderData.article.title : `${loaderData?.article.title ?? "Article"} | Dr. Zoya Journal` },
       {
         name: "description",
         content:
@@ -44,7 +44,7 @@ export const Route = createFileRoute("/articles/$slug")({
         : [{ name: "robots", content: "noindex" }]),
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: loaderData ? [{ rel: "canonical", href: `https://drzoyaskinaesthetics.com/articles/${loaderData.article.slug}` }] : [],
+    links: loaderData ? [{ rel: "canonical", href: `https://www.drzoyaskinaesthetics.com/articles/${loaderData.article.slug}` }] : [],
     scripts: loaderData ? [{
       type: "application/ld+json",
       children: JSON.stringify({
@@ -54,13 +54,15 @@ export const Route = createFileRoute("/articles/$slug")({
             "@type": "MedicalWebPage",
             name: loaderData.article.title,
             description: loaderData.article.excerpt,
-            datePublished: loaderData.article.date,
-            dateModified: loaderData.article.reviewedDate ?? loaderData.article.date,
-            author: { "@type": "Person", name: loaderData.article.author ?? "Dr. Zoya Arshad", jobTitle: loaderData.article.authorCredentials },
-            reviewedBy: { "@type": "Person", name: "Dr. Zoya Arshad", jobTitle: "MBBS, RMP, UK Certified Aesthetic Physician & Laser Specialist, Certified Holistic Nutrition (LUMS)" },
+            url: `https://www.drzoyaskinaesthetics.com/articles/${loaderData.article.slug}`,
+            ...(loaderData.article.reviewedDate && Number.isFinite(Date.parse(loaderData.article.reviewedDate)) ? { dateModified: new Date(loaderData.article.reviewedDate).toISOString().slice(0, 10) } : {}),
+            ...(Number.isFinite(Date.parse(loaderData.article.date)) ? { datePublished: new Date(loaderData.article.date).toISOString().slice(0, 10) } : {}),
+            author: { "@type": "Person", name: loaderData.article.author ?? "Dr. Zoya Arshad", jobTitle: loaderData.article.authorCredentials, url: "https://www.drzoyaskinaesthetics.com/about" },
+            ...(loaderData.article.reviewedDate ? { reviewedBy: { "@type": "Person", name: "Dr. Zoya Arshad", url: "https://www.drzoyaskinaesthetics.com/about" } } : {}),
             image: loaderData.article.image,
-            about: { "@type": "MedicalProcedure", name: "Microneedling" }
+            ...(loaderData.article.primaryKeyword ? { about: { "@type": "MedicalProcedure", name: "Microneedling" }, keywords: loaderData.article.primaryKeyword } : {})
           },
+          { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.drzoyaskinaesthetics.com/" }, { "@type": "ListItem", position: 2, name: "Journal", item: "https://www.drzoyaskinaesthetics.com/articles" }, { "@type": "ListItem", position: 3, name: loaderData.article.title, item: `https://www.drzoyaskinaesthetics.com/articles/${loaderData.article.slug}` }] },
           ...(loaderData.article.faqs?.length ? [{
             "@type": "FAQPage",
             mainEntity: loaderData.article.faqs.map((faq) => ({
@@ -215,7 +217,7 @@ function ArticleDetail() {
             </summary>
             <ol>
               {article.references.map((reference) => (
-                <li key={reference}>{reference}</li>
+                <li key={reference}>{reference.includes("https://") ? <a href={reference.slice(reference.indexOf("https://"))} target="_blank" rel="noreferrer">{reference.slice(0, reference.indexOf("https://")).trim().replace(/—$/, "").trim()}</a> : reference}</li>
               ))}
             </ol>
           </details>
