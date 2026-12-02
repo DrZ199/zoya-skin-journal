@@ -2,7 +2,7 @@
 // for Dr. Zoya Skin & Aesthetics.
 //
 // Authored for Fitzpatrick skin types III–VI with special focus on
-// South Asian / olive / brown skin considerations. Every entry is
+// diverse skin phototypes considerations. Every entry is
 // evidence-informed educational content, not a diagnosis or prescription.
 //
 // The Treatment interface is the source of truth for both the
@@ -85,7 +85,7 @@ export const treatmentsData: Treatment[] = [
       "photoaging-elastosis",
       "keratosis-pilaris",
     ],
-    relatedArticleSlugs: [],
+    relatedArticleSlugs: ["chemical-peels-pigmentation-brown-skin"],
     medicalReviewer: treatmentsReviewer,
   },
 
@@ -95,7 +95,7 @@ export const treatmentsData: Treatment[] = [
     name: "Collagen Induction Therapy / Microneedling & Exosomes",
     category: "Collagen Induction",
     shortDescription:
-      "Controlled micro-injury with fine needles — optionally paired with exosome or PRP infusion — to remodel acne scars, refine texture, and rebuild collagen safely in brown skin.",
+      "Controlled micro-injury with fine needles — optionally paired with exosome or PRP infusion — to remodel acne scars, refine texture, and rebuild collagen safely in melanin-rich skin.",
     clinicalOverview:
       "Microneedling (collagen induction therapy, CIT) uses a motorised device with sterile, single-use needles to create thousands of controlled micro-channels in the dermis. The injury triggers the wound-healing cascade — platelet-derived growth factor, transforming growth factor-beta, and fibroblast activation — leading to new collagen and elastin deposition over 3–6 months. Unlike ablative lasers, microneedling does not use heat, which is why it is considered one of the safest resurfacing modalities for Fitzpatrick III–VI skin: the risk of post-inflammatory hyperpigmentation is significantly lower than with thermal devices. Pairing microneedling with topical exosomes, PRP, or tranexamic acid infusions exploits the open micro-channels to deliver active ingredients deeper into the dermis. Treatment depth is selected by concern — 0.5–1.0 mm for texture and pores, 1.5–2.5 mm for acne scars — and is always performed by a trained clinician on skin that has been primed and is free of active inflammation.",
     downtime: "24–48 hours of mild redness and warmth",
@@ -190,7 +190,7 @@ export const treatmentsData: Treatment[] = [
       "post-inflammatory-hyperpigmentation",
       "broken-capillaries-telangiectasia",
     ],
-    relatedArticleSlugs: [],
+    relatedArticleSlugs: ["laser-hair-removal-melanin-rich-skin-ndyag"],
     medicalReviewer: treatmentsReviewer,
   },
 
