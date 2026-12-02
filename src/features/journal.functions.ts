@@ -73,7 +73,7 @@ export const listArticles = createServerFn().handler(async () => {
         .range(offset, offset + pageSize - 1)
         .abortSignal(AbortSignal.timeout(5000));
       if (error) throw error;
-      published.push(...data.map(summary));
+      published.push(...data.filter((row) => row.slug !== "laser-hair-removal-brown-skin-pakistan").map(summary));
       if (data.length < pageSize) break;
     }
     const slugs = new Set(published.map((article) => article.slug));
