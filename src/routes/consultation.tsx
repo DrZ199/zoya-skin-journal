@@ -32,6 +32,10 @@ const emptyInquiry: Inquiry = {
 };
 
 export const Route = createFileRoute("/consultation")({
+  validateSearch: (search: Record<string, unknown>): { concern?: "Aesthetic treatment guidance" | "Skin health or a condition"; fitzpatrick?: string } => ({
+    ...(search.concern === "Aesthetic treatment guidance" || search.concern === "Skin health or a condition" ? { concern: search.concern } : {}),
+    ...(typeof search.fitzpatrick === "string" && /^(I|II|III|IV|V|VI|I–II|III–IV|V–VI)$/.test(search.fitzpatrick) ? { fitzpatrick: search.fitzpatrick } : {}),
+  }),
   head: () => ({
     meta: [
       { title: "Consultation Enquiry | Dr. Zoya Skin & Aesthetics" },
@@ -53,7 +57,8 @@ export const Route = createFileRoute("/consultation")({
 
 function ConsultationPage() {
   const [step, setStep] = useState(1);
-  const [inquiry, setInquiry] = useState(emptyInquiry);
+  const search = Route.useSearch();
+  const [inquiry, setInquiry] = useState<Inquiry>(() => ({ ...emptyInquiry, concern: search.concern ?? "", note: search.fitzpatrick ? `Educational quiz estimate: Fitzpatrick ${search.fitzpatrick} (not clinically confirmed).` : "" }));
   const [ready, setReady] = useState(false);
   const [pending, setPending] = useState(false);
   const [feedback, setFeedback] = useState("");
@@ -165,6 +170,7 @@ function ConsultationPage() {
                 <span style={{ width: step === 1 ? "50%" : "100%" }} />
               </div>
               <form onSubmit={handleSubmit}>
+                {search.fitzpatrick && <p className="form-hint">Your educational quiz estimate: Fitzpatrick {search.fitzpatrick}. You may edit or remove this information in your enquiry notes.</p>}
                 {step === 1 ? (
                   <fieldset className="form-step" disabled={pending}>
                     <legend>First, a little about you</legend>
