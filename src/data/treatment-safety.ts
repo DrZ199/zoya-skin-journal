@@ -1,0 +1,6 @@
+export const treatmentSafety: Record<string, { criteria: string[]; risks: string[] }> = {
+  "chemical-peels": { criteria: ["Active infection, open wounds, sunburn or active dermatitis.", "Recent isotretinoin, impaired healing or pregnancy: discuss the specific agent and depth with the clinician."], risks: ["Chemical burns", "Post-inflammatory hyperpigmentation", "Scarring", "Infection"] },
+  "microneedling-cit": { criteria: ["Active inflammatory acne, infection or open wounds in the treatment area.", "Keloid tendency, impaired healing, immunosuppression or anticoagulants require assessment; do not stop prescribed medicines independently."], risks: ["Infection", "Post-inflammatory hyperpigmentation", "Scarring", "Herpes reactivation"] },
+  "ndyag-laser": { criteria: ["Active infection, sunburn or recent tanning in the treatment area.", "Photosensitising medication, fine facial hair or a history of laser burns require assessment."], risks: ["Thermal burns", "Blistering", "Pigment changes", "Paradoxical hypertrichosis"] },
+  "hydrafacial-barrier-infusion": { criteria: ["Active infection, open wounds or an acute inflammatory skin flare.", "Known allergy to treatment ingredients or recently disrupted skin requires review."], risks: ["Irritation", "Contact dermatitis", "Bruising"] },
+};
