@@ -30,7 +30,7 @@ export const Route = createFileRoute("/conditions/")({
       {
         name: "description",
         content:
-          "A clinical-grade dermatology library for South Asian and brown skin — melasma, PIH, acne scars, rosacea, hair loss and more, with Fitzpatrick-aware guidance.",
+          "A clinical-grade dermatology library for diverse skin phototypes — melasma, PIH, acne scars, rosacea, hair loss and more, with Fitzpatrick-aware guidance.",
       },
       { property: "og:title", content: "Skin Conditions A–Z | Dr. Zoya" },
       {
@@ -71,7 +71,7 @@ function ConditionsPage() {
       <PageIntro
         eyebrow="THE SKIN LIBRARY · CLINICAL A–Z"
         title="Understand your skin."
-        description="An evidence-informed dermatology directory, written with special attention to South Asian, olive, and brown skin (Fitzpatrick III–VI). Every entry is reviewed by Dr. Zoya Arshad to support — not replace — an individual clinical consultation."
+        description="An evidence-informed dermatology directory, written with special attention to melanin-rich skin (Fitzpatrick III–VI). Every entry is reviewed by Dr. Zoya Arshad to support — not replace — an individual clinical consultation."
       />
 
       {/* ── Toolbar: search + category tabs + A-Z nav ── */}
@@ -162,8 +162,7 @@ function ConditionsPage() {
           <p className="authorship-credentials">{conditionsAuthor.credentials}</p>
           <p className="authorship-note">
             This library is written for general educational purposes and focuses on the
-            considerations of Fitzpatrick skin types III–VI, including South Asian, olive, and brown
-            skin. It is not a diagnosis and not a substitute for individual medical advice.
+            considerations of Fitzpatrick skin types III–VI, including melanin-rich skin. It is not a diagnosis and not a substitute for individual medical advice.
           </p>
         </div>
       </section>
