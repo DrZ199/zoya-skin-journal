@@ -55,7 +55,7 @@ export const Route = createFileRoute("/articles/$slug")({
             name: loaderData.article.title,
             description: loaderData.article.excerpt,
             url: `https://www.drzoyaskinaesthetics.com/articles/${loaderData.article.slug}`,
-            ...(loaderData.article.reviewedDate ? { dateModified: new Date(loaderData.article.reviewedDate).toISOString().slice(0, 10) } : {}),
+            ...(loaderData.article.reviewedDate && Number.isFinite(Date.parse(loaderData.article.reviewedDate)) ? { dateModified: new Date(loaderData.article.reviewedDate).toISOString().slice(0, 10) } : {}),
             ...(Number.isFinite(Date.parse(loaderData.article.date)) ? { datePublished: new Date(loaderData.article.date).toISOString().slice(0, 10) } : {}),
             author: { "@type": "Person", name: loaderData.article.author ?? "Dr. Zoya Arshad", jobTitle: loaderData.article.authorCredentials, url: "https://www.drzoyaskinaesthetics.com/about" },
             ...(loaderData.article.reviewedDate ? { reviewedBy: { "@type": "Person", name: "Dr. Zoya Arshad", url: "https://www.drzoyaskinaesthetics.com/about" } } : {}),
@@ -217,7 +217,7 @@ function ArticleDetail() {
             </summary>
             <ol>
               {article.references.map((reference) => (
-                <li key={reference}>{reference}</li>
+                <li key={reference}>{reference.includes("https://") ? <a href={reference.slice(reference.indexOf("https://"))} target="_blank" rel="noreferrer">{reference.slice(0, reference.indexOf("https://")).trim().replace(/—$/, "").trim()}</a> : reference}</li>
               ))}
             </ol>
           </details>
