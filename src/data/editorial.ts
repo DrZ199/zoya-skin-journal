@@ -16,6 +16,7 @@ import { credentials, instagramUrl } from "@/data/article-shared";
 export type Article = {
   slug: string;
   title: string;
+  primaryKeyword?: string;
   excerpt: string;
   topic: string;
   image: string;
