@@ -2,7 +2,7 @@
 // for Dr. Zoya Skin & Aesthetics.
 //
 // Authored for Fitzpatrick skin types III–VI with special focus on
-// South Asian / olive / brown skin considerations. Every entry is
+// diverse skin phototypes considerations. Every entry is
 // evidence-informed educational content, not a diagnosis or prescription.
 
 export type ConditionCategory =
