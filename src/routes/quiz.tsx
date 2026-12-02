@@ -250,7 +250,7 @@ function QuizPage() {
           <p className="quiz-intro__lede">
             Five quick questions map your skin to a Fitzpatrick phototype and a
             post-inflammatory hyperpigmentation (PIH) risk profile — then offer
-            melanin-aware guidance tailored to South Asian, olive and brown skin.
+            melanin-aware guidance tailored to melanin-rich skin.
           </p>
 
           <ul className="quiz-intro__meta">
