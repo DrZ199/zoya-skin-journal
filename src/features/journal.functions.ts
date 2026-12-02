@@ -70,7 +70,8 @@ export const listArticles = createServerFn().handler(async () => {
         .eq("status", "published")
         .order("published_at", { ascending: false, nullsFirst: false })
         .order("slug")
-        .range(offset, offset + pageSize - 1);
+        .range(offset, offset + pageSize - 1)
+        .abortSignal(AbortSignal.timeout(5000));
       if (error) throw error;
       published.push(...data.map(summary));
       if (data.length < pageSize) break;
@@ -98,9 +99,10 @@ export const readArticle = createServerFn()
         )
         .eq("status", "published")
         .eq("slug", slug)
+        .abortSignal(AbortSignal.timeout(5000))
         .maybeSingle();
       if (error) throw error;
-      if (!data) return archived;
+      if (!data) return archived ?? null;
       const sections: Article["sections"] = [
         { id: "introduction", title: "Overview", paragraphs: [] },
       ];
@@ -123,8 +125,8 @@ export const readArticle = createServerFn()
         reviewedDate: date(data.reviewed_at),
       } satisfies Article;
     } catch {
-      if (archived) return archived;
-      throw new Error("This article could not be loaded. Please try again.");
+      console.warn("Published Cloud article is unavailable. Checking the journal archive.");
+      return archived ?? null;
     }
   });
 

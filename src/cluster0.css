@@ -643,6 +643,11 @@
 .about-editorial > .medical-note { margin-top: 1rem; }
 @media (max-width: 720px) {
   .about-editorial-hero, .about-editorial-section { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
-  .about-editorial-hero .dr-zoya-portrait { max-width: 340px; justify-self: start; }
-  .about-editorial-hero { padding-top: 1.5rem; }
+  .about-editorial-hero .dr-zoya-portrait { width: min(220px, 55vw); max-width: 100%; justify-self: center; }
+  .about-editorial-hero { padding: 1.25rem 0; gap: 1rem; }
+  .about-editorial-intro > .about-editorial-role { margin-bottom: .75rem; }
+}
+@media (max-width: 480px) {
+  .about-editorial h1 { font-size: clamp(1.9rem, 7vw, 2.25rem); }
+  .about-editorial-intro > p { line-height: 1.65; }
 }
