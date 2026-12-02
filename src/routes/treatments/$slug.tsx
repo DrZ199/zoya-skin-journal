@@ -15,6 +15,7 @@ import type { ReactNode } from "react";
 import { medicalNotice } from "@/data/editorial";
 import { skinConditions } from "@/data/conditions";
 import { treatmentsData, type Treatment } from "@/data/treatments";
+import { treatmentSafety } from "@/data/treatment-safety";
 import treatmentsCss from "../../treatments.css?url";
 
 export const Route = createFileRoute("/treatments/$slug")({
@@ -52,7 +53,8 @@ export const Route = createFileRoute("/treatments/$slug")({
         { property: "og:type", content: "article" },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [{ rel: "stylesheet", href: treatmentsCss }],
+      links: [{ rel: "stylesheet", href: treatmentsCss }, { rel: "canonical", href: `https://www.drzoyaskinaesthetics.com/treatments/${treatment.slug}` }],
+      scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "MedicalProcedure", name: treatment.name, procedureType: treatment.slug === "microneedling-cit" || treatment.slug === "chemical-peels" ? "https://schema.org/PercutaneousProcedure" : "https://schema.org/NoninvasiveProcedure", howPerformed: treatment.clinicalOverview, followup: treatment.postTreatmentCare.join(" "), adverseOutcome: (treatmentSafety[treatment.slug]?.risks ?? []).map(name => ({ "@type": "MedicalEntity", name })) }) }],
     };
   },
   component: TreatmentDetailPage,
@@ -74,6 +76,7 @@ function TreatmentDetailPage() {
       <ClinicalOverview treatment={treatment} />
       <PreTreatmentPriming treatment={treatment} />
       <PostTreatmentCare treatment={treatment} />
+      <SafetyCriteria treatment={treatment} />
       <ContraindicatedIngredients treatment={treatment} />
       <ConditionsTreated treatment={treatment} />
       <RelatedArticles treatment={treatment} />
@@ -189,7 +192,7 @@ function PreTreatmentPriming({ treatment }: { treatment: Treatment }) {
     <section className="treatment-section" aria-labelledby="pre-heading">
       <h2 id="pre-heading">Pre-Treatment Priming Protocol</h2>
       <p className="treatment-section-intro">
-        Begin these steps 2–4 weeks before your first session. Priming reduces
+        Discuss whether these steps are appropriate before your first session. Priming may reduce
         complication risk and improves outcomes — especially in melanin-rich
         skin.
       </p>
@@ -273,13 +276,14 @@ function ConditionsTreated({ treatment }: { treatment: Treatment }) {
     <section className="treatment-section" aria-labelledby="conditions-heading">
       <h2 id="conditions-heading">Conditions Treated</h2>
       <p className="treatment-section-intro">
-        This treatment is clinically appropriate for the following skin
+        This treatment may be considered for selected patients with the following skin
         concerns. Tap a pill to read its clinical brief.
       </p>
       <ul className="condition-pills">
         {treatment.conditionsTreated.map((slug) => {
           const condition = skinConditions.find((c) => c.slug === slug);
-          const label = condition?.name ?? slug;
+          if (!condition) return null;
+          const label = condition.name;
           return (
             <li key={slug}>
               <Link to="/conditions/$slug" params={{ slug }}>
@@ -356,4 +360,10 @@ function TreatmentDisclaimer({ treatment }: { treatment: Treatment }) {
       </p>
     </>
   );
+}
+
+function SafetyCriteria({ treatment }: { treatment: Treatment }) {
+  const safety = treatmentSafety[treatment.slug];
+  if (!safety) return null;
+  return <aside className="treatment-warning"><h2>Contraindications &amp; Safety Criteria</h2><p>Defer treatment or seek individual clinical clearance in these circumstances:</p><ul className="warning-list">{safety.criteria.map(item => <li key={item}>{item}</li>)}</ul><h3>Potential adverse outcomes</h3><ul className="warning-list">{safety.risks.map(item => <li key={item}>{item}</li>)}</ul></aside>;
 }
