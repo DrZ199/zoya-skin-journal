@@ -88,7 +88,7 @@ const article: Article = {
     "id": "clinical-4",
     "title": "Safety and alternatives",
     "paragraphs": [
-      "Mechanical needling avoids the thermal component of lasers but still causes injury. Review [melanin-rich skin safety](/articles/is-microneedling-safe-for-dark-skin), [contraindications](/articles/who-should-not-have-microneedling) and [BB Glow differences](/articles/bb-glow-vs-microneedling). The [acne scar library](/conditions/acne-scars) and [post-inflammatory hyperpigmentation guide](/conditions/post-inflammatory-hyperpigmentation) explain why diagnosis matters. For an upcoming event, see the [bridal timeline](/articles/microneedling-before-wedding)."
+      "Mechanical needling avoids the thermal component of lasers but still causes injury. Review [melanin-rich skin safety](/articles/is-microneedling-safe-for-dark-skin), [contraindications](/articles/who-should-not-have-microneedling) and [BB Glow differences](/articles/bb-glow-vs-microneedling). The [acne scar library](/conditions/atrophic-acne-scars) and [post-inflammatory hyperpigmentation guide](/conditions/post-inflammatory-hyperpigmentation) explain why diagnosis matters. For an upcoming event, see the [bridal timeline](/articles/microneedling-before-wedding)."
     ]
   },
   {
