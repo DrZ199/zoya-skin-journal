@@ -5,7 +5,7 @@
 // attaches a Fitzpatrick-aware safety rating, an avoid list, a differential
 // diagnosis block, and a tiered three-step clinical pathway.
 //
-// Authored for Fitzpatrick III–VI (South Asian, olive, brown skin).
+// Authored for Fitzpatrick III–VI (melanin-rich skin).
 // Educational content — not a diagnosis or prescription.
 
 import type { SkinCondition } from "@/data/conditions";
@@ -78,7 +78,7 @@ export const conditionExtensions: Record<string, ConditionExtension> = {
     fitzpatrickSafetyRating: "High PIH Risk",
     whatToAvoid: [
       "Picking, popping, or squeezing acne and bumps",
-      "Ablative lasers and deep chemical peels on brown skin",
+      "Ablative lasers and deep chemical peels on melanin-rich skin",
       "Harsh physical exfoliation, loofahs, and rotating brushes",
       "Hot waxing and abrasive threading over active or healing marks",
     ],
@@ -141,7 +141,7 @@ export const conditionExtensions: Record<string, ConditionExtension> = {
         step: "Step 1",
         title: "Topical barrier prep",
         description:
-          "Daily mineral SPF 50+, a morning vitamin C serum, and a gentle retinol introduced gradually to support cell turnover without irritating brown skin.",
+          "Daily mineral SPF 50+, a morning vitamin C serum, and a gentle retinol introduced gradually to support cell turnover without irritating melanin-rich skin.",
       },
       {
         step: "Step 2",
@@ -189,7 +189,7 @@ export const conditionExtensions: Record<string, ConditionExtension> = {
         step: "Step 2",
         title: "In-clinic procedures",
         description:
-          "Medical assessment for insulin resistance, diabetes, and metabolic syndrome with blood glucose, insulin, and lipid testing; keratolytic treatments and prescription retinoids selected for brown skin.",
+          "Medical assessment for insulin resistance, diabetes, and metabolic syndrome with blood glucose, insulin, and lipid testing; keratolytic treatments and prescription retinoids selected for melanin-rich skin.",
       },
       {
         step: "Step 3",
@@ -311,7 +311,7 @@ export const conditionExtensions: Record<string, ConditionExtension> = {
         step: "Step 1",
         title: "Topical barrier prep",
         description:
-          "Gentle non-stripping cleanser, benzoyl peroxide 2.5% (patch-tested first in brown skin), and a barrier moisturiser. Avoid actives over actively inflamed skin.",
+          "Gentle non-stripping cleanser, benzoyl peroxide 2.5% (patch-tested first in melanin-rich skin), and a barrier moisturiser. Avoid actives over actively inflamed skin.",
       },
       {
         step: "Step 2",
@@ -359,7 +359,7 @@ export const conditionExtensions: Record<string, ConditionExtension> = {
         step: "Step 2",
         title: "In-clinic procedures",
         description:
-          "Microneedling (3–6 sessions, 4–6 weeks apart) with PRP for brown skin; subcision for rolling scars; TCA cross for ice pick scars — performed by an experienced clinician.",
+          "Microneedling (3–6 sessions, 4–6 weeks apart) with PRP for melanin-rich skin; subcision for rolling scars; TCA cross for ice pick scars — performed by an experienced clinician.",
       },
       {
         step: "Step 3",
@@ -446,7 +446,7 @@ export const conditionExtensions: Record<string, ConditionExtension> = {
         step: "Step 3",
         title: "Long-term maintenance",
         description:
-          "Reintroduce one active at a time at low strength with scheduled recovery nights, and prioritise barrier care as the foundation of any pigmentation plan in brown skin.",
+          "Reintroduce one active at a time at low strength with scheduled recovery nights, and prioritise barrier care as the foundation of any pigmentation plan in melanin-rich skin.",
       },
     ],
   },
@@ -568,7 +568,7 @@ export const conditionExtensions: Record<string, ConditionExtension> = {
         step: "Step 2",
         title: "In-clinic procedures",
         description:
-          "Vascular Nd:YAG laser at settings adjusted for brown skin to treat visible vessels; prescription topical metronidazole or low-dose oral therapy for papulopustular disease.",
+          "Vascular Nd:YAG laser at settings adjusted for melanin-rich skin to treat visible vessels; prescription topical metronidazole or low-dose oral therapy for papulopustular disease.",
       },
       {
         step: "Step 3",
@@ -626,7 +626,7 @@ export const conditionExtensions: Record<string, ConditionExtension> = {
     slug: "fine-lines-dynamic-wrinkles",
     fitzpatrickSafetyRating: "Low PIH Risk",
     whatToAvoid: [
-      "High-strength retinol introduced too aggressively in brown skin",
+      "High-strength retinol introduced too aggressively in melanin-rich skin",
       "Sun exposure without SPF (the number-one ageing accelerator)",
       "Smoking and chronic glycation from a high-sugar diet",
       "Repetitive squinting (wear sunglasses and corrective lenses)",
@@ -686,7 +686,7 @@ export const conditionExtensions: Record<string, ConditionExtension> = {
         step: "Step 2",
         title: "In-clinic procedures",
         description:
-          "Hyaluronic acid dermal fillers for cheeks, tear troughs, and temples; biostimulatory treatments; microneedling with PRP. A staged, conservative approach is ideal in brown skin.",
+          "Hyaluronic acid dermal fillers for cheeks, tear troughs, and temples; biostimulatory treatments; microneedling with PRP. A staged, conservative approach is ideal in melanin-rich skin.",
       },
       {
         step: "Step 3",
@@ -702,7 +702,7 @@ export const conditionExtensions: Record<string, ConditionExtension> = {
     whatToAvoid: [
       "Ablative fractional lasers as first-line on Fitzpatrick IV–VI",
       "Tanning beds and deliberate sun exposure",
-      "Skipping tinted SPF (visible light drives pigment in brown skin)",
+      "Skipping tinted SPF (visible light drives pigment in melanin-rich skin)",
       "High-strength at-home acid peels",
     ],
     differentialDiagnosis: [
