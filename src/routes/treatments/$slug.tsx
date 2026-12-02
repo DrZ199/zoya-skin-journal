@@ -54,7 +54,7 @@ export const Route = createFileRoute("/treatments/$slug")({
         { name: "twitter:card", content: "summary_large_image" },
       ],
       links: [{ rel: "stylesheet", href: treatmentsCss }, { rel: "canonical", href: `https://www.drzoyaskinaesthetics.com/treatments/${treatment.slug}` }],
-      scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "MedicalProcedure", name: treatment.name, procedureType: treatment.slug === "microneedling-cit" || treatment.slug === "chemical-peels" ? "https://schema.org/PercutaneousProcedure" : "https://schema.org/NoninvasiveProcedure", howPerformed: treatment.clinicalOverview, followup: treatment.postTreatmentCare.join(" "), adverseOutcome: (treatmentSafety[treatment.slug]?.risks ?? []).map(name => ({ "@type": "MedicalEntity", name })) }) }],
+      scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "MedicalProcedure", name: treatment.name, procedureType: treatment.slug === "microneedling-cit" ? "https://schema.org/PercutaneousProcedure" : "https://schema.org/NoninvasiveProcedure", howPerformed: treatment.clinicalOverview, followup: treatment.postTreatmentCare.join(" "), adverseOutcome: (treatmentSafety[treatment.slug]?.risks ?? []).map(name => ({ "@type": "MedicalEntity", name })) }) }],
     };
   },
   component: TreatmentDetailPage,
