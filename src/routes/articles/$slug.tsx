@@ -1,15 +1,18 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, ChevronDown, ShieldAlert } from "lucide-react";
 import { ArticleCard, AuthorLine, Eyebrow } from "@/components/editorial";
-import { medicalNotice } from "@/data/editorial";
+import { articles as archivedArticles, medicalNotice } from "@/data/editorial";
 
 import { listArticles, readArticle } from "@/features/journal.functions";
 
 export const Route = createFileRoute("/articles/$slug")({
   loader: async ({ params }) => {
+    if (!params.slug || params.slug.length > 200) throw notFound();
     const [article, articles] = await Promise.all([
-      readArticle({ data: params.slug }),
-      listArticles(),
+      readArticle({ data: params.slug }).catch(() =>
+        archivedArticles.find((item) => item.slug === params.slug) ?? null,
+      ),
+      listArticles().catch(() => archivedArticles),
     ]);
     if (!article) throw notFound();
     return { article, articles };
