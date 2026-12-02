@@ -1,4 +1,4 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, ChevronDown, ShieldAlert } from "lucide-react";
 import { ArticleCard, AuthorLine, Eyebrow } from "@/components/editorial";
 import { articles as archivedArticles, medicalNotice } from "@/data/editorial";
@@ -7,6 +7,7 @@ import { listArticles, readArticle } from "@/features/journal.functions";
 
 export const Route = createFileRoute("/articles/$slug")({
   loader: async ({ params }) => {
+    if (params.slug === "laser-hair-removal-brown-skin-pakistan") throw redirect({ to: "/articles/$slug", params: { slug: "laser-hair-removal-melanin-rich-skin-ndyag" }, statusCode: 301 });
     if (!params.slug || params.slug.length > 200) throw notFound();
     const [article, articles] = await Promise.all([
       readArticle({ data: params.slug }).catch(() =>
@@ -60,7 +61,7 @@ export const Route = createFileRoute("/articles/$slug")({
             author: { "@type": "Person", name: loaderData.article.author ?? "Dr. Zoya Arshad", jobTitle: loaderData.article.authorCredentials, url: "https://www.drzoyaskinaesthetics.com/about" },
             ...(loaderData.article.reviewedDate ? { reviewedBy: { "@type": "Person", name: "Dr. Zoya Arshad", url: "https://www.drzoyaskinaesthetics.com/about" } } : {}),
             image: loaderData.article.image,
-            ...(loaderData.article.primaryKeyword ? { about: { "@type": "MedicalProcedure", name: "Microneedling" }, keywords: loaderData.article.primaryKeyword } : {})
+            ...(loaderData.article.primaryKeyword ? { about: { "@type": "MedicalProcedure", name: loaderData.article.topic === "Chemical Peels" ? "Chemical peel" : loaderData.article.topic === "Laser Hair Reduction" ? "Laser hair reduction" : "Microneedling" }, keywords: loaderData.article.primaryKeyword } : {})
           },
           { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.drzoyaskinaesthetics.com/" }, { "@type": "ListItem", position: 2, name: "Journal", item: "https://www.drzoyaskinaesthetics.com/articles" }, { "@type": "ListItem", position: 3, name: loaderData.article.title, item: `https://www.drzoyaskinaesthetics.com/articles/${loaderData.article.slug}` }] },
           ...(loaderData.article.faqs?.length ? [{
