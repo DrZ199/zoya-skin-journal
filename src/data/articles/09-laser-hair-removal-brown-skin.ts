@@ -15,7 +15,7 @@ const laserReferences = [
 
 const article: Article = {
   slug: "laser-hair-removal-melanin-rich-skin-ndyag",
-  title: "Laser Hair Removal on Melanin-Rich Skin: Why 1064nm Nd:YAG Is the Gold Standard",
+  title: "Laser Hair Removal on Melanin-Rich Skin: Why 1064 nm Nd:YAG Is Often Preferred",
   excerpt:
     "How clinical practitioners select laser parameters for melanin-rich skin, why long-pulsed 1064nm Nd:YAG is preferred for deeper tones, and how to lower the risk of burns and dark marks.",
   topic: "Laser Hair Reduction",
