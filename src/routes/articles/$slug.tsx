@@ -80,7 +80,7 @@ export const Route = createFileRoute("/articles/$slug")({
 });
 
 function articleText(text: string) {
-  const links = /\[([^\]\n]+)\]\((https:\/\/[^\s)]+|\/articles\/[a-z0-9-]+|\/consultation)\)/g;
+  const links = /\[([^\]\n]+)\]\((https:\/\/[^\s)]+|\/(?:articles|conditions|treatments)\/[a-z0-9-]+|\/about|\/consultation)\)/g;
   const parts = [];
   let start = 0;
   for (const match of text.matchAll(links)) {
