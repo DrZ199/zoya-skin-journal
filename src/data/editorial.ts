@@ -13,6 +13,15 @@ import microneedlingSessionsAcneScars from "@/data/articles/12-microneedling-ses
 
 import { credentials, instagramUrl } from "@/data/article-shared";
 
+export type ArticleFigure = {
+  src: string;
+  alt: string;
+  caption: string;
+  placementSectionId?: string;
+  width?: number;
+  height?: number;
+};
+
 export type Article = {
   slug: string;
   title: string;
@@ -21,6 +30,9 @@ export type Article = {
   topic: string;
   image: string;
   imageAlt?: string;
+  figures?: ArticleFigure[];
+  imageWidth?: number;
+  imageHeight?: number;
   keyTakeaways?: string[];
   directAnswer?: string;
   decisionRows?: { concern: string; typicalPlan: string; clinicalNote: string }[];
