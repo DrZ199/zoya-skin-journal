@@ -19,6 +19,7 @@ const article: Article = {
     category: microneedlingTopic,
     author: authorName,
     authorCredentials: credentials,
+    reviewedDate: "December 3, 2026",
         primaryKeyword: "is microneedling safe for dark skin",
     directAnswer: "Conventional microneedling can be considered for melanin-rich skin because it does not rely on thermal energy, but it is not free of pigment or scarring risk. Individual phototype, prior post-inflammatory hyperpigmentation, treatment intensity and healing history should guide preparation, device selection and follow-up.",
     decisionRows: [
