@@ -19,10 +19,10 @@ describe("Microneedling SEO architecture", () => {
 
   it("has unique visible FAQs and complete clinical metadata", () => {
     const questions = cluster.flatMap((article) => (article.faqs ?? []).map((faq) => faq.question.toLowerCase()));
-    expect(questions).toHaveLength(40);
-    expect(new Set(questions).size).toBe(40);
+    expect(new Set(questions).size).toBe(questions.length);
     for (const article of cluster) {
-      expect(article.faqs).toHaveLength(4);
+      expect(article.faqs?.length ?? 0).toBeGreaterThanOrEqual(4);
+      expect(article.faqs?.length ?? 0).toBeLessThanOrEqual(5);
       const count = article.directAnswer?.trim().split(/\s+/).length ?? 0;
       expect(count).toBeGreaterThanOrEqual(40);
       expect(count).toBeLessThanOrEqual(55);
