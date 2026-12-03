@@ -14,6 +14,7 @@ const article: Article = {
     topic: microneedlingTopic,
     image: "/images/journal/who-should-not-have-microneedling-clinical.svg",
     imageAlt: "Illustration of a clinical assessment checklist with active inflammation, infection and scarring risk symbols",
+    figures: [{"src":"/images/journal/table-contraindications-traffic-light.svg","alt":"Clinical triage framework for deferring treatment, medical assessment and individual clearance.","caption":"Figure 6. Clinical triage framework for deferring treatment, medical assessment and individual clearance.","placementSectionId":"relative-contraindications","width":1200,"height":700}],
     readMinutes: 7,
     date: publishDate,
     category: microneedlingTopic,

@@ -14,6 +14,7 @@ const article: Article = {
     topic: microneedlingTopic,
     image: "/images/journal/microneedling-before-and-after-week-by-week-clinical.svg",
     imageAlt: "Illustrative microneedling results timeline from initial healing through six months of collagen remodelling; not patient photographs",
+    figures: [{"src":"/images/journal/timeline-healing-weeks.svg","alt":"Illustrative biological recovery timeline from early inflammation to gradual collagen remodelling; not a patient outcome.","caption":"Figure 3. Illustrative biological recovery timeline from early inflammation to gradual collagen remodelling; not a patient outcome.","placementSectionId":"timeline","width":1200,"height":700}],
     readMinutes: 7,
     date: publishDate,
     category: microneedlingTopic,

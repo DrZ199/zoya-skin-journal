@@ -14,6 +14,7 @@ const article: Article = {
     topic: microneedlingTopic,
     image: "/images/journal/is-microneedling-safe-for-dark-skin-clinical.svg",
     imageAlt: "Illustration of skin cross-sections with varied epidermal pigmentation and a shield representing pigment-risk assessment",
+    figures: [{"src":"/images/journal/matrix-fitzpatrick-safety.svg","alt":"Comparison of mechanical and thermal injury and individual pigment-risk assessment across skin phototypes.","caption":"Figure 4. Comparison of mechanical and thermal injury and individual pigment-risk assessment across skin phototypes.","placementSectionId":"clinical-2","width":1200,"height":700}],
     readMinutes: 4,
     date: publishDate,
     category: microneedlingTopic,

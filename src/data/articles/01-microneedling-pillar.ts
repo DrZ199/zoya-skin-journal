@@ -14,6 +14,7 @@ const article: Article = {
     topic: microneedlingTopic,
     image: "/images/journal/microneedling-benefits-sessions-recovery-results-clinical.svg",
     imageAlt: "Illustration of a microneedling pen creating controlled microchannels in a skin cross-section with collagen fibres below",
+    figures: [{"src":"/images/journal/diagram-collagen-remodelling.svg","alt":"Schematic of skin microchannels and the gradual wound-healing and collagen remodelling response.","caption":"Figure 1. Schematic of skin microchannels and the gradual wound-healing and collagen remodelling response.","placementSectionId":"what-is-microneedling","width":1200,"height":700}],
     readMinutes: 8,
     date: publishDate,
     category: microneedlingTopic,

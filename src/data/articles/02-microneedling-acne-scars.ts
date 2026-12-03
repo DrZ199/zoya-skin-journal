@@ -14,6 +14,7 @@ const article: Article = {
     topic: microneedlingTopic,
     image: "/images/journal/microneedling-for-acne-scars-how-many-sessions-clinical.svg",
     imageAlt: "Illustration of depressed acne scars with a sequence of three to six treatment sessions spaced four to six weeks apart",
+    figures: [{"src":"/images/journal/infographic-scar-types-depth.svg","alt":"Atrophic scar morphology: narrow ice pick, defined boxcar and broad rolling scars; treatment depth is individualised.","caption":"Figure 2. Atrophic scar morphology: narrow ice pick, defined boxcar and broad rolling scars; treatment depth is individualised.","placementSectionId":"factors","width":1200,"height":700}],
     readMinutes: 5,
     date: publishDate,
     category: microneedlingTopic,

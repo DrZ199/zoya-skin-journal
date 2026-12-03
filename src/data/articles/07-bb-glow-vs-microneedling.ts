@@ -14,6 +14,7 @@ const article: Article = {
     topic: microneedlingTopic,
     image: "/images/journal/bb-glow-vs-microneedling-clinical.svg",
     imageAlt: "Side-by-side clinical schematic comparing pigment-containing BB Glow with conventional medical microneedling without pigment",
+    figures: [{"src":"/images/journal/comparison-clinical-bbglow.svg","alt":"Comparison of conventional medical microneedling and cosmetic pigment introduction; regulatory status varies by product and jurisdiction.","caption":"Figure 7. Comparison of conventional medical microneedling and cosmetic pigment introduction; regulatory status varies by product and jurisdiction.","placementSectionId":"clinical-1","width":1200,"height":700}],
     readMinutes: 4,
     date: publishDate,
     category: microneedlingTopic,

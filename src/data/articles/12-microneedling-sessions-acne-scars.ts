@@ -20,6 +20,7 @@ const article: Article = {
   topic: "Microneedling",
   image: "/images/journal/microneedling-sessions-acne-scars-clinical.svg",
   imageAlt: "Clinical cross-section comparing narrow deep ice pick scars, sharply edged boxcar scars and broad tethered rolling scars",
+  figures: [{"src":"/images/journal/matrix-sessions-by-severity.svg","alt":"Scar-directed treatment planning matrix; modality and session count depend on individual assessment.","caption":"Figure 12. Scar-directed treatment planning matrix; modality and session count depend on individual assessment.","placementSectionId":"why-type-matters","width":1200,"height":700}],
   readMinutes: 7,
   date: publishDate,
   category: "Microneedling",

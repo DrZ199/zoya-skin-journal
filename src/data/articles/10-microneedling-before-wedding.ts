@@ -19,6 +19,7 @@ const article: Article = {
   topic: "Bridal Skincare",
   image: "/images/journal/microneedling-before-wedding-clinical.svg",
   imageAlt: "Wedding calendar showing a consultation, recovery buffer and event date with wedding rings",
+  figures: [{"src":"/images/journal/timeline-wedding-countdown.svg","alt":"Illustrative event preparation schedule with reassessment and recovery buffer, not a fixed treatment plan.","caption":"Figure 10. Illustrative event preparation schedule with reassessment and recovery buffer, not a fixed treatment plan.","placementSectionId":"clinical-1","width":1200,"height":700}],
   readMinutes: 4,
   date: publishDate,
   category: "Bridal Skincare",

@@ -21,6 +21,7 @@ const article: Article = {
   topic: "Chemical Peels",
   image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=82",
   imageAlt: "Aesthetic clinician preparing a skin treatment for chemical peel consultation",
+  figures: [{"src":"/images/journal/diagram-peel-depths.svg","alt":"Schematic peel-depth categories and increasing potential for complications; not a concentration or treatment prescription.","caption":"Figure 8. Schematic peel-depth categories and increasing potential for complications; not a concentration or treatment prescription.","placementSectionId":"peel-depth-and-acid-choice","width":1200,"height":700}],
   readMinutes: 8,
   date: publishDate,
   category: "Chemical Peels",

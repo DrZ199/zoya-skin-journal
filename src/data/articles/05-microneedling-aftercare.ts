@@ -14,6 +14,7 @@ const article: Article = {
     topic: microneedlingTopic,
     image: "/images/journal/microneedling-aftercare-first-7-days-clinical.svg",
     imageAlt: "Illustration of gentle cleanser, moisturizer, sunscreen and a seven-day microneedling aftercare calendar",
+    figures: [{"src":"/images/journal/checklist-7day-aftercare.svg","alt":"Illustrative first-week barrier-care checklist; products and timing depend on clinical instructions.","caption":"Figure 5. Illustrative first-week barrier-care checklist; products and timing depend on clinical instructions.","placementSectionId":"day-1","width":1200,"height":700}],
     readMinutes: 8,
     date: publishDate,
     category: microneedlingTopic,
