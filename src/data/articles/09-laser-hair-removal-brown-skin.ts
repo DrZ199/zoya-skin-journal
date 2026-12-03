@@ -19,8 +19,8 @@ const article: Article = {
   excerpt:
     "How clinical practitioners select laser parameters for melanin-rich skin, why long-pulsed 1064nm Nd:YAG is preferred for deeper tones, and how to lower the risk of burns and dark marks.",
   topic: "Laser Hair Reduction",
-  image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1600&q=82",
-  imageAlt: "Woman with smooth skin in soft natural light, representing laser hair reduction",
+    image: "/images/journal/laser-hair-removal-brown-skin-pakistan.webp",
+    imageAlt: "Clinical editorial image accompanying laser hair reduction guidance for melanin-rich skin",
   figures: [{"src":"/images/journal/graph-laser-wavelength-absorption.svg","alt":"Qualitative wavelength comparison; Nd:YAG may reduce epidermal melanin absorption but burns and pigment changes remain possible.","caption":"Figure 9. Qualitative wavelength comparison; Nd:YAG may reduce epidermal melanin absorption but burns and pigment changes remain possible.","placementSectionId":"why-skin-and-hair-both-matter","width":1200,"height":700}],
   readMinutes: 8,
   date: publishDate,

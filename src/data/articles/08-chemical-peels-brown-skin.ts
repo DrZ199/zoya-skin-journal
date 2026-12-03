@@ -19,8 +19,8 @@ const article: Article = {
   excerpt:
     "Salicylic vs. glycolic vs. TCA safety on melanin-rich skin, pre-priming protocols to prevent PIH, and what to ask during a clinical peel consultation.",
   topic: "Chemical Peels",
-  image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=82",
-  imageAlt: "Aesthetic clinician preparing a skin treatment for chemical peel consultation",
+    image: "/images/journal/chemical-peels-pigmentation-brown-skin.webp",
+    imageAlt: "Clinical editorial image accompanying chemical peel guidance for pigmentation",
   figures: [{"src":"/images/journal/diagram-peel-depths.svg","alt":"Schematic peel-depth categories and increasing potential for complications; not a concentration or treatment prescription.","caption":"Figure 8. Schematic peel-depth categories and increasing potential for complications; not a concentration or treatment prescription.","placementSectionId":"peel-depth-and-acid-choice","width":1200,"height":700}],
   readMinutes: 8,
   date: publishDate,
