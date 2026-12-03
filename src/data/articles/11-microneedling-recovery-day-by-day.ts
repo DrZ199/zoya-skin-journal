@@ -18,6 +18,7 @@ const article: Article = {
   category: "Microneedling",
   author: authorName,
   authorCredentials: credentials,
+  reviewedDate: "December 3, 2026",
       primaryKeyword: "microneedling recovery stages day by day",
     directAnswer: "After microneedling, temporary redness, warmth, swelling and tightness may occur during the first few days, followed by mild dryness or flaking. Symptoms should generally improve rather than intensify. Recovery varies with treatment intensity and phototype; spreading redness, increasing pain, discharge or fever requires prompt medical assessment.",
     decisionRows: [
