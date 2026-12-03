@@ -2684,3 +2684,10 @@ html {
   .treatment-card .treatment-detail { display: flex; flex-wrap: wrap; gap: .4rem .75rem; white-space: normal; }
   .treatment-card .treatment-detail-pair { white-space: normal; min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
 }
+
+/* Editorial image system */
+.article-hero-wrapper { margin: 0; width: 100%; min-width: 0; }
+.article-hero-wrapper .article-hero-image { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; }
+.article-editorial-figure { margin: 1.75rem 0; padding: clamp(.5rem, 2vw, 1rem); background: #fdfcf7; border: 1px solid rgba(201,169,106,.25); border-radius: 8px; max-width: 100%; min-width: 0; }
+.article-editorial-figure img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 5px; }
+.article-editorial-figure figcaption { margin-top: .75rem; font-family: Georgia, serif; font-size: .95rem; line-height: 1.55; color: #2c2c2c; overflow-wrap: anywhere; }
