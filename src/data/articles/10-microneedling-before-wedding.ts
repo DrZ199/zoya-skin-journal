@@ -24,6 +24,7 @@ const article: Article = {
   category: "Bridal Skincare",
   author: authorName,
   authorCredentials: credentials,
+  reviewedDate: "December 3, 2026",
       primaryKeyword: "microneedling before wedding timeline",
     directAnswer: "Plan microneedling several months before a wedding or major event if scar or texture improvement is the goal. Allow time for assessment, a possible treatment series and unpredictable recovery. In the final four weeks, avoid initiating unfamiliar procedures when prolonged redness, flaking or pigment changes could compromise event-day comfort.",
     decisionRows: [
