@@ -19,6 +19,7 @@ const article: Article = {
     category: microneedlingTopic,
     author: authorName,
     authorCredentials: credentials,
+    reviewedDate: "December 3, 2026",
         primaryKeyword: "microneedling benefits and results",
     directAnswer: "Microneedling creates controlled micro-injuries that stimulate wound healing and collagen remodelling. It may improve selected atrophic acne scars, fine lines and texture over a series of treatments. Results and downtime vary with the indication, device, skin response and treatment intensity; permanent pore closure or complete scar removal should not be expected.",
     decisionRows: [
