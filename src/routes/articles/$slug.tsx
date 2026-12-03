@@ -80,6 +80,7 @@ export const Route = createFileRoute("/articles/$slug")({
 });
 
 function articleText(text: string) {
+  const emphasis = (value: string, base: number) => value.split(/(\*\*[^*\n]+\*\*)/g).map((part, index) => part.startsWith("**") && part.endsWith("**") ? <strong key={`bold-${base}-${index}`}>{part.slice(2, -2)}</strong> : part);
   const links = /\[([^\]\n]+)\]\((https:\/\/[^\s)]+|\/(?:articles|conditions|treatments)\/[a-z0-9-]+|\/about|\/consultation)\)/g;
   const parts = [];
   let start = 0;
@@ -89,11 +90,11 @@ function articleText(text: string) {
     const label = match[1];
     const href = match[2];
     if (offset === undefined || fullMatch === undefined || label === undefined || href === undefined) continue;
-    parts.push(text.slice(start, offset));
+    parts.push(...emphasis(text.slice(start, offset), start));
     parts.push(<a key={offset} href={href}>{label}</a>);
     start = offset + fullMatch.length;
   }
-  parts.push(text.slice(start));
+  parts.push(...emphasis(text.slice(start), start));
   return parts;
 }
 
