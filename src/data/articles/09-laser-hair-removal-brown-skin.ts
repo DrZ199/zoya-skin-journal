@@ -26,6 +26,7 @@ const article: Article = {
   category: "Laser Hair Reduction",
   author: authorName,
   authorCredentials: credentials,
+  reviewedDate: "December 3, 2026",
   primaryKeyword: "nd yag laser hair removal brown skin",
   directAnswer: "Long-pulsed 1064 nm Nd:YAG laser is often preferred for hair reduction in deeper phototypes because epidermal melanin absorbs less energy at this wavelength than at 755 nm Alexandrite or approximately 810 nm diode wavelengths. This reduces, but does not eliminate, burn and pigmentation risk; settings and cooling remain essential.",
   decisionRows: [
