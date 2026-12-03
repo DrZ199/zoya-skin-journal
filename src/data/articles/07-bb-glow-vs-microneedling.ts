@@ -19,6 +19,7 @@ const article: Article = {
     category: microneedlingTopic,
     author: authorName,
     authorCredentials: credentials,
+    reviewedDate: "December 3, 2026",
         primaryKeyword: "bb glow vs microneedling differences",
     directAnswer: "BB Glow introduces tinted products into or through superficially disrupted skin, whereas conventional medical microneedling aims to stimulate collagen remodelling through controlled mechanical injury. They are not interchangeable. Pigment reactions, infection and persistent discolouration are concerns with BB Glow, and device clearance does not establish the safety of infused cosmetic products.",
     decisionRows: [
