@@ -2,7 +2,7 @@
 // for Dr. Zoya Skin & Aesthetics.
 //
 // Authored for Fitzpatrick skin types III–VI with special focus on
-// South Asian / olive / brown skin considerations. Every entry is
+// diverse skin phototypes considerations. Every entry is
 // evidence-informed educational content, not a diagnosis or prescription.
 
 export type ConditionCategory =
@@ -82,9 +82,9 @@ export const skinConditions: SkinCondition[] = [
       "Genetic predisposition and thyroid dysfunction",
     ],
     fitzpatrickConsiderations:
-      "Melasma is significantly more prevalent and persistent in South Asian and brown skin because melanocytes in Fitzpatrick III–VI are inherently more reactive. Dermal melasma (deeper pigment) is harder to clear than epidermal melasma. Aggressive treatments like ablative lasers can cause post-inflammatory rebound darkening, so a gentle, staged approach is essential. Visible light, not just UV, triggers melanocytes in melanin-rich skin — tinted mineral SPF with iron oxides is strongly recommended.",
+      "Melasma is significantly more prevalent and persistent in melanin-rich skin because melanocytes in Fitzpatrick III–VI are inherently more reactive. Dermal melasma (deeper pigment) is harder to clear than epidermal melasma. Aggressive treatments like ablative lasers can cause post-inflammatory rebound darkening, so a gentle, staged approach is essential. Visible light, not just UV, triggers melanocytes in melanin-rich skin — tinted mineral SPF with iron oxides is strongly recommended.",
     inClinicTreatments: [
-      "Tailored chemical peels (mandelic, lactic, or modified Jessner — selected for brown skin)",
+      "Tailored chemical peels (mandelic, lactic, or modified Jessner — selected for melanin-rich skin)",
       "Q-switched and picosecond Nd:YAG laser (low-fluence, fractional)",
       "Microneedling with tranexamic acid infusion",
       "Mesotherapy with glutathione and vitamin C",
@@ -108,7 +108,7 @@ export const skinConditions: SkinCondition[] = [
     letter: "P",
     category: "Pigmentation & Melanin",
     shortDescription:
-      "Dark marks left after skin inflammation heals — the most common pigment concern in brown skin.",
+      "Dark marks left after skin inflammation heals — the most common pigment concern in melanin-rich skin.",
     clinicalOverview:
       "PIH is the darkening of skin following any inflammatory injury — acne, eczema, burns, abrasions, or aggressive treatments. In melanin-rich skin, the melanocyte response to inflammation is exaggerated, producing excess pigment that can linger for months. PIH is flat (not raised) and benign, but cosmetically distressing. It is distinct from scarring and often fades with time, though treatment accelerates clearing.",
     keyTriggers: [
@@ -118,15 +118,15 @@ export const skinConditions: SkinCondition[] = [
       "Hot waxing, threading trauma, and friction",
     ],
     fitzpatrickConsiderations:
-      "PIH is the single most common pigment concern in South Asian and brown skin and the number-one reason to avoid aggressive treatments. Melanin-rich skin (Fitzpatrick III–VI) reacts to injury by overproducing pigment, which is why ablative lasers, deep peels, and even harsh exfoliation can worsen pigmentation. The safest resurfacing approach for brown skin prioritises mechanical (microneedling) over heat-based (laser) modalities, always with strict sun protection.",
+      "PIH is a common pigment concern in melanin-rich skin and a reason to avoid unnecessarily aggressive treatments. Melanin-rich skin (Fitzpatrick III–VI) reacts to injury by overproducing pigment, which is why ablative lasers, deep peels, and even harsh exfoliation can worsen pigmentation. The safest resurfacing approach for melanin-rich skin prioritises mechanical (microneedling) over heat-based (laser) modalities, always with strict sun protection.",
     inClinicTreatments: [
-      "Microneedling (mechanical, no heat — ideal for brown skin)",
+      "Microneedling (mechanical, no heat — ideal for melanin-rich skin)",
       "Superficial mandelic or lactic acid peels",
       "Low-fluence Q-switched Nd:YAG laser",
       "PRP (platelet-rich plasma) to speed healing",
     ],
     atHomeManagement: [
-      "Azelaic acid 10–20% (safe for long-term use in brown skin)",
+      "Azelaic acid 10–20% (safe for long-term use in melanin-rich skin)",
       "Vitamin C serum in the morning",
       "Niacinamide 5–10% to reduce inflammation-driven pigment",
       "Tinted mineral SPF 50+ daily — sun deepens PIH",
@@ -149,7 +149,7 @@ export const skinConditions: SkinCondition[] = [
     shortDescription:
       "Localised flat brown patches from cumulative UV exposure, typically on face, hands, and chest.",
     clinicalOverview:
-      "Solar lentigines are benign, well-defined brown macules caused by localised proliferation of melanocytes after chronic sun exposure. Unlike a tan, they do not fade in winter. They appear on photo-exposed areas — face, dorsal hands, forearms, décolletage — and increase in number with age. In brown skin they can be deeper and more stubborn than in lighter skin.",
+      "Solar lentigines are benign, well-defined brown macules caused by localised proliferation of melanocytes after chronic sun exposure. Unlike a tan, they do not fade in winter. They appear on photo-exposed areas — face, dorsal hands, forearms, décolletage — and increase in number with age. In melanin-rich skin they can be deeper and more stubborn than in lighter skin.",
     keyTriggers: [
       "Chronic cumulative UV exposure",
       "Outdoor occupation or lifestyle without sun protection",
@@ -157,9 +157,9 @@ export const skinConditions: SkinCondition[] = [
       "Age — cumulative damage surfacing in the 40s and beyond",
     ],
     fitzpatrickConsiderations:
-      "In South Asian skin, sun spots can co-exist with melasma and PIH, making diagnosis important before treatment. Pigment-specific lasers that are safe on light skin (like 532nm KTP) carry a higher PIH risk on Fitzpatrick IV–VI and must be used cautiously. Picosecond lasers and low-fluence Q-switched Nd:YAG are generally safer for brown skin. Strict SPF prevents recurrence after treatment.",
+      "In melanin-rich skin, sun spots can co-exist with melasma and PIH, making diagnosis important before treatment. Pigment-specific lasers that are safe on light skin (like 532nm KTP) carry a higher PIH risk on Fitzpatrick IV–VI and must be used cautiously. Picosecond lasers and low-fluence Q-switched Nd:YAG are generally safer for melanin-rich skin. Strict SPF prevents recurrence after treatment.",
     inClinicTreatments: [
-      "Picosecond laser (safe for brown skin, lower PIH risk)",
+      "Picosecond laser (safe for melanin-rich skin, lower PIH risk)",
       "Low-fluence Q-switched Nd:YAG laser",
       "Mandelic or lactic acid chemical peels",
       "Cryotherapy for isolated spots (with caution on darker skin)",
@@ -185,7 +185,7 @@ export const skinConditions: SkinCondition[] = [
     shortDescription:
       "Velvety, darkened, thickened skin in skin folds — a visible marker of insulin resistance.",
     clinicalOverview:
-      "Acanthosis nigricans presents as symmetric, velvety, hyperpigmented plaques in skin folds — the neck, axillae, groin, and sometimes the knuckles. It is not a primary pigment disorder but a dermatological sign of insulin resistance, metabolic syndrome, or (less commonly) an endocrine tumour. It is highly prevalent in South Asian populations and is often the first visible marker of metabolic risk. Treatment of the underlying metabolic cause is the primary intervention.",
+      "Acanthosis nigricans presents as symmetric, velvety, hyperpigmented plaques in skin folds — the neck, axillae, groin, and sometimes the knuckles. It is not a primary pigment disorder but a dermatological sign of insulin resistance, metabolic syndrome, or (less commonly) an endocrine tumour. It may be a visible marker of metabolic risk. Treatment of the underlying metabolic cause is the primary intervention.",
     keyTriggers: [
       "Insulin resistance and type 2 diabetes",
       "Obesity and metabolic syndrome",
@@ -193,11 +193,11 @@ export const skinConditions: SkinCondition[] = [
       "Certain medications (systemic corticosteroids, niacin in high doses)",
     ],
     fitzpatrickConsiderations:
-      "Acanthosis nigricans is very common in South Asian and brown skin and is often mistaken for poor hygiene or 'dirt' that won't wash off. The darkening is not dirt — it is a metabolic and proliferative skin change. In brown skin the contrast can be more visible and cosmetically distressing. Lightening creams alone have limited effect; managing insulin resistance through diet, weight, and medical care is the most effective approach. The appearance improves as metabolic health improves.",
+      "Acanthosis nigricans is very common in melanin-rich skin and is often mistaken for poor hygiene or 'dirt' that won't wash off. The darkening is not dirt — it is a metabolic and proliferative skin change. In melanin-rich skin the contrast can be more visible and cosmetically distressing. Lightening creams alone have limited effect; managing insulin resistance through diet, weight, and medical care is the most effective approach. The appearance improves as metabolic health improves.",
     inClinicTreatments: [
       "Medical assessment for insulin resistance and metabolic health",
       "Keratolytic treatments (salicylic acid, urea) to reduce thickness",
-      "Topical retinoids (prescription-strength, carefully selected for brown skin)",
+      "Topical retinoids (prescription-strength, carefully selected for melanin-rich skin)",
       "Weight management and nutritional counselling",
     ],
     atHomeManagement: [
@@ -244,13 +244,13 @@ export const skinConditions: SkinCondition[] = [
     clinicalOverview:
       "Dark circles are multifactorial. The perceived darkness may be true pigment (melanin deposition in the lower eyelid skin), visible blood vessels through thin skin (vascular), a shadow cast by a tear-trough hollow (structural), or — most commonly — a combination. Correct treatment depends on identifying the dominant cause, which a clinician assesses during consultation. Generic 'dark circle creams' often fail because they do not address the underlying mechanism.",
     keyTriggers: [
-      "Genetic predisposition (common in South Asian skin)",
+      "Genetic predisposition",
       "Sleep deprivation and chronic stress",
       "Allergic rhinitis and eye rubbing (post-inflammatory pigment)",
       "Volume loss and thinning skin with age",
     ],
     fitzpatrickConsiderations:
-      "South Asian skin frequently has hereditary periorbital melanin deposition that appears from childhood. This pigment type responds slowly to topical tyrosinase inhibitors and is best managed with consistent, gentle brightening rather than aggressive peels (which risk PIH in the delicate peri-orbital area). The tear-trough hollow casts a shadow that mimics pigmentation — structural correction with dermal filler may be more effective than any cream if the darkness is actually a shadow.",
+      "Melanin-rich skin frequently has hereditary periorbital melanin deposition that appears from childhood. This pigment type responds slowly to topical tyrosinase inhibitors and is best managed with consistent, gentle brightening rather than aggressive peels (which risk PIH in the delicate peri-orbital area). The tear-trough hollow casts a shadow that mimics pigmentation — structural correction with dermal filler may be more effective than any cream if the darkness is actually a shadow.",
     inClinicTreatments: [
       "Hyaluronic acid dermal filler for structural tear-trough hollows",
       "Platelet-rich plasma (PRP) under the eyes",
@@ -288,10 +288,10 @@ export const skinConditions: SkinCondition[] = [
       "Humidity and sweating",
     ],
     fitzpatrickConsiderations:
-      "In South Asian skin, even comedonal acne leaves PIH after lesions resolve, so early and gentle treatment is critical. Harsh physical scrubs and high-strength salicylic acid can inflame the skin and trigger more pigment. Adapalene (a retinoid) is effective but must be introduced gradually in brown skin to avoid irritation-driven darkening. Do not pick or extract comedones at home — this is a leading cause of PIH and scarring in brown skin.",
+      "In melanin-rich skin, even comedonal acne leaves PIH after lesions resolve, so early and gentle treatment is critical. Harsh physical scrubs and high-strength salicylic acid can inflame the skin and trigger more pigment. Adapalene (a retinoid) is effective but must be introduced gradually in melanin-rich skin to avoid irritation-driven darkening. Do not pick or extract comedones at home — this is a leading cause of PIH and scarring in melanin-rich skin.",
     inClinicTreatments: [
       "Professional comedone extraction (sterile, by a clinician)",
-      "Salicylic acid chemical peels (low strength for brown skin)",
+      "Salicylic acid chemical peels (low strength for melanin-rich skin)",
       "Prescription topical retinoids (adapalene, tretinoin)",
       "Blue light therapy",
     ],
@@ -324,7 +324,7 @@ export const skinConditions: SkinCondition[] = [
       "High-glycaemic diet and dairy (in susceptible individuals)",
     ],
     fitzpatrickConsiderations:
-      "Cystic acne in South Asian skin almost invariably leaves PIH and atrophic scarring, which is why early systemic treatment is more urgent than in lighter skin. Never microneedle or laser over active cystic acne — this spreads infection and worsens scarring. Isotretinoin is highly effective but requires a 6-month wait after completion before any resurfacing treatment. Steroid injections into painful cysts can prevent scarring when done early by a clinician.",
+      "Cystic acne in melanin-rich skin may leave PIH and atrophic scarring, which makes timely assessment important across phototypes. Never microneedle or laser over active cystic acne — this spreads infection and worsens scarring. Isotretinoin is highly effective but requires procedure-specific assessment of timing and device guidance before resurfacing. Steroid injections into painful cysts can prevent scarring when done early by a clinician.",
     inClinicTreatments: [
       "Oral isotretinoin (dermatologist-prescribed and monitored)",
       "Intralesional corticosteroid injections for painful cysts",
@@ -332,7 +332,7 @@ export const skinConditions: SkinCondition[] = [
       "Oral antibiotics (short course, as part of a broader plan)",
     ],
     atHomeManagement: [
-      "Benzoyl peroxide 2.5–5% (patch-test first in brown skin)",
+      "Benzoyl peroxide 2.5–5% (patch-test first in melanin-rich skin)",
       "Topical retinoid (adapalene) — once inflammation subsides",
       "Gentle, non-stripping cleanser twice daily",
       "Low-glycaemic nutrition and adequate hydration",
@@ -360,7 +360,7 @@ export const skinConditions: SkinCondition[] = [
       "Genetic tendency toward poor wound healing",
     ],
     fitzpatrickConsiderations:
-      "In South Asian skin, atrophic scars almost always co-exist with PIH, so treatment must address both the texture and the pigment. Microneedling is the safest first-line resurfacing option for brown skin because it uses mechanical injury without heat, minimising pigment-rebound risk. Subcision (releasing tethered rolling scars) and TCA cross (for ice pick scars) can be used in brown skin but require an experienced clinician. Ablative fractional lasers carry higher PIH risk and are generally not first-line for Fitzpatrick IV–VI.",
+      "In melanin-rich skin, atrophic scars may co-exist with PIH, so treatment must address both the texture and the pigment. Microneedling is a possible resurfacing option for melanin-rich skin because it uses mechanical injury without heat, minimising pigment-rebound risk. Subcision (releasing tethered rolling scars) and TCA cross (for ice pick scars) can be used in melanin-rich skin but require an experienced clinician. Ablative fractional lasers carry higher PIH risk and are generally not first-line for Fitzpatrick IV–VI.",
     inClinicTreatments: [
       "Microneedling (3–6 sessions, 4–6 weeks apart)",
       "Microneedling with PRP for deeper scars",
@@ -392,7 +392,7 @@ export const skinConditions: SkinCondition[] = [
     shortDescription:
       "Visibly dilated pores and persistent oiliness, driven by genetics, hormones, and sebum overproduction.",
     clinicalOverview:
-      "Pore size is largely genetically determined and cannot be permanently 'shrunk' — but pores appear enlarged when they are congested with sebum and dead cells, or when surrounding skin loses elasticity with age. Excess sebum (seborrhoea) is driven by androgens and is common in the T-zones of South Asian skin. Effective management focuses on keeping pores clear and supporting surrounding skin firmness rather than promising pore closure.",
+      "Pore size is largely genetically determined and cannot be permanently 'shrunk' — but pores appear enlarged when they are congested with sebum and dead cells, or when surrounding skin loses elasticity with age. Excess sebum (seborrhoea) is driven by androgens and is common in the T-zones of melanin-rich skin. Effective management focuses on keeping pores clear and supporting surrounding skin firmness rather than promising pore closure.",
     keyTriggers: [
       "Genetic predisposition (family history of oily skin)",
       "Androgen-driven sebum production",
@@ -400,15 +400,15 @@ export const skinConditions: SkinCondition[] = [
       "Sun damage reducing dermal support around pores",
     ],
     fitzpatrickConsiderations:
-      "South Asian skin often has prominent T-zone sebum with visible pores on the nose and inner cheeks. Harsh astringents and high-strength acids, common in products marketed for oily skin, can strip the barrier and trigger compensatory oiliness or PIH. Niacinamide is particularly well-tolerated in brown skin for regulating sebum. Microneedling around pores improves texture safely in Fitzpatrick III–VI, whereas fractional lasers carry more pigment risk.",
+      "Melanin-rich skin often has prominent T-zone sebum with visible pores on the nose and inner cheeks. Harsh astringents and high-strength acids, common in products marketed for oily skin, can strip the barrier and trigger compensatory oiliness or PIH. Niacinamide is particularly well-tolerated in melanin-rich skin for regulating sebum. Microneedling around pores improves texture safely in Fitzpatrick III–VI, whereas fractional lasers carry more pigment risk.",
     inClinicTreatments: [
       "Microneedling to improve perifollicular texture",
       "Salicylic acid chemical peels",
-      "Nd:YAG laser for sebum reduction (low-fluence, for brown skin)",
+      "Nd:YAG laser for sebum reduction (low-fluence, for melanin-rich skin)",
       "PRP for overall texture refinement",
     ],
     atHomeManagement: [
-      "Niacinamide 5–10% serum (regulates sebum, well-tolerated in brown skin)",
+      "Niacinamide 5–10% serum (regulates sebum, well-tolerated in melanin-rich skin)",
       "Salicylic acid 2% cleanser or weekly leave-on",
       "Retinol (gradual introduction) to keep follicles clear",
       "Clay mask weekly on the T-zone",
@@ -437,7 +437,7 @@ export const skinConditions: SkinCondition[] = [
       "Overuse of active ingredients without recovery periods",
     ],
     fitzpatrickConsiderations:
-      "In South Asian skin, a damaged barrier increases PIH risk because irritants penetrate more easily and trigger melanocyte activity. Many brown-skin patients over-treat with layering multiple actives (retinol, vitamin C, acids, bleaching creams) and inadvertently worsen pigmentation through barrier damage. Recovery requires stopping all actives for 2–4 weeks and focusing purely on ceramide-rich barrier repair. This is often the most effective 'pigmentation treatment' for over-treated skin.",
+      "In melanin-rich skin, a damaged barrier increases PIH risk because irritants penetrate more easily and trigger melanocyte activity. Many brown-skin patients over-treat with layering multiple actives (retinol, vitamin C, acids, bleaching creams) and inadvertently worsen pigmentation through barrier damage. Recovery requires stopping all actives for 2–4 weeks and focusing purely on ceramide-rich barrier repair. This is often the most effective 'pigmentation treatment' for over-treated skin.",
     inClinicTreatments: [
       "Barrier infusion facials (hyaluronic acid, ceramides, peptides)",
       "Gentle, superficial hydrating peels (lactic acid, low strength)",
@@ -474,7 +474,7 @@ export const skinConditions: SkinCondition[] = [
       "Harsh household cleansers and detergents",
     ],
     fitzpatrickConsiderations:
-      "In South Asian skin, contact dermatitis frequently leaves PIH after the inflammation resolves, sometimes causing more cosmetic distress than the original rash. This makes prompt identification and avoidance of the trigger essential. Bleaching creams should never be used during or immediately after a dermatitis episode — they worsen inflammation and pigment rebound. Gentle, fragrance-free, ceramide-based care during recovery is the priority.",
+      "In melanin-rich skin, contact dermatitis frequently leaves PIH after the inflammation resolves, sometimes causing more cosmetic distress than the original rash. This makes prompt identification and avoidance of the trigger essential. Bleaching creams should never be used during or immediately after a dermatitis episode — they worsen inflammation and pigment rebound. Gentle, fragrance-free, ceramide-based care during recovery is the priority.",
     inClinicTreatments: [
       "Patch testing to identify allergens (allergic contact dermatitis)",
       "Topical corticosteroids (short course, clinician-prescribed)",
@@ -510,7 +510,7 @@ export const skinConditions: SkinCondition[] = [
       "Age-related decline in natural moisturising factors",
     ],
     fitzpatrickConsiderations:
-      "South Asian skin in arid or air-conditioned climates frequently develops dehydration that mimics fine lines and dullness. Many patients mistake this for the start of ageing and over-treat with retinoids, which worsens the dehydration. The solution is humectant layering (hyaluronic acid, glycerin) under a ceramide moisturiser — not more actives. In brown skin, dehydration also accentuates ashiness and uneven tone, which resolves rapidly once hydration is restored.",
+      "Melanin-rich skin in arid or air-conditioned climates frequently develops dehydration that mimics fine lines and dullness. Many patients mistake this for the start of ageing and over-treat with retinoids, which worsens the dehydration. The solution is humectant layering (hyaluronic acid, glycerin) under a ceramide moisturiser — not more actives. In melanin-rich skin, dehydration also accentuates ashiness and uneven tone, which resolves rapidly once hydration is restored.",
     inClinicTreatments: [
       "Hydrating mesotherapy (hyaluronic acid infusion)",
       "Superficial lactic acid peel (also a humectant)",
@@ -540,7 +540,7 @@ export const skinConditions: SkinCondition[] = [
     shortDescription:
       "Chronic facial redness, flushing, visible vessels, and sometimes acne-like bumps, triggered by heat and inflammation.",
     clinicalOverview:
-      "Rosacea is a chronic inflammatory facial dermatosis with four subtypes. Erythematotelangiectatic rosacea causes persistent central facial redness and visible vessels (telangiectasia). Papulopustular rosacea causes red papules and pustules mimicking acne but without comedones. Triggers include heat, spicy food, alcohol, stress, and sunlight. Rosacea is under-diagnosed in South Asian skin because redness is less visible against melanin, but the inflammation and discomfort are just as real.",
+      "Rosacea is a chronic inflammatory facial dermatosis with four subtypes. Erythematotelangiectatic rosacea causes persistent central facial redness and visible vessels (telangiectasia). Papulopustular rosacea causes red papules and pustules mimicking acne but without comedones. Triggers include heat, spicy food, alcohol, stress, and sunlight. Rosacea is under-diagnosed in melanin-rich skin because redness is less visible against melanin, but the inflammation and discomfort are just as real.",
     keyTriggers: [
       "Heat, hot drinks, and spicy foods",
       "Alcohol (especially red wine)",
@@ -548,15 +548,15 @@ export const skinConditions: SkinCondition[] = [
       "Stress and emotional flushing",
     ],
     fitzpatrickConsiderations:
-      "Rosacea is frequently missed in South Asian skin because erythema (redness) is masked by melanin. Instead of visible redness, patients may experience warmth, stinging, a dusky or violaceous hue, and papulopustular bumps. The misdiagnosis as 'acne' leads to inappropriate acne treatments that worsen rosacea. A clinician's assessment is important. Vascular lasers (e.g., Nd:YAG at appropriate settings) can treat visible vessels in brown skin, but settings must be adjusted to avoid PIH. Azelaic acid is safe and effective for papulopustular rosacea in Fitzpatrick III–VI.",
+      "Rosacea is frequently missed in melanin-rich skin because erythema (redness) is masked by melanin. Instead of visible redness, patients may experience warmth, stinging, a dusky or violaceous hue, and papulopustular bumps. The misdiagnosis as 'acne' leads to inappropriate acne treatments that worsen rosacea. A clinician's assessment is important. Vascular lasers (e.g., Nd:YAG at appropriate settings) can treat visible vessels in melanin-rich skin, but settings must be adjusted to avoid PIH. Azelaic acid is safe and effective for papulopustular rosacea in Fitzpatrick III–VI.",
     inClinicTreatments: [
-      "Vascular laser (Nd:YAG, adjusted for brown skin)",
+      "Vascular laser (Nd:YAG, adjusted for melanin-rich skin)",
       "Prescription topical metronidazole or azelaic acid",
       "Low-dose oral therapy (dermatologist-prescribed)",
       "Gentle, fragrance-free skincare review",
     ],
     atHomeManagement: [
-      "Azelaic acid 10–15% (safe and effective in brown skin)",
+      "Azelaic acid 10–15% (safe and effective in melanin-rich skin)",
       "Niacinamide to support barrier and reduce flushing",
       "Mineral SPF 50+ — UV is a major trigger",
       "Identify and avoid personal triggers (keep a diary)",
@@ -584,11 +584,11 @@ export const skinConditions: SkinCondition[] = [
       "Trauma — aggressive squeezing, rubbing, or harsh extraction",
     ],
     fitzpatrickConsiderations:
-      "In South Asian skin, telangiectasias may appear less 'red' and more violaceous or dusky due to background melanin, but they are still visible and treatable. Vascular lasers (Nd:YAG at longer wavelengths) are safer for brown skin than shorter-wavelength lasers (KTP, pulsed dye) which carry PIH risk. Multiple sessions are usually needed. Sun protection is essential to prevent recurrence and post-treatment pigmentation.",
+      "In melanin-rich skin, telangiectasias may appear less 'red' and more violaceous or dusky due to background melanin, but they are still visible and treatable. Vascular lasers (Nd:YAG at longer wavelengths) are safer for melanin-rich skin than shorter-wavelength lasers (KTP, pulsed dye) which carry PIH risk. Multiple sessions are usually needed. Sun protection is essential to prevent recurrence and post-treatment pigmentation.",
     inClinicTreatments: [
       "Nd:YAG vascular laser (safe for Fitzpatrick III–VI)",
       "Electrocautery for fine individual vessels",
-      "IPL (with caution and lower settings in brown skin)",
+      "IPL (with caution and lower settings in melanin-rich skin)",
     ],
     atHomeManagement: [
       "Mineral SPF 50+ daily to prevent new vessel formation",
@@ -620,7 +620,7 @@ export const skinConditions: SkinCondition[] = [
       "Smoking and oxidative stress",
     ],
     fitzpatrickConsiderations:
-      "South Asian skin typically develops visible signs of ageing later than lighter skin due to higher melanin providing inherent UV protection, but the same preventative principles apply. Brown skin is prone to PIH from retinoids if introduced too aggressively — start with low-strength retinol twice weekly. Botulinum toxin is safe across all skin types and is the most effective treatment for dynamic wrinkles. Microneedling builds collagen without heat, making it ideal for Fitzpatrick III–VI.",
+      "Melanin-rich skin typically develops visible signs of ageing later than lighter skin due to higher melanin providing inherent UV protection, but the same preventative principles apply. Brown skin is prone to PIH from retinoids if introduced too aggressively — start with low-strength retinol twice weekly. Botulinum toxin is safe across all skin types and is the most effective treatment for dynamic wrinkles. Microneedling builds collagen without heat, making it ideal for Fitzpatrick III–VI.",
     inClinicTreatments: [
       "Botulinum toxin for dynamic wrinkles (forehead, glabella, crow's feet)",
       "Microneedling with PRP for collagen induction",
@@ -635,7 +635,7 @@ export const skinConditions: SkinCondition[] = [
       "Facial massage and gua sha for lymphatic drainage",
     ],
     whenToSeeDoctor:
-      "If lines are becoming static (visible at rest), if you want to discuss botulinum toxin or filler, or if retinoids are causing irritation or pigmentation in brown skin — book a consultation. A tailored plan balances efficacy with the specific needs of melanin-rich skin.",
+      "If lines are becoming static (visible at rest), if you want to discuss botulinum toxin or filler, or if retinoids are causing irritation or pigmentation in melanin-rich skin — book a consultation. A tailored plan balances efficacy with the specific needs of melanin-rich skin.",
     relatedTreatments: ["Microneedling", "Laser resurfacing"],
     relatedArticleSlugs: ["microneedling-benefits-sessions-recovery-results"],
   },
@@ -656,7 +656,7 @@ export const skinConditions: SkinCondition[] = [
       "Rapid weight loss and chronic stress",
     ],
     fitzpatrickConsiderations:
-      "Volume loss in South Asian skin may appear as a 'tired' look, shadowing under the eyes, or a loss of cheek definition before wrinkles become prominent. Dermal fillers (hyaluronic acid and biostimulatory) are safe across all Fitzpatrick types. Microneedling with PRP is an excellent collagen-stimulating option for brown skin, with minimal PIH risk. The key in brown skin is to avoid over-correction, which can look unnatural — a staged, conservative approach is ideal.",
+      "Volume loss in melanin-rich skin may appear as a 'tired' look, shadowing under the eyes, or a loss of cheek definition before wrinkles become prominent. Dermal fillers (hyaluronic acid and biostimulatory) are safe across all Fitzpatrick types. Microneedling with PRP is an excellent collagen-stimulating option for melanin-rich skin, with minimal PIH risk. The key in melanin-rich skin is to avoid over-correction, which can look unnatural — a staged, conservative approach is ideal.",
     inClinicTreatments: [
       "Hyaluronic acid dermal fillers (cheeks, tear troughs, temples)",
       "Biostimulatory treatments (collagen-stimulating)",
@@ -684,7 +684,7 @@ export const skinConditions: SkinCondition[] = [
     shortDescription:
       "Cumulative UV damage causing roughness, yellowing, broken vessels, and leathery texture on sun-exposed skin.",
     clinicalOverview:
-      "Photoaging is the visible result of cumulative UV exposure on skin over years — distinct from chronological ageing. It manifests as rough texture, fine and deep wrinkles, mottled pigmentation, broken capillaries, and a yellowed or leathery quality. Histologically, elastotic material replaces normal collagen in the dermis (solar elastosis). The face, neck, chest, and hands are most affected. Even in brown skin, where melanin provides partial protection, photoaging is the single largest preventable contributor to premature ageing.",
+      "Photoaging is the visible result of cumulative UV exposure on skin over years — distinct from chronological ageing. It manifests as rough texture, fine and deep wrinkles, mottled pigmentation, broken capillaries, and a yellowed or leathery quality. Histologically, elastotic material replaces normal collagen in the dermis (solar elastosis). The face, neck, chest, and hands are most affected. Even in melanin-rich skin, where melanin provides partial protection, photoaging is the single largest preventable contributor to premature ageing.",
     keyTriggers: [
       "Chronic cumulative UV exposure (UVA + UVB)",
       "Visible light (in melanin-rich skin)",
@@ -692,7 +692,7 @@ export const skinConditions: SkinCondition[] = [
       "Outdoor occupation or lifestyle",
     ],
     fitzpatrickConsiderations:
-      "While South Asian skin has inherent UV protection from higher melanin, visible light also drives pigmentation and photoaging in Fitzpatrick III–VI — making tinted mineral SPF with iron oxides especially important. Photoaging in brown skin presents more as mottled pigmentation (sun spots, uneven tone) than as the deep wrinkling seen in lighter skin. Treatments that are safe for brown skin include microneedling, superficial peels, and picosecond lasers. Ablative fractional lasers carry PIH risk and are generally not first-line.",
+      "While Melanin-rich skin has inherent UV protection from higher melanin, visible light also drives pigmentation and photoaging in Fitzpatrick III–VI — making tinted mineral SPF with iron oxides especially important. Photoaging in melanin-rich skin presents more as mottled pigmentation (sun spots, uneven tone) than as the deep wrinkling seen in lighter skin. Treatments that are safe for melanin-rich skin include microneedling, superficial peels, and picosecond lasers. Ablative fractional lasers carry PIH risk and are generally not first-line.",
     inClinicTreatments: [
       "Microneedling with PRP (collagen stimulation, no heat)",
       "Superficial chemical peels (mandelic, lactic)",
@@ -732,7 +732,7 @@ export const skinConditions: SkinCondition[] = [
       "Worsens in winter, improves in summer",
     ],
     fitzpatrickConsiderations:
-      "In South Asian skin, KP bumps frequently leave perifollicular PIH, giving the arms a 'spotty' or darkened appearance beyond the texture itself. Aggressive scrubs and physical exfoliation worsen this pigment. The safest approach for brown skin is chemical exfoliation (lactic or glycolic acid in a body lotion) combined with a urea-based moisturiser. Do not scrub. Improvement takes 6–8 weeks of consistency.",
+      "In melanin-rich skin, KP bumps frequently leave perifollicular PIH, giving the arms a 'spotty' or darkened appearance beyond the texture itself. Aggressive scrubs and physical exfoliation worsen this pigment. The safest approach for melanin-rich skin is chemical exfoliation (lactic or glycolic acid in a body lotion) combined with a urea-based moisturiser. Do not scrub. Improvement takes 6–8 weeks of consistency.",
     inClinicTreatments: [
       "Salicylic or glycolic acid body peels",
       "Laser hair removal (reduces follicular plugging from coarse hair)",
@@ -768,7 +768,7 @@ export const skinConditions: SkinCondition[] = [
       "Improper hair removal technique — plucking, threading, waxing",
     ],
     fitzpatrickConsiderations:
-      "PFB is one of the most common skin concerns in South Asian skin and the leading cause of 'beard bumps' and dark neck pigmentation. The chronic inflammation produces stubborn PIH that often bothers patients more than the bumps themselves. The most effective treatment is laser hair reduction (Nd:YAG or diode, both safe for brown skin) — by reducing hair growth, it eliminates the ingrown-hair cycle. Until then, switch to single-blade razors or clipper shaving, shave with the grain, and use salicylic acid to prevent plugging.",
+      "PFB is one of the most common skin concerns in melanin-rich skin and the leading cause of 'beard bumps' and dark neck pigmentation. The chronic inflammation produces stubborn PIH that often bothers patients more than the bumps themselves. The most effective treatment is laser hair reduction (Nd:YAG or diode, both safe for melanin-rich skin) — by reducing hair growth, it eliminates the ingrown-hair cycle. Until then, switch to single-blade razors or clipper shaving, shave with the grain, and use salicylic acid to prevent plugging.",
     inClinicTreatments: [
       "Nd:YAG or diode laser hair removal (safe for Fitzpatrick III–VI)",
       "Topical antibiotic or antibacterial wash for active folliculitis",

@@ -53,7 +53,7 @@ function TreatmentsIndexPage() {
       <PageIntro
         eyebrow="IN-CLINIC TREATMENTS"
         title="Treatments, considered."
-        description="A focused portfolio of evidence-informed in-clinic treatments, calibrated for South Asian, olive, and brown skin (Fitzpatrick III–VI). Every protocol is reviewed by Dr. Zoya Arshad and tailored to your skin type, history, and goals in a one-to-one consultation."
+        description="A focused portfolio of evidence-informed in-clinic treatments, calibrated for diverse skin phototypes and melanin-rich skin (Fitzpatrick III–VI). Every protocol is reviewed by Dr. Zoya Arshad and tailored to your skin type, history, and goals in a one-to-one consultation."
       />
 
       {/* ── Treatment catalogue ── */}
@@ -74,8 +74,7 @@ function TreatmentsIndexPage() {
         <p className="authorship-credentials">{treatmentsReviewer.credentials}</p>
         <p className="authorship-note">
           This treatment library is written for general educational purposes and focuses
-          on the considerations of Fitzpatrick skin types III–VI, including South Asian,
-          olive, and brown skin. It is not a prescription and not a substitute for an
+          on the considerations of Fitzpatrick skin types III–VI, including melanin-rich skin and Fitzpatrick phototypes III–VI. It is not a prescription and not a substitute for an
           individual medical consultation.
         </p>
       </section>
@@ -88,7 +87,7 @@ function TreatmentsIndexPage() {
           <p>
             Book a clinical consultation and Dr. Zoya will map a personalised treatment
             plan to your skin type, concerns, and timeline — selecting depth, settings,
-            and session cadence for safe, lasting results.
+            and session cadence with attention to safety and realistic outcomes.
           </p>
         </div>
         <Link to="/consultation" className="button button-dark">

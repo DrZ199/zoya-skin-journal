@@ -83,7 +83,7 @@ const INGREDIENTS: ReadonlyArray<Ingredient> = [
     name: "Azelaic Acid",
     shortName: "Azelaic Acid",
     category: "Brightening",
-    description: "Treats pigmentation, rosacea, and acne — safe for long-term use in brown skin.",
+    description: "Treats pigmentation, rosacea, and acne — safe for long-term use in melanin-rich skin.",
   },
   {
     id: "benzoyl-peroxide",
@@ -162,7 +162,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Safe & Synergistic",
     icon: "check",
     rationale:
-      "Niacinamide and retinoids work beautifully together. Niacinamide actually reduces the irritation and barrier disruption that retinoids can cause, making the combination gentler and more effective — particularly valuable in brown skin.",
+      "Niacinamide and retinoids work beautifully together. Niacinamide actually reduces the irritation and barrier disruption that retinoids can cause, making the combination gentler and more effective — particularly valuable in melanin-rich skin.",
     applicationTip:
       "Apply niacinamide first, let it absorb for 1–2 minutes, then layer retinol on top. Both can be used in the PM.",
   },
@@ -202,7 +202,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Safe & Synergistic",
     icon: "check",
     rationale:
-      "Hyaluronic acid buffers retinol's drying effects by drawing moisture into the skin. This is one of the best pairings for reducing retinol irritation in brown skin.",
+      "Hyaluronic acid buffers retinol's drying effects by drawing moisture into the skin. This is one of the best pairings for reducing retinol irritation in melanin-rich skin.",
     applicationTip:
       "Apply hyaluronic acid to damp skin first, then retinol, then a ceramide moisturiser to lock it in.",
   },
@@ -214,7 +214,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     rationale:
       "SPF is non-negotiable when using retinoids. Retinoids increase cell turnover, bringing fresh, UV-sensitive skin to the surface. Without SPF, retinoid use will worsen pigmentation in Fitzpatrick III–VI skin.",
     applicationTip:
-      "Retinol at night, mineral SPF 50+ every morning without fail. Tinted SPF with iron oxides is ideal for brown skin.",
+      "Retinol at night, mineral SPF 50+ every morning without fail. Tinted SPF with iron oxides is ideal for melanin-rich skin.",
   },
   // Retinoid + Ceramides → safe
   "ceramides|retinoid": {
@@ -222,9 +222,9 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Safe & Synergistic",
     icon: "check",
     rationale:
-      "Ceramides repair the barrier disruption that retinoids cause. This pairing reduces irritation, flaking, and PIH risk — essential for brown skin using retinoids.",
+      "Ceramides repair the barrier disruption that retinoids cause. This pairing reduces irritation, flaking, and PIH risk — essential for melanin-rich skin using retinoids.",
     applicationTip:
-      "Apply retinol first, then seal with a ceramide-rich moisturiser. This 'sandwich method' is ideal for sensitive or brown skin.",
+      "Apply retinol first, then seal with a ceramide-rich moisturiser. This 'sandwich method' is ideal for sensitive or melanin-rich skin.",
   },
   // Vitamin C + AHA/BHA → caution
   "aha-bha|vitamin-c": {
@@ -232,7 +232,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Caution — Both Exfoliate",
     icon: "alert",
     rationale:
-      "Vitamin C (L-ascorbic) and AHAs both have exfoliating properties and low pH. Together they can over-exfoliate and irritate brown skin, triggering PIH.",
+      "Vitamin C (L-ascorbic) and AHAs both have exfoliating properties and low pH. Together they can over-exfoliate and irritate melanin-rich skin, triggering PIH.",
     applicationTip:
       "Use vitamin C in the AM and AHA/BHA in the PM, or alternate days. Listen to your skin — if stinging occurs, separate further.",
   },
@@ -252,7 +252,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Safe & Synergistic",
     icon: "check",
     rationale:
-      "Vitamin C and azelaic acid are a powerful brightening duo for pigmentation in brown skin. They work via different pathways — vitamin C inhibits melanin transfer, azelaic inhibits tyrosinase.",
+      "Vitamin C and azelaic acid are a powerful brightening duo for pigmentation in melanin-rich skin. They work via different pathways — vitamin C inhibits melanin transfer, azelaic inhibits tyrosinase.",
     applicationTip:
       "Both in the AM under SPF, or vitamin C AM and azelaic PM if your skin is sensitive.",
   },
@@ -312,7 +312,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Safe & Synergistic",
     icon: "check",
     rationale:
-      "Niacinamide soothes the irritation that AHAs/BHAs can cause and helps restore the barrier after exfoliation. An excellent pairing for brown skin.",
+      "Niacinamide soothes the irritation that AHAs/BHAs can cause and helps restore the barrier after exfoliation. An excellent pairing for melanin-rich skin.",
     applicationTip:
       "Use AHA/BHA in the PM, then apply niacinamide after it absorbs, followed by moisturiser.",
   },
@@ -322,7 +322,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Caution — Both Exfoliate",
     icon: "alert",
     rationale:
-      "Azelaic acid has mild exfoliating properties. Combined with AHAs/BHAs, the cumulative exfoliation can irritate brown skin and trigger PIH.",
+      "Azelaic acid has mild exfoliating properties. Combined with AHAs/BHAs, the cumulative exfoliation can irritate melanin-rich skin and trigger PIH.",
     applicationTip:
       "AHA/BHA in the PM, azelaic acid in the AM. Or alternate nights if your skin is sensitive.",
   },
@@ -332,7 +332,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Caution — Double Drying",
     icon: "alert",
     rationale:
-      "Both are drying and irritating. Together they can severely compromise the barrier, especially in brown skin where dryness leads to PIH.",
+      "Both are drying and irritating. Together they can severely compromise the barrier, especially in melanin-rich skin where dryness leads to PIH.",
     applicationTip:
       "AHA/BHA one night, benzoyl peroxide the next. Use a ceramide moisturiser with both.",
   },
@@ -372,7 +372,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Safe & Synergistic",
     icon: "check",
     rationale:
-      "Ceramides repair the barrier after acid exfoliation. Essential for preventing PIH in brown skin after AHA/BHA use.",
+      "Ceramides repair the barrier after acid exfoliation. Essential for preventing PIH in melanin-rich skin after AHA/BHA use.",
     applicationTip:
       "Apply AHA/BHA, wait 2–3 minutes, then a ceramide-rich moisturiser to seal and repair.",
   },
@@ -382,7 +382,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Safe & Synergistic",
     icon: "check",
     rationale:
-      "A powerhouse brightening and calming duo for brown skin. Both reduce pigmentation via different pathways and both are anti-inflammatory.",
+      "A powerhouse brightening and calming duo for melanin-rich skin. Both reduce pigmentation via different pathways and both are anti-inflammatory.",
     applicationTip:
       "Both in the AM, or niacinamide AM and azelaic PM. Layer in order of thinnest to thickest.",
   },
@@ -392,7 +392,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Safe & Synergistic",
     icon: "check",
     rationale:
-      "Niacinamide reduces the dryness and irritation that benzoyl peroxide causes. A great acne-fighting combination for brown skin.",
+      "Niacinamide reduces the dryness and irritation that benzoyl peroxide causes. A great acne-fighting combination for melanin-rich skin.",
     applicationTip:
       "Benzoyl peroxide as a spot treatment, niacinamide as a full-face serum. Both in the PM.",
   },
@@ -432,7 +432,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Safe & Synergistic",
     icon: "check",
     rationale:
-      "Both rebuild the skin barrier. A foundational pairing for sensitive, over-treated, or brown skin.",
+      "Both rebuild the skin barrier. A foundational pairing for sensitive, over-treated, or melanin-rich skin.",
     applicationTip:
       "Niacinamide serum first, then ceramide moisturiser. Use AM and/or PM.",
   },
@@ -442,7 +442,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Caution — Both Drying",
     icon: "alert",
     rationale:
-      "Both can be drying. Together they may over-stripe the barrier in brown skin, risking PIH.",
+      "Both can be drying. Together they may over-stripe the barrier in melanin-rich skin, risking PIH.",
     applicationTip:
       "Azelaic in the AM, benzoyl peroxide in the PM. Use a ceramide moisturiser with both.",
   },
@@ -502,7 +502,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     label: "Safe & Synergistic",
     icon: "check",
     rationale:
-      "Hyaluronic acid rehydrates skin dried out by benzoyl peroxide. An important buffer for brown skin.",
+      "Hyaluronic acid rehydrates skin dried out by benzoyl peroxide. An important buffer for melanin-rich skin.",
     applicationTip:
       "Apply BP to clean skin, then hyaluronic acid, then moisturiser.",
   },
@@ -514,7 +514,7 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
     rationale:
       "SPF is essential with benzoyl peroxide — it can increase photosensitivity and the treated skin needs UV protection.",
     applicationTip:
-      "BP at night, SPF every morning. Tinted mineral SPF for brown skin.",
+      "BP at night, SPF every morning. Tinted mineral SPF for melanin-rich skin.",
   },
   // Benzoyl Peroxide + Ceramides → safe
   "benzoyl-peroxide|ceramides": {
@@ -777,6 +777,7 @@ function CompatibilityResultCard({
         </div>
       </div>
 
+      {result.status !== "safe" && <aside className="medical-note"><strong>Have complex active concerns?</strong><p>Discuss a personalised medical regimen with Dr. Zoya.</p><Link to="/consultation" search={{ concern: "Skin health or a condition" }} className="button button-dark">Book a consultation</Link></aside>}
       <div className="checker-result-actions">
         <Link to="/consultation" className="button button-dark">
           Book a personalised routine <ArrowRight aria-hidden="true" size={16} />

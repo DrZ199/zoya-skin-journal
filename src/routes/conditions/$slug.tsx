@@ -22,6 +22,7 @@ import {
   type ConditionExtension,
   type FitzpatrickSafetyRating,
 } from "@/data/conditions-extended";
+import { treatmentsData } from "@/data/treatments";
 import conditionsCss from "../../conditions.css?url";
 
 export const Route = createFileRoute("/conditions/$slug")({
@@ -44,7 +45,7 @@ export const Route = createFileRoute("/conditions/$slug")({
           {
             name: "description",
             content:
-              "The skin condition you are looking for could not be found. Browse the full A–Z skin library for South Asian, olive, and brown skin.",
+              "The skin condition you are looking for could not be found. Browse the full A–Z skin library for diverse skin phototypes.",
           },
           { property: "og:title", content: "Condition not found | Dr. Zoya Skin" },
         ],
@@ -52,8 +53,8 @@ export const Route = createFileRoute("/conditions/$slug")({
       };
     }
     const { condition } = loaderData;
-    const title = `${condition.name} in Brown & Olive Skin (Fitzpatrick III–VI) | Dr. Zoya Skin`;
-    const description = `${condition.shortDescription} Clinical guidance for South Asian, olive, and brown skin from Dr. Zoya Arshad.`;
+    const title = `${condition.name} (Clinical Guide) | Dr. Zoya Skin`;
+    const description = `${condition.shortDescription} Clinical guidance for diverse skin phototypes from Dr. Zoya Arshad.`;
     return {
       meta: [
         { title },
@@ -63,9 +64,10 @@ export const Route = createFileRoute("/conditions/$slug")({
         { property: "og:type", content: "article" },
         { name: "twitter:card", content: "summary_large_image" },
       ],
+      scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@graph": [{ "@type": "MedicalCondition", name: condition.name, alternateName: condition.medicalTerm, description: condition.shortDescription, associatedPathophysiology: condition.clinicalOverview, possibleTreatment: treatmentsData.filter(t => t.conditionsTreated.includes(condition.slug)).map(t => ({ "@type": "MedicalTherapy", name: t.name, url: `https://www.drzoyaskinaesthetics.com/treatments/${t.slug}` })) }, { "@type": "BreadcrumbList", itemListElement: ["Home", "Conditions", condition.name].map((name, index) => ({ "@type": "ListItem", position: index + 1, name, item: "https://www.drzoyaskinaesthetics.com" + ["/", "/conditions", `/conditions/${condition.slug}`][index] })) }] }) }],
       links: [
         { rel: "stylesheet", href: conditionsCss },
-        { rel: "canonical", href: `https://drzoyaskinaesthetics.com/conditions/${condition.slug}` },
+        { rel: "canonical", href: `https://www.drzoyaskinaesthetics.com/conditions/${condition.slug}` },
       ],
     };
   },
@@ -91,6 +93,7 @@ function ConditionDetailPage() {
       <TieredPathway extension={extension} />
       <KeyTriggers condition={condition} />
       <InClinicTreatments condition={condition} />
+      <RecommendedModalities condition={condition} />
       <AtHomeManagement condition={condition} />
       <WhenToSeeDoctor condition={condition} />
       <RelatedResources condition={condition} />
@@ -224,7 +227,7 @@ function TieredPathway({ extension }: { extension: ConditionExtension }) {
       <p className="condition-section-intro">
         A staged approach — always starting with barrier and sun protection,
         proceeding to in-clinic procedures only once the skin is stable, and
-        finishing with lifelong maintenance. Brown skin rewards patience.
+        finishing with lifelong maintenance. A measured approach helps minimise avoidable irritation.
       </p>
       <ol className="pathway-list">
         {extension.tieredClinicalPathway.map((step, index) => (
@@ -410,4 +413,10 @@ function ConditionSection({
       {children}
     </section>
   );
+}
+
+function RecommendedModalities({ condition }: { condition: SkinCondition }) {
+  const matches = treatmentsData.filter(t => t.conditionsTreated.includes(condition.slug));
+  if (!matches.length) return null;
+  return <section className="condition-section"><h2 className="condition-section-title">Recommended Clinical In-Clinic Modalities</h2><p>Options to discuss after diagnosis; suitability is individual.</p><ul className="related-links">{matches.map(t => <li key={t.slug}><Link to="/treatments/$slug" params={{ slug: t.slug }}>{t.name}</Link></li>)}</ul></section>;
 }

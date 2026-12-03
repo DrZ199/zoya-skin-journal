@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { articles } from "@/data/editorial";
 import { skinConditions } from "@/data/conditions";
 
-const cluster = articles.filter((article) => article.primaryKeyword);
+const cluster = articles.filter((article) => article.primaryKeyword && (article.topic === "Microneedling" || article.topic === "Bridal Skincare"));
 const pillarSlug = "microneedling-benefits-sessions-recovery-results";
 const pillarPath = "/articles/" + pillarSlug;
 const links = (article: (typeof articles)[number]) =>

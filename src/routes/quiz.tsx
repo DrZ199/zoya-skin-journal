@@ -141,7 +141,7 @@ export const Route = createFileRoute("/quiz")({
       {
         name: "description",
         content:
-          "A 5-question Fitzpatrick skin type and post-inflammatory hyperpigmentation (PIH) risk quiz, with melanin-aware guidance for South Asian, olive and brown skin.",
+          "A 5-question Fitzpatrick skin type and post-inflammatory hyperpigmentation (PIH) risk quiz, with melanin-aware guidance for diverse skin phototypes.",
       },
       { property: "og:title", content: "Fitzpatrick Skin Type & PIH Risk Quiz | Dr. Zoya Skin" },
       {
@@ -250,7 +250,7 @@ function QuizPage() {
           <p className="quiz-intro__lede">
             Five quick questions map your skin to a Fitzpatrick phototype and a
             post-inflammatory hyperpigmentation (PIH) risk profile — then offer
-            melanin-aware guidance tailored to South Asian, olive and brown skin.
+            melanin-aware guidance tailored to melanin-rich skin.
           </p>
 
           <ul className="quiz-intro__meta">
@@ -332,8 +332,8 @@ function QuizPage() {
           </div>
 
           <div className="quiz-results__actions">
-            <Link to="/consultation" className="quiz-button quiz-button--primary">
-              Book a personalised consultation <ArrowRight size={16} aria-hidden="true" />
+            <Link to="/consultation" search={{ concern: "Aesthetic treatment guidance", fitzpatrick: result.fitzpatrick.replace("Fitzpatrick Type ", "") }} className="quiz-button quiz-button--primary">
+              Book a consultation with Dr. Zoya for {result.fitzpatrick} <ArrowRight size={16} aria-hidden="true" />
             </Link>
             <button
               type="button"

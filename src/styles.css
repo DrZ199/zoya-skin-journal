@@ -2675,3 +2675,12 @@ html {
     transform: none;
   }
 }
+
+/* Keep catalogue metadata within narrow viewports without hiding overflow. */
+@media (max-width: 768px) {
+  .treatment-list { max-width: 100%; min-width: 0; }
+  .treatment-card { grid-template-columns: minmax(0, 1fr); gap: .65rem; min-width: 0; }
+  .treatment-card > * { grid-column: 1 / -1; min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+  .treatment-card .treatment-detail { display: flex; flex-wrap: wrap; gap: .4rem .75rem; white-space: normal; }
+  .treatment-card .treatment-detail-pair { white-space: normal; min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+}
