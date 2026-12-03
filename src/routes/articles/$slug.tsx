@@ -36,11 +36,11 @@ export const Route = createFileRoute("/articles/$slug")({
       { property: "og:type", content: "article" },
       ...(loaderData
         ? [
-            { property: "og:image", content: loaderData.article.image },
+            { property: "og:image", content: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href },
             { name: "author", content: loaderData.article.author ?? "Dr. Zoya Arshad" },
             { name: "twitter:title", content: loaderData.article.title },
             { name: "twitter:description", content: loaderData.article.excerpt },
-            { name: "twitter:image", content: loaderData.article.image },
+            { name: "twitter:image", content: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href },
           ]
         : [{ name: "robots", content: "noindex" }]),
       { name: "twitter:card", content: "summary_large_image" },
@@ -60,7 +60,7 @@ export const Route = createFileRoute("/articles/$slug")({
             ...(Number.isFinite(Date.parse(loaderData.article.date)) ? { datePublished: new Date(loaderData.article.date).toISOString().slice(0, 10) } : {}),
             author: { "@type": "Person", name: loaderData.article.author ?? "Dr. Zoya Arshad", jobTitle: loaderData.article.authorCredentials, url: "https://www.drzoyaskinaesthetics.com/about" },
             ...(loaderData.article.reviewedDate ? { reviewedBy: { "@type": "Person", name: "Dr. Zoya Arshad", url: "https://www.drzoyaskinaesthetics.com/about" } } : {}),
-            image: loaderData.article.image,
+            image: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href,
             ...(loaderData.article.primaryKeyword ? { about: { "@type": "MedicalProcedure", name: loaderData.article.topic === "Chemical Peels" ? "Chemical peel" : loaderData.article.topic === "Laser Hair Reduction" ? "Laser hair reduction" : "Microneedling" }, keywords: loaderData.article.primaryKeyword } : {})
           },
           { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.drzoyaskinaesthetics.com/" }, { "@type": "ListItem", position: 2, name: "Journal", item: "https://www.drzoyaskinaesthetics.com/articles" }, { "@type": "ListItem", position: 3, name: loaderData.article.title, item: `https://www.drzoyaskinaesthetics.com/articles/${loaderData.article.slug}` }] },
