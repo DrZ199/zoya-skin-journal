@@ -37,10 +37,14 @@ export const Route = createFileRoute("/articles/$slug")({
       ...(loaderData
         ? [
             { property: "og:image", content: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href },
+            { property: "og:image:alt", content: loaderData.article.imageAlt ?? loaderData.article.title },
+            ...(loaderData.article.imageWidth && loaderData.article.imageHeight ? [{ property: "og:image:width", content: String(loaderData.article.imageWidth) }, { property: "og:image:height", content: String(loaderData.article.imageHeight) }] : []),
+            { name: "robots", content: "max-image-preview:large" },
             { name: "author", content: loaderData.article.author ?? "Dr. Zoya Arshad" },
             { name: "twitter:title", content: loaderData.article.title },
             { name: "twitter:description", content: loaderData.article.excerpt },
             { name: "twitter:image", content: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href },
+            { name: "twitter:image:alt", content: loaderData.article.imageAlt ?? loaderData.article.title },
           ]
         : [{ name: "robots", content: "noindex" }]),
       { name: "twitter:card", content: "summary_large_image" },
@@ -78,6 +82,13 @@ export const Route = createFileRoute("/articles/$slug")({
   }),
   component: ArticleDetail,
 });
+
+function EditorialFigure({ fig }: { fig: import("@/data/editorial").ArticleFigure }) {
+  return <figure className="article-editorial-figure">
+    <img src={fig.src} alt={fig.alt} width={fig.width} height={fig.height} loading="lazy" decoding="async" />
+    <figcaption>{fig.caption}</figcaption>
+  </figure>;
+}
 
 function articleText(text: string) {
   const emphasis = (value: string, base: number) => value.split(/(\*\*[^*\n]+\*\*)/g).map((part, index) => part.startsWith("**") && part.endsWith("**") ? <strong key={`bold-${base}-${index}`}>{part.slice(2, -2)}</strong> : part);
@@ -158,7 +169,11 @@ function ArticleDetail() {
         </p>
       </header>
       {article.directAnswer ? <p className="article-direct-answer">{article.directAnswer}</p> : null}
-      <img className="article-hero-image" src={article.image} alt={article.imageAlt ?? ""} />
+      <figure className="article-hero-wrapper">
+        <img className="article-hero-image" src={article.image} alt={article.imageAlt ?? article.title}
+          width={article.imageWidth ?? 1200} height={article.imageHeight ?? 630}
+          loading="eager" fetchPriority="high" />
+      </figure>
       {article.keyTakeaways?.length ? (
         <aside className="key-takeaways" aria-label="Key takeaways">
           <strong>Key takeaways</strong>
@@ -202,6 +217,7 @@ function ArticleDetail() {
             <section id={section.id} key={section.id}>
               <h2>{section.title}</h2>
               {section.paragraphs.map(articleParagraph)}
+              {article.figures?.filter((fig) => fig.placementSectionId === section.id).map((fig) => <EditorialFigure key={fig.src} fig={fig} />)}
               {section.quote && (
                 <blockquote>
                   {section.quote}
@@ -210,6 +226,7 @@ function ArticleDetail() {
               )}
             </section>
           ))}
+          {article.figures?.filter((fig) => !fig.placementSectionId || !article.sections.some((section) => section.id === fig.placementSectionId)).map((fig) => <EditorialFigure key={fig.src} fig={fig} />)}
           {article.faqs?.length ? <section className="article-faqs" aria-labelledby="faqs"><h2 id="faqs">Frequently asked questions</h2>{article.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</section> : null}
           <aside className="consultation-callout"><strong>Need a personalised skin analysis?</strong><p>Microneedling suitability depends on your skin, history and treatment goal. <Link to="/consultation">Book a consultation with Dr. Zoya Arshad</Link>.</p></aside>
           <details className="references-details" id="references">
