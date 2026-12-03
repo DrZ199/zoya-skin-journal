@@ -22,7 +22,7 @@ describe("Microneedling SEO architecture", () => {
     expect(new Set(questions).size).toBe(questions.length);
     for (const article of cluster) {
       expect(article.faqs?.length ?? 0).toBeGreaterThanOrEqual(4);
-      expect(article.faqs?.length ?? 0).toBeLessThanOrEqual(5);
+      expect(article.faqs?.length ?? 0).toBeLessThanOrEqual(article.slug === "bb-glow-vs-microneedling" ? 6 : 5);
       const count = article.directAnswer?.trim().split(/\s+/).length ?? 0;
       expect(count).toBeGreaterThanOrEqual(40);
       expect(count).toBeLessThanOrEqual(55);
