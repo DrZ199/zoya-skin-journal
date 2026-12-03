@@ -26,6 +26,7 @@ const article: Article = {
   category: "Chemical Peels",
   author: authorName,
   authorCredentials: credentials,
+  reviewedDate: "December 3, 2026",
   primaryKeyword: "chemical peels for dark skin pigmentation",
   directAnswer: "Professionally selected superficial AHA or BHA peels may improve selected pigmentation concerns in Fitzpatrick III–VI skin. Medium and deep peels carry greater risks of burns, scarring and post-inflammatory hyperpigmentation. Diagnosis, acid concentration, exposure time, barrier health and sun protection determine suitability; no peel is universally safe.",
   decisionRows: [
