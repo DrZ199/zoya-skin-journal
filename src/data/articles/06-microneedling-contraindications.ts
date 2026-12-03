@@ -19,6 +19,7 @@ const article: Article = {
     category: microneedlingTopic,
     author: authorName,
     authorCredentials: credentials,
+    reviewedDate: "December 3, 2026",
         primaryKeyword: "who should not get microneedling contraindications",
     directAnswer: "Microneedling should be deferred over active infection, inflamed acne, open wounds or uncontrolled inflammatory skin disease. A history of keloids, impaired healing, immunosuppression, anticoagulant use or recent isotretinoin requires individual medical assessment. Do not stop prescribed medication or proceed with treatment without appropriate clinical clearance.",
     decisionRows: [
