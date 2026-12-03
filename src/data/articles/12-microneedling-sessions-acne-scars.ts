@@ -15,16 +15,17 @@ const scarReferences = [
 
 const article: Article = {
   slug: "microneedling-sessions-acne-scars",
-  title: "Atrophic Acne Scar Treatment: Icepick vs Boxcar vs Rolling Scars",
-  excerpt: "Understand acne scar morphology and why focal procedures, subcision or resurfacing may be selected instead of needling alone.",
+  title: "Atrophic Acne Scar Treatment: Ice Pick vs Boxcar vs Rolling Scars",
+  excerpt: "Ice pick, boxcar, and rolling scars need different treatments. Learn how each atrophic acne scar type is identified, what treatments work best, and what to expect.",
   topic: "Microneedling",
   image: "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1600&q=82",
   imageAlt: "Close-up healthy facial skin representing an individual acne-scar treatment plan",
-  readMinutes: 4,
+  readMinutes: 7,
   date: publishDate,
   category: "Microneedling",
   author: authorName,
   authorCredentials: credentials,
+  reviewedDate: "December 3, 2026",
       primaryKeyword: "microneedling for ice pick boxcar rolling scars",
     directAnswer: "Atrophic acne scars differ in architecture: icepick scars are narrow and deep, boxcar scars have defined edges, and rolling scars may be tethered beneath the skin. Microneedling may improve selected scars, but focal techniques, subcision or other resurfacing modalities can be more appropriate depending on morphology and pigment risk.",
     decisionRows: [
@@ -52,56 +53,143 @@ const article: Article = {
 ],
     faqs: [
   {
-    "question": "Does every rolling scar require subcision?",
-    "answer": "No. Subcision is considered when clinically significant tethering is present."
+    "question": "Which acne scar type is hardest to treat?",
+    "answer": "Deep ice pick scars are generally considered the most difficult, because they are narrow and extend deep into the skin, making them hard to fill with collagen alone."
   },
   {
-    "question": "Is RF microneedling better than conventional needling for boxcar scars?",
-    "answer": "Evidence and device settings vary; scar depth, pigment risk and treatment goals guide selection."
+    "question": "Can microneedling treat all types of atrophic scars?",
+    "answer": "Microneedling is most effective for shallow to moderate boxcar and rolling scars. It is usually less effective on its own for deep ice pick scars."
   },
   {
-    "question": "Can deep atrophic scars be removed with needling alone?",
-    "answer": "Complete removal is unlikely; deep scars often require targeted or combined treatment."
+    "question": "Do rolling scars need subcision?",
+    "answer": "Not always, but subcision is often important when rolling scars are tethered to the deeper tissue. A practitioner can assess this during consultation."
   },
   {
-    "question": "How can I distinguish an icepick scar from an enlarged pore?",
-    "answer": "Clinical examination assesses depth, shape and distribution; photographs alone may not establish the diagnosis."
+    "question": "How many treatments are typically needed?",
+    "answer": "This varies widely by scar type and severity. Many people need several sessions across a course of months, and some need a combination of treatments."
+  },
+  {
+    "question": "Are these treatments permanent?",
+    "answer": "Results from collagen-based treatments can be long-lasting, but they are not guaranteed to be permanent. Fillers are temporary, and new acne or sun damage can affect results over time."
   }
 ],
     sections: [
   {
-    "id": "clinical-1",
-    "title": "Identify scar morphology",
+    "id": "introduction",
+    "title": "Introduction",
     "paragraphs": [
-      "Icepick scars are narrow and deep; boxcar scars have sharply defined edges and variable depth; rolling scars create broader undulations. Mixed patterns are common. Flat pigment marks are not atrophic scars."
+      "Not all acne scars look the same, and that matters when it comes to treatment. Atrophic acne scars, the depressed scars that form when the skin loses tissue during healing, come in several distinct patterns. The three most common are ice pick, boxcar, and rolling scars. Each responds differently to treatment, and choosing the right approach depends on how deep, wide, and tethered the scar is. This guide explains how to tell these scar types apart, which treatments are typically used for each, and what realistic results look like."
     ]
   },
   {
-    "id": "clinical-2",
-    "title": "Select the modality",
+    "id": "what-are-atrophic-scars",
+    "title": "What Are Atrophic Acne Scars?",
     "paragraphs": [
-      "Deep icepick scars may require focal approaches such as clinician-performed TCA CROSS or punch techniques. Tethered rolling scars may benefit from subcision; shallow boxcar scars may respond to resurfacing or needling."
+      "Atrophic scars are the most common type of acne scar. They form when inflammation during an acne breakout damages the tissue beneath the skin, and the body does not produce enough new collagen to fully fill the gap during healing. The result is a depression in the skin's surface.",
+      "Atrophic scars are generally divided into three main types based on their shape, depth, and edges. Identifying the type is the first step in planning treatment, because a treatment that works well for one pattern may do little for another."
     ]
   },
   {
-    "id": "clinical-3",
-    "title": "Conventional versus RF needling",
+    "id": "three-types",
+    "title": "How to Tell the Three Types Apart",
     "paragraphs": [
-      "RF adds thermal energy and may be considered for selected scars, but introduces distinct risks. Neither method is automatically superior. Review [melanin-rich skin safety](/articles/is-microneedling-safe-for-dark-skin)."
+      "A dermatologist typically identifies scar type by examining the skin in good lighting and sometimes by stretching the skin gently to see how the scar responds.",
+      "**Ice pick scars** are narrow, sharp-edged depressions that look like small punctures. They are usually less than 2 millimeters across but can extend deep into the dermis. They often appear on the cheeks and are among the most difficult scars to treat.",
+      "**Boxcar scars** are broader, with well-defined, sharp vertical edges that resemble the shape of a box. They range from about 1.5 to 4 millimeters across, and their depth can be shallow or deep. Their defined edges make them more predictable to treat than ice pick scars.",
+      "**Rolling scars** are wide, shallow depressions with soft, sloping edges that give the skin a wave-like or undulating appearance. They are typically several millimeters across and are often most visible when light hits the skin at an angle. They are usually caused by fibrous bands tethering the skin to the deeper tissue below."
     ]
   },
   {
-    "id": "clinical-4",
-    "title": "Sequencing and reassessment",
+    "id": "why-type-matters",
+    "title": "Why the Type Matters for Treatment",
     "paragraphs": [
-      "Treat active acne before scar procedures. Assess morphology and pigment risk before planning combinations; see [session planning](/articles/microneedling-for-acne-scars-how-many-sessions) and [medical contraindications](/articles/who-should-not-have-microneedling)."
+      "Each scar type has a different underlying structure, and that determines how it responds to treatment. Ice pick scars often extend deep into the skin, so surface treatments alone rarely fill them. Boxcar scars respond well to treatments that stimulate collagen across their base and sides. Rolling scars are often caused by tethering, so they may need approaches that release the fibrous bands pulling the skin down, not just stimulate new collagen.",
+      "Understanding these differences helps set realistic expectations, since no single treatment will correct every scar equally well."
+    ]
+  },
+  {
+    "id": "ice-pick",
+    "title": "Treatments for Ice Pick Scars",
+    "paragraphs": [
+      "Ice pick scars are typically the most challenging. Because they are narrow and deep, they are difficult to fill with collagen alone.",
+      "**TCA CROSS.** Trichloroacetic acid applied directly into the scar in high concentration can stimulate tissue remodeling in a targeted way. It is commonly used for deep ice pick scars and is performed by trained clinicians.",
+      "**Punch excision.** For deep, well-defined ice pick scars, a small circular tool removes the scarred tissue, and the wound is then closed with a stitch or allowed to heal. Punch grafting, where a small graft fills the defect, may also be used in some cases.",
+      "**Fractional laser resurfacing.** Ablative or non-ablative fractional lasers can improve the surface and upper dermis, though deep ice pick scars often respond only partially.",
+      "**Microneedling.** Microneedling is generally less effective for deep ice pick scars on its own, but it may be used as part of a combined plan to improve surrounding texture.",
+      "Results with ice pick scars are often partial. Many people see meaningful softening rather than complete correction."
+    ]
+  },
+  {
+    "id": "boxcar",
+    "title": "Treatments for Boxcar Scars",
+    "paragraphs": [
+      "Boxcar scars respond to a wider range of treatments, particularly when their edges are well defined.",
+      "**Microneedling.** Microneedling stimulates collagen production across the base and walls of boxcar scars and is a common first-line option for shallow to moderate scars.",
+      "**Fractional laser resurfacing.** Fractional lasers can improve boxcar scar texture and depth, especially in combination with other treatments.",
+      "**Subcision.** For boxcar scars with tethering, subcision uses a fine needle or cannula to release the fibrous bands that anchor the scar to deeper tissue. This allows the depression to lift.",
+      "**Dermal fillers.** Filler can temporarily raise deeper boxcar scars. Because the effect is not permanent, it is usually used as part of a broader plan or for specific cases.",
+      "**Chemical peels.** Some peels can improve the surface of shallow boxcar scars, though they are rarely effective alone for deep ones.",
+      "**Punch techniques.** Punch excision or punch elevation can be used for deep, well-defined boxcar scars, particularly when other methods have not worked.",
+      "Boxcar scars often show good improvement with combined treatments, sometimes over several sessions."
+    ]
+  },
+  {
+    "id": "rolling",
+    "title": "Treatments for Rolling Scars",
+    "paragraphs": [
+      "Rolling scars are often the most responsive to treatment, particularly when tethering is addressed.",
+      "**Subcision.** Subcision is often the key treatment for rolling scars. By releasing the fibrous bands beneath the skin, it allows the surface to lift toward the level of the surrounding skin.",
+      "**Microneedling.** Serial microneedling stimulates collagen throughout the affected area and can soften the wave-like contour over several sessions.",
+      "**Fillers.** Dermal fillers can be used to lift and smooth rolling scars, particularly when combined with subcision.",
+      "**Combination therapy.** Many practitioners combine subcision with microneedling or fillers, since releasing the tethers and rebuilding collagen tend to work together.",
+      "**Fractional radiofrequency.** Radiofrequency devices can heat deeper tissue to encourage collagen remodeling and may be used in combination with other methods.",
+      "Rolling scars often improve significantly with a combined approach, although the exact result depends on how tethered the scar is."
+    ]
+  },
+  {
+    "id": "combined-plans",
+    "title": "How Treatment Plans Are Usually Combined",
+    "paragraphs": [
+      "Most people with acne scars benefit from a combined plan rather than a single treatment. A practitioner may use several techniques in one session or spread them across a course of treatment, adjusting as the skin responds. Common combinations include:",
+      "- Subcision followed by serial microneedling for rolling scars\n- Microneedling combined with fractional laser for boxcar scars\n- Punch excision with fillers or microneedling for deep ice pick scars\n- Chemical peels or radiofrequency as maintenance between sessions",
+      "Because each person's scarring is different, a plan that suits one person may not suit another."
+    ]
+  },
+  {
+    "id": "realistic-results",
+    "title": "What Realistic Results Look Like",
+    "paragraphs": [
+      "Atrophic acne scars rarely disappear completely. The realistic goal for most people is significant improvement in texture and depth, so that the skin looks more even, especially from a normal conversational distance and in everyday lighting.",
+      "Expect results to develop gradually. Subcision and fillers may show changes quickly, while collagen-based treatments often take several months to show their full effect. Deep ice pick scars typically show the least change, and rolling scars often show the most."
+    ]
+  },
+  {
+    "id": "practitioner",
+    "title": "Choosing the Right Practitioner",
+    "paragraphs": [
+      "Treatment for atrophic scars is most effective when performed by a qualified dermatologist or physician with experience in scar revision. Ask about their training, how they assess scar type, and which treatments they recommend for your specific scars. A good practitioner will explain the expected results, risks, and recovery time for each option, and will be honest about what cannot be fully corrected."
+    ]
+  },
+  {
+    "id": "risks",
+    "title": "Risks and Considerations",
+    "paragraphs": [
+      "All scar treatments carry some risk. Common concerns include temporary redness and swelling, bruising, and infection. Certain treatments can cause pigment changes, particularly in people with darker skin tones, and some may leave their own marks if not performed carefully. People with a history of keloid or hypertrophic scarring need specialist assessment before treatment. Anyone who has taken isotretinoin recently should discuss timing with their practitioner."
+    ]
+  },
+  {
+    "id": "final-thoughts",
+    "title": "Final Thoughts",
+    "paragraphs": [
+      "Ice pick, boxcar, and rolling scars each have distinct shapes and structures, and each responds to treatment differently. Ice pick scars are the most challenging, boxcar scars respond well to a range of options, and rolling scars often improve significantly when tethering is addressed. The most effective plan starts with an accurate assessment by a qualified professional, followed by a realistic, personalized combination of treatments.",
+      "This article is for general educational purposes and does not replace medical advice. Always consult a qualified dermatologist or physician before starting any scar treatment."
     ]
   },
   {
     "id": "clinical-next-steps",
-    "title": "Clinical next steps",
+    "title": "Further reading and consultation",
     "paragraphs": [
-      "For an overview of indications and limitations, read the [complete microneedling guide](/articles/microneedling-benefits-sessions-recovery-results). Read [about Dr. Zoya and her credentials](/about) or arrange a [clinical consultation](/consultation) to discuss individual suitability."
+      "Read the [complete microneedling guide](/articles/microneedling-benefits-sessions-recovery-results), [acne scar session planning](/articles/microneedling-for-acne-scars-how-many-sessions), [melanin-rich skin safety](/articles/is-microneedling-safe-for-dark-skin) and [medical contraindications](/articles/who-should-not-have-microneedling). Read [about Dr. Zoya and her credentials](/about) or arrange a [clinical consultation](/consultation)."
     ]
   }
 ],
