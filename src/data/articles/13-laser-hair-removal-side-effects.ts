@@ -122,7 +122,7 @@ const article: Article = {
       "id": "clinical-consultation",
       "title": "Further Reading and Consultation",
       "paragraphs": [
-        "Learn about [Dr. Zoya Arshad’s clinical qualifications](/about) or [schedule a clinical consultation](/consultation). Read the [Nd:YAG, diode and Alexandrite comparison](/articles/laser-hair-removal-melanin-rich-skin-ndyag) and the guide to [post-inflammatory hyperpigmentation](/conditions/post-inflammatory-hyperpigmentation).",
+        "Learn about [Dr. Zoya Arshad’s clinical qualifications](/about) or [schedule a clinical consultation](/consultation). Read the [complete laser hair removal physician guide](/articles/laser-hair-removal-guide-sessions-safety-results). Read the [Nd:YAG, diode and Alexandrite comparison](/articles/laser-hair-removal-melanin-rich-skin-ndyag) and the guide to [post-inflammatory hyperpigmentation](/conditions/post-inflammatory-hyperpigmentation).",
         "This article is for general educational purposes and does not replace individual medical advice."
       ]
     }
