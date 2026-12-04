@@ -11,6 +11,8 @@ import microneedlingBeforeWedding from "@/data/articles/10-microneedling-before-
 import microneedlingRecoveryDayByDay from "@/data/articles/11-microneedling-recovery-day-by-day";
 import microneedlingSessionsAcneScars from "@/data/articles/12-microneedling-sessions-acne-scars";
 
+import laserHairRemovalSideEffects from "@/data/articles/13-laser-hair-removal-side-effects";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -61,6 +63,7 @@ export const articles: Article[] = [
   bbGlowVsMicroneedling,
   chemicalPeelsBrownSkin,
   laserHairRemovalBrownSkin,
+  laserHairRemovalSideEffects,
   microneedlingBeforeWedding,
   microneedlingRecoveryDayByDay,
   microneedlingSessionsAcneScars,
