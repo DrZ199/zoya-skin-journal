@@ -15,20 +15,20 @@ const laserReferences = [
 
 const article: Article = {
   slug: "laser-hair-removal-melanin-rich-skin-ndyag",
-  title: "Laser Hair Removal on Melanin-Rich Skin: Why 1064 nm Nd:YAG Is Often Preferred",
-  excerpt: "Laser hair removal on melanin-rich skin requires careful device selection. Learn why 1064 nm Nd:YAG lasers are often preferred, how they work, and what to ask your provider.",
+  title: "Nd:YAG vs Diode vs Alexandrite Laser (2026) — Physician Guide",
+  excerpt: "Discover laser hair removal options for melanin-rich skin. A clinical comparison of Nd:YAG, Diode, and Alexandrite wavelengths by Dr. Zoya Arshad.",
   topic: "Laser Hair Reduction",
     image: "/images/journal/laser-hair-removal-brown-skin-pakistan.webp",
     imageAlt: "Clinical editorial image accompanying laser hair reduction guidance for melanin-rich skin",
   figures: [{"src":"/images/journal/graph-laser-wavelength-absorption.svg","alt":"Qualitative wavelength comparison; Nd:YAG may reduce epidermal melanin absorption but burns and pigment changes remain possible.","caption":"Figure 9. Qualitative wavelength comparison; Nd:YAG may reduce epidermal melanin absorption but burns and pigment changes remain possible.","placementSectionId":"why-skin-and-hair-both-matter","width":1200,"height":700}],
-  readMinutes: 8,
+  readMinutes: 7,
   date: publishDate,
   category: "Laser Hair Reduction",
   author: authorName,
   authorCredentials: credentials,
-  reviewedDate: "December 3, 2026",
-  primaryKeyword: "nd yag laser hair removal brown skin",
-  directAnswer: "Long-pulsed 1064 nm Nd:YAG laser is often preferred for hair reduction in deeper phototypes because epidermal melanin absorbs less energy at this wavelength than at 755 nm Alexandrite or approximately 810 nm diode wavelengths. This reduces, but does not eliminate, burn and pigmentation risk; settings and cooling remain essential.",
+  reviewedDate: "December 4, 2026",
+  primaryKeyword: "nd yag laser hair removal",
+  directAnswer: "Laser hair removal generally means long-term hair reduction rather than guaranteed complete removal. Long-pulsed 1064 nm Nd:YAG is often preferred for melanin-rich skin because epidermal melanin absorbs less energy at this wavelength than at 755 nm or 810 nm. Appropriate settings and cooling remain essential.",
   decisionRows: [
   {
     "concern": "1064 nm Nd:YAG",
@@ -54,24 +54,20 @@ const article: Article = {
 ],
   faqs: [
   {
-    "question": "Is 1064 nm safe for all skin tones?",
-    "answer": "It is generally considered the safest option among common hair removal lasers for darker skin, but no laser is risk-free. Safety depends on the device, settings, and operator skill."
+    "question": "Is the Nd:YAG laser truly safe for very dark skin (Fitzpatrick Type VI)?",
+    "answer": "Long-pulsed 1064 nm Nd:YAG is often preferred for phototypes V and VI because epidermal melanin absorbs less energy at this wavelength. Appropriate settings, cooling and clinician experience reduce but do not eliminate burn or pigmentation risk."
   },
   {
-    "question": "Will the 1064 nm laser work on dark hair?",
-    "answer": "Yes. It is effective on coarse, dark hair, which contains more melanin for the laser to target."
+    "question": "Why do some clinics claim Diode lasers are safe for all skin types?",
+    "answer": "Modern diode devices may incorporate effective cooling and adjustable settings. However, epidermal melanin absorption is higher than with 1064 nm Nd:YAG, so deeper phototypes require careful selection. No device guarantees safety."
   },
   {
-    "question": "Can I get laser hair removal on tanned skin?",
-    "answer": "Tanned skin increases the risk of burns and pigment changes. Most practitioners recommend waiting until the tan has faded."
+    "question": "How many Nd:YAG laser sessions are needed for permanent reduction?",
+    "answer": "Many patients require six to eight or more sessions, often spaced four to six weeks apart on the face and six to eight weeks or longer on the body. The schedule and degree of reduction depend on hair characteristics, body site, hormonal factors and individual response. Maintenance may be needed."
   },
   {
-    "question": "Why is my hair not falling out after a session?",
-    "answer": "Hair shedding may take up to several weeks, and not every follicle is in the active growth phase during a given session. Multiple sessions are normally required."
-  },
-  {
-    "question": "Is laser hair removal permanent?",
-    "answer": "Laser hair removal often produces long-term reduction rather than complete permanent removal. Some hair may return over time, and maintenance sessions may be needed."
+    "question": "Can I apply topical numbing cream before my Nd:YAG laser session?",
+    "answer": "Only if your treating clinician recommends it. Topical anaesthetics can mask discomfort and may cause systemic toxicity when applied excessively, especially over large areas. Device cooling may provide sufficient comfort for many patients."
   }
 ],
   sections: [
@@ -79,111 +75,72 @@ const article: Article = {
     "id": "introduction",
     "title": "Introduction",
     "paragraphs": [
-      "Laser hair removal is one of the most requested cosmetic treatments worldwide, but it has historically been less predictable for people with darker skin. Melanin, the pigment that gives skin its color, absorbs laser energy. In lighter skin, that absorption is directed at the hair follicle. In darker skin, more of the energy can be absorbed by the surrounding epidermis, raising the risk of burns, blistering, and pigment changes. This is why wavelength selection matters so much. The 1064 nm Nd:YAG laser is often preferred for melanin-rich skin because its longer wavelength is absorbed less by melanin. This guide explains the science, the trade-offs, and the questions to ask before treatment."
-    ]
-  },
-  {
-    "id": "why-skin-and-hair-both-matter",
-    "title": "Why Melanin Changes the Equation",
-    "paragraphs": [
-      "Laser hair removal works through selective photothermolysis. The laser emits light that is absorbed by a target chromophore, which in this case is melanin in the hair shaft and follicle. The absorbed energy heats the follicle and damages the structures that support hair growth.",
-      "The challenge is that the epidermis also contains melanin. In people with Fitzpatrick skin types IV to VI, epidermal melanin is more concentrated, which means some of the laser energy is absorbed in the skin's surface layers. This can cause unwanted heating, leading to:",
-      "- Burns or blistering\n- Post-inflammatory hyperpigmentation (darkening after inflammation)\n- Hypopigmentation (lightening of the treated area)\n- Scarring in some cases",
-      "Because of these risks, device choice and settings are as important as the number of sessions."
-    ]
-  },
-  {
-    "id": "wavelength",
-    "title": "What Makes 1064 nm Different",
-    "paragraphs": [
-      "Lasers are defined by their wavelength, measured in nanometers. Different wavelengths penetrate to different depths and are absorbed differently by melanin and other tissue components.",
-      "Longer wavelengths are absorbed less by melanin. The 1064 nm wavelength produced by the Nd:YAG laser (neodymium-doped yttrium aluminum garnet) is considerably longer than the wavelengths used by alexandrite (755 nm) or diode lasers (around 800 to 810 nm). Because less energy is absorbed by epidermal melanin, the laser can reach deeper into the skin and target the hair follicle with a lower risk of surface injury.",
-      "This makes the 1064 nm Nd:YAG a common first choice for patients with darker skin tones, particularly those with Fitzpatrick types V and VI."
-    ]
-  },
-  {
-    "id": "mechanism",
-    "title": "How the 1064 nm Nd:YAG Laser Works",
-    "paragraphs": [
-      "The Nd:YAG laser is a solid-state laser that produces infrared light. At 1064 nm, that light is largely invisible to the eye. Its energy penetrates into the dermis, where the hair follicle sits, and heats the follicle's growth structures.",
-      "Several features make it useful for melanin-rich skin:",
-      "- **Deeper penetration** allows the energy to reach follicles below the surface.\n- **Lower melanin absorption** reduces the energy absorbed by the epidermis.\n- **Cooling systems** are often built into the handpiece, helping protect the surface during each pulse.\n- **Adjustable pulse duration and fluence** allow the practitioner to tailor settings to the individual."
-    ]
-  },
-  {
-    "id": "pros-cons",
-    "title": "Pros and Cons of the 1064 nm Nd:YAG",
-    "paragraphs": [
-      "**Advantages**",
-      "- Lower risk of epidermal burns and pigment changes compared with shorter wavelengths\n- Suitable for darker skin types, including Fitzpatrick V and VI\n- Effective on coarse, dark hair with sufficient pigment\n- Built-in cooling in many devices improves comfort and safety",
-      "**Limitations**",
-      "- Generally less effective on very fine, light, or blonde hair, since there is less melanin for the laser to target\n- Sessions may be needed more times overall; spacing depends on the area and hair cycle\n- Results vary, and permanent reduction is usually gradual rather than complete in a few sessions\n- Treatment can still cause discomfort, and some patients experience temporary redness or swelling"
+      "Laser hair removal generally means long-term hair reduction rather than guaranteed complete removal. Long-pulsed 1064 nm Nd:YAG is often preferred for melanin-rich skin because epidermal melanin absorbs less energy at this wavelength than at 755 nm or 810 nm. Appropriate settings and cooling remain essential.",
+      "This physician guide compares Nd:YAG, diode and Alexandrite lasers, explains wavelength selection and outlines preparation, recovery and the risks patients should discuss before treatment."
     ]
   },
   {
     "id": "comparison",
-    "title": "Comparing Wavelengths for Darker Skin",
+    "title": "Quick Clinical Decision Matrix",
     "paragraphs": [
-      "Choosing a device involves balancing efficacy and safety. The table below summarizes how the main laser types are generally viewed for melanin-rich skin.",
-      "| Laser type | Wavelength | Melanin absorption | General suitability for darker skin |\n| --- | --- | --- | --- |\n| Alexandrite | 755 nm | High | Generally not preferred for darker skin |\n| Diode | 800 to 810 nm | Moderate | Used with caution and careful settings |\n| Nd:YAG | 1064 nm | Low | Often preferred for darker skin |",
-      "Suitability always depends on the specific device, settings, and clinician experience, so this comparison is a general guide rather than a rule."
+      "| Modality & wavelength | Typical phototypes | Relative epidermal melanin absorption | Recovery | Clinical considerations |\n| --- | --- | --- | --- | --- |\n| Alexandrite (755 nm) | I–III | Higher | Variable; often hours to a few days | Effective for suitably pigmented hair; generally not preferred in deeper phototypes |\n| Diode (around 810 nm) | I–IV, selected deeper phototypes | Intermediate | Variable | Requires individualised settings and effective cooling |\n| Nd:YAG (1064 nm) | I–VI, especially IV–VI | Lower | Variable | Often preferred in melanin-rich skin; burns and pigment changes remain possible |",
+      "The matrix is a general guide, not a device-specific treatment prescription."
+    ]
+  },
+  {
+    "id": "why-skin-and-hair-both-matter",
+    "title": "Clinical Mechanism and Cellular Pathway",
+    "paragraphs": [
+      "Laser hair removal operates on the principle of **selective photothermolysis**, pioneered by Anderson and Parrish. Light is preferentially absorbed by melanin within the hair shaft and follicle and converted to heat. Wavelength, pulse duration, fluence, spot size and cooling influence the balance between follicular injury and epidermal protection.",
+      "Melanin absorbs across a broad spectrum, with generally lower absorption at longer near-infrared wavelengths. At 755 nm and approximately 810 nm, epidermal melanin competes with follicular melanin for energy. This can increase the risk of burns, blistering and subsequent post-inflammatory hyperpigmentation (PIH) or hypopigmentation, particularly in melanin-rich or recently tanned skin.",
+      "The **1064 nm Nd:YAG laser** has lower relative melanin absorption and can penetrate more deeply. It does not bypass epidermal melanin entirely. Thermal injury to follicular structures can reduce subsequent hair growth, but not every follicle is permanently disabled.",
+      "Pulse duration is selected with reference to the thermal relaxation characteristics of the target and surrounding tissue. Longer pulses and effective cooling may improve epidermal protection in appropriate circumstances; settings depend on the specific device and patient."
+    ]
+  },
+  {
+    "id": "phototype-safety",
+    "title": "Fitzpatrick Phototype Safety and Complication Risk",
+    "paragraphs": [
+      "**Phototypes I–III:** Alexandrite and diode may be appropriate, depending on hair pigmentation and skin assessment. Recent tanning increases epidermal melanin and may warrant deferring treatment until the tan has faded.",
+      "**Phototypes IV–VI:** Long-pulsed Nd:YAG is often preferred. PIH can follow thermal injury or inflammation, and hypopigmentation is also possible. Device selection alone cannot eliminate these risks.",
+      "- **Photoprotection:** Avoid tanning and use broad-spectrum SPF 50+ on exposed skin.\n- **Pigment history:** Discuss previous PIH; prescription pigment treatments may be considered individually by a clinician, not as a routine pretreatment regimen.\n- **Test spots:** Ask about a conservative test spot and an appropriate observation interval before full treatment.",
+      "**Paradoxical hypertrichosis:** Fine facial and neck hair can occasionally grow more after laser or light treatment. Risk is influenced by site, hair characteristics and treatment factors; Nd:YAG does not eliminate it. A clinician should assess whether treating fine hair is appropriate."
     ]
   },
   {
     "id": "preparation",
-    "title": "Preparing for Treatment",
+    "title": "Clinical Treatment Protocol: Preparation and Procedure",
     "paragraphs": [
-      "Good preparation reduces risk and improves results.",
-      "- **Avoid sun exposure and tanning** for several weeks before treatment, since tanned skin increases the risk of complications.\n- **Stop topical retinoids and exfoliating acids** for several days beforehand, as directed.\n- **Shave the area** 24 hours before treatment, but do not wax, pluck, or use depilatory creams for several weeks, as directed by your provider.\n- **Disclose medications**, especially isotretinoin, photosensitizing drugs, and any recent oral retinoids.\n- **Tell your provider** about any history of keloids, cold sores, or pigment disorders such as melasma."
+      "**Phase 1: Preparation (weeks 1–4)**",
+      "- Avoid waxing, threading, plucking and epilation for approximately four to six weeks, as directed.\n- Shave the treatment area 12–24 hours beforehand if advised by your provider.\n- Discuss pausing topical retinoids, exfoliating acids and harsh scrubs before treatment.\n- Disclose medications, including photosensitising drugs and isotretinoin. Non-ablative hair removal may be considered individually; do not stop prescribed medicines without advice.",
+      "**Phase 2: In-clinic procedure**",
+      "The clinician assesses skin phototype, tanning, hair characteristics, medical history and previous reactions. The area is cleansed and baseline photographs may be taken with consent. Test spots and appropriate wavelength-specific eye protection are important safety measures.",
+      "Fluence, pulse duration, spot size, cooling and pulse placement must follow the specific device instructions and individual clinical assessment. Generic numerical settings are not interchangeable between devices. Contact cooling or cryogen cooling may protect the epidermis when used correctly.",
+      "**Phase 3: Immediate post-procedure**",
+      "Cool compresses and a bland, fragrance-free moisturiser may help relieve mild redness and swelling, if appropriate for the skin."
     ]
   },
   {
     "id": "recovery",
-    "title": "What to Expect During and After Treatment",
+    "title": "Post-Treatment Recovery and Day-by-Day Timeline",
     "paragraphs": [
-      "During a session, many people feel a snapping or stinging sensation, sometimes compared to a rubber band. Cooling devices and, when appropriate, topical numbing cream help manage discomfort.",
-      "Immediately afterward, the treated area may be red and slightly swollen for a few hours. Most people can resume normal activities the same day. Strict sun protection is essential, since sun exposure after treatment raises the risk of pigment changes.",
-      "Hair typically sheds over one to three weeks after a session. Because hair grows in cycles, several sessions spaced a few weeks apart are usually needed to target follicles in different growth phases."
+      "- **Day 1:** Mild perifollicular redness and swelling may occur. Use cool compresses as advised and avoid hot showers, saunas, strenuous exercise and friction while irritated.\n- **Days 2–3:** Redness should generally improve. Use gentle cleansing and fragrance-free moisturiser; avoid scrubbing irritated skin.\n- **Days 4–7:** Continue sun protection. Resume active skincare only once skin is fully calm and your provider agrees.\n- **Weeks 1–3:** Treated hairs commonly shed gradually; this may resemble regrowth. Shave between sessions rather than plucking or waxing, when skin has recovered.",
+      "Recovery varies by site, device and individual response."
     ]
   },
   {
-    "id": "sessions",
-    "title": "How Many Sessions Are Usually Needed?",
+    "id": "warning-signs",
+    "title": "When to Consult Your Physician",
     "paragraphs": [
-      "Most people need multiple sessions. Treatment is typically spaced several weeks apart, often four to eight weeks on the face and longer intervals on the body, depending on the area and hair growth cycle. Full courses commonly range from about six to ten sessions, although the exact number depends on hair thickness, color, body area, and individual response.",
-      "Some areas, such as the upper lip or underarms, may respond more quickly than areas with more stubborn hair growth."
-    ]
-  },
-  {
-    "id": "risks",
-    "title": "Common Risks and How They Are Managed",
-    "paragraphs": [
-      "Even with the 1064 nm Nd:YAG, risks exist, and a qualified provider will take steps to minimize them.",
-      "- **Pigment changes:** Test spots and conservative settings are used first, particularly on darker skin. Sun protection after treatment is essential.\n- **Blistering or burns:** Careful fluence selection, cooling, and skilled technique reduce this risk.\n- **Folliculitis:** Temporary bumps or irritation can occur and usually settle with gentle aftercare.\n- **Hypopigmentation:** Lighter patches can occur and may take months to resolve.",
-      "Always ask for a test patch before treating a large area, particularly if you have a history of pigment problems."
-    ]
-  },
-  {
-    "id": "provider",
-    "title": "What to Ask Your Provider",
-    "paragraphs": [
-      "When choosing a clinic, consider asking:",
-      "- Which laser device do you use, and why is it suitable for my skin type?\n- Have you treated patients with my Fitzpatrick skin type before?\n- Will you perform a test spot before the full treatment?\n- Which cooling method and settings will you use?\n- Who will perform the treatment, and what is their training?\n- What aftercare do you recommend, and when should I call you?"
-    ]
-  },
-  {
-    "id": "final-thoughts",
-    "title": "Final Thoughts",
-    "paragraphs": [
-      "The 1064 nm Nd:YAG laser is often preferred for melanin-rich skin because its longer wavelength is absorbed less by epidermal melanin, reducing the risk of surface injury and pigment change. It is not a perfect solution, and results depend on hair characteristics, device settings, and clinician skill. The most important steps are choosing an experienced provider, undergoing a thorough consultation, testing before full treatment, and protecting the skin from sun exposure afterward.",
-      "This article is for general educational purposes and does not replace medical advice. Always consult a qualified dermatologist or healthcare professional before undergoing laser treatment."
+      "Blistering, skin sloughing, severe or worsening burning pain, or dark crusting may indicate a burn. Stop treatment, cool the area with cool running water when practical (avoid ice), avoid irritating products and seek prompt medical assessment. Do not pop blisters. Clustered painful vesicles may indicate herpes simplex reactivation and warrant prompt evaluation. Extensive burns, eye symptoms or severe pain require urgent care."
     ]
   },
   {
     "id": "clinical-consultation",
-    "title": "Further reading and consultation",
+    "title": "Further Reading and Consultation",
     "paragraphs": [
-      "Explore the [treatment guide](/treatments/ndyag-laser), read [physician credentials](/about), or arrange a [clinical consultation](/consultation)."
+      "Learn more about [Dr. Zoya Arshad’s clinical qualifications](/about), explore the [Nd:YAG laser treatment guide](/treatments/ndyag-laser), or [arrange a clinical consultation](/consultation). Read about [post-inflammatory hyperpigmentation](/conditions/post-inflammatory-hyperpigmentation).",
+      "This article is for general educational purposes and does not replace individual medical advice."
     ]
   }
 ],
