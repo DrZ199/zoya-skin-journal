@@ -31,6 +31,8 @@ export type ArticleFigure = {
 export type Article = {
   slug: string;
   title: string;
+  seoTitle?: string;
+  guideDirectory?: { label: string; slug: string; section: string }[];
   primaryKeyword?: string;
   excerpt: string;
   topic: string;
@@ -47,7 +49,7 @@ export type Article = {
   readMinutes: number;
   date: string;
   category: string;
-  sections: { id: string; title: string; paragraphs: string[]; quote?: string }[];
+  sections: { id: string; title: string; paragraphs: string[]; subsections?: { id: string; title: string; paragraphs: string[] }[]; quote?: string }[];
   references: string[];
   author?: string;
   authorCredentials?: string;
