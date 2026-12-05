@@ -153,6 +153,8 @@ function ArticleDetail() {
     );
     destinations.set(path, publishedSlugs.has(guide.slug) ? path : match ? `/articles/${match.slug}` : guide.fallback);
   }
+  const referral = article.referralCard;
+  const referralHref = referral && destinations.get(`/articles/${referral.slug}`);
   const directHeading = article.directAnswerHeading ?? (directory ? "Direct answer: What is laser hair removal and how does it work?" : undefined);
   const renderParagraph = (paragraph: string) => articleParagraph(paragraph, destinations);
   const related = articles
@@ -190,6 +192,13 @@ function ArticleDetail() {
       </header>
       {directHeading && <h2 id="introduction">{directHeading}</h2>}
       {article.directAnswer ? <p className="article-direct-answer">{article.directAnswer}</p> : null}
+      {referral && referralHref && (
+        <aside className="clinical-warning" aria-label={referral.title}>
+          <strong>{referral.title}</strong>
+          <p>{referral.message}</p>
+          <a href={referralHref}>{referralHref.startsWith("/articles/") ? referral.label : referral.fallbackLabel}</a>
+        </aside>
+      )}
       {directory && (
         <nav className="key-takeaways" aria-label="Laser hair removal topics">
           <a href="#preparation">Pre-care</a>{" · "}
