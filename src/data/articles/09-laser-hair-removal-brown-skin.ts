@@ -6,10 +6,14 @@ import {
 } from "@/data/article-shared";
 
 const laserReferences = [
+  "Snast et al. Paradoxical hypertrichosis after laser and light therapy: systematic review and meta-analysis — https://pubmed.ncbi.nlm.nih.gov/34057666/",
+  "Long-pulsed Nd:YAG for pseudofolliculitis barbae in Fitzpatrick IV–VI — https://pubmed.ncbi.nlm.nih.gov/12140474/",
+  "Clinical review of test spotting and delayed skin responses — https://pmc.ncbi.nlm.nih.gov/articles/PMC2884928/",
+  "Overview of lasers in dermatology: optical penetration — https://doi.org/10.1117/12.375211",
+  "Gan and Graber. Laser hair removal: a review — https://laserspots.de/wp-content/uploads/2021/09/Gan_Laser-hair-removal-A-review_2013.pdf",
   "American Academy of Dermatology · Laser hair removal FAQs — https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs",
   "Laser and light treatments for hair reduction in Fitzpatrick skin types IV–VI — https://pubmed.ncbi.nlm.nih.gov/28791605/",
   "Laser-assisted hair removal for darker skin types — https://pubmed.ncbi.nlm.nih.gov/15113285/",
-  "Methods to overcome poor response and challenges of facial laser hair reduction — https://pmc.ncbi.nlm.nih.gov/articles/PMC9239120/",
   "American Academy of Dermatology · Preparing for laser hair removal — https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-preparation",
 ];
 
@@ -29,25 +33,15 @@ const article: Article = {
   author: authorName,
   authorCredentials: credentials,
   reviewedDate: "December 4, 2026",
+  directAnswerHeading: "Direct answer: Which laser wavelength is best for melanin-rich skin?",
+  faqHeading: "Frequently asked questions about Nd:YAG and diode lasers",
+  referencesHeading: "Clinical references and medical review",
+  relatedGuideLinks: [
+    { slug: "ipl-vs-laser-hair-removal", terms: ["ipl", "intense-pulsed-light"], fallback: "/articles/laser-hair-removal-guide-sessions-safety-results#comparison" },
+    { slug: "laser-hair-removal-ingrown-hairs-pseudofolliculitis-barbae", terms: ["pseudofolliculitis", "ingrown-hair", "ingrown-hairs"], fallback: "/conditions/folliculitis-pseudofolliculitis-barbae" },
+  ],
   primaryKeyword: "nd yag laser hair removal",
   directAnswer: "Laser hair removal generally means long-term hair reduction rather than guaranteed complete removal. Long-pulsed 1064 nm Nd:YAG is often preferred for melanin-rich skin because epidermal melanin absorbs less energy at this wavelength than at 755 nm or 810 nm. Appropriate settings and cooling remain essential.",
-  decisionRows: [
-  {
-    "concern": "1064 nm Nd:YAG",
-    "typicalPlan": "Often preferred in deeper phototypes",
-    "clinicalNote": "Requires appropriate settings and cooling"
-  },
-  {
-    "concern": "Diode",
-    "typicalPlan": "May suit selected patients",
-    "clinicalNote": "Epidermal melanin absorption and device settings matter"
-  },
-  {
-    "concern": "755 nm Alexandrite",
-    "typicalPlan": "Generally not preferred for deeper phototypes",
-    "clinicalNote": "Higher melanin absorption; individual assessment required"
-  }
-],
   clinicalWarning: "Seek prompt care for blistering, worsening pain, open skin or marked pigment changes after laser. Report new or increased hair growth around the treated area for reassessment; paradoxical hypertrichosis is not usually an emergency.",
   keyTakeaways: [
   "Nd:YAG reduces epidermal melanin absorption but does not bypass it completely.",
@@ -74,52 +68,52 @@ const article: Article = {
 ],
   sections: [
   {
-    "id": "introduction",
-    "title": "Introduction",
-    "paragraphs": [
-      "Laser hair removal generally means long-term hair reduction rather than guaranteed complete removal. Long-pulsed 1064 nm Nd:YAG is often preferred for melanin-rich skin because epidermal melanin absorbs less energy at this wavelength than at 755 nm or 810 nm. Appropriate settings and cooling remain essential.",
-      "This physician guide compares Nd:YAG, diode and Alexandrite lasers, explains wavelength selection and outlines preparation, recovery and the risks patients should discuss before treatment."
-    ]
-  },
-  {
     "id": "comparison",
-    "title": "Quick Clinical Decision Matrix",
+    "title": "Optical physics comparison: 755 nm vs 810 nm vs 1064 nm",
     "paragraphs": [
-      "| Modality & wavelength | Typical phototypes | Relative epidermal melanin absorption | Recovery | Clinical considerations |\n| --- | --- | --- | --- | --- |\n| Alexandrite (755 nm) | I–III | Higher | Variable; often hours to a few days | Effective for suitably pigmented hair; generally not preferred in deeper phototypes |\n| Diode (around 810 nm) | I–IV, selected deeper phototypes | Intermediate | Variable | Requires individualised settings and effective cooling |\n| Nd:YAG (1064 nm) | I–VI, especially IV–VI | Lower | Variable | Often preferred in melanin-rich skin; burns and pigment changes remain possible |",
-      "The matrix is a general guide, not a device-specific treatment prescription."
+      "| Modality & wavelength | Typical phototypes | Relative epidermal melanin absorption | Recovery | Clinical considerations | Risk of paradoxical hypertrichosis |\n| --- | --- | --- | --- | --- | --- |\n| Alexandrite (755 nm) | I–III | Higher | Variable; often hours to a few days | Effective for suitably pigmented hair; generally not preferred in deeper phototypes | Reported, especially on the face or neck |\n| Diode (around 810 nm) | I–IV, selected deeper phototypes | Intermediate | Variable | Requires individualised settings and effective cooling | Reported, especially on the face or neck |\n| Nd:YAG (1064 nm) | I–VI, especially IV–VI | Lower | Variable | Often preferred in melanin-rich skin; burns and pigment changes remain possible | Reported, especially on the face or neck |",
+      "Paradoxical hypertrichosis means increased hair growth in or near the treated area. A systematic review found that treatment site mattered more than device choice: cases clustered on the face and neck, with no clear risk difference by modality. Ask whether fine facial hair is a suitable target before booking.",
+      "If a clinic offers IPL, ask which device it uses. Intense pulsed light delivers a filtered band of wavelengths, whereas each laser in this table delivers a specific wavelength. See [how IPL compares with laser hair removal](/articles/ipl-vs-laser-hair-removal)."
     ]
   },
   {
     "id": "why-skin-and-hair-both-matter",
-    "title": "Clinical Mechanism and Cellular Pathway",
+    "title": "Why long-pulsed 1064 nm Nd:YAG spares more epidermal melanin",
     "paragraphs": [
       "Laser hair removal operates on the principle of **selective photothermolysis**, pioneered by Anderson and Parrish. Light is preferentially absorbed by melanin within the hair shaft and follicle and converted to heat. Wavelength, pulse duration, fluence, spot size and cooling influence the balance between follicular injury and epidermal protection.",
-      "Melanin absorbs across a broad spectrum, with generally lower absorption at longer near-infrared wavelengths. At 755 nm and approximately 810 nm, epidermal melanin competes with follicular melanin for energy. This can increase the risk of burns, blistering and subsequent post-inflammatory hyperpigmentation (PIH) or hypopigmentation, particularly in melanin-rich or recently tanned skin.",
-      "The **1064 nm Nd:YAG laser** has lower relative melanin absorption and can penetrate more deeply. It does not bypass epidermal melanin entirely. Thermal injury to follicular structures can reduce subsequent hair growth, but not every follicle is permanently disabled.",
-      "Pulse duration is selected with reference to the thermal relaxation characteristics of the target and surrounding tissue. Longer pulses and effective cooling may improve epidermal protection in appropriate circumstances; settings depend on the specific device and patient."
+      "The optical window used for hair reduction spans roughly 600–1100 nm. In this range, blood and water absorb relatively little light compared with their stronger absorption bands. Melanin still absorbs enough energy to heat a pigmented hair. Its absorption coefficient falls as wavelength increases, so at 1064 nm the same epidermal pigment absorbs less than at 810 or 755 nm.",
+      "Longer wavelengths also scatter less. Published optical estimates place 1064 nm light penetration at roughly 4–6 mm under some conditions, allowing light to reach follicles in the reticular dermis. Energy falls with depth, and the spot size and tissue affect delivery. The estimate does not predict the depth of thermal injury in an individual session.",
+      "For patients with coarse beard hair that repeatedly curves back into the skin, reducing the number of hairs can reduce razor bumps. Long-pulsed Nd:YAG has been studied for this purpose in Fitzpatrick IV–VI. Read about [pseudofolliculitis barbae and ingrown hairs](/articles/laser-hair-removal-ingrown-hairs-pseudofolliculitis-barbae)."
+    ]
+  },
+  {
+    "id": "diode",
+    "title": "Diode lasers (810 nm): when are they appropriate for deeper phototypes?",
+    "paragraphs": [
+      "An 810 nm diode can be an option for coarse, dark hair in selected patients across Fitzpatrick III–VI. Epidermal melanin absorbs more at 810 nm than at 1064 nm. For phototypes V–VI, ask why the clinician recommends diode for your skin, how the handpiece cools the surface and how they will assess a test spot. A recent tan or prior pigment change can alter that decision."
     ]
   },
   {
     "id": "phototype-safety",
-    "title": "Fitzpatrick Phototype Safety and Complication Risk",
+    "title": "Alexandrite lasers (755 nm): efficacy on fair skin and risk in melanin-rich skin",
     "paragraphs": [
-      "**Phototypes I–III:** Alexandrite and diode may be appropriate, depending on hair pigmentation and skin assessment. Recent tanning increases epidermal melanin and may warrant deferring treatment until the tan has faded.",
-      "**Phototypes IV–VI:** Long-pulsed Nd:YAG is often preferred. PIH can follow thermal injury or inflammation, and hypopigmentation is also possible. Device selection alone cannot eliminate these risks.",
-      "- **Photoprotection:** Avoid tanning and use broad-spectrum SPF 50+ on exposed skin.\n- **Pigment history:** Discuss previous PIH; prescription pigment treatments may be considered individually by a clinician, not as a routine pretreatment regimen.\n- **Test spots:** Ask about a conservative test spot and an appropriate observation interval before full treatment.",
-      "**Paradoxical hypertrichosis:** Fine facial and neck hair can occasionally grow more after laser or light treatment. Risk is influenced by site, hair characteristics and treatment factors; Nd:YAG does not eliminate it. A clinician should assess whether treating fine hair is appropriate."
+      "A 755 nm Alexandrite laser is strongly absorbed by melanin. Dark hairs against lightly pigmented, untanned skin offer good contrast, which can make treatment effective. In deeper phototypes the surface absorbs more of the same pulse, narrowing the margin between follicular heating and a superficial burn. Long-pulsed Nd:YAG is generally preferred for Fitzpatrick IV–VI."
+    ]
+  },
+  {
+    "id": "cooling",
+    "title": "Cooling technologies: contact sapphire, cryogen spray and chilled air",
+    "paragraphs": [
+      "**Contact sapphire:** A chilled window touches the skin and draws heat from the surface. Even contact matters on curved areas such as the jawline.",
+      "**Cryogen spray:** A timed spray cools the surface shortly before the pulse. The clinician checks spray coverage and timing for the handpiece.",
+      "**Chilled air:** A directed stream cools exposed skin around the pulse and can ease discomfort. With every method, cooling supports epidermal protection. Pain that builds during treatment warrants an immediate pause."
     ]
   },
   {
     "id": "preparation",
-    "title": "Clinical Treatment Protocol: Preparation and Procedure",
+    "title": "Step-by-step test spotting protocol for Fitzpatrick IV–VI",
     "paragraphs": [
-      "**Phase 1: Preparation (weeks 1–4)**",
-      "- Avoid waxing, threading, plucking and epilation for approximately four to six weeks, as directed.\n- Shave the treatment area 12–24 hours beforehand if advised by your provider.\n- Discuss pausing topical retinoids, exfoliating acids and harsh scrubs before treatment.\n- Disclose medications, including photosensitising drugs and isotretinoin. Non-ablative hair removal may be considered individually; do not stop prescribed medicines without advice.",
-      "**Phase 2: In-clinic procedure**",
-      "The clinician assesses skin phototype, tanning, hair characteristics, medical history and previous reactions. The area is cleansed and baseline photographs may be taken with consent. Test spots and appropriate wavelength-specific eye protection are important safety measures.",
-      "Fluence, pulse duration, spot size, cooling and pulse placement must follow the specific device instructions and individual clinical assessment. Generic numerical settings are not interchangeable between devices. Contact cooling or cryogen cooling may protect the epidermis when used correctly.",
-      "**Phase 3: Immediate post-procedure**",
-      "Cool compresses and a bland, fragrance-free moisturiser may help relieve mild redness and swelling, if appropriate for the skin."
+      "1. Before the test, discuss recent tanning, medicines, previous burns or dark marks and how the area was prepared. The clinician chooses a small spot representative of the intended treatment area and records its baseline appearance.\n2. The clinician uses the planned device and cooling method with conservative, individualised settings. Everyone in the room wears wavelength-specific eye protection. The clinician records the settings, discomfort and visible response.\n3. For Fitzpatrick V–VI, allow 48–72 hours before reassessment, or longer when the device guidance or your history calls for it. Compare the spot with untreated skin for delayed redness, tenderness, blistering or early colour change. Post-inflammatory hyperpigmentation can emerge later.\n4. If pain persists, a blister appears or the area darkens, defer the full session and contact the clinic. The clinician reviews healing and decides whether to change the plan or repeat the test. A quiet test spot cannot guarantee a larger area will react the same way."
     ]
   },
   {
