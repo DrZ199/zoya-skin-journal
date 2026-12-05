@@ -15,6 +15,7 @@ const article: Article = {
   "imageHeight": 630,
   "readMinutes": 6,
   "date": "December 2026",
+  "reviewedDate": "December 5, 2026",
   "primaryKeyword": "ipl vs laser",
   "directAnswer": "IPL uses filtered broad-spectrum light, while medical lasers typically emit a narrow wavelength. Both can reduce pigmented hair through selective photothermolysis. Long-pulsed 1064 nm Nd:YAG is often preferred for melanin-rich skin, but safety and effectiveness depend on the device, settings, skin tone and hair characteristics.",
   "decisionRows": [
