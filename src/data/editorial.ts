@@ -32,6 +32,10 @@ export type Article = {
   slug: string;
   title: string;
   seoTitle?: string;
+  directAnswerHeading?: string;
+  faqHeading?: string;
+  referencesHeading?: string;
+  relatedGuideLinks?: { slug: string; terms: string[]; fallback: string }[];
   guideDirectory?: { label: string; slug: string; section: string }[];
   primaryKeyword?: string;
   excerpt: string;
