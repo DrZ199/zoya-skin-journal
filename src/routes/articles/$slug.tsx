@@ -142,10 +142,18 @@ function ArticleDetail() {
   const { article, articles } = Route.useLoaderData();
   const directory = article.guideDirectory;
   const publishedSlugs = new Set(articles.map((entry) => entry.slug));
-  const destinations = new Map(directory?.map(({ slug, section }) => {
+  const destinations = new Map<string, string>(directory?.map(({ slug, section }) => {
     const path = `/articles/${slug}`;
     return [path, publishedSlugs.has(slug) ? path : `#${section}`] as const;
   }));
+  for (const guide of article.relatedGuideLinks ?? []) {
+    const path = `/articles/${guide.slug}`;
+    const match = articles.find((entry) =>
+      entry.slug !== article.slug && guide.terms.some((term) => (`-${entry.slug}-`).includes(`-${term}-`))
+    );
+    destinations.set(path, publishedSlugs.has(guide.slug) ? path : match ? `/articles/${match.slug}` : guide.fallback);
+  }
+  const directHeading = article.directAnswerHeading ?? (directory ? "Direct answer: What is laser hair removal and how does it work?" : undefined);
   const renderParagraph = (paragraph: string) => articleParagraph(paragraph, destinations);
   const related = articles
     .filter((item) => item.slug !== article.slug && item.topic === article.topic)
@@ -180,7 +188,7 @@ function ArticleDetail() {
             : "Clinical review date unavailable."}
         </p>
       </header>
-      {directory && <h2 id="introduction">Direct answer: What is laser hair removal and how does it work?</h2>}
+      {directHeading && <h2 id="introduction">{directHeading}</h2>}
       {article.directAnswer ? <p className="article-direct-answer">{article.directAnswer}</p> : null}
       {directory && (
         <nav className="key-takeaways" aria-label="Laser hair removal topics">
@@ -263,9 +271,9 @@ function ArticleDetail() {
             </section>
           ))}
           {article.figures?.filter((fig) => !fig.placementSectionId || !article.sections.some((section) => section.id === fig.placementSectionId)).map((fig) => <EditorialFigure key={fig.src} fig={fig} />)}
-          {article.faqs?.length ? <section className="article-faqs" aria-labelledby="faqs"><h2 id="faqs">{directory ? "Frequently asked questions about laser hair removal" : "Frequently asked questions"}</h2>{article.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</section> : null}
-          <aside className="consultation-callout"><strong>Need a personalised skin analysis?</strong><p>{directory ? "Laser hair removal" : "Microneedling"} suitability depends on your skin, history and treatment goal. <Link to="/consultation">Book a consultation with Dr. Zoya Arshad</Link>.</p></aside>
-          {directory && <h2>Evidence-based references and clinical disclaimers</h2>}
+          {article.faqs?.length ? <section className="article-faqs" aria-labelledby="faqs"><h2 id="faqs">{article.faqHeading ?? (directory ? "Frequently asked questions about laser hair removal" : "Frequently asked questions")}</h2>{article.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</section> : null}
+          <aside className="consultation-callout"><strong>Need a personalised skin analysis?</strong><p>{article.topic === "Laser Hair Reduction" ? "Laser hair removal" : "Microneedling"} suitability depends on your skin, history and treatment goal. <Link to="/consultation">Book a consultation with Dr. Zoya Arshad</Link>.</p></aside>
+          {article.referencesHeading ? <h2>{article.referencesHeading}</h2> : directory && <h2>Evidence-based references and clinical disclaimers</h2>}
           {directory && <p>{medicalNotice}</p>}
           <details className="references-details" id="references">
             <summary>
