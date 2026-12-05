@@ -8,6 +8,7 @@ import { listArticles, readArticle } from "@/features/journal.functions";
 export const Route = createFileRoute("/articles/$slug")({
   loader: async ({ params }) => {
     if (params.slug === "laser-hair-removal-brown-skin-pakistan") throw redirect({ to: "/articles/$slug", params: { slug: "laser-hair-removal-melanin-rich-skin-ndyag" }, statusCode: 301 });
+    if (params.slug === "pcos-hormonal-hair-removal-laser-guide") throw redirect({ to: "/articles/$slug", params: { slug: "laser-hair-removal-pcos-hormonal-hair" }, statusCode: 301 });
     if (!params.slug || params.slug.length > 200) throw notFound();
     const [article, articles] = await Promise.all([
       readArticle({ data: params.slug }).catch(() =>
@@ -36,18 +37,22 @@ export const Route = createFileRoute("/articles/$slug")({
       { property: "og:type", content: "article" },
       ...(loaderData
         ? [
-            { property: "og:image", content: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href },
-            { property: "og:image:alt", content: loaderData.article.imageAlt ?? loaderData.article.title },
-            ...(loaderData.article.imageWidth && loaderData.article.imageHeight ? [{ property: "og:image:width", content: String(loaderData.article.imageWidth) }, { property: "og:image:height", content: String(loaderData.article.imageHeight) }] : []),
+            ...(loaderData.article.image ? [
+              { property: "og:image", content: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href },
+              { property: "og:image:alt", content: loaderData.article.imageAlt ?? loaderData.article.title },
+              ...(loaderData.article.imageWidth && loaderData.article.imageHeight ? [{ property: "og:image:width", content: String(loaderData.article.imageWidth) }, { property: "og:image:height", content: String(loaderData.article.imageHeight) }] : []),
+            ] : []),
             { name: "robots", content: "max-image-preview:large" },
             { name: "author", content: loaderData.article.author ?? "Dr. Zoya Arshad" },
             { name: "twitter:title", content: loaderData.article.title },
             { name: "twitter:description", content: loaderData.article.excerpt },
-            { name: "twitter:image", content: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href },
-            { name: "twitter:image:alt", content: loaderData.article.imageAlt ?? loaderData.article.title },
+            ...(loaderData.article.image ? [
+              { name: "twitter:image", content: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href },
+              { name: "twitter:image:alt", content: loaderData.article.imageAlt ?? loaderData.article.title },
+            ] : []),
           ]
         : [{ name: "robots", content: "noindex" }]),
-      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:card", content: loaderData?.article.image ? "summary_large_image" : "summary" },
     ],
     links: loaderData ? [{ rel: "canonical", href: `https://www.drzoyaskinaesthetics.com/articles/${loaderData.article.slug}` }] : [],
     scripts: loaderData ? [{
@@ -64,7 +69,7 @@ export const Route = createFileRoute("/articles/$slug")({
             ...(Number.isFinite(Date.parse(loaderData.article.date)) ? { datePublished: new Date(loaderData.article.date).toISOString().slice(0, 10) } : {}),
             author: { "@type": "Person", name: loaderData.article.author ?? "Dr. Zoya Arshad", jobTitle: loaderData.article.authorCredentials, url: "https://www.drzoyaskinaesthetics.com/about" },
             ...(loaderData.article.reviewedDate ? { reviewedBy: { "@type": "Person", name: "Dr. Zoya Arshad", url: "https://www.drzoyaskinaesthetics.com/about" } } : {}),
-            image: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href,
+            ...(loaderData.article.image ? { image: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href } : {}),
             ...(loaderData.article.primaryKeyword ? { about: { "@type": "MedicalProcedure", name: loaderData.article.topic === "Chemical Peels" ? "Chemical peel" : loaderData.article.topic === "Laser Hair Reduction" ? "Laser hair reduction" : "Microneedling" }, keywords: loaderData.article.primaryKeyword } : {})
           },
           { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.drzoyaskinaesthetics.com/" }, { "@type": "ListItem", position: 2, name: "Journal", item: "https://www.drzoyaskinaesthetics.com/articles" }, { "@type": "ListItem", position: 3, name: loaderData.article.title, item: `https://www.drzoyaskinaesthetics.com/articles/${loaderData.article.slug}` }] },
@@ -169,11 +174,13 @@ function ArticleDetail() {
         </p>
       </header>
       {article.directAnswer ? <p className="article-direct-answer">{article.directAnswer}</p> : null}
+      {article.image ? (
       <figure className="article-hero-wrapper">
         <img className="article-hero-image" src={article.image} alt={article.imageAlt ?? article.title}
           width={article.imageWidth ?? 1200} height={article.imageHeight ?? 630}
           loading="eager" fetchPriority="high" />
       </figure>
+      ) : null}
       {article.keyTakeaways?.length ? (
         <aside className="key-takeaways" aria-label="Key takeaways">
           <strong>Key takeaways</strong>

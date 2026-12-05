@@ -230,9 +230,11 @@ export function SectionHeading({ eyebrow, title, linkTo, linkText }: { eyebrow: 
 export function ArticleCard({ article, featured = false }: { article: import("@/data/editorial").Article; featured?: boolean; }) {
   return (
     <article className={`article-card${featured ? " article-card-featured" : ""}`}>
+      {article.image ? (
       <Link to="/articles/$slug" params={{ slug: article.slug }} className="article-image-link" aria-label={`Read ${article.title}`}>
         <img src={article.image} alt={article.imageAlt ?? ""} loading="lazy" />
       </Link>
+      ) : null}
       <div className="article-card-copy">
         <p className="eyebrow">
           {article.topic} <span aria-hidden="true">·</span> {article.readMinutes} min read

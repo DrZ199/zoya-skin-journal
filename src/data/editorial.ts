@@ -15,6 +15,8 @@ import laserHairRemovalSideEffects from "@/data/articles/13-laser-hair-removal-s
 
 import laserHairRemovalGuide from "@/data/articles/14-laser-hair-removal-guide";
 
+import laserHairRemovalPcos from "@/data/articles/15-laser-hair-removal-pcos";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -67,6 +69,7 @@ export const articles: Article[] = [
   laserHairRemovalBrownSkin,
   laserHairRemovalSideEffects,
   laserHairRemovalGuide,
+  laserHairRemovalPcos,
   microneedlingBeforeWedding,
   microneedlingRecoveryDayByDay,
   microneedlingSessionsAcneScars,
