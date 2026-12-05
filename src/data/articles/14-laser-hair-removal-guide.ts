@@ -158,7 +158,7 @@ const article: Article = {
     },
     {
       "label": "Unexpected hair growth after laser",
-      "slug": "paradoxical-hypertrichosis-after-laser-hair-removal",
+      "slug": "paradoxical-hypertrichosis-laser-facial-hair",
       "section": "pcos"
     },
     {
