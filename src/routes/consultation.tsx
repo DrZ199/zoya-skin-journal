@@ -33,8 +33,8 @@ const emptyInquiry: Inquiry = {
 
 export const Route = createFileRoute("/consultation")({
   validateSearch: (search: Record<string, unknown>): { concern?: "Aesthetic treatment guidance" | "Skin health or a condition"; fitzpatrick?: string } => ({
-    ...(search.concern === "Aesthetic treatment guidance" || search.concern === "Skin health or a condition" ? { concern: search.concern } : {}),
-    ...(typeof search.fitzpatrick === "string" && /^(I|II|III|IV|V|VI|I–II|III–IV|V–VI)$/.test(search.fitzpatrick) ? { fitzpatrick: search.fitzpatrick } : {}),
+    ...(search["concern"] === "Aesthetic treatment guidance" || search["concern"] === "Skin health or a condition" ? { concern: search["concern"] } : {}),
+    ...(typeof search["fitzpatrick"] === "string" && /^(I|II|III|IV|V|VI|I–II|III–IV|V–VI)$/.test(search["fitzpatrick"]) ? { fitzpatrick: search["fitzpatrick"] } : {}),
   }),
   head: () => ({
     meta: [
