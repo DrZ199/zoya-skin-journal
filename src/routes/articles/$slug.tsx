@@ -21,7 +21,7 @@ export const Route = createFileRoute("/articles/$slug")({
   },
   head: ({ loaderData }) => ({
     meta: [
-      { title: loaderData?.article.primaryKeyword ? loaderData.article.title : `${loaderData?.article.title ?? "Article"} | Dr. Zoya Journal` },
+      { title: loaderData?.article.seoTitle ?? (loaderData?.article.primaryKeyword ? loaderData.article.title : `${loaderData?.article.title ?? "Article"} | Dr. Zoya Journal`) },
       {
         name: "description",
         content:
@@ -95,7 +95,7 @@ function EditorialFigure({ fig }: { fig: import("@/data/editorial").ArticleFigur
   </figure>;
 }
 
-function articleText(text: string) {
+function articleText(text: string, destinations: ReadonlyMap<string, string>) {
   const emphasis = (value: string, base: number) => value.split(/(\*\*[^*\n]+\*\*)/g).map((part, index) => part.startsWith("**") && part.endsWith("**") ? <strong key={`bold-${base}-${index}`}>{part.slice(2, -2)}</strong> : part);
   const links = /\[([^\]\n]+)\]\((https:\/\/[^\s)]+|\/(?:articles|conditions|treatments)\/[a-z0-9-]+|\/about|\/consultation)\)/g;
   const parts = [];
@@ -107,21 +107,21 @@ function articleText(text: string) {
     const href = match[2];
     if (offset === undefined || fullMatch === undefined || label === undefined || href === undefined) continue;
     parts.push(...emphasis(text.slice(start, offset), start));
-    parts.push(<a key={offset} href={href}>{label}</a>);
+    parts.push(<a key={offset} href={destinations.get(href) ?? href}>{label}</a>);
     start = offset + fullMatch.length;
   }
   parts.push(...emphasis(text.slice(start), start));
   return parts;
 }
 
-function articleParagraph(paragraph: string) {
+function articleParagraph(paragraph: string, destinations: ReadonlyMap<string, string>) {
   const rows = paragraph.split("\n");
   const separatorRow = rows[1];
   if (rows.every((row) => row.startsWith("- "))) {
-    return <ul key={paragraph}>{rows.map((row) => <li key={row}>{articleText(row.slice(2))}</li>)}</ul>;
+    return <ul key={paragraph}>{rows.map((row) => <li key={row}>{articleText(row.slice(2), destinations)}</li>)}</ul>;
   }
   if (rows.every((row) => /^\d+\. /.test(row))) {
-    return <ol key={paragraph}>{rows.map((row) => <li key={row}>{articleText(row.replace(/^\d+\. /, ""))}</li>)}</ol>;
+    return <ol key={paragraph}>{rows.map((row) => <li key={row}>{articleText(row.replace(/^\d+\. /, ""), destinations)}</li>)}</ol>;
   }
   if (rows.length > 2 && rows.every((row) => row.startsWith("|") && row.endsWith("|")) && separatorRow !== undefined && /^\|[\s|:-]+\|$/.test(separatorRow)) {
     const cells = (row: string | undefined) => (row ?? "").slice(1, -1).split("|").map((cell) => cell.trim());
@@ -129,17 +129,24 @@ function articleParagraph(paragraph: string) {
     return (
       <div key={paragraph} style={{ overflowX: "auto" }}>
         <table>
-          <thead><tr>{cells(firstRow).map((cell, index) => <th key={index} scope="col">{articleText(cell)}</th>)}</tr></thead>
-          <tbody>{rows.slice(2).map((row, index) => <tr key={index}>{cells(row).map((cell, column) => <td key={column}>{articleText(cell)}</td>)}</tr>)}</tbody>
+          <thead><tr>{cells(firstRow).map((cell, index) => <th key={index} scope="col">{articleText(cell, destinations)}</th>)}</tr></thead>
+          <tbody>{rows.slice(2).map((row, index) => <tr key={index}>{cells(row).map((cell, column) => <td key={column}>{articleText(cell, destinations)}</td>)}</tr>)}</tbody>
         </table>
       </div>
     );
   }
-  return <p key={paragraph}>{articleText(paragraph)}</p>;
+  return <p key={paragraph}>{articleText(paragraph, destinations)}</p>;
 }
 
 function ArticleDetail() {
   const { article, articles } = Route.useLoaderData();
+  const directory = article.guideDirectory;
+  const publishedSlugs = new Set(articles.map((entry) => entry.slug));
+  const destinations = new Map(directory?.map(({ slug, section }) => {
+    const path = `/articles/${slug}`;
+    return [path, publishedSlugs.has(slug) ? path : `#${section}`] as const;
+  }));
+  const renderParagraph = (paragraph: string) => articleParagraph(paragraph, destinations);
   const related = articles
     .filter((item) => item.slug !== article.slug && item.topic === article.topic)
     .slice(0, 2);
@@ -173,7 +180,23 @@ function ArticleDetail() {
             : "Clinical review date unavailable."}
         </p>
       </header>
+      {directory && <h2 id="introduction">Direct answer: What is laser hair removal and how does it work?</h2>}
       {article.directAnswer ? <p className="article-direct-answer">{article.directAnswer}</p> : null}
+      {directory && (
+        <nav className="key-takeaways" aria-label="Laser hair removal topics">
+          <a href="#preparation">Pre-care</a>{" · "}
+          <a href="#sessions">Sessions</a>{" · "}
+          <a href="#phototype-safety">Safety</a>{" · "}
+          <a href="#pcos">PCOS</a>
+          <details>
+            <summary>Explore the laser hair removal guide directory</summary>
+            <ul>{directory.map(({ label, slug }) => {
+              const href = destinations.get(`/articles/${slug}`);
+              return <li key={slug}><a href={href}>{label}</a>{href?.startsWith("#") && " (in this guide)"}</li>;
+            })}</ul>
+          </details>
+        </nav>
+      )}
       {article.image ? (
       <figure className="article-hero-wrapper">
         <img className="article-hero-image" src={article.image} alt={article.imageAlt ?? article.title}
@@ -223,7 +246,13 @@ function ArticleDetail() {
           {article.sections.map((section) => (
             <section id={section.id} key={section.id}>
               <h2>{section.title}</h2>
-              {section.paragraphs.map(articleParagraph)}
+              {section.paragraphs.map(renderParagraph)}
+              {section.subsections?.map((subsection) => (
+                <section key={subsection.id} id={subsection.id}>
+                  <h3>{subsection.title}</h3>
+                  {subsection.paragraphs.map(renderParagraph)}
+                </section>
+              ))}
               {article.figures?.filter((fig) => fig.placementSectionId === section.id).map((fig) => <EditorialFigure key={fig.src} fig={fig} />)}
               {section.quote && (
                 <blockquote>
@@ -234,8 +263,10 @@ function ArticleDetail() {
             </section>
           ))}
           {article.figures?.filter((fig) => !fig.placementSectionId || !article.sections.some((section) => section.id === fig.placementSectionId)).map((fig) => <EditorialFigure key={fig.src} fig={fig} />)}
-          {article.faqs?.length ? <section className="article-faqs" aria-labelledby="faqs"><h2 id="faqs">Frequently asked questions</h2>{article.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</section> : null}
-          <aside className="consultation-callout"><strong>Need a personalised skin analysis?</strong><p>Microneedling suitability depends on your skin, history and treatment goal. <Link to="/consultation">Book a consultation with Dr. Zoya Arshad</Link>.</p></aside>
+          {article.faqs?.length ? <section className="article-faqs" aria-labelledby="faqs"><h2 id="faqs">{directory ? "Frequently asked questions about laser hair removal" : "Frequently asked questions"}</h2>{article.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</section> : null}
+          <aside className="consultation-callout"><strong>Need a personalised skin analysis?</strong><p>{directory ? "Laser hair removal" : "Microneedling"} suitability depends on your skin, history and treatment goal. <Link to="/consultation">Book a consultation with Dr. Zoya Arshad</Link>.</p></aside>
+          {directory && <h2>Evidence-based references and clinical disclaimers</h2>}
+          {directory && <p>{medicalNotice}</p>}
           <details className="references-details" id="references">
             <summary>
               <span>Evidence & further reading</span>
