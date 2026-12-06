@@ -14,7 +14,7 @@ const article: Article = {
   "imageWidth": 1200,
   "imageHeight": 630,
   "readMinutes": 8,
-  "date": "December 2026",
+  "date": "December 6, 2026",
   "reviewedDate": "December 2026",
   "primaryKeyword": "shaving before laser hair removal",
   "directAnswer": "For most appointments, shave the treatment area gently 12–24 hours beforehand, unless your clinic gives different instructions. Use a clean razor or a close electric shaver and leave the skin intact. Avoid waxing, plucking, threading and epilating for 4–6 weeks beforehand so pigmented hairs remain in the follicles.",

@@ -14,7 +14,7 @@ const article: Article = {
   "imageWidth": 1200,
   "imageHeight": 630,
   "readMinutes": 5,
-  "date": "December 2026",
+  "date": "December 6, 2026",
   "reviewedDate": "December 2026",
   "primaryKeyword": "paradoxical hypertrichosis",
   "directAnswer": "Paradoxical hypertrichosis means an unexpected increase in hair density or thickness within or around an area treated with laser or intense pulsed light (IPL). It is reported most often on the face and neck. The mechanism is uncertain. Pause treatment on the changing area and arrange a clinical review before another session.",

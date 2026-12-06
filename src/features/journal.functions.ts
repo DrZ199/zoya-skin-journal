@@ -55,6 +55,11 @@ function summary(row: Summary): Article {
   };
 }
 
+function newestFirst(items: Article[]) {
+  const timestamp = (item: Article) => Date.parse(item.date) || 0;
+  return [...items].sort((a, b) => timestamp(b) - timestamp(a) || a.slug.localeCompare(b.slug, "en"));
+}
+
 export const listArticles = createServerFn().handler(async () => {
   try {
     const url = process.env["SUPABASE_URL"];
@@ -77,10 +82,10 @@ export const listArticles = createServerFn().handler(async () => {
       if (data.length < pageSize) break;
     }
     const slugs = new Set(published.map((article) => article.slug));
-    return [...published.map((article) => articles.find((entry) => entry.primaryKeyword && entry.slug === article.slug) ?? article), ...articles.filter((article) => !slugs.has(article.slug))];
+    return newestFirst([...published.map((article) => articles.find((entry) => entry.primaryKeyword && entry.slug === article.slug) ?? article), ...articles.filter((article) => !slugs.has(article.slug))]);
   } catch {
     console.warn("Published Cloud journal is unavailable. Showing the journal archive.");
-    return articles;
+    return newestFirst(articles);
   }
 });
 
