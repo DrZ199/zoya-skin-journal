@@ -183,7 +183,7 @@ const article: Article = {
     },
     {
       "label": "IPL versus laser",
-      "slug": "ipl-vs-laser-hair-removal",
+      "slug": "ipl-vs-medical-laser-hair-removal",
       "section": "comparison"
     },
     {
