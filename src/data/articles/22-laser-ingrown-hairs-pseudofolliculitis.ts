@@ -59,9 +59,10 @@ const article: Article = {
     }
   ],
   "sections": [
+    {"id":"condition-guide","title":"Related guide to shaving bumps","paragraphs":["Read the [skin conditions guide to pseudofolliculitis barbae](/conditions/folliculitis-pseudofolliculitis-barbae) for the typical pattern and other causes of bumps. If you are planning a session, follow the clinic’s instructions and read the [laser preparation checklist](/articles/how-to-prepare-for-laser-hair-removal-shaving-guide)."]},
     {
       "id": "introduction",
-      "title": "Introduction",
+      "title": "How shaving bumps and ingrown hairs develop",
       "paragraphs": [
         "Pseudofolliculitis barbae (PFB), commonly called razor bumps, is a chronic inflammatory condition associated with hair removal, particularly close shaving. Curved hairs may penetrate the follicular wall or re-enter the skin from outside, triggering inflammation, papules, pustules and post-inflammatory hyperpigmentation (PIH). Scarring can occur.",
         "PFB is particularly common in people with tightly curled hair and can affect the beard, neck and other shaved areas. Shaving modifications and medical treatment can control symptoms; laser hair reduction can reduce the number of hairs capable of causing recurrent inflammation. It is not a guaranteed permanent cure."
@@ -69,7 +70,7 @@ const article: Article = {
     },
     {
       "id": "clinical-matrix",
-      "title": "Quick Clinical Decision Matrix",
+      "title": "Ingrown hairs, folliculitis and dark marks: what to look for",
       "paragraphs": [
         "| Management modality | Potential benefit | Important considerations |\n| --- | --- | --- |\n| Avoid close shaving or use an electric trimmer | Reduces hair re-entry | May control symptoms without laser |\n| Chemical depilatories | May reduce sharp cut hair tips | Irritation and pigment changes possible |\n| Waxing or threading | Temporary hair removal | May aggravate inflammation; avoid during laser course |\n| Clinician-directed topical treatment | May reduce inflammation or hair growth | Select according to diagnosis and tolerance |\n| Long-pulsed Nd:YAG laser | Can reduce recurrent lesions and hair density | Multiple sessions may be needed; burns and PIH remain possible |"
       ]
@@ -92,7 +93,7 @@ const article: Article = {
     },
     {
       "id": "protocol",
-      "title": "Step-by-Step Clinical Protocol",
+      "title": "Shaving changes and when to discuss laser",
       "paragraphs": [
         "**Phase 1: Pre-treatment optimisation.** Assess whether lesions represent PFB, bacterial folliculitis or another condition. Defer laser over active infection or significant inflammation until assessed and controlled. Antibiotics are not routinely required for sterile PFB; abscesses may require drainage or other treatment. Shaving modifications and clinician-selected topical therapy can help.",
         "**Phase 2: Test spots and treatment planning.** Review phototype, hair characteristics, pigment history, scarring tendency and medications. Consider test spots and observation intervals appropriate to the device and patient. Use appropriate cooling and eye protection.",
