@@ -1,0 +1,50 @@
+
+/* Homepage editorial typography and palette */
+.home-page {
+  --home-serif: "Instrument Serif", Georgia, serif;
+  --home-sans: "Instrument Sans", "DM Sans", sans-serif;
+  color: #223c32;
+  background: #faf8f2;
+  font-family: var(--home-sans);
+}
+.home-page :is(h1, h2, h3) { font-family: var(--home-serif); font-weight: 400; }
+.home-page .hero-cover {
+  max-width: 1500px;
+  margin: 0 auto;
+  width: calc(100% - clamp(24px, 6vw, 84px));
+  min-height: clamp(560px, 47vw, 730px);
+  border-radius: 1rem;
+  background: #20362e;
+}
+.home-page .hero-overlay {
+  background: linear-gradient(90deg, rgba(19,39,32,.96), rgba(19,39,32,.78) 40%, rgba(19,39,32,.1) 90%);
+}
+.home-page .hero-copy { width: min(100%, 810px); }
+.home-page .hero-copy h1 {
+  font-size: clamp(4.25rem, 8vw, 8.75rem);
+  line-height: .88;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.home-page .hero-copy h1 em { color: #f0d6a1; }
+.home-page .hero-description { max-width: 41ch; font: 400 1.02rem/1.65 var(--home-sans); color: #f5f0e5; }
+.home-page .hero-byline { color: #f5f0e5; }
+.home-page .hero-cta-row .button { border-radius: 99px; padding-inline: 1.35rem; min-height: 46px; }
+.home-page .section-shell { padding-block: clamp(2.75rem, 6vw, 5.75rem); }
+.home-page .editorial-intro { margin-top: 0; }
+.home-page .stories-section { border-top: 1px solid #ded8c9; }
+.home-page .section-heading h2, .home-page .doctor-copy h2 { font-size: clamp(2.7rem, 5vw, 4.65rem); line-height: .98; }
+.home-page .article-card h3 { font-size: clamp(1.85rem, 3vw, 2.55rem); line-height: 1; }
+.home-page .article-image-link { overflow: hidden; border-radius: .65rem; }
+.home-page .article-image-link img { transition: transform .3s ease; }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .home-page .article-image-link:hover img { transform: scale(1.025); }
+}
+.home-page .condition-tile, .home-page .treatment-teaser { border-radius: .65rem; }
+@media (max-width: 700px) {
+  .home-page .hero-cover { min-height: 540px; }
+  .home-page .hero-overlay { background: linear-gradient(0deg, #182c24 1%, rgba(24,44,36,.86) 46%, rgba(24,44,36,.18) 100%); }
+  .home-page .hero-copy { padding: 3rem 1.35rem 6rem; }
+  .home-page .hero-copy h1 { font-size: clamp(3.4rem, 12vw, 5.5rem); }
+  .home-page .hero-caption-overlay { display: none; }
+}
