@@ -19,7 +19,7 @@ const article: Article = {
   excerpt: "Plan your first microneedling session around the wedding, makeup trial and photos. See the six-month, three-month and final four-week checkpoints.",
   topic: "Bridal Skincare",
     image: "/images/journal/microneedling-before-wedding.webp",
-    imageAlt: "Editorial image accompanying pre-wedding microneedling treatment planning",
+    imageAlt: "A bride in a white robe looking into a hand mirror",
   figures: [{"src":"/images/journal/timeline-wedding-countdown.svg","alt":"Illustrative event preparation schedule with reassessment and recovery buffer, not a fixed treatment plan.","caption":"Figure 10. Illustrative event preparation schedule with reassessment and recovery buffer, not a fixed treatment plan.","placementSectionId":"clinical-1","width":1200,"height":700}],
   readMinutes: 6,
   date: publishDate,

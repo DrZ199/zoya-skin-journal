@@ -13,7 +13,7 @@ const article: Article = {
     excerpt: "Wondering when microneedling results appear? This week-by-week timeline explains what to expect from healing to final results, with realistic before and after expectations.",
     topic: microneedlingTopic,
     image: "/images/journal/microneedling-before-and-after-week-by-week-hero.webp",
-    imageAlt: "Editorial illustration of microneedling recovery and results over time; not documented patient outcomes",
+    imageAlt: "An illustrated microneedling timeline with a notebook and three skin models",
     figures: [{"src":"/images/journal/timeline-healing-weeks.svg","alt":"Illustrative biological recovery timeline from early inflammation to gradual collagen remodelling; not a patient outcome.","caption":"Figure 3. Illustrative biological recovery timeline from early inflammation to gradual collagen remodelling; not a patient outcome.","placementSectionId":"timeline","width":1200,"height":700}],
     readMinutes: 7,
     date: publishDate,

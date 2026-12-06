@@ -19,7 +19,7 @@ const article: Article = {
   excerpt: "Ice pick, boxcar, and rolling scars need different treatments. Learn how each atrophic acne scar type is identified, what treatments work best, and what to expect.",
   topic: "Microneedling",
     image: "/images/journal/microneedling-sessions-acne-scars.webp",
-    imageAlt: "Clinical editorial image accompanying atrophic acne scar classification and treatment planning",
+    imageAlt: "Editorial close-up illustrating the surface contours of pitted cheek scars",
   figures: [{"src":"/images/journal/matrix-sessions-by-severity.svg","alt":"Scar-directed treatment planning matrix; modality and session count depend on individual assessment.","caption":"Figure 12. Scar-directed treatment planning matrix; modality and session count depend on individual assessment.","placementSectionId":"why-type-matters","width":1200,"height":700}],
   readMinutes: 7,
   date: publishDate,

@@ -13,7 +13,7 @@ const article: Article = {
   excerpt: "See what to expect on days 1–7 after microneedling, including redness, swelling and flaking. Learn when to resume skincare and when to seek help.",
   topic: "Microneedling",
     image: "/images/journal/microneedling-recovery-day-by-day.webp",
-    imageAlt: "Editorial illustration accompanying daily microneedling recovery guidance; not documented patient outcomes",
+    imageAlt: "Editorial illustration of a cheek with mild redness and visible skin texture",
   figures: [{"src":"/images/journal/visual-day-by-day-skin-sensations.svg","alt":"Illustrative first-week symptom progression and warning signs requiring medical assessment.","caption":"Figure 11. Illustrative first-week symptom progression and warning signs requiring medical assessment.","placementSectionId":"clinical-3","width":1200,"height":700}],
   readMinutes: 6,
   date: publishDate,

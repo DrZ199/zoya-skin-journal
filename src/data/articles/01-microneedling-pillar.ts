@@ -13,7 +13,7 @@ const article: Article = {
     excerpt: "Explore microneedling benefits, how many sessions you need, what downtime to expect, and how to choose a qualified provider. A 2026 clinical guide for patients.",
     topic: microneedlingTopic,
     image: "/images/journal/microneedling-benefits-hero.webp",
-    imageAlt: "Editorial image accompanying the clinical guide to microneedling benefits and treatment",
+    imageAlt: "A microneedling pen and serum vial on a travertine surface",
     figures: [{"src":"/images/journal/diagram-collagen-remodelling.svg","alt":"Schematic of skin microchannels and the gradual wound-healing and collagen remodelling response.","caption":"Figure 1. Schematic of skin microchannels and the gradual wound-healing and collagen remodelling response.","placementSectionId":"what-is-microneedling","width":1200,"height":700}],
     readMinutes: 8,
     date: publishDate,

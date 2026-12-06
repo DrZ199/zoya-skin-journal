@@ -13,7 +13,7 @@ const article: Article = {
     excerpt: "Wondering how many microneedling sessions you need for acne scars? Learn the typical treatment range, factors that affect results, and what to expect.",
     topic: microneedlingTopic,
     image: "/images/journal/acne-scars-sessions-hero.webp",
-    imageAlt: "Clinical editorial image for microneedling treatment planning for acne scars",
+    imageAlt: "Editorial illustration of a gloved clinician examining the contours of cheek acne scars",
     figures: [{"src":"/images/journal/infographic-scar-types-depth.svg","alt":"Atrophic scar morphology: narrow ice pick, defined boxcar and broad rolling scars; treatment depth is individualised.","caption":"Figure 2. Atrophic scar morphology: narrow ice pick, defined boxcar and broad rolling scars; treatment depth is individualised.","placementSectionId":"factors","width":1200,"height":700}],
     readMinutes: 5,
     date: publishDate,
