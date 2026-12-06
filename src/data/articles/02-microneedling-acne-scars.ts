@@ -56,8 +56,8 @@ const article: Article = {
     "answer": "Some improvement may appear after a few weeks, but full results often take three to six months after the final session."
   },
   {
-    "question": "Does microneedling hurt?",
-    "answer": "Most people describe the sensation as mild to moderate discomfort. Numbing cream is commonly used to improve comfort."
+    "question": "Does deeper microneedling for acne scars hurt more?",
+    "answer": "Deeper treatment can feel more intense, but discomfort also depends on the area, device and your sensitivity. A clinician may use topical anaesthetic and should reassess sharp or increasing pain. The clinician chooses depth according to the scar and skin."
   },
   {
     "question": "Can microneedling remove all acne scars?",
