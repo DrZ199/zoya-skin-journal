@@ -335,3 +335,10 @@
     justify-content: center;
   }
 }
+
+.glossary-search { display: grid; gap: .45rem; max-width: 32rem; font-weight: 600; }
+.glossary-search input { width: 100%; min-height: 44px; padding: .6rem .8rem; border: 1px solid #a7b4a9; border-radius: .35rem; background: white; color: #243c32; font: inherit; }
+.glossary-count, .glossary-sources { margin: .75rem 0 1.25rem; font-size: .875rem; }
+.ingredient-card .ingredient-aliases { margin-top: .65rem; color: #405a4a; }
+.glossary-sources a { text-decoration: underline; }
+.ingredient-compare { display: inline-block; margin-top: .7rem; text-decoration: underline; color: #2d4a3e; }
