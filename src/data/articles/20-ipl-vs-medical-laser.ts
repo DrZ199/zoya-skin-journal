@@ -70,14 +70,14 @@ const article: Article = {
     },
     {
       "id": "clinical-matrix",
-      "title": "Quick Clinical Decision Matrix",
+      "title": "IPL vs medical laser: wavelengths, cooling and skin-tone suitability",
       "paragraphs": [
-        "| Clinical feature | Medical laser | Professional IPL | Home IPL |\n| --- | --- | --- | --- |\n| Light emission | Narrow, device-specific wavelength | Filtered broad-spectrum light | Filtered broad-spectrum light, typically lower output |\n| Target | Pigmented hair follicles | Pigmented hair follicles | Pigmented hair follicles within labelled indications |\n| Melanin-rich skin | Long-pulsed Nd:YAG often preferred | Suitability depends on device and phototype; caution required | Use only within manufacturer's skin-tone limits |\n| Cooling | Device-dependent | Device-dependent | Device-dependent |\n| Risks | Burns, pigment changes, paradoxical hair growth | Similar potential complications | Burns, irritation and pigment changes if unsuitable or misused |"
+        "| Clinical feature | Medical laser | Professional IPL | Home IPL |\n| --- | --- | --- | --- |\n| Light emission | Narrow, device-specific wavelength | Filtered broad-spectrum light | Filtered broad-spectrum light, typically lower output |\n| Wavelength examples | Alexandrite 755 nm, diode around 810 nm, Nd:YAG 1064 nm | A filter limits the band reaching the skin | Check the specific model and its approved skin-tone range |\n| Target | Pigmented hair follicles | Pigmented hair follicles | Pigmented hair follicles within labelled indications |\n| Melanin-rich skin | Long-pulsed Nd:YAG often preferred | Suitability depends on device and phototype; caution required | Use only within manufacturer's skin-tone limits |\n| Cooling | Device-dependent | Device-dependent | Device-dependent |\n| Risks | Burns, pigment changes, paradoxical hair growth | Similar potential complications | Burns, irritation and pigment changes if unsuitable or misused |"
       ]
     },
     {
       "id": "mechanism",
-      "title": "Clinical Mechanism and Cellular Physics",
+      "title": "How filtered IPL and single-wavelength lasers heat hair",
       "paragraphs": [
         "Both modalities use selective photothermolysis: light absorbed by melanin generates heat that can damage structures involved in hair regeneration. Wavelength, pulse duration, fluence, spot size and cooling influence efficacy and safety.",
         "Medical lasers typically emit a narrow wavelength, such as 755 nm alexandrite, approximately 810 nm diode or 1064 nm Nd:YAG. IPL uses a flashlamp and filters to deliver a range of wavelengths, often within approximately 500–1200 nm depending on the device.",
@@ -96,10 +96,11 @@ const article: Article = {
     },
     {
       "id": "protocol",
-      "title": "Step-by-Step Clinical Protocol",
+      "title": "How to choose between clinic laser, professional IPL and home IPL",
       "paragraphs": [
         "**1. Medical assessment and device selection.** Assess phototype, hair colour and thickness, tanning, medications and relevant medical history. Fine or lightly pigmented hair may respond poorly; electrolysis may be considered.",
         "**2. Test spots and cooling.** Use device-specific instructions, appropriate cooling and wavelength-specific eye protection. Test spots may help assess response but cannot exclude delayed complications. Mild perifollicular redness or swelling is not proof of permanent follicular destruction.",
+        "Before booking, ask for the exact device, who assesses recent tanning, and how the clinic cools the skin and checks the response. See the [Nd:YAG, diode and Alexandrite comparison](/articles/laser-hair-removal-melanin-rich-skin-ndyag). If you are considering the cheeks or jawline, read about [unexpected facial hair growth after treatment](/articles/paradoxical-hypertrichosis-laser-facial-hair).",
         "**3. Home IPL considerations.** Some home IPL devices can reduce hair growth in eligible users, although results and maintenance needs vary. Follow the labelled treatment areas, skin-tone limits, intervals and eye-safety instructions. Seek professional advice for fine facial hair, pigment concerns or uncertain suitability."
       ]
     },

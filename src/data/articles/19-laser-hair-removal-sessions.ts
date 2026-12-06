@@ -69,9 +69,9 @@ const article: Article = {
     },
     {
       "id": "clinical-matrix",
-      "title": "Quick Clinical Decision Matrix",
+      "title": "Laser hair removal sessions by body area",
       "paragraphs": [
-        "| Anatomical zone | Illustrative initial course | Illustrative interval | Clinical considerations |\n| --- | --- | --- | --- |\n| Face (chin, jawline, upper lip) | 8–12 or more may be needed | 4–6 weeks | Treat suitable coarse pigmented hair; assess hormonal influences |\n| Underarms and bikini | 6–8 sessions | 4–8 weeks | Coarse dark hair often responds well |\n| Lower legs and forearms | 6–8 sessions | 6–10 weeks | Longer intervals may suit regrowth patterns |\n| Back and chest | 8–10 or more may be needed | 6–10 weeks | Response varies with hair characteristics and hormonal influences |",
+        "| Anatomical zone | Illustrative initial course | Illustrative interval | Clinical considerations |\n| --- | --- | --- | --- |\n| Face (chin, jawline, upper lip) | 8–12 or more may be needed | 4–6 weeks | Treat suitable coarse pigmented hair; assess hormonal influences |\n| Underarms and bikini | 6–8 sessions | 4–8 weeks | Coarse dark hair often responds well |\n| Lower legs and forearms | 6–8 sessions | 6–10 weeks | Longer intervals may suit regrowth patterns |\n| Back and chest | 8–10 or more may be needed | 6–10 weeks | Response varies with hair characteristics and hormonal influences |\n| Maintenance after the initial course | Based on visible regrowth | Individual review | Reassess the area before booking a top-up. Fine or pale hairs may be a poor target. |",
         "These are illustrative planning ranges, not validated universal prescriptions or guarantees."
       ]
     },
@@ -95,9 +95,10 @@ const article: Article = {
     },
     {
       "id": "protocol",
-      "title": "Step-by-Step Clinical Protocol",
+      "title": "When to space out or postpone your next laser session",
       "paragraphs": [
         "**1. Initial assessment and test spots:** Review medical history, hair characteristics, phototype, tanning, medication and possible endocrine influences. Consider test spots and observation intervals appropriate to the device and individual.",
+        "If the area is still irritated, recently tanned or shows little new coarse growth, check with the clinic before keeping the planned date. Bring a photo taken at a consistent interval after shaving. See the [preparation and shaving checklist](/articles/how-to-prepare-for-laser-hair-removal-shaving-guide) and [first 48 hours of aftercare](/articles/laser-hair-removal-aftercare-guide).",
         "**2. Parameter selection and spacing:** Facial sessions may initially be spaced approximately four to six weeks apart, with longer intervals for some body areas. Adjust according to regrowth and recovery. Use device-specific instructions, appropriate cooling and wavelength-specific eye protection.",
         "**3. Reassess residual hair:** As hair becomes finer or less pigmented, reassess suitability rather than automatically increasing energy or adding passes. Electrolysis may be appropriate for selected residual hairs. Fine facial hair can be associated with paradoxical hypertrichosis."
       ]
