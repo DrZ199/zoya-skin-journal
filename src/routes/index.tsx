@@ -13,11 +13,17 @@ import {
 } from "@/components/editorial";
 import { conditions, instagramUrl } from "@/data/editorial";
 
+import homeCss from "../home-editorial.css?url";
+
 import { listArticles } from "@/features/journal.functions";
 
 export const Route = createFileRoute("/")({
   loader: () => listArticles(),
   head: () => ({
+    links: [
+      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&display=swap" },
+      { rel: "stylesheet", href: homeCss },
+    ],
     meta: [
       { title: "Dr. Zoya | A Thoughtful Journal for Skin & Aesthetics" },
       {
