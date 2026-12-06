@@ -10,7 +10,8 @@ import {
 const article: Article = {
     slug: "who-should-not-have-microneedling",
     title: "Who Should Not Get Microneedling? Medical Contraindications Explained",
-    excerpt: "Microneedling is not safe for everyone. Learn the medical contraindications, conditions that need caution, and questions to ask your doctor before treatment.",
+    seoTitle: "Who Should Avoid Microneedling? When to Postpone",
+    excerpt: "Active acne, infection, keloids or medication? Learn when to postpone microneedling and which health conditions or medicines to discuss before booking.",
     topic: microneedlingTopic,
     image: "/images/journal/who-should-not-have-microneedling-clinical.svg",
     imageAlt: "Illustration of a clinical assessment checklist with active inflammation, infection and scarring risk symbols",
@@ -69,6 +70,7 @@ const article: Article = {
   }
 ],
     sections: [
+    {"id":"quick-planning","title":"Preparing for a consultation","paragraphs":["Bring a list of medicines and tell the clinician about previous raised scars, cold sores or delayed healing. If you already have an appointment, ask whether the treatment area needs to be examined first."]},
   {
     "id": "introduction",
     "title": "Introduction",

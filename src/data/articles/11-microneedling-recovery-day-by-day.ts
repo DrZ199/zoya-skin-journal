@@ -9,7 +9,8 @@ import {
 const article: Article = {
   slug: "microneedling-recovery-day-by-day",
   title: "Microneedling Healing Stages: Day-by-Day Visual Recovery Guide",
-  excerpt: "Recognise expected redness, swelling and flaking after needling, and distinguish normal recovery from symptoms requiring assessment.",
+  seoTitle: "Microneedling Recovery Day by Day: Days 1–7",
+  excerpt: "See what to expect on days 1–7 after microneedling, including redness, swelling and flaking. Learn when to resume skincare and when to seek help.",
   topic: "Microneedling",
     image: "/images/journal/microneedling-recovery-day-by-day.webp",
     imageAlt: "Editorial illustration accompanying daily microneedling recovery guidance; not documented patient outcomes",
@@ -64,6 +65,7 @@ const article: Article = {
   }
 ],
     sections: [
+    {"id":"quick-planning","title":"What to check on day 7","paragraphs":["Compare how the area feels today with earlier in the week. If warmth and tenderness are easing, follow your clinic’s plan for restarting products. Increasing pain, spreading warmth or discharge needs prompt assessment."]},
   {
     "id": "clinical-1",
     "title": "Day one: notice warmth, tightness and the overall trend",

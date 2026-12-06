@@ -15,7 +15,8 @@ const weddingReferences = [
 const article: Article = {
   slug: "microneedling-before-wedding",
   title: "Bridal Skin Timeline: When to Book Microneedling Before Your Event",
-  excerpt: "Plan an event-ready treatment calendar with six-month, three-month and final four-week milestones.",
+  seoTitle: "Microneedling Before a Wedding: When to Book",
+  excerpt: "Plan your first microneedling session around the wedding, makeup trial and photos. See the six-month, three-month and final four-week checkpoints.",
   topic: "Bridal Skincare",
     image: "/images/journal/microneedling-before-wedding.webp",
     imageAlt: "Editorial image accompanying pre-wedding microneedling treatment planning",
@@ -70,6 +71,7 @@ const article: Article = {
   }
 ],
     sections: [
+    {"id":"quick-planning","title":"Start with your first event date","paragraphs":["Count back from the first makeup trial, photo session or wedding function. If you are close to that date, use the final four-week checklist below to decide what to discuss with your clinician."]},
   {
     "id": "clinical-1",
     "title": "Six months before the wedding: decide what you want to improve",
