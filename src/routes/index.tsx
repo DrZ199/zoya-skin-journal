@@ -229,14 +229,14 @@ function HomePage() {
 
       <section className="section-shell stories-section">
         <SectionHeading
-          eyebrow="IN THIS ISSUE"
-          title="Stories for your skin"
+          eyebrow="THE JOURNAL"
+          title="Newly published"
           linkTo="/articles"
           linkText="All journal articles"
         />
         <div className="story-grid">
           {articles.slice(0, 3).map((article, index) => (
-            <ArticleCard key={article.slug} article={article} featured={index === 0} />
+            <ArticleCard key={article.slug} article={article} showDate featured={index === 0} />
           ))}
         </div>
       </section>

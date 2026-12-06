@@ -38,10 +38,14 @@ function ArticleLibrary() {
           (topic === "All topics" || article.topic === topic) &&
           `${article.title} ${article.excerpt} ${article.topic}`
             .toLowerCase()
-            .includes(search.toLowerCase()),
+            .includes(search.trim().toLowerCase()),
       ),
     [articles, search, topic],
   );
+
+  const browsing = !search.trim() && topic === "All topics";
+  const newest = browsing ? filtered.slice(0, 3) : [];
+  const remaining = filtered.slice(newest.length);
 
   return (
     <div className="page-wrap">
@@ -72,8 +76,17 @@ function ArticleLibrary() {
           {filtered.length} {filtered.length === 1 ? "story" : "stories"}
         </span>
       </section>
-      <section className="library-grid">
-        {filtered.map((article) => (
+      {newest.length > 0 && (
+        <section className="journal-shelf" aria-labelledby="newly-published">
+          <h2 id="newly-published">Newly published</h2>
+          <div className="library-grid">{newest.map((article) => (
+            <ArticleCard key={article.slug} article={article} showDate />
+          ))}</div>
+        </section>
+      )}
+      {browsing && remaining.length > 0 && <h2 className="journal-archive-heading">More from the journal</h2>}
+      <section className="library-grid" aria-label={browsing ? "More from the journal" : "Search results"}>
+        {remaining.map((article) => (
           <ArticleCard key={article.slug} article={article} />
         ))}
         {!filtered.length && (

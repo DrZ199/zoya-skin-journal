@@ -1,3 +1,4 @@
+import { Fragment, type ReactElement } from "react";
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, ChevronDown, ShieldAlert } from "lucide-react";
 import { ArticleCard, AuthorLine, Eyebrow } from "@/components/editorial";
@@ -114,28 +115,60 @@ function articleText(text: string, destinations: ReadonlyMap<string, string>) {
   return parts;
 }
 
-function articleParagraph(paragraph: string, destinations: ReadonlyMap<string, string>) {
-  const rows = paragraph.split("\n");
-  const separatorRow = rows[1];
-  if (rows.every((row) => row.startsWith("- "))) {
-    return <ul key={paragraph}>{rows.map((row) => <li key={row}>{articleText(row.slice(2), destinations)}</li>)}</ul>;
+function tableCells(line: string) {
+  return line.trim().replace(/^\|/, "").replace(/(?<!\\)\|$/, "")
+    .split(/(?<!\\)\|/).map((value) => value.trim().replace(/\\\|/g, "|"));
+}
+
+function articleParagraph(paragraph: string, destinations: ReadonlyMap<string, string>, label: string) {
+  const lines = paragraph.trim().split(/\r?\n/);
+  const blocks: ReactElement[] = [];
+  let prose: string[] = [];
+  function flushProse() {
+    if (!prose.length) return;
+    const key = blocks.length;
+    if (prose.every((line) => line.startsWith("- "))) {
+      blocks.push(<ul key={key}>{prose.map((line, i) => <li key={i}>{articleText(line.slice(2), destinations)}</li>)}</ul>);
+    } else if (prose.every((line) => /^\d+\. /.test(line))) {
+      blocks.push(<ol key={key}>{prose.map((line, i) => <li key={i}>{articleText(line.replace(/^\d+\. /, ""), destinations)}</li>)}</ol>);
+    } else {
+      blocks.push(<p key={key}>{articleText(prose.join("\n"), destinations)}</p>);
+    }
+    prose = [];
   }
-  if (rows.every((row) => /^\d+\. /.test(row))) {
-    return <ol key={paragraph}>{rows.map((row) => <li key={row}>{articleText(row.replace(/^\d+\. /, ""), destinations)}</li>)}</ol>;
-  }
-  if (rows.length > 2 && rows.every((row) => row.startsWith("|") && row.endsWith("|")) && separatorRow !== undefined && /^\|[\s|:-]+\|$/.test(separatorRow)) {
-    const cells = (row: string | undefined) => (row ?? "").slice(1, -1).split("|").map((cell) => cell.trim());
-    const firstRow = rows[0] ?? "";
-    return (
-      <div key={paragraph} style={{ overflowX: "auto" }}>
-        <table>
-          <thead><tr>{cells(firstRow).map((cell, index) => <th key={index} scope="col">{articleText(cell, destinations)}</th>)}</tr></thead>
-          <tbody>{rows.slice(2).map((row, index) => <tr key={index}>{cells(row).map((cell, column) => <td key={column}>{articleText(cell, destinations)}</td>)}</tr>)}</tbody>
+  for (let i = 0; i < lines.length; i++) {
+    const line = (lines[i] ?? "").trim();
+    if (!line) { flushProse(); continue; }
+    const header = tableCells(line);
+    const separator = tableCells(lines[i + 1] ?? "");
+    if (header.length < 2 || separator.length !== header.length || !separator.every((cell) => /^:?-{3,}:?$/.test(cell))) {
+      prose.push(line);
+      continue;
+    }
+    flushProse();
+    i++;
+    const rows: string[][] = [];
+    while (i + 1 < lines.length) {
+      const cells = tableCells(lines[i + 1] ?? "");
+      if (cells.length < 2 || cells.length > header.length) break;
+      rows.push(cells);
+      i++;
+    }
+    blocks.push(
+      <div key={blocks.length} className="journal-table-scroll" role="region" aria-label={label} tabIndex={0}>
+        <table className="journal-table">
+          <caption className="sr-only">{label}</caption>
+          <thead><tr>{header.map((cell, index) => <th scope="col" key={index}>{articleText(cell, destinations)}</th>)}</tr></thead>
+          <tbody>{rows.map((row, index) => <tr key={index}>{header.map((_, column) =>
+            column === 0 ? <th scope="row" key={column}>{articleText(row[column] ?? "", destinations)}</th>
+              : <td key={column}>{articleText(row[column] ?? "", destinations)}</td>
+          )}</tr>)}</tbody>
         </table>
       </div>
     );
   }
-  return <p key={paragraph}>{articleText(paragraph, destinations)}</p>;
+  flushProse();
+  return <Fragment key={paragraph}>{blocks}</Fragment>;
 }
 
 function ArticleDetail() {
@@ -156,7 +189,6 @@ function ArticleDetail() {
   const referral = article.referralCard;
   const referralHref = referral && destinations.get(`/articles/${referral.slug}`);
   const directHeading = article.directAnswerHeading ?? (directory ? "Direct answer: What is laser hair removal and how does it work?" : undefined);
-  const renderParagraph = (paragraph: string) => articleParagraph(paragraph, destinations);
   const related = articles
     .filter((item) => item.slug !== article.slug && item.topic === article.topic)
     .slice(0, 2);
@@ -234,10 +266,10 @@ function ArticleDetail() {
       {article.decisionRows?.length ? (
         <section className="clinical-decision-table" aria-labelledby="decision-guide">
           <h2 id="decision-guide">Quick clinical decision guide</h2>
-          <div style={{ overflowX: "auto" }}>
-            <table>
+          <div className="journal-table-scroll" role="region" aria-labelledby="decision-guide" tabIndex={0}>
+            <table className="journal-table">
               <thead><tr><th scope="col">Concern</th><th scope="col">Typical plan</th><th scope="col">Clinical note</th></tr></thead>
-              <tbody>{article.decisionRows.map((row) => <tr key={row.concern}><td>{row.concern}</td><td>{row.typicalPlan}</td><td>{row.clinicalNote}</td></tr>)}</tbody>
+              <tbody>{article.decisionRows.map((row) => <tr key={row.concern}><th scope="row">{row.concern}</th><td>{row.typicalPlan}</td><td>{row.clinicalNote}</td></tr>)}</tbody>
             </table>
           </div>
         </section>
@@ -263,11 +295,11 @@ function ArticleDetail() {
           {article.sections.map((section) => (
             <section id={section.id} key={section.id}>
               <h2>{section.title}</h2>
-              {section.paragraphs.map(renderParagraph)}
+              {section.paragraphs.map((p) => articleParagraph(p, destinations, section.title))}
               {section.subsections?.map((subsection) => (
                 <section key={subsection.id} id={subsection.id}>
                   <h3>{subsection.title}</h3>
-                  {subsection.paragraphs.map(renderParagraph)}
+                  {subsection.paragraphs.map((p) => articleParagraph(p, destinations, subsection.title))}
                 </section>
               ))}
               {article.figures?.filter((fig) => fig.placementSectionId === section.id).map((fig) => <EditorialFigure key={fig.src} fig={fig} />)}

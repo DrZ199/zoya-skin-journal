@@ -14,7 +14,7 @@ const article: Article = {
   "imageWidth": 1200,
   "imageHeight": 630,
   "readMinutes": 8,
-  "date": "December 2026",
+  "date": "December 6, 2026",
   "reviewedDate": "December 2026",
   "primaryKeyword": "laser hair removal aftercare",
   "directAnswer": "For the first 24–48 hours, keep the treated area cool, avoid hot baths, saunas and strenuous exercise, and minimise rubbing. Use simple products only on intact skin when your clinic permits. Protect exposed areas from sunlight. Worsening burning pain, blistering or raw skin needs prompt medical assessment.",

@@ -2691,3 +2691,46 @@ html {
 .article-editorial-figure { margin: 1.75rem 0; padding: clamp(.5rem, 2vw, 1rem); background: #fdfcf7; border: 1px solid rgba(201,169,106,.25); border-radius: 8px; max-width: 100%; min-width: 0; }
 .article-editorial-figure img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 5px; }
 .article-editorial-figure figcaption { margin-top: .75rem; font-family: Georgia, serif; font-size: .95rem; line-height: 1.55; color: #2c2c2c; overflow-wrap: anywhere; }
+
+.article-body { min-width: 0; }
+.journal-table-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0 1.5rem;
+  border: 1px solid #c9d1c8;
+  border-radius: .55rem;
+  background: #fff;
+}
+.journal-table-scroll:focus-visible { outline: 2px solid #416650; outline-offset: 2px; }
+.journal-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+  font: 400 .925rem/1.55 "DM Sans", sans-serif;
+  color: #323d35;
+}
+.journal-table :is(th, td) {
+  min-width: 9rem;
+  padding: .75rem .9rem;
+  vertical-align: top;
+  border-right: 1px solid #d9ded6;
+  border-bottom: 1px solid #d9ded6;
+  overflow-wrap: anywhere;
+}
+.journal-table thead th { background: #2d4a3e; color: #fff; font-weight: 600; }
+.journal-table tbody th { font-weight: 600; }
+.journal-table tbody tr:nth-child(even) { background: #f2f5f0; }
+.journal-table tr > :last-child { border-right: 0; }
+.journal-table tbody tr:last-child > * { border-bottom: 0; }
+.journal-shelf > h2, .journal-archive-heading {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto 1.25rem;
+  font: 400 clamp(1.65rem, 4vw, 2.35rem)/1.2 "Playfair Display", Georgia, serif;
+}
+.journal-shelf { margin-bottom: 3rem; }
+@media (max-width: 700px) {
+  .journal-shelf > h2, .journal-archive-heading { width: calc(100% - 40px); }
+  .journal-table :is(th, td) { min-width: 8rem; padding: .65rem .75rem; }
+}
