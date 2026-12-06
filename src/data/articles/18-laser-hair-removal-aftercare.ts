@@ -94,6 +94,13 @@ const article: Article = {
         "If a fresh burn is suspected, use cool running water for 20 minutes where practical and seek medical assessment. Leave blisters intact and avoid ice or creams on a fresh burn. For an isolated itchy eruption, record when it started, which products you used and whether the raised patches move. The [normal reactions and complications guide](/articles/laser-hair-removal-side-effects-risks) explains how ordinary follicular swelling differs from hives and possible infection.",
         "For your next appointment, see the [four-week preparation and shaving checklist](/articles/how-to-prepare-for-laser-hair-removal-shaving-guide)."
       ]
+    },
+    {
+      "id": "laser-guide-overview",
+      "title": "Explore the laser hair removal guide",
+      "paragraphs": [
+        "For an overview of device choice, session planning and recovery, read the [complete laser hair removal guide](/articles/laser-hair-removal-guide-sessions-safety-results)."
+      ]
     }
   ],
   "references": [

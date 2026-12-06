@@ -128,7 +128,7 @@ const article: Article = {
       "paragraphs": [
         "Mild redness and small bumps around follicles can follow a session and should settle. Persistent burning, blisters, raw skin or a change in skin colour can signal a superficial burn.",
         "Blistering, epidermal sloughing, severe or worsening burning pain, or dark crusting may indicate a burn. Do not wait for a fixed time threshold. Stop treatment, cool suspected burns with cool running water for 20 minutes where practical, avoid ice and creams initially, and seek prompt medical assessment. Do not pop blisters. Extensive burns, eye symptoms or severe pain require urgent care. Clustered painful vesicles may indicate herpes simplex reactivation and warrant prompt evaluation.",
-        "See the guide to [laser hair removal side effects](/articles/laser-hair-removal-side-effects-risks) for examples of reactions that need assessment."
+        "See the guide to [laser hair removal side effects](/articles/laser-hair-removal-side-effects-risks) for examples of reactions that need assessment. For blistering or raw skin, see the [laser burn first-aid guide](/articles/laser-hair-removal-burns-hyperpigmentation-treatment)."
       ]
     }
   ],
@@ -177,9 +177,9 @@ const article: Article = {
       "section": "sessions"
     },
     {
-      "label": "How long results last",
-      "slug": "is-laser-hair-removal-permanent",
-      "section": "sessions"
+      "label": "Ingrown hairs and razor bumps",
+      "slug": "laser-hair-removal-for-ingrown-hairs-pseudofolliculitis",
+      "section": "protocol"
     },
     {
       "label": "IPL versus laser",
