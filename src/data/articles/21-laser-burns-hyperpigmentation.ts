@@ -59,9 +59,10 @@ const article: Article = {
     }
   ],
   "sections": [
+    {"id":"urgent-care","title":"When a burn needs emergency care","paragraphs":["Seek emergency care for a deep or large burn or a burn affecting the face or genitals. Eye pain or a change in vision after laser also needs urgent assessment. For a suspected skin burn, cool the area with cool running water for 20 minutes where practical. Leave blisters intact and avoid ice or creams on the fresh burn.","For mild warmth and bumps around individual hairs that are settling, see [normal reactions after laser hair removal](/articles/laser-hair-removal-side-effects-risks). For first-aid guidance, see [NHS burns and scalds](https://www.nhs.uk/conditions/burns-and-scalds/)."]},
     {
       "id": "introduction",
-      "title": "Introduction",
+      "title": "What to do immediately after a suspected laser burn",
       "paragraphs": [
         "Laser hair reduction can be well tolerated across diverse skin phototypes when device selection, settings and cooling are appropriate. Thermal injury is a recognised complication, not an expected treatment outcome. Early assessment and appropriate wound care may reduce avoidable complications.",
         "Acute thermal injury and post-inflammatory hyperpigmentation (PIH) are distinct. Burns involve tissue injury from excessive heating; PIH is a pigment response to inflammation and can occur even without a burn. Their management differs: initial cooling and wound assessment for burns, then photoprotection and individually selected pigment treatment once skin has healed."
@@ -69,7 +70,7 @@ const article: Article = {
     },
     {
       "id": "clinical-matrix",
-      "title": "Quick Clinical Decision Matrix",
+      "title": "Redness, blistering and dark marks: when to seek care",
       "paragraphs": [
         "| Feature | Expected follicular reaction | Possible superficial burn | Possible deeper burn |\n| --- | --- | --- | --- |\n| Appearance | Mild follicular redness and swelling | Confluent redness or sharply demarcated irritation | Blisters, open skin, white or grey areas |\n| Pain | Mild warmth or discomfort | Persistent burning or tenderness | Severe pain or reduced sensation |\n| Timing | Often improves within hours to a few days | Variable | Variable; can evolve after treatment |\n| Pigment or scar risk | Pigment change remains possible | PIH possible; scarring less common | Greater risk of scarring and dyspigmentation |\n| Action | Cool compresses and gentle care on intact skin | Cool running water and prompt assessment | Urgent in-person medical assessment |",
         "Appearance alone cannot reliably determine burn depth. White or grey skin may indicate a deeper injury, including when pain is limited. Do not wait for blistering or a fixed time threshold before seeking care."
@@ -95,7 +96,7 @@ const article: Article = {
     },
     {
       "id": "protocol",
-      "title": "Step-by-Step Clinical Protocol",
+      "title": "Burn first aid and care after the skin closes",
       "paragraphs": [
         "**1. Immediate first aid.** Stop treatment and cool the burn under cool running water for 20 minutes where practical. Avoid ice, butter, toothpaste, oils and creams initially. Keep the rest of the body warm. If running water is unavailable, a clean cool wet cloth may be used temporarily while arranging care.",
         "**2. Assess and protect.** Do not burst blisters or remove adherent skin. After cooling, cover loosely with a clean non-adherent dressing where appropriate. Do not delay urgent care to photograph or dress the wound. White or grey skin, blistering, severe pain or reduced sensation warrants prompt assessment.",
