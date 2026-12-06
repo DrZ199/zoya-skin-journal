@@ -11,8 +11,8 @@ const article: Article = {
   excerpt: "A physician-authored protocol on pre-peel cutaneous conditioning: tyrosinase inhibition mechanisms, barrier preparation, retinoid cycling, and post-inflammatory pigment prevention.",
   topic: "Chemical Peels & Resurfacing",
   category: "Treatments",
-  image: "/images/journal/pre-peel-priming-hero.webp",
-  imageAlt: "Clinical dermatological diagram illustrating melanocyte tyrosinase inhibition and stratum corneum epidermal conditioning prior to chemical resurfacing",
+  image: "/images/journal/pre-peel-priming-tyrosinase-inhibitors-protocol-hero.webp",
+  imageAlt: "AI-generated editorial illustration: Skincare preparations and a treatment plan on a desk",
   imageWidth: 1200,
   imageHeight: 630,
   readMinutes: 8,
@@ -43,6 +43,7 @@ const article: Article = {
     "Active exfoliating agents and retinoids must be paused 5–7 days prior to treatment day to safeguard against barrier hot-spotting."
   ],
   sections: [
+    {"id":"chemical-peels-cluster","title":"Explore the chemical peels and melasma guides","paragraphs":["- [Chemical peel depths and safety](/articles/chemical-peels-depths-acids-guide)\n- [Chemical peels for melasma](/articles/chemical-peels-for-melasma-pigment-protocol)\n- [Chemical peel burns and pigment changes](/articles/chemical-peel-burns-pih-complications-triage)"]},
     {
       id: "biological-rationale",
       title: "The Cellular Rationale: Why Pre-Conditioning Is Non-Negotiable",
@@ -105,7 +106,7 @@ const article: Article = {
       id: "educational-resources",
       title: "Further Reading and Educational Resources",
       paragraphs: [
-        "Patient safety in medical aesthetics depends on thorough cutaneous preparation. Read our comprehensive [Guide to Chemical Peel Depths & Acids](/articles/chemical-peels-depths-acids-skin-types-guide), our protocol on [Chemical Peels for Melasma](/articles/chemical-peels-for-melasma-pigment-protocol), and our guide on [Treating Melanin-Rich Skin with Peels](/articles/chemical-peels-brown-skin-hyperpigmentation).",
+        "Patient safety in medical aesthetics depends on thorough cutaneous preparation. Read our comprehensive [Guide to Chemical Peel Depths & Acids](/articles/chemical-peels-depths-acids-guide), our protocol on [Chemical Peels for Melasma](/articles/chemical-peels-for-melasma-pigment-protocol), and our guide on [Treating Melanin-Rich Skin with Peels](/articles/chemical-peels-pigmentation-brown-skin).",
         "Browse our directory of [pigmentary and inflammatory skin conditions](/conditions) or learn more about [Dr. Zoya Arshad's clinical practice](/about)."
       ]
     }

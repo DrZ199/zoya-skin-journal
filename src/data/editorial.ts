@@ -31,6 +31,11 @@ import tcaCross from "@/data/articles/23-tca-cross-ice-pick-acne-scars";
 import peelsMelasma from "@/data/articles/24-chemical-peels-for-melasma";
 import salicylicVsGlycolic from "@/data/articles/25-salicylic-vs-glycolic-peels";
 
+import peelsPillar from "@/data/articles/23-chemical-peels-depths-acids-guide";
+import peelPriming from "@/data/articles/27-pre-peel-priming-tyrosinase-inhibitors";
+import peelBurns from "@/data/articles/28-chemical-peel-burns-pih-triage";
+import resurfacingComparison from "@/data/articles/29-chemical-peels-vs-microneedling-vs-laser";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -101,6 +106,10 @@ export const articles: Article[] = [
   tcaCross,
   peelsMelasma,
   salicylicVsGlycolic,
+  peelsPillar,
+  peelPriming,
+  peelBurns,
+  resurfacingComparison,
   microneedlingBeforeWedding,
   microneedlingRecoveryDayByDay,
   microneedlingSessionsAcneScars,

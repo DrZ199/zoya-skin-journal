@@ -10,8 +10,8 @@ const article: Article = {
   excerpt: "A physician's clinical guide to the TCA CROSS technique for ice pick acne scars. Learn why focal 70%–100% trichloroacetic acid triggers dermal remodelling, expected frosting, and post-procedure recovery.",
   topic: "Chemical Peels",
   category: "Chemical Peels",
-  image: "/images/journal/acne-scars-sessions-hero.webp",
-  imageAlt: "Editorial illustration of acne scar treatment planning",
+  image: "/images/journal/tca-cross-ice-pick-acne-scars-hero.webp",
+  imageAlt: "AI-generated editorial illustration: Gloved clinician holding an applicator over an ice-pick scar",
   imageWidth: 1200,
   imageHeight: 630,
   readMinutes: 7,
@@ -67,6 +67,7 @@ const article: Article = {
     }
   ],
   sections: [
+    {"id":"chemical-peels-cluster","title":"Explore the chemical peels and melasma guides","paragraphs":["- [Chemical peel depths and safety](/articles/chemical-peels-depths-acids-guide)\n- [Peels, microneedling and laser compared](/articles/chemical-peels-vs-microneedling-vs-laser-comparison)"]},
     {
       id: "pathology-ice-pick",
       title: "The Histopathology of Ice Pick and Deep Atrophic Scars",

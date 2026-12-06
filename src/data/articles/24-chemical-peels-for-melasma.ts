@@ -11,8 +11,10 @@ const article: Article = {
   excerpt: "A physician-authored guide to treating melasma with superficial chemical peels: pigment pathway modulation, depth selection, mandatory priming, and rebound prevention.",
   topic: "Chemical Peels & Resurfacing",
   category: "Treatments",
-  image: "/images/journal/chemical-peels-pigmentation-brown-skin.webp",
-  imageAlt: "Editorial image accompanying chemical peel guidance",
+  image: "/images/journal/chemical-peels-for-melasma-pigment-protocol-hero.webp",
+  imageAlt: "AI-generated editorial illustration: Profile portrait illustrating facial pigmentation",
+  imageWidth: 1200,
+  imageHeight: 630,
   readMinutes: 9,
   date: "December 6, 2026",
   reviewedDate: "December 6, 2026",
@@ -42,6 +44,7 @@ const article: Article = {
     "Peels are an adjunctive secondary phase; ongoing maintenance and medical home care represent 80% of long-term pigment control."
   ],
   sections: [
+    {"id":"chemical-peels-cluster","title":"Explore the chemical peels and melasma guides","paragraphs":["- [Chemical peel depths and safety](/articles/chemical-peels-depths-acids-guide)\n- [Pre-peel priming](/articles/pre-peel-priming-tyrosinase-inhibitors-protocol)"]},
     {
       id: "melasma-pathophysiology",
       title: "The Biological Nature of Melasma: Why Aggression Fails",
@@ -102,7 +105,7 @@ const article: Article = {
       id: "educational-resources",
       title: "Further Reading and Educational Resources",
       paragraphs: [
-        "Managing melasma requires sustained patient education and consistent photoprotection rather than quick cosmetic fixes. Review our [chemical peel treatment overview](/treatments/chemical-peels), our [guide to salicylic versus glycolic acid](/articles/salicylic-acid-vs-glycolic-acid-peels-comparison), and our clinical guide on [treating dark skin with chemical peels](/articles/chemical-peels-pigmentation-brown-skin).",
+        "Managing melasma requires sustained patient education and consistent photoprotection rather than quick cosmetic fixes. Review our [chemical peel depths and safety](/articles/chemical-peels-depths-acids-guide), our [guide to salicylic versus glycolic acid](/articles/salicylic-acid-vs-glycolic-acid-peels-comparison), and our clinical guide on [treating dark skin with chemical peels](/articles/chemical-peels-pigmentation-brown-skin).",
         "Explore our comprehensive index of [skin conditions and hyperpigmentation patterns](/conditions) or read more about [Dr. Zoya Arshad's clinical philosophy](/about)."
       ]
     }

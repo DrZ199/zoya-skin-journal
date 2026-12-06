@@ -11,8 +11,8 @@ const article: Article = {
   excerpt: "A physician clinical triage protocol for chemical peel complications: differentiating frost from burns, acute first-aid management, barrier resuscitation, and post-inflammatory hyperpigmentation correction.",
   topic: "Chemical Peels & Resurfacing",
   category: "Treatments",
-  image: "/images/journal/chemical-peel-burns-triage-hero.webp",
-  imageAlt: "Dermatological diagnostic diagram showing classification of chemical peel depths, coagulative necrosis frosting, and step-by-step clinical triage protocol",
+  image: "/images/journal/chemical-peel-burns-pih-complications-triage-hero.webp",
+  imageAlt: "AI-generated editorial illustration: Gloved clinician examining facial irritation",
   imageWidth: 1200,
   imageHeight: 630,
   readMinutes: 9,
@@ -43,6 +43,7 @@ const article: Article = {
     "Post-inflammatory hyperpigmentation (PIH) requires patient, multi-target tyrosinase inhibition and iron-oxide photoprotection over 3 to 12 months."
   ],
   sections: [
+    {"id":"chemical-peels-cluster","title":"Explore the chemical peels and melasma guides","paragraphs":["- [Chemical peel depths and safety](/articles/chemical-peels-depths-acids-guide)\n- [Pre-peel priming](/articles/pre-peel-priming-tyrosinase-inhibitors-protocol)"]},
     {
       id: "classifying-peel-complications",
       title: "Classifying Chemical Peel Complications: Depth & Injury Grading",
@@ -100,7 +101,7 @@ const article: Article = {
       id: "educational-resources",
       title: "Further Reading and Educational Resources",
       paragraphs: [
-        "Understanding cutaneous wound healing ensures informed, patient-centered decisions after chemical resurfacing. Read our [Pillar Guide to Chemical Peel Depths and Safety](/articles/chemical-peels-depths-acids-skin-types-guide), our protocol on [Pre-Peel Priming & Tyrosinase Inhibition](/articles/pre-peel-priming-tyrosinase-inhibitors-protocol), and our comparative analysis of [Chemical Peels vs Microneedling vs Laser](/articles/chemical-peels-vs-microneedling-vs-laser-comparison).",
+        "Understanding cutaneous wound healing ensures informed, patient-centered decisions after chemical resurfacing. Read our [Pillar Guide to Chemical Peel Depths and Safety](/articles/chemical-peels-depths-acids-guide), our protocol on [Pre-Peel Priming & Tyrosinase Inhibition](/articles/pre-peel-priming-tyrosinase-inhibitors-protocol), and our comparative analysis of [Chemical Peels vs Microneedling vs Laser](/articles/chemical-peels-vs-microneedling-vs-laser-comparison).",
         "Learn more about [post-inflammatory hyperpigmentation management](/conditions/post-inflammatory-hyperpigmentation) or read [Dr. Zoya Arshad's clinical review standards](/about)."
       ]
     }

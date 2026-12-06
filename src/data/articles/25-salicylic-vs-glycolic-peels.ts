@@ -11,8 +11,10 @@ const article: Article = {
   excerpt: "A physician comparison of salicylic (BHA) and glycolic (AHA) acid peels: molecular biology, sebaceous penetration, depth control, acne clearance, and pigment risks.",
   topic: "Chemical Peels & Resurfacing",
   category: "Treatments",
-  image: "/images/journal/chemical-peels-pigmentation-brown-skin.webp",
-  imageAlt: "Editorial image accompanying chemical peel guidance",
+  image: "/images/journal/salicylic-acid-vs-glycolic-acid-peels-comparison-hero.webp",
+  imageAlt: "AI-generated editorial illustration: Two glass droppers above separate slides",
+  imageWidth: 1200,
+  imageHeight: 630,
   readMinutes: 8,
   date: "December 6, 2026",
   reviewedDate: "December 6, 2026",
@@ -42,6 +44,7 @@ const article: Article = {
     "For reactive or melanin-rich skin phototypes, salicylic acid offers a broader safety margin than unbuffered glycolic acid due to its innate anti-inflammatory properties."
   ],
   sections: [
+    {"id":"chemical-peels-cluster","title":"Explore the chemical peels and melasma guides","paragraphs":["- [Chemical peel depths and safety](/articles/chemical-peels-depths-acids-guide)\n- [Chemical peels for melasma](/articles/chemical-peels-for-melasma-pigment-protocol)"]},
     {
       id: "molecular-comparison",
       title: "Molecular Differences: AHA vs BHA Biology",
@@ -109,7 +112,7 @@ const article: Article = {
       id: "educational-resources",
       title: "Further Reading and Educational Resources",
       paragraphs: [
-        "Choosing between alpha and beta hydroxy acid modalities begins with an accurate assessment of your skin's sebum profile and barrier health. Read our [chemical peel treatment overview](/treatments/chemical-peels), our protocol on [treating melasma with superficial peels](/articles/chemical-peels-for-melasma-pigment-protocol), and our guide to [TCA Cross for atrophic acne scars](/articles/tca-cross-ice-pick-acne-scars).",
+        "Choosing between alpha and beta hydroxy acid modalities begins with an accurate assessment of your skin's sebum profile and barrier health. Read our [chemical peel depths and safety](/articles/chemical-peels-depths-acids-guide), our protocol on [treating melasma with superficial peels](/articles/chemical-peels-for-melasma-pigment-protocol), and our guide to [TCA Cross for atrophic acne scars](/articles/tca-cross-ice-pick-acne-scars).",
         "Explore our index of [acne, texture, and pigmentation conditions](/conditions) or learn more about [Dr. Zoya Arshad's clinical dermatology credentials](/about)."
       ]
     }

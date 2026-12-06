@@ -11,8 +11,8 @@ const article: Article = {
   excerpt: "A physician comparative decision guide: chemical keratolysis vs mechanical collagen induction vs thermal photothermolysis. Efficacy, downtime, and Fitzpatrick safety profiles.",
   topic: "Chemical Peels & Resurfacing",
   category: "Treatments",
-  image: "/images/journal/peels-microneedling-laser-hero.webp",
-  imageAlt: "Comparative clinical infographic illustrating the three cutaneous resurfacing mechanisms: chemical exfoliation, mechanical micro-needling channels, and laser photothermal columns",
+  image: "/images/journal/chemical-peels-vs-microneedling-vs-laser-comparison-hero.webp",
+  imageAlt: "AI-generated editorial illustration: Peel brush, microneedling cartridge and laser handpiece",
   imageWidth: 1200,
   imageHeight: 630,
   readMinutes: 9,
@@ -43,6 +43,7 @@ const article: Article = {
     "For heat-sensitive conditions like melasma, non-thermal modalities (superficial peels and cold microneedling) are far safer than thermal lasers."
   ],
   sections: [
+    {"id":"chemical-peels-cluster","title":"Explore the chemical peels and melasma guides","paragraphs":["- [Chemical peel depths and safety](/articles/chemical-peels-depths-acids-guide)\n- [TCA CROSS for ice-pick scars](/articles/tca-cross-ice-pick-acne-scars)\n- [Salicylic vs glycolic acid](/articles/salicylic-acid-vs-glycolic-acid-peels-comparison)"]},
     {
       id: "three-mechanisms-explained",
       title: "The Three Resurfacing Modalities: How They Work",
@@ -110,7 +111,7 @@ const article: Article = {
       id: "educational-resources",
       title: "Further Reading and Educational Resources",
       paragraphs: [
-        "Making an informed decision about skin resurfacing begins with understanding your skin's unique cellular biology. Read our [Pillar Guide to Chemical Peel Depths & Acids](/articles/chemical-peels-depths-acids-skin-types-guide), our complete [Microneedling Physician Guide](/articles/microneedling-benefits-sessions-recovery-results), and our clinical review of [Nd:YAG and Diode Lasers for Melanin-Rich Skin](/articles/laser-hair-removal-melanin-rich-skin-ndyag).",
+        "Making an informed decision about skin resurfacing begins with understanding your skin's unique cellular biology. Read our [Pillar Guide to Chemical Peel Depths & Acids](/articles/chemical-peels-depths-acids-guide), our complete [Microneedling Physician Guide](/articles/microneedling-benefits-sessions-recovery-results), and our clinical review of [Nd:YAG and Diode Lasers for Melanin-Rich Skin](/articles/laser-hair-removal-melanin-rich-skin-ndyag).",
         "Explore our directory of [dermatological skin conditions](/conditions) or read about [Dr. Zoya Arshad's clinical qualifications](/about)."
       ]
     }
