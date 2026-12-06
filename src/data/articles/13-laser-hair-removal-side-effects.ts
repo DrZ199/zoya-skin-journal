@@ -79,6 +79,13 @@ const article: Article = {
       "paragraphs": [
         "Coarser or denser growth in or around a treated area over subsequent weeks or sessions is different from an itchy rash on the day of treatment. This uncommon effect is called paradoxical hypertrichosis. It is reported most often on the face and neck. Ask your clinician to reassess before the next session. Read more about [paradoxical hair growth after laser](/articles/paradoxical-hypertrichosis-after-laser-hair-removal)."
       ]
+    },
+    {
+      "id": "laser-guide-overview",
+      "title": "Explore the laser hair removal guide",
+      "paragraphs": [
+        "For an overview of device choice, session planning and recovery, read the [complete laser hair removal guide](/articles/laser-hair-removal-guide-sessions-safety-results)."
+      ]
     }
   ],
   "references": [

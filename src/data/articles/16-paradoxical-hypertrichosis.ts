@@ -97,6 +97,13 @@ const article: Article = {
       "paragraphs": [
         "- Ask the clinician to distinguish isolated coarse hairs from a background of fine vellus hair.\n- Review recent tanning, medicines, previous pigment changes and any history of worsening after IPL.\n- Agree the treatment boundary and record a baseline photograph with consent.\n- Discuss alternatives for sparse or poorly pigmented hairs and what finding would prompt a pause.\n- Ask how the clinic documents the device, cooling method and response at follow-up."
       ]
+    },
+    {
+      "id": "laser-guide-overview",
+      "title": "Explore the laser hair removal guide",
+      "paragraphs": [
+        "For an overview of device choice, session planning and recovery, read the [complete laser hair removal guide](/articles/laser-hair-removal-guide-sessions-safety-results)."
+      ]
     }
   ],
   "references": [

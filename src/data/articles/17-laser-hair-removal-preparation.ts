@@ -107,6 +107,13 @@ const article: Article = {
         "A recent tan can still affect treatment after the skin feels comfortable again. Sunburn, peeling, broken skin and active infection need assessment before any pulse is delivered to the affected area. Explain whether the change is limited to one small patch or spread across the planned field. A clinician may be able to avoid a small nick, while a wide area of sunburn usually means deferring treatment.",
         "A photo in clear light can help the clinic decide whether to see you, especially if the appointment is some distance away. Mention increasing pain, warmth, discharge or fever; these symptoms may need medical care in their own right. Once you have a new date, ask which parts of the timeline to repeat. Continue the no-waxing plan between sessions and check what to expect in the [first 48 hours after treatment](/articles/laser-hair-removal-aftercare-guide)."
       ]
+    },
+    {
+      "id": "laser-guide-overview",
+      "title": "Explore the laser hair removal guide",
+      "paragraphs": [
+        "For an overview of device choice, session planning and recovery, read the [complete laser hair removal guide](/articles/laser-hair-removal-guide-sessions-safety-results)."
+      ]
     }
   ],
   "references": [
