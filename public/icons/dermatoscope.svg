@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E6B6B"/>
+      <stop offset="100%" stop-color="#134E4E"/>
+    </linearGradient>
+    <linearGradient id="dropGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7EC8E3"/>
+      <stop offset="100%" stop-color="#4A90B8"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4A9B7F"/>
+      <stop offset="100%" stop-color="#78C2A4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Water Droplet -->
+  <path d="M 244 74 C 244 74, 212 118, 212 140 C 212 158, 226 172, 244 172 C 262 172, 276 158, 276 140 C 276 118, 244 74, 244 74 Z" fill="url(#dropGrad)"/>
+  <path d="M 255 128 C 261 136, 261 148, 253 156" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Botanical Leaf -->
+  <path d="M 152 246 C 142 198, 174 162, 224 156 C 228 206, 198 238, 152 246 Z" fill="url(#leafGrad)"/>
+  <path d="M 150 264 C 154 232, 178 198, 206 176" fill="none" stroke="#1E6B6B" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Sweeping Hair / Contour Line -->
+  <path d="M 278 96 C 314 134, 304 196, 250 232 C 194 270, 154 316, 182 384 C 194 412, 224 432, 262 438" fill="none" stroke="url(#tealGrad)" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Facial Profile Line -->
+  <path d="M 284 98 C 322 114, 342 146, 340 184 C 339 198, 342 210, 358 232 C 364 240, 362 248, 352 252 L 344 256 C 350 262, 348 268, 342 272 C 347 278, 346 285, 338 290 C 342 306, 336 322, 316 326 C 296 330, 274 324, 262 340 C 248 358, 256 388, 282 404" fill="none" stroke="url(#tealGrad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
