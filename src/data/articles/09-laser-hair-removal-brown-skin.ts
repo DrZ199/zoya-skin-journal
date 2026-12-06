@@ -42,6 +42,23 @@ const article: Article = {
   ],
   primaryKeyword: "nd yag laser hair removal",
   directAnswer: "Laser hair removal generally means long-term hair reduction rather than guaranteed complete removal. Long-pulsed 1064 nm Nd:YAG is often preferred for melanin-rich skin because epidermal melanin absorbs less energy at this wavelength than at 755 nm or 810 nm. Appropriate settings and cooling remain essential.",
+  decisionRows: [
+  {
+    "concern": "Coarse dark hair on lighter, untanned skin",
+    "typicalPlan": "Discuss Alexandrite or diode",
+    "clinicalNote": "Hair calibre and recent UV exposure affect selection"
+  },
+  {
+    "concern": "Coarse dark hair in Fitzpatrick IV–VI",
+    "typicalPlan": "Ask about long-pulsed Nd:YAG",
+    "clinicalNote": "Cooling and an individual assessment remain important"
+  },
+  {
+    "concern": "Fine or pale facial hair",
+    "typicalPlan": "Consider alternatives",
+    "clinicalNote": "Limited pigment can reduce response"
+  }
+],
   clinicalWarning: "Seek prompt care for blistering, worsening pain, open skin or marked pigment changes after laser. Report new or increased hair growth around the treated area for reassessment; paradoxical hypertrichosis is not usually an emergency.",
   keyTakeaways: [
   "Nd:YAG reduces epidermal melanin absorption but does not bypass it completely.",
