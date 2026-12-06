@@ -28,6 +28,9 @@ import laserIngrownHairs from "@/data/articles/22-laser-ingrown-hairs-pseudofoll
 
 import tcaCross from "@/data/articles/23-tca-cross-ice-pick-acne-scars";
 
+import peelsMelasma from "@/data/articles/24-chemical-peels-for-melasma";
+import salicylicVsGlycolic from "@/data/articles/25-salicylic-vs-glycolic-peels";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -96,6 +99,8 @@ export const articles: Article[] = [
   laserBurns,
   laserIngrownHairs,
   tcaCross,
+  peelsMelasma,
+  salicylicVsGlycolic,
   microneedlingBeforeWedding,
   microneedlingRecoveryDayByDay,
   microneedlingSessionsAcneScars,
