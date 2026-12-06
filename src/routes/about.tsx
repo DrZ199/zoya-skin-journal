@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, Outlet, useLocation } from "@tanstack/react-router";
 import {
   ArrowRight,
   Award,
@@ -17,13 +17,13 @@ import { medicalNotice } from "@/data/editorial";
 import { instagramUrl } from "@/data/article-shared";
 import cluster0Css from "../cluster0.css?url";
 
-const canonical = "https://drzoyaskinaesthetics.com/about";
+const canonical = "https://www.drzoyaskinaesthetics.com/about";
 const title = "Dr. Zoya Arshad | Aesthetic Physician & Laser Specialist";
 const description =
   "Dr. Zoya Arshad — MBBS, RMP, UK-certified Aesthetic Physician & Laser Specialist. Evidence-based dermatology for melanin-rich skin, barrier recovery, and 100% online consultations.";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({
+  head: ({ matches }) => matches.at(-1)?.routeId === "/about" ? ({
     meta: [
       { title },
       { name: "description", content: description },
@@ -76,12 +76,17 @@ export const Route = createFileRoute("/about")({
         }),
       },
     ],
-  }),
-  component: AboutPage,
+  }) : {},
+  component: AboutRoute,
 });
 
 const credentialsShort =
   "MBBS, RMP · UK-Certified Aesthetic Physician & Laser Specialist · Certified Holistic Nutrition (LUMS)";
+
+function AboutRoute() {
+  const pathname = useLocation({ select: (location) => location.pathname });
+  return pathname.replace(/\/$/, "") === "/about" ? <AboutPage /> : <Outlet />;
+}
 
 function AboutPage() {
   return (
@@ -146,13 +151,8 @@ function AboutPage() {
             for melanin-rich skin, and complication management. I hold a separate certification in
             holistic nutrition from LUMS.
           </p>
-          <p>
-            I adhere to safety guidelines from the British Association of Dermatologists, the
-            American Academy of Dermatology, and IMCAS. Every piece of clinical content on this
-            journal is re-evaluated every 90 days against the latest peer-reviewed consensus.
-          </p>
           <Link to="/about/qualifications" className="about-editorial-link">
-            Verified credentials & regulatory scope →
+            Qualifications and registration →
           </Link>
         </div>
       </section>
@@ -176,7 +176,7 @@ function AboutPage() {
           </p>
           <div className="about-editorial-actions">
             <Link to="/consultation" className="button about-editorial-button">
-              Book a Consultation
+              Request a Consultation
             </Link>
             <Link to="/consultation/process" className="about-editorial-link">
               How consultations work →
@@ -269,7 +269,7 @@ function AboutPage() {
           <Link to="/consultation" className="pillar-tile">
             <span aria-hidden="true"><Calendar size={18} style={{ color: "#8A7444" }} /></span>
             <p className="eyebrow">CONSULT</p>
-            <h3>Book a consultation</h3>
+            <h3>Request a consultation</h3>
             <p>Start a personalised skin journey with Dr. Zoya — 100% online.</p>
           </Link>
         </div>

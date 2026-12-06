@@ -1,11 +1,28 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { ArticleCard, PageIntro } from "@/components/editorial";
 import { medicalNotice } from "@/data/editorial";
 
 import { listArticles } from "@/features/journal.functions";
 
+const collections = ["Microneedling", "Laser Hair Removal", "Chemical Peels & Melasma"] as const;
+const allTopics = "All topics";
+
+function displayTopic(topic: string) {
+  switch (topic) {
+    case "Chemical Peels":
+    case "Chemical Peels & Resurfacing":
+      return collections[2];
+    case "Laser Hair Reduction":
+      return collections[1];
+    default:
+      return topic;
+  }
+}
+
 export const Route = createFileRoute("/articles/")({
+  validateSearch: (search: Record<string, unknown>): { topic?: string } =>
+    typeof search["topic"] === "string" ? { topic: displayTopic(search["topic"]) } : {},
   loader: () => listArticles(),
   head: () => ({
     meta: [
@@ -29,21 +46,23 @@ export const Route = createFileRoute("/articles/")({
 function ArticleLibrary() {
   const articles = Route.useLoaderData();
   const [search, setSearch] = useState("");
-  const [topic, setTopic] = useState("All topics");
-  const topics = ["All topics", ...Array.from(new Set(articles.map((article) => article.topic)))];
+  const { topic: requestedTopic } = Route.useSearch();
+  const navigate = Route.useNavigate();
+  const topics = [allTopics, ...new Set(articles.map((article) => displayTopic(article.topic)))];
+  const topic = requestedTopic && topics.includes(requestedTopic) ? requestedTopic : allTopics;
   const filtered = useMemo(
     () =>
       articles.filter(
         (article) =>
-          (topic === "All topics" || article.topic === topic) &&
-          `${article.title} ${article.excerpt} ${article.topic}`
+          (topic === allTopics || displayTopic(article.topic) === topic) &&
+          `${article.title} ${article.excerpt} ${article.topic} ${displayTopic(article.topic)}`
             .toLowerCase()
             .includes(search.trim().toLowerCase()),
       ),
     [articles, search, topic],
   );
 
-  const browsing = !search.trim() && topic === "All topics";
+  const browsing = !search.trim() && topic === allTopics;
   const newest = browsing ? filtered.slice(0, 3) : [];
   const remaining = filtered.slice(newest.length);
 
@@ -54,6 +73,19 @@ function ArticleLibrary() {
         title="Skin, in context."
         description="A growing collection of considered, clinician-led stories. Grounded in evidence, written with care."
       />
+      <nav className="discovery-tags" aria-label="Journal collections">
+        {collections.map((collection) => (
+          <Link
+            key={collection}
+            to="/articles"
+            search={{ topic: collection }}
+            aria-current={topic === collection ? "page" : undefined}
+            onClick={() => setSearch("")}
+          >
+            {collection}
+          </Link>
+        ))}
+      </nav>
       <section className="library-tools" aria-label="Find a journal article">
         <label className="library-search">
           <span className="sr-only">Search journal articles</span>
@@ -67,7 +99,10 @@ function ArticleLibrary() {
         <label className="sr-only" htmlFor="library-topic">
           Filter by topic
         </label>
-        <select id="library-topic" value={topic} onChange={(event) => setTopic(event.target.value)}>
+        <select id="library-topic" value={topic} onChange={(event) => {
+          const selected = event.target.value;
+          void navigate({ search: selected === allTopics ? {} : { topic: selected }, replace: true });
+        }}>
           {topics.map((item) => (
             <option key={item}>{item}</option>
           ))}

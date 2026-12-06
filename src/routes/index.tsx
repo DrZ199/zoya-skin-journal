@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDown, ArrowRight, Check, Instagram, Search } from "lucide-react";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { ArrowDown, ArrowRight, Check, Instagram } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import portraitCover from "@/assets/home-cover-portrait.webp";
 import studioCover from "@/assets/home-cover-studio.webp";
 import barrierImage from "@/assets/barrier-story.png";
@@ -116,32 +116,6 @@ function HomePage() {
   };
 
   const articles = Route.useLoaderData();
-  const [query, setQuery] = useState("");
-  const [topic, setTopic] = useState("All topics");
-  const topics = ["All topics", ...Array.from(new Set(articles.map((article) => article.topic)))];
-  const filtered = useMemo(
-    () =>
-      articles.filter((article) => {
-        const matchesTopic = topic === "All topics" || article.topic === topic;
-        const matchesQuery = `${article.title} ${article.excerpt} ${article.topic}`
-          .toLowerCase()
-          .includes(query.toLowerCase());
-        return matchesTopic && matchesQuery;
-      }),
-    [articles, query, topic],
-  );
-  const matchingConditions = useMemo(
-    () =>
-      query.trim()
-        ? conditions.filter((condition) =>
-            `${condition.name} ${condition.description} ${condition.topic}`
-              .toLowerCase()
-              .includes(query.toLowerCase()),
-          )
-        : [],
-    [query],
-  );
-
   return (
     <div className="home-page">
       {/* ── Hero carousel ── */}
@@ -248,66 +222,20 @@ function HomePage() {
       </section>
 
       <section className="section-shell discovery-section" id="discover">
-        <SectionHeading
-          eyebrow="A PLACE TO BEGIN"
-          title="What's on your mind?"
-          linkTo="/conditions"
-          linkText="Browse all concerns"
-        />
-        <form
-          className="discovery-controls"
-          onSubmit={(event) => event.preventDefault()}
-          role="search"
-        >
-          <label className="search-box">
-            <Search aria-hidden="true" />
-            <span className="sr-only">Search articles and skin concerns</span>
-            <input
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search skin concerns, guides, stories…"
-            />
-          </label>
-          <label className="sr-only" htmlFor="topic-filter">
-            Filter journal stories by topic
-          </label>
-          <select
-            id="topic-filter"
-            value={topic}
-            onChange={(event) => setTopic(event.target.value)}
-          >
-            {topics.map((item) => (
-              <option key={item}>{item}</option>
-            ))}
-          </select>
-        </form>
-        <div className="discovery-results" aria-live="polite">
-          {filtered.map((article) => (
-            <ArticleCard key={article.slug} article={article} />
-          ))}
-          {matchingConditions.map((condition) => (
-            <Link to="/conditions" className="concern-result" key={condition.name}>
-              <span className="concern-result-mark">A–Z</span>
-              <span>
-                <strong>{condition.name}</strong>
-                <small>{condition.description}</small>
-              </span>
-              <ArrowRight aria-hidden="true" />
-            </Link>
-          ))}
-          {!filtered.length && !matchingConditions.length && (
-            <p className="empty-results">
-              No stories or skin concerns found. Try another search or topic.
-            </p>
-          )}
-        </div>
-        <div className="discovery-tags">
-          {conditions.map((condition) => (
-            <Link to="/conditions" key={condition.name}>
-              {condition.name}
-              <ArrowRight aria-hidden="true" />
-            </Link>
-          ))}
+        <SectionHeading eyebrow="A PLACE TO BEGIN" title="What would you like to do?" />
+        <div className="condition-grid">
+          <Link className="condition-tile" to="/conditions">
+            <span><strong>Find a skin concern</strong><small>Browse the A–Z skin library.</small></span>
+            <ArrowRight aria-hidden="true" />
+          </Link>
+          <Link className="condition-tile" to="/treatments">
+            <span><strong>Compare treatments</strong><small>Explore sessions, recovery and what each treatment feels like.</small></span>
+            <ArrowRight aria-hidden="true" />
+          </Link>
+          <Link className="condition-tile" to="/consultation">
+            <span><strong>Request a consultation</strong><small>Ask the practice about availability and next steps.</small></span>
+            <ArrowRight aria-hidden="true" />
+          </Link>
         </div>
       </section>
 
@@ -374,11 +302,6 @@ function HomePage() {
         </div>
       </section>
 
-      <div className="ad-slot">
-        <span>INDEPENDENT EDITORIAL</span>
-        <span>Room for a considered partnership</span>
-        <span>ADVERTISE WITH US · COMING SOON</span>
-      </div>
       <section className="section-shell values-section">
         <div>
           <Eyebrow>OUR EDITORIAL PROMISE</Eyebrow>

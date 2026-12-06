@@ -139,7 +139,7 @@ function TreatmentCard({
           Sessions · {treatment.recommendedSessions}
         </span>
         <span className="treatment-detail-pair">
-          Discomfort · {treatment.discomfortLevel}/10
+          {treatment.sensation}
         </span>
       </p>
       <Link

@@ -15,7 +15,7 @@ export interface Treatment {
   shortDescription: string;
   clinicalOverview: string;
   downtime: string;
-  discomfortLevel: number; // 1-10 scale
+  sensation: string;
   recommendedSessions: string;
   idealFitzpatrick: string;
   preTreatmentPriming: string[];
@@ -48,7 +48,7 @@ export const treatmentsData: Treatment[] = [
     clinicalOverview:
       "Chemical peels apply a controlled acid solution to exfoliate the stratum corneum and, at deeper depths, the epidermis or papillary dermis. The resulting controlled injury accelerates cell turnover, disperses surface melanin, and stimulates collagen remodelling. For Fitzpatrick III–VI skin, acid selection is critical: mandelic, lactic, and modified Jessner solutions are preferred over glycolic because their larger molecular weight and lower penetration reduce the risk of post-inflammatory hyperpigmentation (PIH). BioRePeel and Cosmelan depigmentation protocols combine tyrosinase inhibition with superficial exfoliation, making them suitable for stubborn melasma when primed correctly. Peels are staged — a series is more effective and safer than a single aggressive treatment, particularly in melanin-rich skin where the margin between rejuvenation and rebound pigmentation is narrow.",
     downtime: "24–72 hours depending on depth",
-    discomfortLevel: 4,
+    sensation: "You may feel tingling or stinging. Sensation varies with peel strength and skin sensitivity.",
     recommendedSessions: "3–6 sessions spaced 2–4 weeks apart",
     idealFitzpatrick: "III–VI (mandelic and lactic preferred for deeper tones)",
     preTreatmentPriming: [
@@ -99,7 +99,7 @@ export const treatmentsData: Treatment[] = [
     clinicalOverview:
       "Microneedling (collagen induction therapy, CIT) uses a motorised device with sterile, single-use needles to create thousands of controlled micro-channels in the dermis. The injury triggers the wound-healing cascade — platelet-derived growth factor, transforming growth factor-beta, and fibroblast activation — leading to new collagen and elastin deposition over 3–6 months. Unlike ablative lasers, microneedling does not use heat, which is why it is considered one of the safest resurfacing modalities for Fitzpatrick III–VI skin: the risk of post-inflammatory hyperpigmentation is significantly lower than with thermal devices. Pairing microneedling with topical exosomes, PRP, or tranexamic acid infusions exploits the open micro-channels to deliver active ingredients deeper into the dermis. Treatment depth is selected by concern — 0.5–1.0 mm for texture and pores, 1.5–2.5 mm for acne scars — and is always performed by a trained clinician on skin that has been primed and is free of active inflammation.",
     downtime: "24–48 hours of mild redness and warmth",
-    discomfortLevel: 3,
+    sensation: "You may feel prickling or pressure. Sensation varies by area and treatment depth.",
     recommendedSessions: "3–6 sessions spaced 4–6 weeks apart",
     idealFitzpatrick: "I–VI (safest resurfacing option for melanin-rich skin)",
     preTreatmentPriming: [
@@ -150,19 +150,19 @@ export const treatmentsData: Treatment[] = [
     name: "Long-Pulsed 1064nm Nd:YAG Laser Hair Removal & Pigment Toning",
     category: "Laser & Energy",
     shortDescription:
-      "The 1064nm Nd:YAG is the gold-standard wavelength for melanin-rich skin — used for safe hair reduction, pigment toning, and vascular refinement without the PIH risk of shorter wavelengths.",
+      "For hair reduction in melanin-rich skin, long-pulsed 1064 nm Nd:YAG can lower the risk of pigment changes compared with shorter wavelengths. Pigment changes remain possible, and risk depends on your skin and how treatment is performed.",
     clinicalOverview:
-      "The long-pulsed 1064nm Nd:YAG laser penetrates deeply into the dermis while bypassing epidermal melanin, making it the safest laser wavelength for Fitzpatrick III–VI skin. For hair reduction, the 1064nm wavelength selectively targets melanin in the hair bulb and bulge, thermally damaging the follicle while sparing the surrounding epidermis. For pigment toning (laser toning), low-fluence, large-spot 1064nm passes fragment dermal melanin without breaching the epidermal barrier — useful for dermal melasma and post-inflammatory hyperpigmentation that resist topical therapy. Q-switched and picosecond 1064nm variants extend the indication to tattoo removal and refractory pigmentation. Treatment settings — fluence, pulse duration, spot size, and cooling — are calibrated to skin type, hair calibre, and target depth, which is why a test spot and patch test are standard before a full-face or full-body session.",
+      "Epidermal melanin absorbs less light at 1064 nm than at shorter hair-removal wavelengths. This can reduce the risk of epidermal injury in melanin-rich skin when the clinician selects suitable settings and cooling. For hair reduction, the 1064nm wavelength selectively targets melanin in the hair bulb and bulge, thermally damaging the follicle while sparing the surrounding epidermis. For pigment toning (laser toning), low-fluence, large-spot 1064nm passes fragment dermal melanin without breaching the epidermal barrier — useful for dermal melasma and post-inflammatory hyperpigmentation that resist topical therapy. Q-switched and picosecond 1064nm variants extend the indication to tattoo removal and refractory pigmentation. Treatment settings — fluence, pulse duration, spot size, and cooling — are calibrated to skin type, hair calibre, and target depth, which is why a test spot and patch test are standard before a full-face or full-body session.",
     downtime: "Minimal — transient redness for 2–24 hours",
-    discomfortLevel: 5,
+    sensation: "Pulses can feel like warm pinpricks. Sensation varies by area, settings and cooling.",
     recommendedSessions:
       "6–8 sessions for hair reduction; 3–6 sessions for pigment toning",
-    idealFitzpatrick: "III–VI (1064nm is the safest wavelength for melanin-rich skin)",
+    idealFitzpatrick: "Often considered for III–VI after individual assessment",
     preTreatmentPriming: [
       "Shave the treatment area 24 hours before the session; clean stubble only on the day.",
       "Avoid waxing, plucking, threading, and depilatory creams for 4 weeks before and between sessions — the follicle must remain intact for the laser to target it.",
       "Avoid self-tanner, bronzers, and deliberate sun exposure for 4 weeks; a test spot is mandatory on recently tanned skin.",
-      "Discontinue photosensitising medications (isotretinoin, doxycycline, St John's Wort) — review with your clinician.",
+      "Tell your clinician about all medicines and supplements before treatment. Ask the prescriber before changing any prescribed medicine.",
       "Inform your provider of any tattoos, permanent makeup, or moles in the treatment area — these must be shielded.",
       "Arrive with clean, product-free skin; remove all makeup, deodorant, and lotions before the session.",
     ],
@@ -204,7 +204,7 @@ export const treatmentsData: Treatment[] = [
     clinicalOverview:
       "The medical-grade hydrafacial is a multi-step, vortex-extraction device treatment that combines physical exfoliation, chemical exfoliation (low-percentage salicylic and glycolic), painless suction-based pore extraction, and simultaneous infusion of condition-specific serums. Because the exfoliation is superficial and the suction is non-traumatic, the hydrafacial is suitable for every Fitzpatrick type including sensitive, post-procedure, and acne-prone skin. Barrier infusion protocols use ceramide, niacinamide, hyaluronic acid, and peptide serums to repair a compromised stratum corneum — useful after aggressive treatments, in cold-dry climates, and for chronic dehydration. The treatment delivers immediate visible glow with zero downtime, which is why it is often scheduled 24–48 hours before events. Monthly maintenance sustains barrier function, supports topical product absorption, and prevents the slow creep of comedonal congestion that drives breakouts in melanin-rich skin.",
     downtime: "None — makeup can be applied immediately",
-    discomfortLevel: 1,
+    sensation: "You may feel suction or light pressure. Sensitivity varies by area and skin condition.",
     recommendedSessions: "Monthly maintenance; weekly during active barrier repair",
     idealFitzpatrick: "I–VI (all skin types)",
     preTreatmentPriming: [
