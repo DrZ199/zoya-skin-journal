@@ -1,3 +1,4 @@
+import { InstallApp } from "./install-app";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Instagram, Menu, Search, Sparkles, X } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
@@ -160,6 +161,7 @@ export function SiteFooter() {
           <Link to="/checker">Ingredient checker</Link>
           <Link to="/quiz">Skin type quiz</Link>
           <Link to="/about">Meet Dr. Zoya</Link>
+          <InstallApp />
         </div>
         <div className="footer-links">
           <h2>About & Medical Authority</h2>

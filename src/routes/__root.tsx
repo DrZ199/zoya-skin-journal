@@ -88,6 +88,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "A thoughtful journal for skin, science and self-care by Dr. Zoya Arshad, UK-certified Aesthetic Physician & Laser Specialist.",
       },
+      { name: "theme-color", content: "#2d4a3e" },
+      { name: "mobile-web-app-capable", content: "yes" },
+      { name: "apple-mobile-web-app-capable", content: "yes" },
+      { name: "apple-mobile-web-app-title", content: "Dr. Zoya" },
       { name: "author", content: "Dr. Zoya Arshad, MBBS, RMP" },
       { property: "og:title", content: "Dr. Zoya | Skin & Aesthetics Journal" },
       {
@@ -110,7 +114,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: evolution2Css,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "manifest", href: "/manifest.webmanifest" },
+      { rel: "icon", href: "/icons/dermatoscope.svg", type: "image/svg+xml" },
+      { rel: "apple-touch-icon", sizes: "180x180", href: "/icons/icon-180.png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
