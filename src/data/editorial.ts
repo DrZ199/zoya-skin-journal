@@ -17,6 +17,10 @@ import laserHairRemovalGuide from "@/data/articles/14-laser-hair-removal-guide";
 
 import laserHairRemovalPcos from "@/data/articles/15-laser-hair-removal-pcos";
 
+import paradoxicalHypertrichosis from "@/data/articles/16-paradoxical-hypertrichosis";
+import laserPreparation from "@/data/articles/17-laser-hair-removal-preparation";
+import laserAftercare from "@/data/articles/18-laser-hair-removal-aftercare";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -77,6 +81,9 @@ export const articles: Article[] = [
   laserHairRemovalSideEffects,
   laserHairRemovalGuide,
   laserHairRemovalPcos,
+  paradoxicalHypertrichosis,
+  laserPreparation,
+  laserAftercare,
   microneedlingBeforeWedding,
   microneedlingRecoveryDayByDay,
   microneedlingSessionsAcneScars,
