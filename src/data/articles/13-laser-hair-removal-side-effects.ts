@@ -30,6 +30,10 @@ const article: Article = {
     {
       "question": "Should I take an antihistamine for every post-laser itch?",
       "answer": "An antihistamine may help raised, itchy hives. Isolated dryness or follicular irritation can have a different cause. Ask your clinician or pharmacist if the rash is unfamiliar, persistent or spreading."
+    },
+    {
+      "question": "Is a rash two days after laser always a burn?",
+      "answer": "The timing alone cannot identify the cause. Itchy welts, tender follicular spots and a raw painful patch need different assessments. Contact the clinic if symptoms worsen, and seek prompt care for blisters or increasing burning pain."
     }
   ],
   "sections": [
@@ -77,7 +81,7 @@ const article: Article = {
       "id": "paradoxical-stimulation",
       "title": "Paradoxical stimulation: when laser triggers thicker hair",
       "paragraphs": [
-        "Coarser or denser growth in or around a treated area over subsequent weeks or sessions is different from an itchy rash on the day of treatment. This uncommon effect is called paradoxical hypertrichosis. It is reported most often on the face and neck. Ask your clinician to reassess before the next session. Read more about [paradoxical hair growth after laser](/articles/paradoxical-hypertrichosis-after-laser-hair-removal)."
+        "Coarser or denser growth in or around a treated area over subsequent weeks or sessions is different from an itchy rash on the day of treatment. This uncommon effect is called paradoxical hypertrichosis. It is reported most often on the face and neck. Ask your clinician to reassess before the next session. Read more about [paradoxical hair growth after laser](/articles/paradoxical-hypertrichosis-laser-facial-hair)."
       ]
     },
     {
@@ -106,7 +110,7 @@ const article: Article = {
       "fallback": "https://www.nhs.uk/conditions/burns-and-scalds/"
     },
     {
-      "slug": "paradoxical-hypertrichosis-after-laser-hair-removal",
+      "slug": "paradoxical-hypertrichosis-laser-facial-hair",
       "terms": [
         "paradoxical-hypertrichosis"
       ],
@@ -119,7 +123,29 @@ const article: Article = {
     "slug": "laser-hair-removal-burns-hyperpigmentation-treatment",
     "label": "Read our acute burn triage guide",
     "fallbackLabel": "Read NHS guidance on burns and scalds"
-  }
+  },
+  "decisionRows": [
+    {
+      "concern": "Small follicular bumps that ease",
+      "typicalPlan": "Cool compress on intact skin",
+      "clinicalNote": "Expected immediately after treatment"
+    },
+    {
+      "concern": "Raised itchy welts",
+      "typicalPlan": "Ask a clinician or pharmacist",
+      "clinicalNote": "Breathing difficulty or throat swelling needs emergency help"
+    },
+    {
+      "concern": "Worsening burning pain or blisters",
+      "typicalPlan": "Seek prompt assessment",
+      "clinicalNote": "Possible thermal injury"
+    }
+  ],
+  "keyTakeaways": [
+    "Small follicular bumps that ease. Cool compress on intact skin.",
+    "Raised itchy welts. Ask a clinician or pharmacist.",
+    "Worsening burning pain or blisters. Seek prompt assessment."
+  ]
 };
 
 export default article;

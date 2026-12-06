@@ -123,7 +123,29 @@ const article: Article = {
   ],
   "directAnswerHeading": "How and when should you shave before laser hair removal?",
   "faqHeading": "Frequently asked questions about preparing for laser hair removal",
-  "referencesHeading": "Clinical references and practice guidance"
+  "referencesHeading": "Clinical references and practice guidance",
+  "decisionRows": [
+    {
+      "concern": "Recently waxed or plucked",
+      "typicalPlan": "Tell the clinic when and where",
+      "clinicalNote": "The target hair may need time to regrow"
+    },
+    {
+      "concern": "Small unshaved patch",
+      "typicalPlan": "Point it out before treatment",
+      "clinicalNote": "The clinic may trim it safely"
+    },
+    {
+      "concern": "New tan, sunburn or raw skin",
+      "typicalPlan": "Call before attending",
+      "clinicalNote": "The area may need to heal before treatment"
+    }
+  ],
+  "keyTakeaways": [
+    "Recently waxed or plucked. Tell the clinic when and where.",
+    "Small unshaved patch. Point it out before treatment.",
+    "New tan, sunburn or raw skin. Call before attending."
+  ]
 };
 
 export default article;

@@ -9,8 +9,8 @@ const article: Article = {
   "excerpt": "Physician-authored clinical triage for laser hair removal burns and post-inflammatory hyperpigmentation: grading, first aid, and evidence-based pigment correction.",
   "topic": "Laser Hair Reduction",
   "category": "Laser Hair Reduction",
-  "image": "/images/journal/laser-hair-removal-burns-hyperpigmentation-treatment-hero.webp",
-  "imageAlt": "AI-generated editorial illustration of a clinical assessment of post-laser skin irritation",
+  "image": "/images/journal/laser-hair-removal-guide-hero.webp",
+  "imageAlt": "Editorial illustration of a clinician using a laser hair removal handpiece on the underarm",
   "imageWidth": 1200,
   "imageHeight": 630,
   "readMinutes": 7,
@@ -59,7 +59,14 @@ const article: Article = {
     }
   ],
   "sections": [
-    {"id":"urgent-care","title":"When a burn needs emergency care","paragraphs":["Seek emergency care for a deep or large burn or a burn affecting the face or genitals. Eye pain or a change in vision after laser also needs urgent assessment. For a suspected skin burn, cool the area with cool running water for 20 minutes where practical. Leave blisters intact and avoid ice or creams on the fresh burn.","For mild warmth and bumps around individual hairs that are settling, see [normal reactions after laser hair removal](/articles/laser-hair-removal-side-effects-risks). For first-aid guidance, see [NHS burns and scalds](https://www.nhs.uk/conditions/burns-and-scalds/)."]},
+    {
+      "id": "urgent-care",
+      "title": "When a burn needs emergency care",
+      "paragraphs": [
+        "Seek emergency care for a deep or large burn or a burn affecting the face or genitals. Eye pain or a change in vision after laser also needs urgent assessment. For a suspected skin burn, cool the area with cool running water for 20 minutes where practical. Leave blisters intact and avoid ice or creams on the fresh burn.",
+        "For mild warmth and bumps around individual hairs that are settling, see [normal reactions after laser hair removal](/articles/laser-hair-removal-side-effects-risks). For first-aid guidance, see [NHS burns and scalds](https://www.nhs.uk/conditions/burns-and-scalds/)."
+      ]
+    },
     {
       "id": "introduction",
       "title": "What to do immediately after a suspected laser burn",

@@ -20,9 +20,9 @@ const article: Article = {
   "directAnswer": "Laser hair removal for PCOS can reduce unwanted coarse facial and body hair, but it does not treat the underlying hormonal condition. People with PCOS may need more sessions than those with idiopathic hirsutism, and maintenance may be helpful depending on regrowth and endocrine management.",
   "clinicalWarning": "Seek prompt medical assessment for blistering, severe or worsening pain, open skin or dark crusting. Unexpected increased facial hair after laser warrants reassessment before further treatment.",
   "keyTakeaways": [
-    "Laser reduces unwanted hair but does not treat the underlying hormonal condition.",
-    "PCOS may require more sessions and individualised maintenance.",
-    "Endocrine management and appropriate device selection can support a safer treatment plan."
+    "Coarse facial hair with known PCOS. Discuss laser and endocrine care.",
+    "Thickening beyond the treatment area. Pause and arrange reassessment.",
+    "Coarse regrowth after the course. Review maintenance timing."
   ],
   "faqs": [
     {
@@ -141,7 +141,24 @@ const article: Article = {
   ],
   "directAnswerHeading": "Does laser hair removal work permanently for PCOS?",
   "faqHeading": "Frequently asked questions about PCOS laser hair removal",
-  "referencesHeading": "Clinical citations and study data"
+  "referencesHeading": "Clinical citations and study data",
+  "decisionRows": [
+    {
+      "concern": "Coarse facial hair with known PCOS",
+      "typicalPlan": "Discuss laser and endocrine care",
+      "clinicalNote": "Laser reduces existing hair"
+    },
+    {
+      "concern": "Thickening beyond the treatment area",
+      "typicalPlan": "Pause and arrange reassessment",
+      "clinicalNote": "Review growth pattern and hormonal symptoms"
+    },
+    {
+      "concern": "Coarse regrowth after the course",
+      "typicalPlan": "Review maintenance timing",
+      "clinicalNote": "Treat according to regrowth and tolerance"
+    }
+  ]
 };
 
 export default article;

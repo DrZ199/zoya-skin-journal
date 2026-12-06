@@ -9,8 +9,8 @@ const article: Article = {
   "excerpt": "A physician-led clinical guide to laser treatment for pseudofolliculitis barbae and chronic ingrown hairs, detailing Nd:YAG protocols, phototype safety, and definitive follicular management.",
   "topic": "Laser Hair Reduction",
   "category": "Laser Hair Reduction",
-  "image": "/images/journal/laser-hair-removal-for-ingrown-hairs-pseudofolliculitis-hero.webp",
-  "imageAlt": "Clinical editorial visual of ingrown hairs and pseudofolliculitis barbae",
+  "image": "/images/journal/laser-hair-removal-guide-hero.webp",
+  "imageAlt": "Editorial illustration of a clinician using a laser hair removal handpiece on the underarm",
   "imageWidth": 1200,
   "imageHeight": 630,
   "readMinutes": 6,
@@ -59,7 +59,13 @@ const article: Article = {
     }
   ],
   "sections": [
-    {"id":"condition-guide","title":"Related guide to shaving bumps","paragraphs":["Read the [skin conditions guide to pseudofolliculitis barbae](/conditions/folliculitis-pseudofolliculitis-barbae) for the typical pattern and other causes of bumps. If you are planning a session, follow the clinic’s instructions and read the [laser preparation checklist](/articles/how-to-prepare-for-laser-hair-removal-shaving-guide)."]},
+    {
+      "id": "condition-guide",
+      "title": "Related guide to shaving bumps",
+      "paragraphs": [
+        "Read the [skin conditions guide to pseudofolliculitis barbae](/conditions/folliculitis-pseudofolliculitis-barbae) for the typical pattern and other causes of bumps. If you are planning a session, follow the clinic’s instructions and read the [laser preparation checklist](/articles/how-to-prepare-for-laser-hair-removal-shaving-guide)."
+      ]
+    },
     {
       "id": "introduction",
       "title": "How shaving bumps and ingrown hairs develop",

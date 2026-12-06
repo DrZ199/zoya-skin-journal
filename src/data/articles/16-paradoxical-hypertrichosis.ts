@@ -31,6 +31,10 @@ const article: Article = {
     {
       "question": "Should PCOS change the plan?",
       "answer": "PCOS can recruit new terminal hairs even in untreated areas. A medical review can address endocrine factors while a laser clinician reviews the distribution of growth and the treatment record."
+    },
+    {
+      "question": "What should I photograph before a review?",
+      "answer": "Take one picture of the full treatment area and one close view of the edge where growth changed. Use similar lighting and record how long it has been since shaving so the clinician can compare the images."
     }
   ],
   "sections": [
@@ -123,6 +127,28 @@ const article: Article = {
       "width": 720,
       "height": 510
     }
+  ],
+  "decisionRows": [
+    {
+      "concern": "New coarse hairs at the treated edge",
+      "typicalPlan": "Pause and photograph the area",
+      "clinicalNote": "Review the pattern with a clinician"
+    },
+    {
+      "concern": "A few sparse pale hairs",
+      "typicalPlan": "Discuss electrolysis",
+      "clinicalNote": "Laser depends on pigment"
+    },
+    {
+      "concern": "New growth on untreated sites",
+      "typicalPlan": "Consider endocrine assessment",
+      "clinicalNote": "Mention menstrual changes and rapid progression"
+    }
+  ],
+  "keyTakeaways": [
+    "New coarse hairs at the treated edge. Pause and photograph the area.",
+    "A few sparse pale hairs. Discuss electrolysis.",
+    "New growth on untreated sites. Consider endocrine assessment."
   ]
 };
 
