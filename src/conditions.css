@@ -467,3 +467,32 @@
     font-size: 0.72rem;
   }
 }
+
+.condition-library-cover {
+  width: min(1120px, calc(100% - 40px)); margin: 0 auto 2.25rem;
+  display: grid; grid-template-columns: 1.12fr 1fr; background: #203c32; color: #faf7ee;
+  border-radius: .7rem; overflow: hidden;
+}
+.condition-library-intro { padding: clamp(2rem, 5vw, 4.5rem); align-self: center; }
+.condition-library-intro .eyebrow { color: #ead4a0; margin: 0 0 1rem; }
+.condition-library-intro h1 { font: 400 clamp(2.5rem, 5.5vw, 4.6rem)/1.02 "Playfair Display", Georgia, serif; letter-spacing: -.045em; color: inherit; margin: 0 0 1.1rem; }
+.condition-library-intro > p:not(.eyebrow) { color: #e4e9df; max-width: 40ch; line-height: 1.65; }
+.condition-library-cover img { width: 100%; height: 100%; min-height: 17rem; object-fit: cover; object-position: center 40%; }
+.cover-browse { display: inline-flex; align-items: center; gap: .7rem; margin-top: 1rem; padding: .5rem 0; border-bottom: 1px solid #c7aa70; color: #fcf6e7; }
+.condition-library .conditions-tools { background: #f7f7f0; border: 1px solid #dadfd4; padding: clamp(1rem, 3vw, 2rem); border-radius: .7rem; }
+.condition-library .library-search { width: 100%; max-width: none; border-radius: .35rem; }
+.condition-library .category-tab { border-radius: 2rem; text-transform: none; letter-spacing: 0; }
+.condition-library .conditions-grid { align-items: stretch; gap: 1.1rem; }
+.condition-library .condition-card { min-width: 0; background: #fffef9; border: 1px solid #dddcd0; border-top: 3px solid #809582; padding: clamp(1.15rem, 2vw, 1.8rem); border-radius: .45rem; }
+.condition-library .condition-card:focus-within { border-color: #466451; }
+.condition-category-line { color: #466451; font: 600 .74rem/1.5 "DM Sans", sans-serif; letter-spacing: .055em; margin: 0 0 .65rem; }
+.condition-library .condition-card-title { font: 400 clamp(1.3rem, 2vw, 1.7rem)/1.18 "Playfair Display", Georgia, serif; margin: 0; overflow-wrap: anywhere; }
+.condition-library .condition-card-actions { margin-top: auto; padding-top: 1rem; justify-content: space-between; flex-wrap: wrap; }
+.condition-library :is(button,a,input):focus-visible { outline: 2px solid #96773e; outline-offset: 3px; }
+@media(max-width: 680px) {
+  .condition-library-cover { grid-template-columns: minmax(0,1fr); }
+  .condition-library-cover img { min-height: 0; height: 9rem; object-position: center 37%; }
+  .condition-library .conditions-grid { grid-template-columns: minmax(0,1fr); }
+  .condition-library .category-tab { padding: .55rem .8rem; }
+  .condition-library .alpha-letter { width: 2rem; height: 2rem; }
+}

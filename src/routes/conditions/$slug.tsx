@@ -97,6 +97,9 @@ function ConditionDetailPage() {
       <AtHomeManagement condition={condition} />
       <WhenToSeeDoctor condition={condition} />
       <RelatedResources condition={condition} />
+      {!!condition.citations?.length && <ConditionSection title="Sources and further reading">
+        <ul>{condition.citations.map((source) => <li key={source.url}><a className="text-link" href={source.url}>{source.label}</a></li>)}</ul>
+      </ConditionSection>}
       <ConsultationCta condition={condition} />
       <ConditionDisclaimer />
     </div>
@@ -112,7 +115,7 @@ function ConditionHeader({
   condition: SkinCondition;
   extension: ConditionExtension;
 }) {
-  const safetyClass = safetyBadgeClass(extension.fitzpatrickSafetyRating);
+  const rating = extension.fitzpatrickSafetyRating;
   return (
     <header className="condition-header">
       <p className="eyebrow">
@@ -121,13 +124,13 @@ function ConditionHeader({
       <h1 className="condition-title">{condition.name}</h1>
       <p className="condition-medical-term">{condition.medicalTerm}</p>
       <div className="condition-badges">
-        <span
-          className={safetyClass}
+        {rating && <span
+          className={safetyBadgeClass(rating)}
           aria-label={`Fitzpatrick safety rating: ${extension.fitzpatrickSafetyRating}`}
         >
           <Shield aria-hidden="true" size={15} />
-          {extension.fitzpatrickSafetyRating}
-        </span>
+          {rating}
+        </span>}
         <span className="condition-category-badge">{condition.category}</span>
       </div>
     </header>
@@ -197,7 +200,7 @@ function DifferentialDiagnosis({ extension }: { extension: ConditionExtension })
   return (
     <section className="condition-section" aria-labelledby="differential-heading">
       <h2 id="differential-heading" className="condition-section-title">
-        Is it {extension.differentialDiagnosis[0]?.condition ?? "this"} — or something else?
+        What else can look similar?
       </h2>
       <p className="condition-section-intro">
         Several conditions can look similar. These distinctions guide a clinical
@@ -225,9 +228,7 @@ function TieredPathway({ extension }: { extension: ConditionExtension }) {
         <ListChecks aria-hidden="true" size={18} /> A tiered clinical pathway
       </h2>
       <p className="condition-section-intro">
-        A staged approach — always starting with barrier and sun protection,
-        proceeding to in-clinic procedures only once the skin is stable, and
-        finishing with lifelong maintenance. A measured approach helps minimise avoidable irritation.
+        Use these steps to discuss assessment, treatment options and follow-up with a qualified clinician.
       </p>
       <ol className="pathway-list">
         {extension.tieredClinicalPathway.map((step, index) => (
@@ -270,8 +271,7 @@ function InClinicTreatments({ condition }: { condition: SkinCondition }) {
         <Stethoscope aria-hidden="true" size={18} /> In-clinic treatments
       </h2>
       <p className="condition-section-intro">
-        Performed by Dr. Zoya or a qualified clinician, with settings selected
-        for Fitzpatrick III–VI.
+        Options depend on your diagnosis, skin and medical history.
       </p>
       <ul className="condition-bullet-list">
         {condition.inClinicTreatments.map((treatment) => (

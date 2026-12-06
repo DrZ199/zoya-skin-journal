@@ -4,13 +4,12 @@ import {
   BookOpen,
   Calendar,
   Eye,
-  Fingerprint,
   Search,
   Stethoscope,
   X,
 } from "lucide-react";
-import { type MouseEvent, type ReactNode, useEffect, useMemo, useState } from "react";
-import { PageIntro } from "@/components/editorial";
+import { type MouseEvent, type ReactNode, useEffect, useMemo, useRef, useState } from "react";
+import libraryCover from "@/assets/home-cover-portrait.webp";
 import { medicalNotice } from "@/data/editorial";
 import {
   activeLetters,
@@ -67,12 +66,16 @@ function ConditionsPage() {
   }, [search, activeCategory, activeLetter]);
 
   return (
-    <div className="page-wrap">
-      <PageIntro
-        eyebrow="THE SKIN LIBRARY · CLINICAL A–Z"
-        title="Understand your skin."
-        description="An evidence-informed dermatology directory, written with special attention to melanin-rich skin (Fitzpatrick III–VI). Every entry is reviewed by Dr. Zoya Arshad to support — not replace — an individual clinical consultation."
-      />
+    <div className="page-wrap condition-library">
+      <header className="condition-library-cover">
+        <div className="condition-library-intro">
+          <p className="eyebrow">Dermatology A–Z</p>
+          <h1>The skin conditions library</h1>
+          <p>Explore {skinConditions.length} guides to skin, hair and scalp concerns, with care options and signs that deserve a closer look.</p>
+          <a className="cover-browse" href="#condition-search">Find a condition <ArrowRight size={17} aria-hidden="true" /></a>
+        </div>
+        <img src={libraryCover} alt="" width="800" height="600" fetchPriority="high" />
+      </header>
 
       {/* ── Toolbar: search + category tabs + A-Z nav ── */}
       <section className="library-tools conditions-tools" aria-label="Filter the skin library">
@@ -80,19 +83,19 @@ function ConditionsPage() {
           <span className="sr-only">Search skin conditions</span>
           <Search aria-hidden="true" />
           <input
+            id="condition-search"
             type="search"
-            placeholder="Search by condition, symptom, or keyword…"
+            placeholder="Try “dandruff”, “white bumps” or “thinning edges”"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
           />
         </label>
 
-        <div className="category-tabs" role="tablist" aria-label="Filter by category">
+        <div className="category-tabs" role="group" aria-label="Filter by category">
           {categoryTabs.map((tab) => (
             <button
               key={tab.value}
-              role="tab"
-              aria-selected={activeCategory === tab.value}
+              aria-pressed={activeCategory === tab.value}
               className={`category-tab${activeCategory === tab.value ? " active" : ""}`}
               onClick={() => setActiveCategory(tab.value)}
             >
@@ -147,7 +150,7 @@ function ConditionsPage() {
         </section>
       ) : (
         <p className="empty-results">
-          No conditions match your search. Try a different keyword or clear the filters.
+          No conditions match these filters.{" "}<button type="button" className="text-link" onClick={() => { setSearch(""); setActiveCategory("All"); setActiveLetter(null); }}>Show all conditions</button>
         </p>
       )}
 
@@ -158,7 +161,7 @@ function ConditionsPage() {
         </div>
         <div>
           <p className="eyebrow">CLINICAL AUTHORSHIP</p>
-          <h2>Reviewed by {conditionsAuthor.name}</h2>
+          <h2>About {conditionsAuthor.name}</h2>
           <p className="authorship-credentials">{conditionsAuthor.credentials}</p>
           <p className="authorship-note">
             This library is written for general educational purposes and focuses on the
@@ -194,11 +197,7 @@ function ConditionCard({
 }) {
   return (
     <article className="reference-card condition-card">
-      <div className="reference-card-top">
-        <span aria-hidden="true">{condition.letter}</span>
-        <Fingerprint aria-hidden="true" />
-      </div>
-      <p className="eyebrow">{condition.category}</p>
+      <p className="condition-category-line">{condition.category}</p>
       <h2 className="condition-card-title">
         <Link
           to="/conditions/$slug"
@@ -227,11 +226,7 @@ function ConditionCard({
           Read full guide <ArrowRight aria-hidden="true" size={15} />
         </Link>
       </div>
-      <div className="condition-card-footer">
-        <Link to="/consultation" className="text-link condition-consult-btn">
-          <Calendar aria-hidden="true" size={15} /> Consult
-        </Link>
-      </div>
+
     </article>
   );
 }
@@ -245,23 +240,24 @@ function ConditionDialog({
   condition: SkinCondition;
   onClose: () => void;
 }) {
-  // Close on Escape and lock body scroll while open
+  const dialogRef = useRef<HTMLDialogElement>(null);
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
-    };
-    document.addEventListener("keydown", onKey);
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    const overflow = document.body.style.overflow;
+    dialog.showModal();
     document.body.style.overflow = "hidden";
     return () => {
-      document.removeEventListener("keydown", onKey);
-      document.body.style.overflow = "";
+      dialog.close();
+      document.body.style.overflow = overflow;
     };
-  }, [onClose]);
+  }, []);
 
   return (
     <dialog
+      ref={dialogRef}
       className="condition-dialog"
-      open
+      onCancel={(event) => { event.preventDefault(); onClose(); }}
       aria-labelledby={`dlg-${condition.slug}-title`}
       onClick={(e: MouseEvent<HTMLDialogElement>) => {
         if (e.target === e.currentTarget) onClose();

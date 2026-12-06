@@ -64,6 +64,186 @@ export const conditionsNotice =
   "This skin library is for general educational purposes only and is not a diagnosis or a substitute for individual medical advice. Always consult a qualified healthcare professional about your own skin, especially for persistent or changing lesions.";
 
 export const skinConditions: SkinCondition[] = [
+  {
+    "slug": "atopic-eczema",
+    "name": "Atopic eczema",
+    "medicalTerm": "Atopic dermatitis",
+    "letter": "A",
+    "category": "Barrier & Sensitivity",
+    "shortDescription": "Itchy, dry patches that flare, settle and may thicken where you scratch.",
+    "clinicalOverview": "Atopic eczema is a recurring inflammatory condition. Itch can interrupt sleep even when little redness is visible. The rash may affect cheeks in infancy, skin folds in older children, or hands and other areas in adults.",
+    "keyTriggers": [
+      "Dry air, soap and repeated washing can aggravate symptoms.",
+      "Heat, sweat or friction may trigger itching."
+    ],
+    "fitzpatrickConsiderations": "Flare-ups may look brown, violet or grey. Feel for roughness and ask about itch; colour alone can underestimate inflammation.",
+    "inClinicTreatments": [
+      "A clinician can select an anti-inflammatory treatment for the site and age and check for infection."
+    ],
+    "atHomeManagement": [
+      "Use a fragrance-free emollient regularly.",
+      "Wash gently with lukewarm water and pat dry."
+    ],
+    "whenToSeeDoctor": "Arrange review for disrupted sleep or frequent flares. Seek same-day care for rapidly spreading painful blisters, fever or a sudden painful eruption near the eyes.",
+    "relatedTreatments": [],
+    "relatedArticleSlugs": [],
+    "citations": [
+      {
+        "label": "DermNet · Atopic eczema",
+        "url": "https://dermnetnz.org/topics/atopic-dermatitis"
+      }
+    ]
+  },
+  {
+    "slug": "seborrhoeic-dermatitis",
+    "name": "Seborrhoeic dermatitis",
+    "medicalTerm": "Dandruff and seborrhoeic eczema",
+    "letter": "S",
+    "category": "Hair & Scalp",
+    "shortDescription": "Recurring flakes on the scalp, brows, sides of the nose or behind the ears.",
+    "clinicalOverview": "This form of dermatitis affects oil-rich skin. Some people notice only dandruff; others develop itchy or greasy scale on the face as well. It can recur after a period of clear skin.",
+    "keyTriggers": [
+      "Flares often recur in colder weather.",
+      "Stress or fatigue can accompany a flare."
+    ],
+    "fitzpatrickConsiderations": "Patches can appear lighter than nearby skin. Fine scale in the eyebrows and around the nose can be more noticeable than redness.",
+    "inClinicTreatments": [
+      "A clinician can recommend an antifungal shampoo or topical treatment according to the area involved."
+    ],
+    "atHomeManagement": [
+      "Use an anti-dandruff shampoo as directed on its label.",
+      "Wash facial skin gently and avoid scraping off scale."
+    ],
+    "whenToSeeDoctor": "Seek review if symptoms persist despite care, affect the eyelids or cause pain, crusting or patchy hair loss.",
+    "relatedTreatments": [],
+    "relatedArticleSlugs": [],
+    "citations": [
+      {
+        "label": "DermNet · Seborrhoeic dermatitis",
+        "url": "https://dermnetnz.org/topics/seborrhoeic-dermatitis"
+      }
+    ]
+  },
+  {
+    "slug": "milia",
+    "name": "Milia",
+    "medicalTerm": "Small keratin cysts",
+    "letter": "M",
+    "category": "Acne & Texture",
+    "shortDescription": "Tiny, firm white bumps, often on the eyelids or cheeks.",
+    "clinicalOverview": "A milium is a small pocket of keratin beneath the surface. Milia occur in newborns and adults and sometimes form as skin heals. Many can be left alone.",
+    "keyTriggers": [
+      "Often there is no obvious trigger.",
+      "Some appear after blistering or other skin injury."
+    ],
+    "fitzpatrickConsiderations": "The pale bump may stand out against deeper skin tones. Picking can leave a longer-lasting dark mark.",
+    "inClinicTreatments": [
+      "A clinician can confirm the diagnosis and discuss sterile removal of persistent bothersome lesions."
+    ],
+    "atHomeManagement": [
+      "Leave the bumps undisturbed and cleanse gently.",
+      "Avoid needles or squeezing, particularly near the eye."
+    ],
+    "whenToSeeDoctor": "Have a changing, painful, bleeding or uncertain eyelid lump examined before attempting treatment.",
+    "relatedTreatments": [],
+    "relatedArticleSlugs": [],
+    "citations": [
+      {
+        "label": "DermNet · Milia",
+        "url": "https://dermnetnz.org/topics/milium"
+      }
+    ]
+  },
+  {
+    "slug": "alopecia-areata",
+    "name": "Alopecia areata",
+    "medicalTerm": "Patchy autoimmune hair loss",
+    "letter": "A",
+    "category": "Hair & Scalp",
+    "shortDescription": "One or more smooth, round bald patches on the scalp, beard or brows.",
+    "clinicalOverview": "The immune system temporarily disrupts hair growth in affected follicles. Patches may regrow, enlarge or recur. The pattern and condition of the skin help distinguish it from infection or scarring hair loss.",
+    "keyTriggers": [
+      "An autoimmune process affects susceptible follicles.",
+      "Often no specific event explains the onset."
+    ],
+    "fitzpatrickConsiderations": "A smooth patch can occur in any skin tone. New growth sometimes appears pale at first.",
+    "inClinicTreatments": [
+      "A dermatologist can examine follicles with magnification and discuss observation or anti-inflammatory treatment."
+    ],
+    "atHomeManagement": [
+      "Protect exposed scalp from sun.",
+      "Use gentle grooming and take periodic photographs in similar light."
+    ],
+    "whenToSeeDoctor": "Arrange assessment for new bald patches, eyebrow loss or rapid progression. Tenderness, scaling or pustules warrant earlier review for other causes.",
+    "relatedTreatments": [],
+    "relatedArticleSlugs": [],
+    "citations": [
+      {
+        "label": "DermNet · Alopecia areata",
+        "url": "https://dermnetnz.org/topics/alopecia-areata"
+      }
+    ]
+  },
+  {
+    "slug": "vitiligo",
+    "name": "Vitiligo",
+    "medicalTerm": "Acquired depigmentation",
+    "letter": "V",
+    "category": "Pigmentation & Melanin",
+    "shortDescription": "Well-defined white patches where skin has lost pigment.",
+    "clinicalOverview": "Vitiligo develops when pigment-producing cells are lost. Patches may involve the face, hands or other sites and can change slowly. Several other conditions can make skin look pale, so examination matters.",
+    "keyTriggers": [
+      "Immune activity affects pigment cells.",
+      "In some people new patches develop at sites of repeated skin injury."
+    ],
+    "fitzpatrickConsiderations": "Contrast can be especially visible in melanin-rich skin. The distribution and degree of pigment loss help distinguish vitiligo from fading after a rash.",
+    "inClinicTreatments": [
+      "A clinician may use a Wood’s lamp and discuss topical treatment, phototherapy or observation."
+    ],
+    "atHomeManagement": [
+      "Protect depigmented areas from sunburn using clothing and broad-spectrum sunscreen.",
+      "Cosmetic camouflage is an option if desired."
+    ],
+    "whenToSeeDoctor": "Arrange assessment for new or spreading white patches or if changes are affecting your wellbeing.",
+    "relatedTreatments": [],
+    "relatedArticleSlugs": [],
+    "citations": [
+      {
+        "label": "DermNet · Vitiligo",
+        "url": "https://dermnetnz.org/topics/vitiligo"
+      }
+    ]
+  },
+  {
+    "slug": "traction-alopecia",
+    "name": "Traction alopecia",
+    "medicalTerm": "Hair loss from repeated pulling",
+    "letter": "T",
+    "category": "Hair & Scalp",
+    "shortDescription": "Thinning edges or broken hairs where a hairstyle repeatedly pulls on the roots.",
+    "clinicalOverview": "Persistent tension can damage follicles along the hairline or elsewhere under strain. Early changes may improve after tension stops. Longstanding damage can cause permanent scarring.",
+    "keyTriggers": [
+      "Tight braids, ponytails, buns or heavy extensions.",
+      "Repeated tension in the same parting or hairline."
+    ],
+    "fitzpatrickConsiderations": "The distribution follows areas under tension across skin tones. Look for broken hairs, tenderness or small bumps even when redness is subtle.",
+    "inClinicTreatments": [
+      "A clinician can check for ongoing inflammation and distinguish early traction from scarring alopecia."
+    ],
+    "atHomeManagement": [
+      "Loosen or remove a style that hurts.",
+      "Vary the parting and avoid repeatedly pulling the same area tight."
+    ],
+    "whenToSeeDoctor": "Seek assessment for persistent thinning, a shiny smooth patch, pain or inflamed bumps. Earlier recognition gives follicles a better chance to recover.",
+    "relatedTreatments": [],
+    "relatedArticleSlugs": [],
+    "citations": [
+      {
+        "label": "DermNet · Traction alopecia",
+        "url": "https://dermnetnz.org/topics/traction-alopecia"
+      }
+    ]
+  },
   // ───────────────────── PIGMENTATION & MELANIN ─────────────────────
   {
     slug: "melasma",
