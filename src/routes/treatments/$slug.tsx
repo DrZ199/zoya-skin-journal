@@ -113,9 +113,8 @@ function TreatmentMetrics({ treatment }: { treatment: Treatment }) {
       />
       <MetricCard
         icon={<Activity aria-hidden="true" />}
-        label="Discomfort Level"
-        value={`${treatment.discomfortLevel}/10`}
-        bar={treatment.discomfortLevel}
+        label="What it may feel like"
+        value={treatment.sensation}
       />
       <MetricCard
         icon={<Layers aria-hidden="true" />}
@@ -135,12 +134,10 @@ function MetricCard({
   icon,
   label,
   value,
-  bar = null,
 }: {
   icon: ReactNode;
   label: string;
   value: string;
-  bar?: number | null;
 }) {
   return (
     <div className="metric-card">
@@ -149,24 +146,6 @@ function MetricCard({
       </div>
       <p className="metric-label">{label}</p>
       <p className="metric-value">{value}</p>
-      {bar !== null && <DiscomfortBar value={bar} />}
-    </div>
-  );
-}
-
-function DiscomfortBar({ value }: { value: number }) {
-  return (
-    <div
-      className="discomfort-bar"
-      role="img"
-      aria-label={`Discomfort level: ${value} out of 10`}
-    >
-      {Array.from({ length: 10 }, (_, i) => (
-        <span
-          key={i}
-          className={`discomfort-segment${i < value ? " filled" : ""}`}
-        />
-      ))}
     </div>
   );
 }

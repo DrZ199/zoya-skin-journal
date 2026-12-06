@@ -62,7 +62,7 @@ export function SiteHeader() {
             <Search aria-hidden="true" />
           </Link>
           <Link to="/consultation" className="button button-dark header-cta">
-            Book a consultation <ArrowRight aria-hidden="true" />
+            Request a consultation <ArrowRight aria-hidden="true" />
           </Link>
           <button
             type="button"
@@ -113,7 +113,7 @@ export function SiteHeader() {
             <div className="mobile-nav-divider" />
             <div className="mobile-nav-actions">
               <Link to="/consultation" className="button button-dark" onClick={() => setMobileOpen(false)}>
-                Book a consultation <ArrowRight aria-hidden="true" />
+                Request a consultation <ArrowRight aria-hidden="true" />
               </Link>
               <Link to="/articles" className="text-link" onClick={() => setMobileOpen(false)}>
                 <Search aria-hidden="true" size={16} /> Search the journal
@@ -177,10 +177,7 @@ export function SiteFooter() {
           <p>Thoughtful care starts with a conversation.</p>
         </div>
         <div className="newsletter">
-          <p className="eyebrow">THE OCCASIONAL NOTE</p>
-          <h2>A little more considered.</h2>
-          <p>New reads and gentle reminders, delivered occasionally.</p>
-          <p className="newsletter-status">Newsletter sign-up is coming soon.</p>
+          <h2>Follow the journal</h2>
           <a className="instagram-link" href={instagramUrl} target="_blank" rel="noreferrer">
             <Instagram aria-hidden="true" /> Follow on Instagram
           </a>
@@ -229,6 +226,21 @@ export function SectionHeading({ eyebrow, title, linkTo, linkText }: { eyebrow: 
   );
 }
 
+const cardSummaries: Record<string, string> = {
+  "chemical-peel-burns-pih-complications-triage":
+    "Is this normal after a peel, and when should I seek care? Learn which reactions need medical attention.",
+  "chemical-peels-depths-acids-guide":
+    "Which type of chemical peel fits your skin goals? Compare peel strengths, recovery and considerations for different skin tones.",
+  "salicylic-acid-vs-glycolic-acid-peels-comparison":
+    "Should you ask about a salicylic or glycolic peel? Compare what each is used for and what to consider if your skin is sensitive.",
+  "pre-peel-priming-tyrosinase-inhibitors-protocol":
+    "How should you prepare for a chemical peel if your skin tends to develop dark marks?",
+  "chemical-peels-for-melasma-pigment-protocol":
+    "Can a chemical peel help with melasma? Find out where peels fit into a longer-term plan for managing uneven pigment.",
+  "laser-hair-removal-melanin-rich-skin-ndyag":
+    "Which laser should you ask about for melanin-rich skin? Compare Nd:YAG, diode and alexandrite.",
+};
+
 export function ArticleCard({ article, featured = false, showDate = false }: { article: import("@/data/editorial").Article; featured?: boolean; showDate?: boolean; }) {
   return (
     <article className={`article-card${featured ? " article-card-featured" : ""}`}>
@@ -245,10 +257,7 @@ export function ArticleCard({ article, featured = false, showDate = false }: { a
         <h3>
           <Link to="/articles/$slug" params={{ slug: article.slug }}>{article.title}</Link>
         </h3>
-        <p>{article.excerpt}</p>
-        <Link to="/articles/$slug" params={{ slug: article.slug }} className="text-link">
-          Read the story <ArrowRight aria-hidden="true" />
-        </Link>
+        <p>{cardSummaries[article.slug] ?? article.excerpt}</p>
       </div>
     </article>
   );

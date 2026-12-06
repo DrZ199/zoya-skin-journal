@@ -20,7 +20,10 @@ export const Route = createFileRoute("/about/qualifications")({
       },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "stylesheet", href: cluster0Css }],
+    links: [
+      { rel: "stylesheet", href: cluster0Css },
+      { rel: "canonical", href: "https://www.drzoyaskinaesthetics.com/about/qualifications" },
+    ],
     scripts: [
       {
         type: "application/ld+json",
@@ -110,29 +113,21 @@ function QualificationsPage() {
         </ul>
       </section>
 
-      <div className="cluster0-callout">
-        <p className="eyebrow">CONTINUING MEDICAL EDUCATION</p>
-        <p>
-          Dr. Zoya adheres to international aesthetic safety guidelines from the British Association
-          of Dermatologists, American Academy of Dermatology (AAD), and IMCAS (International Master
-          Course on Aging Science). All clinical content on this journal is re-evaluated every 90 days.
-        </p>
-      </div>
-
       <section aria-labelledby="seals-heading" style={{ margin: "2rem 0" }}>
         <h2 id="seals-heading" style={{ fontFamily: '"Playfair Display",serif', fontSize: "1.35rem", fontWeight: 500, color: "#2C2C2C", margin: "0 0 1rem" }}>
-          Trust Seals & Verification
+          Registration and training
         </h2>
         <div className="authority-cards">
           <div className="authority-card">
             <span className="authority-card-icon" aria-hidden="true"><ShieldCheck size={20} /></span>
             <h3>PMDC Registered (RMP)</h3>
-            <p>Licensed to practise medicine</p>
+            <p>Search for Dr. Zoya Arshad by name in the practitioner register to check licence validity and registered qualifications.</p>
+            <a href="https://www.pmdc.pk/" className="text-link">Open the PMDC practitioner register</a>
           </div>
           <div className="authority-card">
             <span className="authority-card-icon" aria-hidden="true"><Award size={20} /></span>
             <h3>UK Aesthetic Certified</h3>
-            <p>International standard of aesthetic safety</p>
+            <p>Aesthetic medicine and laser training</p>
           </div>
           <div className="authority-card">
             <span className="authority-card-icon" aria-hidden="true"><BookOpen size={20} /></span>
@@ -145,11 +140,11 @@ function QualificationsPage() {
       <section className="cluster0-cta" aria-labelledby="cta-heading">
         <div>
           <p className="eyebrow">YOUR NEXT STEP</p>
-          <h2 id="cta-heading">Book a consultation with Dr. Zoya</h2>
+          <h2 id="cta-heading">Request a consultation with Dr. Zoya</h2>
           <p>Every consultation is 100% online and tailored to your skin type, history, and goals.</p>
         </div>
         <Link to="/consultation" className="button">
-          Book now <ArrowRight aria-hidden="true" size={16} />
+          Request a consultation <ArrowRight aria-hidden="true" size={16} />
         </Link>
       </section>
 

@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Stethoscope, BookOpen, ShieldCheck, Ban, RefreshCw } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { medicalNotice } from "@/data/editorial";
 import cluster0Css from "../../cluster0.css?url";
 
@@ -10,17 +10,20 @@ export const Route = createFileRoute("/about/medical-review")({
       {
         name: "description",
         content:
-          "Our 5-pillar editorial integrity framework: physician-authored, evidence-based, Fitzpatrick III–VI audited, zero commercial bias, and 90-day recertified.",
+          "How to read the journal’s medical review labels, check article sources and report a correction.",
       },
       { property: "og:title", content: "Medical Review Process | Dr. Zoya Skin" },
       {
         property: "og:description",
         content:
-          "Every clinical article is authored or verified by Dr. Zoya Arshad (MBBS, RMP) and re-evaluated every 90 days.",
+          "Read about review labels, article references and how to request a correction.",
       },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "stylesheet", href: cluster0Css }],
+    links: [
+      { rel: "stylesheet", href: cluster0Css },
+      { rel: "canonical", href: "https://www.drzoyaskinaesthetics.com/about/medical-review" },
+    ],
     scripts: [
       {
         type: "application/ld+json",
@@ -28,7 +31,7 @@ export const Route = createFileRoute("/about/medical-review")({
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "WebPage"],
           name: "Medical Review Process — Dr. Zoya Skin & Aesthetics",
-          publishingPrinciples: "https://drzoyaskinaesthetics.com/about/medical-review",
+          publishingPrinciples: "https://www.drzoyaskinaesthetics.com/about/medical-review",
           reviewedBy: {
             "@type": "Physician",
             name: "Dr. Zoya Arshad",
@@ -40,14 +43,6 @@ export const Route = createFileRoute("/about/medical-review")({
   }),
   component: MedicalReviewPage,
 });
-
-const pillars = [
-  { icon: Stethoscope, title: "Physician-Authored or Reviewed", desc: "100% of clinical guidance is authored or verified by Dr. Zoya Arshad, MBBS, RMP. No article publishes without physician sign-off." },
-  { icon: BookOpen, title: "Hierarchy of Clinical Evidence", desc: "Citations must originate from peer-reviewed journals (JAAD, JAMA Dermatology, PubMed, British Journal of Dermatology) or health authorities (AAD, WHO, FDA). No affiliate-sponsored claims." },
-  { icon: ShieldCheck, title: "Fitzpatrick III–VI Diversity Check", desc: "Every treatment protocol is audited for safety in melanocyte-dense, olive, and South Asian skin. If a treatment carries PIH risk in brown skin, it is stated explicitly." },
-  { icon: Ban, title: "Zero Commercial Bias", desc: "No brand payments influence clinical recommendations. Product mentions are based solely on ingredient efficacy and skin-type suitability. Affiliate links are clearly disclosed and never affect clinical guidance." },
-  { icon: RefreshCw, title: "90-Day Recertification", desc: "All clinical content is re-evaluated every 90 days to reflect the latest dermatological consensus. Articles older than 90 days without review display a \"Review pending\" notice." },
-];
 
 function MedicalReviewPage() {
   return (
@@ -62,36 +57,10 @@ function MedicalReviewPage() {
         <p className="eyebrow">EDITORIAL INTEGRITY</p>
         <h1>Our Medical Review Process</h1>
         <p className="lede">
-          Every clinical article on this journal is authored or verified by Dr. Zoya Arshad
-          (MBBS, RMP) and re-evaluated every 90 days. This is how we maintain Google YMYL editorial
-          standards and distinguish this site from non-medical lifestyle blogs.
+          Use the author, medical review status and references on each guide to see who contributed
+          and which sources support the guidance.
         </p>
       </header>
-
-      <section aria-labelledby="framework-heading">
-        <h2 id="framework-heading" style={{ fontFamily: '"Playfair Display",serif', fontSize: "1.35rem", fontWeight: 500, color: "#2C2C2C", margin: "0 0 1rem" }}>
-          The 5-Pillar Editorial Integrity Framework
-        </h2>
-        <ol className="framework-list" style={{ listStyle: "none", padding: 0 }}>
-          {pillars.map((pillar, index) => {
-            const Icon = pillar.icon;
-            return (
-              <li key={pillar.title} className="framework-pillar">
-                <span className="framework-icon" aria-hidden="true">
-                  <Icon size={20} />
-                </span>
-                <div className="framework-body">
-                  <h3>
-                    <span style={{ color: "#8A7444", marginRight: "0.4rem" }}>{index + 1}.</span>
-                    {pillar.title}
-                  </h3>
-                  <p>{pillar.desc}</p>
-                </div>
-              </li>
-            );
-          })}
-        </ol>
-      </section>
 
       <div className="cluster0-callout">
         <p className="eyebrow">HOW TO READ OUR MEDICAL BADGES</p>
@@ -101,21 +70,14 @@ function MedicalReviewPage() {
         <p style={{ marginBottom: "0.5rem" }}>
           <strong>Review timestamp</strong> — Shows the date of last clinical verification.
         </p>
-        <p>
-          <strong>"Review pending" notice</strong> — Appears if content is past its 90-day review window.
-        </p>
       </div>
 
       <div className="cluster0-callout">
-        <p className="eyebrow">CORRECTIONS & FEEDBACK POLICY</p>
+        <h2>Report a correction</h2>
         <p>
-          If you believe any clinical content needs updating, or if you have new peer-reviewed
-          literature to share, contact Dr. Zoya's editorial team through the{" "}
-          <Link to="/consultation" style={{ color: "#2D4A3E", fontWeight: 500, textDecoration: "underline" }}>
-            consultation page
-          </Link>
-          . Every submission is reviewed and, if verified, incorporated within the next 90-day
-          recertification cycle.
+          If a guide appears inaccurate or out of date, contact the practice through the{" "}
+          <Link to="/consultation">contact page</Link>. Include the article link, the passage
+          in question and a supporting source if you have one.
         </p>
       </div>
 

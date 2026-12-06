@@ -32,7 +32,6 @@ export const Route = createFileRoute("/checker")({
 type IngredientId =
   | "retinoid"
   | "vitamin-c"
-  | "aha-bha"
   | "niacinamide"
   | "azelaic"
   | "benzoyl-peroxide"
@@ -76,13 +75,6 @@ const INGREDIENTS: ReadonlyArray<Ingredient> = [
     shortName: "Vitamin C",
     category: "Antioxidant",
     description: "Powerful antioxidant that brightens, protects against UV damage, and supports collagen.",
-  },
-  {
-    id: "aha-bha",
-    name: "AHA / BHA (Glycolic, Salicylic Acid)",
-    shortName: "AHA / BHA",
-    category: "Exfoliant",
-    description: "Chemical exfoliants that remove dead skin cells and unclog pores.",
   },
   {
     id: "niacinamide",
@@ -691,7 +683,9 @@ const COMPATIBILITY: Record<string, CompatibilityResult> = {
   },
 };
 
-function pairKey(a: IngredientId, b: IngredientId): string {
+type CompatibilityGroup = IngredientId | "aha-bha";
+
+function pairKey(a: CompatibilityGroup, b: CompatibilityGroup): string {
   return [a, b].sort().join("|");
 }
 
