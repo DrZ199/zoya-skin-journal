@@ -17,7 +17,7 @@ export type FitzpatrickSafetyRating =
 
 export interface ConditionExtension {
   slug: string;
-  fitzpatrickSafetyRating: FitzpatrickSafetyRating;
+  fitzpatrickSafetyRating?: FitzpatrickSafetyRating;
   whatToAvoid: string[];
   differentialDiagnosis: { condition: string; distinction: string }[];
   tieredClinicalPathway: { step: string; title: string; description: string }[];
@@ -30,6 +30,180 @@ export interface ConditionExtension {
 export type ConditionWithExtension = SkinCondition & ConditionExtension;
 
 export const conditionExtensions: Record<string, ConditionExtension> = {
+  "atopic-eczema": {
+    "slug": "atopic-eczema",
+    "whatToAvoid": [
+      "Avoid fragranced scrubs and unprescribed steroid mixtures."
+    ],
+    "differentialDiagnosis": [
+      {
+        "condition": "Contact dermatitis",
+        "distinction": "A reaction concentrated where a product touches the skin can suggest contact allergy or irritation."
+      }
+    ],
+    "tieredClinicalPathway": [
+      {
+        "step": "Step 1",
+        "title": "Map the flares",
+        "description": "Note which areas itch, what touches them and whether sleep is affected."
+      },
+      {
+        "step": "Step 2",
+        "title": "Agree a flare plan",
+        "description": "Ask what to apply to each site and when to step down."
+      },
+      {
+        "step": "Step 3",
+        "title": "Review recurring symptoms",
+        "description": "Discuss frequent relapses and signs of infection."
+      }
+    ]
+  },
+  "seborrhoeic-dermatitis": {
+    "slug": "seborrhoeic-dermatitis",
+    "whatToAvoid": [
+      "Avoid picking scale or using a potent steroid on the face without advice."
+    ],
+    "differentialDiagnosis": [
+      {
+        "condition": "Scalp psoriasis",
+        "distinction": "Thicker, more sharply defined plaques can extend beyond the hairline; a clinician can distinguish overlapping patterns."
+      }
+    ],
+    "tieredClinicalPathway": [
+      {
+        "step": "Step 1",
+        "title": "Check the distribution",
+        "description": "Look for scale beyond the scalp, particularly around the brows and ears."
+      },
+      {
+        "step": "Step 2",
+        "title": "Choose site-specific care",
+        "description": "Scalp shampoos and facial treatments have different directions."
+      },
+      {
+        "step": "Step 3",
+        "title": "Plan for recurrence",
+        "description": "Review how often maintenance treatment is needed."
+      }
+    ]
+  },
+  "milia": {
+    "slug": "milia",
+    "whatToAvoid": [
+      "Avoid extracting eyelid bumps yourself or applying strong exfoliants near the eye."
+    ],
+    "differentialDiagnosis": [
+      {
+        "condition": "Closed comedones",
+        "distinction": "Acne whiteheads tend to occur alongside other blocked pores or inflamed spots."
+      }
+    ],
+    "tieredClinicalPathway": [
+      {
+        "step": "Step 1",
+        "title": "Identify the bump",
+        "description": "An examination can separate milia from other eyelid lesions."
+      },
+      {
+        "step": "Step 2",
+        "title": "Consider observation",
+        "description": "Small asymptomatic cysts often need no intervention."
+      },
+      {
+        "step": "Step 3",
+        "title": "Discuss removal",
+        "description": "If one persists and bothers you, ask about clinician-performed extraction."
+      }
+    ]
+  },
+  "alopecia-areata": {
+    "slug": "alopecia-areata",
+    "whatToAvoid": [
+      "Avoid caustic hair-growth remedies on bare skin."
+    ],
+    "differentialDiagnosis": [
+      {
+        "condition": "Scalp ringworm",
+        "distinction": "Scale, broken hairs or a tender swollen patch can indicate infection, especially in a child."
+      }
+    ],
+    "tieredClinicalPathway": [
+      {
+        "step": "Step 1",
+        "title": "Examine the patch",
+        "description": "Hair and scalp findings guide the diagnosis."
+      },
+      {
+        "step": "Step 2",
+        "title": "Discuss options",
+        "description": "Extent, age and personal preference shape treatment."
+      },
+      {
+        "step": "Step 3",
+        "title": "Track regrowth",
+        "description": "Compare photographs over time and report new areas."
+      }
+    ]
+  },
+  "vitiligo": {
+    "slug": "vitiligo",
+    "whatToAvoid": [
+      "Avoid unregulated bleaching creams and intentional tanning."
+    ],
+    "differentialDiagnosis": [
+      {
+        "condition": "Post-inflammatory hypopigmentation",
+        "distinction": "Lighter areas may follow eczema or injury and often retain some pigment."
+      }
+    ],
+    "tieredClinicalPathway": [
+      {
+        "step": "Step 1",
+        "title": "Confirm the pattern",
+        "description": "Examination can distinguish complete pigment loss from partial lightening."
+      },
+      {
+        "step": "Step 2",
+        "title": "Choose a goal",
+        "description": "Discuss stabilisation, repigmentation or camouflage according to your preferences."
+      },
+      {
+        "step": "Step 3",
+        "title": "Review change",
+        "description": "Photographs taken in the same light can document spread or pigment return."
+      }
+    ]
+  },
+  "traction-alopecia": {
+    "slug": "traction-alopecia",
+    "whatToAvoid": [
+      "Avoid tight styling over an already tender or thinning hairline."
+    ],
+    "differentialDiagnosis": [
+      {
+        "condition": "Alopecia areata",
+        "distinction": "Smooth round patches can develop away from areas under tension."
+      }
+    ],
+    "tieredClinicalPathway": [
+      {
+        "step": "Step 1",
+        "title": "Relieve tension",
+        "description": "Change the style that pulls on the affected site."
+      },
+      {
+        "step": "Step 2",
+        "title": "Assess the follicles",
+        "description": "A scalp examination can identify inflammation or signs of scarring."
+      },
+      {
+        "step": "Step 3",
+        "title": "Follow the hairline",
+        "description": "Photograph the same area over time and review persistent thinning."
+      }
+    ]
+  },
   // ───────────────────────── PIGMENTATION & MELANIN ─────────────────────────
   melasma: {
     slug: "melasma",
