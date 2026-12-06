@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Dr. Zoya dermatoscope and skin layers</title>
+<rect width="512" height="512" fill="#2d4a3e"/>
+<defs><clipPath id="lens"><circle cx="229" cy="224" r="94"/></clipPath></defs>
+<path d="m303 299 76 76" fill="none" stroke="#d8b879" stroke-width="34" stroke-linecap="round"/>
+<circle cx="229" cy="224" r="108" fill="#faf6e9"/>
+<g clip-path="url(#lens)">
+<circle cx="229" cy="224" r="94" fill="#2d4a3e"/>
+<path d="M116 222 Q155 185 200 210 T281 212 T344 198 V340 H116Z" fill="#d8b879"/>
+<path d="M116 238 Q155 201 200 226 T281 228 T344 214 V340 H116Z" fill="#92ad97"/>
+<path d="M116 261 Q155 224 200 249 T281 251 T344 237" fill="none" stroke="#2d4a3e" stroke-width="10"/>
+<path d="M116 285 Q155 248 200 273 T281 275 T344 261" fill="none" stroke="#2d4a3e" stroke-width="10"/>
+</g></svg>
