@@ -37,8 +37,8 @@ const article: Article = {
   faqHeading: "Frequently asked questions about Nd:YAG and diode lasers",
   referencesHeading: "Clinical references and medical review",
   relatedGuideLinks: [
-    { slug: "ipl-vs-laser-hair-removal", terms: ["ipl", "intense-pulsed-light"], fallback: "/articles/laser-hair-removal-guide-sessions-safety-results#comparison" },
-    { slug: "laser-hair-removal-ingrown-hairs-pseudofolliculitis-barbae", terms: ["pseudofolliculitis", "ingrown-hair", "ingrown-hairs"], fallback: "/conditions/folliculitis-pseudofolliculitis-barbae" },
+    { slug: "ipl-vs-medical-laser-hair-removal", terms: ["ipl", "intense-pulsed-light"], fallback: "/articles/laser-hair-removal-guide-sessions-safety-results#comparison" },
+    { slug: "laser-hair-removal-for-ingrown-hairs-pseudofolliculitis", terms: ["pseudofolliculitis", "ingrown-hair", "ingrown-hairs"], fallback: "/conditions/folliculitis-pseudofolliculitis-barbae" },
   ],
   primaryKeyword: "nd yag laser hair removal",
   directAnswer: "Laser hair removal generally means long-term hair reduction rather than guaranteed complete removal. Long-pulsed 1064 nm Nd:YAG is often preferred for melanin-rich skin because epidermal melanin absorbs less energy at this wavelength than at 755 nm or 810 nm. Appropriate settings and cooling remain essential.",
@@ -73,7 +73,7 @@ const article: Article = {
     "paragraphs": [
       "| Modality & wavelength | Typical phototypes | Relative epidermal melanin absorption | Recovery | Clinical considerations | Risk of paradoxical hypertrichosis |\n| --- | --- | --- | --- | --- | --- |\n| Alexandrite (755 nm) | I–III | Higher | Variable; often hours to a few days | Effective for suitably pigmented hair; generally not preferred in deeper phototypes | Reported, especially on the face or neck |\n| Diode (around 810 nm) | I–IV, selected deeper phototypes | Intermediate | Variable | Requires individualised settings and effective cooling | Reported, especially on the face or neck |\n| Nd:YAG (1064 nm) | I–VI, especially IV–VI | Lower | Variable | Often preferred in melanin-rich skin; burns and pigment changes remain possible | Reported, especially on the face or neck |",
       "Paradoxical hypertrichosis means increased hair growth in or near the treated area. A systematic review found that treatment site mattered more than device choice: cases clustered on the face and neck, with no clear risk difference by modality. Ask whether fine facial hair is a suitable target before booking.",
-      "If a clinic offers IPL, ask which device it uses. Intense pulsed light delivers a filtered band of wavelengths, whereas each laser in this table delivers a specific wavelength. See [how IPL compares with laser hair removal](/articles/ipl-vs-laser-hair-removal)."
+      "If a clinic offers IPL, ask which device it uses. Intense pulsed light delivers a filtered band of wavelengths, whereas each laser in this table delivers a specific wavelength. See [how IPL compares with laser hair removal](/articles/ipl-vs-medical-laser-hair-removal)."
     ]
   },
   {
@@ -83,7 +83,7 @@ const article: Article = {
       "Laser hair removal operates on the principle of **selective photothermolysis**, pioneered by Anderson and Parrish. Light is preferentially absorbed by melanin within the hair shaft and follicle and converted to heat. Wavelength, pulse duration, fluence, spot size and cooling influence the balance between follicular injury and epidermal protection.",
       "The optical window used for hair reduction spans roughly 600–1100 nm. In this range, blood and water absorb relatively little light compared with their stronger absorption bands. Melanin still absorbs enough energy to heat a pigmented hair. Its absorption coefficient falls as wavelength increases, so at 1064 nm the same epidermal pigment absorbs less than at 810 or 755 nm.",
       "Longer wavelengths also scatter less. Published optical estimates place 1064 nm light penetration at roughly 4–6 mm under some conditions, allowing light to reach follicles in the reticular dermis. Energy falls with depth, and the spot size and tissue affect delivery. The estimate does not predict the depth of thermal injury in an individual session.",
-      "For patients with coarse beard hair that repeatedly curves back into the skin, reducing the number of hairs can reduce razor bumps. Long-pulsed Nd:YAG has been studied for this purpose in Fitzpatrick IV–VI. Read about [pseudofolliculitis barbae and ingrown hairs](/articles/laser-hair-removal-ingrown-hairs-pseudofolliculitis-barbae)."
+      "For patients with coarse beard hair that repeatedly curves back into the skin, reducing the number of hairs can reduce razor bumps. Long-pulsed Nd:YAG has been studied for this purpose in Fitzpatrick IV–VI. Read about [pseudofolliculitis barbae and ingrown hairs](/articles/laser-hair-removal-for-ingrown-hairs-pseudofolliculitis)."
     ]
   },
   {
