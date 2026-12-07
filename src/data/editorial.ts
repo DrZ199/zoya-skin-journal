@@ -36,21 +36,21 @@ import peelPriming from "@/data/articles/27-pre-peel-priming-tyrosinase-inhibito
 import peelBurns from "@/data/articles/28-chemical-peel-burns-pih-triage";
 import resurfacingComparison from "@/data/articles/29-chemical-peels-vs-microneedling-vs-laser";
 
-import barrierRepair from "@/data/articles/30-damaged-skin-barrier-repair";
+import barrierRepairPillar from "@/data/articles/30-damaged-skin-barrier-repair";
 
-import steroidDamage from "@/data/articles/31-topical-steroid-damaged-skin";
+import topicalSteroidSkin from "@/data/articles/31-topical-steroid-damaged-skin";
 
 import tretinoinPurge from "@/data/articles/32-tretinoin-purge-vs-breakout";
 
 import tretinoinSandwich from "@/data/articles/33-tretinoin-sandwich-method-retinoid-tolerance";
 
-import azelaicMelasma from "@/data/articles/34-azelaic-acid-melasma-pih";
+import azelaicAcidMelasma from "@/data/articles/34-azelaic-acid-melasma-pih";
 
-import winterSmog from "@/data/articles/35-winter-smog-particulate-barrier-collapse";
+import winterSmogBarrier from "@/data/articles/35-winter-smog-particulate-barrier-collapse";
 
-import perioralDermatitis from "@/data/articles/36-damaged-barrier-vs-perioral-dermatitis";
+import barrierVsPerioralDermatitis from "@/data/articles/36-damaged-barrier-vs-perioral-dermatitis";
 
-import skinCycling from "@/data/articles/37-skin-cycling-sensitive-melanin-rich-skin";
+import skinCyclingProtocol from "@/data/articles/37-skin-cycling-sensitive-melanin-rich-skin";
 
 import { credentials, instagramUrl } from "@/data/article-shared";
 
@@ -129,14 +129,14 @@ export const articles: Article[] = [
   microneedlingBeforeWedding,
   microneedlingRecoveryDayByDay,
   microneedlingSessionsAcneScars,
-  barrierRepair,
-  steroidDamage,
+  barrierRepairPillar,
+  topicalSteroidSkin,
   tretinoinPurge,
   tretinoinSandwich,
-  azelaicMelasma,
-  winterSmog,
-  perioralDermatitis,
-  skinCycling,
+  azelaicAcidMelasma,
+  winterSmogBarrier,
+  barrierVsPerioralDermatitis,
+  skinCyclingProtocol,
 ];
 
 export const conditions = [
