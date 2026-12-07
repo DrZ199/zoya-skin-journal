@@ -64,12 +64,13 @@ function TreatmentDetailPage() {
   const { treatment } = Route.useLoaderData();
 
   return (
-    <div className="page-wrap treatment-detail">
+    <div className="page-wrap treatment-detail v3-clinical-detail">
       <nav className="treatment-back" aria-label="Back to treatments">
         <Link to="/treatments" className="treatment-back-link">
           <ArrowLeft aria-hidden="true" size={16} /> All treatments
         </Link>
       </nav>
+      <nav className="v3-guide-nav" aria-label="Guide sections"><a href="#overview-heading">Overview</a><a href="#pre-heading">Preparation</a><a href="#post-heading">Aftercare</a><a href="#warning-heading">Safety</a><a href="#related-heading">Related reading</a></nav>
 
       <TreatmentHeader treatment={treatment} />
       <TreatmentMetrics treatment={treatment} />
