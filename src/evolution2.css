@@ -467,3 +467,32 @@ body { background:var(--v3-ivory); }
 .v3-article .article-faqs summary { line-height:1.5; }
 @media(min-width:1000px) { .v3-article .contents-card { position:sticky; top:110px; max-height:calc(100vh - 140px); overflow-y:auto; } }
 @media(max-width:700px) { .v3-journal .discovery-tags { gap:8px; } .v3-journal .discovery-tags a { font-size:.85rem; } }
+
+/* V3 phase 3 — clinical libraries and physician authority */
+.v3-guide-nav { display:flex; flex-wrap:wrap; gap:10px; margin:20px auto 32px; padding:14px; border:1px solid var(--v3-line); border-radius:8px; max-width:1120px; }
+.v3-guide-nav a { padding:8px 12px; border-radius:5px; background:#f1f3ec; color:var(--v3-sage); font-size:.875rem; text-decoration:none; }
+.v3-guide-nav a:hover { background:#e1e8de; }
+.v3-library-note { max-width:1120px; margin:24px auto; padding:24px; background:#f1f3ec; border:1px solid var(--v3-line); border-left:4px solid var(--v3-sage); border-radius:8px; }
+.v3-library-note p { margin:8px 0 12px; line-height:1.65; }
+.v3-condition-library .condition-library-cover { border-radius:12px; overflow:hidden; }
+.v3-condition-library .condition-card { position:relative; display:flex; flex-direction:column; gap:8px; }
+.v3-condition-initial { display:grid; place-items:center; width:44px; height:44px; border-radius:8px; background:#e7ede4; color:var(--v3-sage); font:500 1.5rem Georgia,serif; }
+.v3-condition-library .condition-card-actions { margin-top:auto; padding-top:12px; flex-wrap:wrap; gap:12px; }
+.v3-condition-library .category-tab { min-height:44px; border-radius:6px; }
+.v3-condition-library .category-tab.active { background:var(--v3-sage); color:white; }
+.v3-treatment-library .treatment-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.v3-treatment-library .treatment-card { display:flex; flex-direction:column; gap:12px; position:relative; }
+.v3-treatment-library .treatment-card-link { margin-top:auto; }
+.v3-treatment-library .treatment-detail { display:flex; flex-wrap:wrap; gap:8px; }
+.v3-treatment-library .treatment-detail-pair { background:#f1f3ec; border-radius:5px; padding:8px 10px; }
+.v3-clinical-detail :is(.condition-header,.treatment-header) { border-bottom:1px solid var(--v3-line); padding-bottom:28px; }
+.v3-clinical-detail :is(.condition-section,.treatment-section) { line-height:1.75; }
+.v3-clinical-detail :is(.differential-card,.metric-card,.pathway-step) { border:1px solid var(--v3-line); border-radius:8px; }
+.v3-clinical-detail :is(.condition-highlight,.condition-avoid,.treatment-warning) { border-radius:8px; }
+:is(.v3-clinical-detail,.v3-physician,.v3-qualifications) [id] { scroll-margin-top:110px; }
+.v3-physician .about-editorial-hero { background:#eee7db; border:1px solid var(--v3-line); border-radius:12px; padding:clamp(24px,4vw,48px); }
+.v3-physician .about-editorial-section { line-height:1.75; }
+.v3-physician .pillar-tile { border:1px solid var(--v3-line); border-radius:8px; padding:20px; }
+.v3-qualifications .credentials-matrix { border-left:2px solid var(--v3-gold); padding-left:20px; }
+.v3-qualifications .credential-row { border:1px solid var(--v3-line); border-radius:8px; margin-bottom:14px; padding:18px; }
+@media(max-width:760px) { .v3-treatment-library .treatment-list { grid-template-columns:minmax(0,1fr); } .v3-guide-nav { gap:6px; } .v3-guide-nav a { font-size:.8rem; } }
