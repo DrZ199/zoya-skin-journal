@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDown, ArrowRight, Check, Instagram } from "lucide-react";
+import { ArrowDown, ArrowRight, Check } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import portraitCover from "@/assets/home-cover-portrait.webp";
 import studioCover from "@/assets/home-cover-studio.webp";
@@ -11,7 +11,7 @@ import {
   Eyebrow,
   SectionHeading,
 } from "@/components/editorial";
-import { conditions, instagramUrl } from "@/data/editorial";
+import { conditions } from "@/data/editorial";
 
 import homeCss from "../home-editorial.css?url";
 
@@ -168,12 +168,11 @@ function HomePage() {
             </Link>
             <span className="hero-byline">Curated by Dr. Zoya Arshad</span>
           </div>
-        </div>
-
-        <div className="hero-caption-overlay" aria-live="polite">
-          <div key={currentSlide} className="hero-caption-inner">
-            <p className="hero-caption-title">{slides[currentSlide]?.caption}</p>
-            <p className="hero-caption-sub">{slides[currentSlide]?.subcaption}</p>
+          <div className="hero-caption-overlay" aria-live="polite">
+            <div key={currentSlide} className="hero-caption-inner">
+              <p className="hero-caption-title">{slides[currentSlide]?.caption}</p>
+              <p className="hero-caption-sub">{slides[currentSlide]?.subcaption}</p>
+            </div>
           </div>
         </div>
 
@@ -215,8 +214,8 @@ function HomePage() {
           linkText="All journal articles"
         />
         <div className="story-grid">
-          {articles.slice(0, 3).map((article, index) => (
-            <ArticleCard key={article.slug} article={article} showDate featured={index === 0} />
+          {articles.slice(0, 3).map((article => (
+            <ArticleCard key={article.slug} article={article} showDate />
           ))}
         </div>
       </section>
@@ -277,7 +276,7 @@ function HomePage() {
       <section className="doctor-feature">
         <div className="doctor-photo">
           <DrZoyaPortrait size="large" alt="Dr. Zoya Arshad — Aesthetic Physician & Laser Specialist" />
-          <span className="photo-caption">Dr. Zoya Arshad · MBBS, RMP, UK Certified</span>
+          
         </div>
         <div className="doctor-copy">
           <Eyebrow>CLINICAL DIRECTION</Eyebrow>
