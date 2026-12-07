@@ -66,7 +66,7 @@ function ConditionsPage() {
   }, [search, activeCategory, activeLetter]);
 
   return (
-    <div className="page-wrap condition-library">
+    <div className="page-wrap condition-library v3-condition-library">
       <header className="condition-library-cover">
         <div className="condition-library-intro">
           <p className="eyebrow">Dermatology A–Z</p>
@@ -99,7 +99,7 @@ function ConditionsPage() {
               className={`category-tab${activeCategory === tab.value ? " active" : ""}`}
               onClick={() => setActiveCategory(tab.value)}
             >
-              {tab.label}
+              {tab.label} <span className="v3-collection-count">{tab.value === "All" ? skinConditions.length : skinConditions.filter(c => c.category === tab.value).length}</span>
             </button>
           ))}
         </div>
@@ -132,6 +132,7 @@ function ConditionsPage() {
           )}
         </nav>
 
+        {(search || activeCategory !== "All" || activeLetter) && <button type="button" className="text-link" onClick={() => { setSearch(""); setActiveCategory("All"); setActiveLetter(null); }}>Reset filters</button>}
         <span className="result-count" aria-live="polite">
           {filtered.length} {filtered.length === 1 ? "condition" : "conditions"}
         </span>
@@ -197,6 +198,7 @@ function ConditionCard({
 }) {
   return (
     <article className="reference-card condition-card">
+      <span className="v3-condition-initial" aria-hidden="true">{condition.letter}</span>
       <p className="condition-category-line">{condition.category}</p>
       <h2 className="condition-card-title">
         <Link
