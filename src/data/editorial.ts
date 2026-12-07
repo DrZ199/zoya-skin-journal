@@ -137,7 +137,7 @@ export const articles: Article[] = [
   winterSmogBarrier,
   barrierVsPerioralDermatitis,
   skinCyclingProtocol,
-];
+].map((article) => ({ ...article, reviewedDate: "December 7, 2026" }));
 
 export const conditions = [
   {
