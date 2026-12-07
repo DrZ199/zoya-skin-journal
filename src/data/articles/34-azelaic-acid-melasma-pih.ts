@@ -29,8 +29,7 @@ const article: Article = {
     "Unlike hydroquinone, azelaic acid carries zero risk of exogenous ochronosis and exhibits an exemplary safety profile across Fitzpatrick phototypes III–VI.",
     "Transient neurosensory itching or tingling is normal during the first 14 days and reflects cellular interaction with cutaneous nerve endings rather than allergic contact dermatitis."
   ],
-  directAnswer:
-    "Azelaic acid (15%–20%) is a gold-standard, non-hydroquinone active for melasma and post-inflammatory hyperpigmentation (PIH). It acts as a competitive tyrosinase inhibitor and suppresses mitochondrial oxidoreductases specifically within abnormal, hyperactive melanocytes. While 10% over-the-counter formulations soothe minor redness, clinical trials confirm that 15% gel or 20% cream is required to match 4% hydroquinone in pigment reduction without risking ochronosis, rebound dyschromia, or cellular toxicity.",
+  directAnswer: "Azelaic acid can help manage melasma and post-inflammatory hyperpigmentation by reducing abnormal pigment production and inflammation. Prescription 15% to 20% formulations have more clinical evidence than many 10% cosmetic products. Results vary by formulation and diagnosis; gradual introduction, daily sun protection and clinical guidance improve tolerability.",
   decisionRows: [
     {
       concern: "Dermal or Mixed Melasma (Recalcitrant Pigment)",
