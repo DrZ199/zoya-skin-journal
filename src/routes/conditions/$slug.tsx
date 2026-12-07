@@ -78,12 +78,13 @@ function ConditionDetailPage() {
   const { condition, extension } = Route.useLoaderData();
 
   return (
-    <div className="page-wrap condition-detail">
+    <div className="page-wrap condition-detail v3-clinical-detail">
       <nav className="condition-back" aria-label="Back to skin library">
         <Link to="/conditions" className="text-link">
           <ArrowLeft aria-hidden="true" size={16} /> Back to skin library
         </Link>
       </nav>
+      <div className="v3-library-note"><strong>Clinical condition guide</strong><p>Educational information, not an individual diagnosis.</p><Link to="/consultation" className="text-link">Discuss your skin concerns</Link></div>
 
       <ConditionHeader condition={condition} extension={extension} />
       <ConditionOverview condition={condition} />
