@@ -1,6 +1,6 @@
-import { Fragment, type ReactElement } from "react";
+import { Fragment, useEffect, useRef, type ReactElement } from "react";
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, ChevronDown, ShieldAlert } from "lucide-react";
+import { ArrowLeft, ArrowRight, ChevronDown, ShieldAlert, ShieldCheck } from "lucide-react";
 import { ArticleCard, AuthorLine, Eyebrow } from "@/components/editorial";
 import { articles as archivedArticles, medicalNotice } from "@/data/editorial";
 
@@ -71,7 +71,7 @@ export const Route = createFileRoute("/articles/$slug")({
             author: { "@type": "Person", name: loaderData.article.author ?? "Dr. Zoya Arshad", jobTitle: loaderData.article.authorCredentials, url: "https://www.drzoyaskinaesthetics.com/about" },
             ...(loaderData.article.reviewedDate ? { reviewedBy: { "@type": "Person", name: "Dr. Zoya Arshad", url: "https://www.drzoyaskinaesthetics.com/about" } } : {}),
             ...(loaderData.article.image ? { image: new URL(loaderData.article.image, "https://www.drzoyaskinaesthetics.com").href } : {}),
-            ...(loaderData.article.primaryKeyword ? { about: { "@type": "MedicalProcedure", name: loaderData.article.topic === "Chemical Peels" ? "Chemical peel" : loaderData.article.topic === "Laser Hair Reduction" ? "Laser hair reduction" : "Microneedling" }, keywords: loaderData.article.primaryKeyword } : {})
+            ...(loaderData.article.primaryKeyword ? { about: { "@type": "Thing", name: loaderData.article.topic }, keywords: loaderData.article.primaryKeyword } : {})
           },
           { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.drzoyaskinaesthetics.com/" }, { "@type": "ListItem", position: 2, name: "Journal", item: "https://www.drzoyaskinaesthetics.com/articles" }, { "@type": "ListItem", position: 3, name: loaderData.article.title, item: `https://www.drzoyaskinaesthetics.com/articles/${loaderData.article.slug}` }] },
           ...(loaderData.article.faqs?.length ? [{
@@ -173,6 +173,21 @@ function articleParagraph(paragraph: string, destinations: ReadonlyMap<string, s
 
 function ArticleDetail() {
   const { article, articles } = Route.useLoaderData();
+  const articleRef = useRef<HTMLElement>(null);
+  const progressRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const update = () => {
+      const bounds = articleRef.current?.getBoundingClientRect();
+      if (!bounds || !progressRef.current) return;
+      const distance = Math.max(1, bounds.height - window.innerHeight);
+      const progress = Math.max(0, Math.min(1, -bounds.top / distance));
+      progressRef.current.style.transform = `scaleX(${progress})`;
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => { window.removeEventListener("scroll", update); window.removeEventListener("resize", update); };
+  }, [article.slug]);
   const directory = article.guideDirectory;
   const publishedSlugs = new Set(articles.map((entry) => entry.slug));
   const destinations = new Map<string, string>(directory?.map(({ slug, section }) => {
@@ -196,7 +211,8 @@ function ArticleDetail() {
     related.length ? related : articles.filter((item) => item.slug !== article.slug)
   ).slice(0, 2);
   return (
-    <article className="article-page">
+    <article className="article-page v3-article" ref={articleRef}>
+      <div className="v3-reading-progress" aria-hidden="true"><div ref={progressRef} /></div>
       <div className="article-topline">
         <Link to="/articles">
           <ArrowLeft aria-hidden="true" /> All stories
@@ -212,7 +228,7 @@ function ArticleDetail() {
         <div className="article-meta">
           <AuthorLine name={article.author} qualification={article.authorCredentials} />
           <span className="review-badge">
-            <ShieldAlert aria-hidden="true" />{" "}
+            {article.reviewedDate ? <ShieldCheck aria-hidden="true" /> : <ShieldAlert aria-hidden="true" />}{" "}
             {article.reviewedDate ? "Medically reviewed" : "Medical review required"}
           </span>
         </div>
@@ -222,8 +238,7 @@ function ArticleDetail() {
             : "Clinical review date unavailable."}
         </p>
       </header>
-      {directHeading && <h2 id="introduction">{directHeading}</h2>}
-      {article.directAnswer ? <p className="article-direct-answer">{article.directAnswer}</p> : null}
+      {article.directAnswer ? <section className="v3-clinical-summary" aria-labelledby="introduction"><h2 id="introduction">{directHeading ?? "Clinical summary"}</h2><p className="article-direct-answer">{article.directAnswer}</p></section> : directHeading ? <h2 id="introduction">{directHeading}</h2> : null}
       {referral && referralHref && (
         <aside className="clinical-warning" aria-label={referral.title}>
           <strong>{referral.title}</strong>
@@ -288,6 +303,7 @@ function ArticleDetail() {
                 {section.title}
               </a>
             ))}
+            {article.faqs?.length ? <a href="#faqs">Frequently asked questions</a> : null}
             <a href="#references">References</a>
           </nav>
         </aside>
@@ -331,9 +347,6 @@ function ArticleDetail() {
             <AuthorLine name={article.author} qualification={article.authorCredentials} />
           </div>
         </div>
-      </div>
-      <div className="article-ad-note">
-        A considered partnership could be featured here <span>·</span> Sponsorship enquiries welcome
       </div>
       <section className="related-reading">
         <div className="section-heading">
