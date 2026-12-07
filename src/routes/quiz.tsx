@@ -241,7 +241,7 @@ function QuizPage() {
   // ── Intro ──
   if (phase === "intro") {
     return (
-      <div className="page-wrap quiz-wrap">
+      <div className="page-wrap quiz-wrap v3-patient-tool">
         <section className="quiz-intro" aria-labelledby="quiz-intro-title">
           <p className="eyebrow">SKIN TYPE ASSESSMENT</p>
           <h1 id="quiz-intro-title" className="quiz-intro__title">
@@ -285,7 +285,7 @@ function QuizPage() {
   // ── Results ──
   if (phase === "results" && result) {
     return (
-      <div className="page-wrap quiz-wrap">
+      <div className="page-wrap quiz-wrap v3-patient-tool">
         <section
           className="quiz-results"
           aria-labelledby="quiz-results-title"
@@ -314,6 +314,7 @@ function QuizPage() {
 
           <p className="quiz-results__desc">{result.fitzpatrickDescription}</p>
           <p className="quiz-results__summary">{result.riskSummary}</p>
+          <aside className="v3-library-note"><strong>Understanding your result</strong><p>This self-reported assessment estimates sun-response phototype. It does not diagnose a skin condition or establish suitability for laser treatment.</p><Link to="/conditions" className="text-link">Explore the skin conditions library</Link></aside>
 
           <div className="quiz-recommendations">
             <h2 className="quiz-recommendations__title">
@@ -355,7 +356,7 @@ function QuizPage() {
 
   if (!activeQuestion) {
     return (
-      <div className="page-wrap quiz-wrap">
+      <div className="page-wrap quiz-wrap v3-patient-tool">
         <p role="status">The assessment is temporarily unavailable.</p>
       </div>
     );
@@ -365,7 +366,7 @@ function QuizPage() {
   const progressPercent = ((current + 1) / totalQuestions) * 100;
 
   return (
-    <div className="page-wrap quiz-wrap">
+    <div className="page-wrap quiz-wrap v3-patient-tool">
       <section className="quiz-step" aria-labelledby="quiz-question-title">
         <div
           className="quiz-progress"
