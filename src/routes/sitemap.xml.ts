@@ -11,6 +11,7 @@ const STATIC_ROUTES: ReadonlyArray<{
   changefreq: string;
 }> = [
   { path: "", priority: "1.0", changefreq: "weekly" },
+  { path: "/editorial", priority: "0.7", changefreq: "monthly" },
   { path: "/about", priority: "0.9", changefreq: "monthly" },
   { path: "/about/qualifications", priority: "0.8", changefreq: "monthly" },
   { path: "/about/medical-review", priority: "0.8", changefreq: "monthly" },
@@ -41,14 +42,14 @@ function escapeXml(value: string): string {
 
 function buildUrlEntry(
   loc: string,
-  lastmod: string,
+  lastmod: string | undefined,
   changefreq: string,
   priority: string,
 ): string {
   return [
     "  <url>",
     `    <loc>${escapeXml(loc)}</loc>`,
-    `    <lastmod>${lastmod}</lastmod>`,
+    ...(lastmod ? [`    <lastmod>${lastmod}</lastmod>`] : []),
     `    <changefreq>${changefreq}</changefreq>`,
     `    <priority>${priority}</priority>`,
     "  </url>",
@@ -56,12 +57,12 @@ function buildUrlEntry(
 }
 
 function buildSitemapXml(): string {
-  const today = new Date().toISOString().split("T")[0] ?? "";
+
   const entries: string[] = [];
 
   for (const route of STATIC_ROUTES) {
     entries.push(
-      buildUrlEntry(`${BASE_URL}${route.path}`, today, route.changefreq, route.priority),
+      buildUrlEntry(`${BASE_URL}${route.path || "/"}`, undefined, route.changefreq, route.priority),
     );
   }
 
@@ -69,7 +70,7 @@ function buildSitemapXml(): string {
     entries.push(
       buildUrlEntry(
         `${BASE_URL}/articles/${encodeURIComponent(article.slug)}`,
-        today,
+        undefined,
         "monthly",
         "0.9",
       ),
@@ -80,7 +81,7 @@ function buildSitemapXml(): string {
     entries.push(
       buildUrlEntry(
         `${BASE_URL}/conditions/${encodeURIComponent(condition.slug)}`,
-        today,
+        undefined,
         "monthly",
         "0.8",
       ),
@@ -91,7 +92,7 @@ function buildSitemapXml(): string {
     entries.push(
       buildUrlEntry(
         `${BASE_URL}/treatments/${encodeURIComponent(slug)}`,
-        today,
+        undefined,
         "monthly",
         "0.8",
       ),
