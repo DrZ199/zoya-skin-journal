@@ -6,11 +6,11 @@ import { instagramUrl, medicalNotice } from "@/data/editorial";
 
 const navigation = [
   { label: "Journal", to: "/articles" },
-  { label: "Conditions Library", to: "/conditions" },
+  { label: "Conditions", to: "/conditions" },
   { label: "Treatments", to: "/treatments" },
-  { label: "Ingredient checker", to: "/checker" },
+  { label: "Ingredients", to: "/checker" },
   { label: "Skin Quiz", to: "/quiz" },
-  { label: "About Dr. Zoya", to: "/about" },
+  { label: "About", to: "/about" },
 ];
 
 const mobileNavCredentials =
@@ -124,7 +124,7 @@ export function SiteHeader() {
               <p className="mobile-nav-name">Dr. Zoya Arshad</p>
               <p className="mobile-nav-creds">{mobileNavCredentials}</p>
               <a className="instagram-link" href={instagramUrl} target="_blank" rel="noreferrer">
-                <Instagram aria-hidden="true" /> @drzoyaaesthtics
+                <Instagram aria-hidden="true" /> @drzoyaaesthetics
               </a>
             </div>
           </div>
@@ -150,7 +150,7 @@ export function SiteFooter() {
             Clinical perspective, considered care, and a more thoughtful relationship with your skin.
           </p>
           <a className="instagram-link" href={instagramUrl} target="_blank" rel="noreferrer">
-            <Instagram aria-hidden="true" /> @drzoyaaesthtics
+            <Instagram aria-hidden="true" /> @drzoyaaesthetics
           </a>
         </div>
         <div className="footer-links">
@@ -158,7 +158,7 @@ export function SiteFooter() {
           <Link to="/articles">The journal</Link>
           <Link to="/conditions">Skin conditions</Link>
           <Link to="/treatments">Treatments</Link>
-          <Link to="/checker">Ingredient checker</Link>
+          <Link to="/checker">Ingredient Checker</Link>
           <Link to="/quiz">Skin type quiz</Link>
           <Link to="/about">Meet Dr. Zoya</Link>
           <InstallApp />
@@ -175,12 +175,6 @@ export function SiteFooter() {
           <Link to="/consultation">Consultation enquiries</Link>
           <Link to="/login">Editorial login</Link>
           <p>Thoughtful care starts with a conversation.</p>
-        </div>
-        <div className="newsletter">
-          <h2>Follow the journal</h2>
-          <a className="instagram-link" href={instagramUrl} target="_blank" rel="noreferrer">
-            <Instagram aria-hidden="true" /> Follow on Instagram
-          </a>
         </div>
       </div>
       <div className="footer-disclaimer">
