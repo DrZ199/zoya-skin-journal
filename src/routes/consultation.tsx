@@ -25,12 +25,13 @@ function ConsultationRoute() {
 
 function ConsultationPage() {
   return (
-    <div className="consultation-page page-wrap">
+    <div className="consultation-page page-wrap v3-consultation">
       <PageIntro
         eyebrow="CONSULTATIONS"
         title="Request a skin consultation"
         description="Message Dr. Zoya’s practice on Instagram to ask about availability, fees and the next steps."
       />
+      <section className="v3-consult-steps" aria-label="Consultation journey"><article><span>01</span><h2>Send an enquiry</h2><p>Contact the practice to discuss your concern.</p></article><article><span>02</span><h2>Confirm arrangements</h2><p>Ask about fees, availability and suitability for online care.</p></article><article><span>03</span><h2>Prepare for your visit</h2><p>Have your skincare and medication history available.</p></article></section>
       <div className="consultation-heading">
         <a className="button button-dark" href={instagramUrl} target="_blank" rel="noreferrer">
           <Instagram aria-hidden="true" /> Message the practice on Instagram
@@ -40,6 +41,7 @@ function ConsultationPage() {
           How online consultations work <ArrowRight aria-hidden="true" />
         </Link>
       </div>
+      <aside className="v3-library-note"><strong>Privacy and urgent care</strong><p>Do not send sensitive medical records or identifiable photographs in an initial social media message. Ask the practice about private communication options. For urgent or severe symptoms, seek local medical care rather than waiting for an online reply.</p></aside>
       <aside className="medical-note">{medicalNotice}</aside>
     </div>
   );
