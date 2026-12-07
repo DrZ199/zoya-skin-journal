@@ -446,3 +446,24 @@ body { background:var(--v3-ivory); }
 .v3-skip-link { position:absolute; top:0; left:1rem; transform:translateY(-150%); z-index:2000; padding:12px 18px; background:var(--v3-sage); color:white; border-radius:6px; }
 .v3-skip-link:focus { transform:translateY(8px); }
 @media (prefers-reduced-motion:reduce) { :is(.article-card,.article-image-link img,.button,.mobile-nav-drawer) { transition:none; animation:none; } }
+
+/* V3 phase 2 — clinical journal */
+.v3-journal .discovery-tags { display:flex; flex-wrap:wrap; gap:10px; }
+.v3-journal .discovery-tags a { display:inline-flex; align-items:center; gap:8px; border:1px solid var(--v3-line); border-radius:6px; padding:10px 14px; text-decoration:none; }
+.v3-journal .discovery-tags a[aria-current="page"] { background:var(--v3-sage); color:white; border-color:var(--v3-sage); }
+.v3-collection-count { font-size:.75rem; font-variant-numeric:tabular-nums; opacity:.85; }
+.v3-journal .library-tools { gap:12px; }
+.v3-journal .library-tools :is(input,select) { min-height:44px; border-radius:6px; }
+.v3-load-more { text-align:center; padding:32px 20px; }
+.v3-load-more p { font-size:.875rem; margin-top:12px; }
+.v3-reading-progress { position:fixed; inset:0 0 auto; height:3px; z-index:1000; pointer-events:none; }
+.v3-reading-progress > div { height:100%; background:#c9a96a; transform:scaleX(0); transform-origin:left; }
+.v3-clinical-summary { width:min(760px,calc(100% - 40px)); margin:24px auto; padding:clamp(18px,3vw,32px); border:1px solid var(--v3-line); border-left:4px solid var(--v3-sage); border-radius:8px; background:#f1f3ec; }
+.v3-clinical-summary h2 { font-size:clamp(1.25rem,2vw,1.65rem); margin:0 0 12px; color:var(--v3-sage); }
+.v3-clinical-summary .article-direct-answer { width:auto; max-width:none; margin:0; padding:0; border:0; background:transparent; line-height:1.75; }
+.v3-article .article-hero-wrapper { overflow:hidden; border-radius:10px; }
+.v3-article .contents-card { border:1px solid var(--v3-line); border-radius:8px; padding:20px; align-self:start; }
+.v3-article :is(section[id],h2[id],details[id]) { scroll-margin-top:110px; }
+.v3-article .article-faqs summary { line-height:1.5; }
+@media(min-width:1000px) { .v3-article .contents-card { position:sticky; top:110px; max-height:calc(100vh - 140px); overflow-y:auto; } }
+@media(max-width:700px) { .v3-journal .discovery-tags { gap:8px; } .v3-journal .discovery-tags a { font-size:.85rem; } }
