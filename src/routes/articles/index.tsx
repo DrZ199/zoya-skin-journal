@@ -5,10 +5,11 @@ import { medicalNotice } from "@/data/editorial";
 
 import { listArticles } from "@/features/journal.functions";
 
-const collections = ["Microneedling", "Laser Hair Removal", "Chemical Peels & Melasma"] as const;
+const collections = ["Microneedling", "Laser Hair Removal", "Chemical Peels & Melasma", "Prescription Actives & Barrier"] as const;
 const allTopics = "All topics";
 
 function displayTopic(topic: string) {
+  if (/barrier|prescription actives|skin cycling/i.test(topic)) return collections[3];
   switch (topic) {
     case "Chemical Peels":
     case "Chemical Peels & Resurfacing":
@@ -46,6 +47,7 @@ export const Route = createFileRoute("/articles/")({
 function ArticleLibrary() {
   const articles = Route.useLoaderData();
   const [search, setSearch] = useState("");
+  const [limit, setLimit] = useState(12);
   const { topic: requestedTopic } = Route.useSearch();
   const navigate = Route.useNavigate();
   const topics = [allTopics, ...new Set(articles.map((article) => displayTopic(article.topic)))];
@@ -67,22 +69,22 @@ function ArticleLibrary() {
   const remaining = filtered.slice(newest.length);
 
   return (
-    <div className="page-wrap">
+    <div className="page-wrap v3-journal">
       <PageIntro
-        eyebrow="THE JOURNAL · ISSUE NO. 01"
-        title="Skin, in context."
+        eyebrow="THE CLINICAL JOURNAL"
+        title="Skin science, in context."
         description="A growing collection of considered, clinician-led stories. Grounded in evidence, written with care."
       />
       <nav className="discovery-tags" aria-label="Journal collections">
-        {collections.map((collection) => (
+        {[allTopics, ...collections].map((collection) => (
           <Link
             key={collection}
             to="/articles"
-            search={{ topic: collection }}
+            search={collection === allTopics ? {} : { topic: collection }}
             aria-current={topic === collection ? "page" : undefined}
-            onClick={() => setSearch("")}
+            onClick={() => { setSearch(""); setLimit(12); }}
           >
-            {collection}
+            {collection} <span className="v3-collection-count">{collection === allTopics ? articles.length : articles.filter((a) => displayTopic(a.topic) === collection).length}</span>
           </Link>
         ))}
       </nav>
@@ -93,7 +95,7 @@ function ArticleLibrary() {
             type="search"
             placeholder="Search the journal…"
             value={search}
-            onChange={(event) => setSearch(event.target.value)}
+            onChange={(event) => { setSearch(event.target.value); setLimit(12); }}
           />
         </label>
         <label className="sr-only" htmlFor="library-topic">
@@ -101,6 +103,7 @@ function ArticleLibrary() {
         </label>
         <select id="library-topic" value={topic} onChange={(event) => {
           const selected = event.target.value;
+          setLimit(12);
           void navigate({ search: selected === allTopics ? {} : { topic: selected }, replace: true });
         }}>
           {topics.map((item) => (
@@ -121,13 +124,14 @@ function ArticleLibrary() {
       )}
       {browsing && remaining.length > 0 && <h2 className="journal-archive-heading">More from the journal</h2>}
       <section className="library-grid" aria-label={browsing ? "More from the journal" : "Search results"}>
-        {remaining.map((article) => (
+        {remaining.slice(0, limit).map((article) => (
           <ArticleCard key={article.slug} article={article} />
         ))}
         {!filtered.length && (
           <p className="empty-results">No stories match your search yet. Try a different phrase.</p>
         )}
       </section>
+      {remaining.length > limit && <div className="v3-load-more"><button type="button" className="button button-dark" onClick={() => setLimit((n) => n + 12)}>Load more articles</button><p>Showing {newest.length + Math.min(limit, remaining.length)} of {filtered.length} stories</p></div>}
       <aside className="medical-note">
         <strong>A note on medical information</strong>
         <p>{medicalNotice}</p>
