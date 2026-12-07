@@ -20,9 +20,9 @@ export const Route = createFileRoute("/consultation/process")({
 
 function ProcessPage() {
   return (
-    <div className="page-wrap cluster0-page">
+    <div className="page-wrap cluster0-page v3-consultation">
       <PageIntro eyebrow="CONSULTATIONS" title="How online consultations work" description="From your first message to preparing for your appointment." />
-      <ol className="framework-list">
+      <ol className="framework-list v3-process-steps">
         <li className="framework-pillar"><div className="framework-body">
           <h2>Send an enquiry</h2>
           <p>Message the practice on Instagram with your name and the concern you want to discuss. Keep the first message brief.</p>
@@ -36,6 +36,7 @@ function ProcessPage() {
           <p>Have your current skincare and relevant medicines to hand. If photos are requested, ask the practice where to send them privately. An in-person assessment may be needed.</p>
         </div></li>
       </ol>
+      <aside className="v3-library-note"><strong>Before confirming</strong><p>Ask about consultation fees, appointment format, privacy arrangements and whether an in-person assessment is needed. An enquiry is not a confirmed booking.</p></aside>
       <Link to="/consultation" className="button button-dark">
         Request a consultation <ArrowRight aria-hidden="true" />
       </Link>
