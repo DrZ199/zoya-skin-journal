@@ -103,7 +103,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:url", content: "https://drzoyaskinaesthetics.com/" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:url", content: "https://drzoyaskinaesthetics.com/" },
-      { name: "twitter:site", content: "@drzoyaaesthtics" },
+      { name: "twitter:site", content: "@drzoyaaesthetics" },
     ],
     links: [
       {
