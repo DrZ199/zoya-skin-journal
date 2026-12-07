@@ -29,8 +29,7 @@ const article: Article = {
     "Topical corticosteroid creams provide temporary false relief for perioral dermatitis followed by catastrophic rebound flare-ups upon cessation.",
     "The clinical cornerstone of resolving perioral dermatitis is strict 'Zero Therapy' (cessation of all cosmetics, oils, and occlusives), supplemented by topical calcineurin inhibitors or oral tetracyclines when indicated."
   ],
-  directAnswer:
-    "A damaged skin barrier is a diffuse mechanical and lipid deficiency causing generalised stinging, xerosis, and erythema that responds rapidly to ceramide-rich creams and petrolatum occlusives. Perioral dermatitis, by contrast, is a chronic inflammatory micro-papulopustular dermatosis localized primarily around the mouth, chin, and nasolabial folds that classically spares the vermilion border. Applying heavy barrier creams or slugging relieves a damaged barrier but severely aggravates perioral dermatitis.",
+  directAnswer: "Barrier damage commonly causes diffuse dryness, tightness and stinging, while perioral dermatitis often produces clustered small bumps around the mouth, nose or eyes. Heavy occlusives and topical steroids may aggravate perioral dermatitis. Because symptoms overlap, persistent or recurrent facial eruptions warrant clinical assessment before starting treatment.",
   decisionRows: [
     {
       concern: "Diffuse Facial Stinging, Flaking & Generalised Tightness",
