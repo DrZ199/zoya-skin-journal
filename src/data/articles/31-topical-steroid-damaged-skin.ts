@@ -71,7 +71,7 @@ const article: Article = {
       id: "cluster-navigation",
       title: "Explore the Actives & Barrier Rehabilitation Series",
       paragraphs: [
-        "- [How to Repair a Damaged Skin Barrier](/articles/damaged-skin-barrier-repair-protocol)\n- [Tretinoin Purge vs Breakout: Diagnostic Guide](/articles/tretinoin-purge-vs-breakout-timeline)\n- [The Tretinoin Sandwich Method](/articles/tretinoin-sandwich-method-effectiveness)\n- [Skinoren & Azelaic Acid 20% Protocol](/articles/skinoren-azelaic-acid-melasma-acne-protocol)\n- [Pre-Peel Priming Protocols](/articles/pre-peel-priming-tyrosinase-inhibitors-protocol)\n- [Clinical Assessment of Impaired Skin Barrier](/conditions/impaired-skin-barrier)"
+        "- [How to Repair a Damaged Skin Barrier](/articles/damaged-skin-barrier-repair-protocol)\n- [Tretinoin Purge vs Breakout: Diagnostic Guide](/articles/tretinoin-purge-vs-breakout-diagnostic-guide)\n- [The Tretinoin Sandwich Method](/articles/tretinoin-sandwich-method-retinoid-tolerance)\n- [Skinoren & Azelaic Acid 20% Protocol](/articles/azelaic-acid-for-melasma-pih-clinical-protocol)\n- [Pre-Peel Priming Protocols](/articles/pre-peel-priming-tyrosinase-inhibitors-protocol)\n- [Clinical Assessment of Impaired Skin Barrier](/conditions/impaired-skin-barrier)"
       ]
     },
     {
