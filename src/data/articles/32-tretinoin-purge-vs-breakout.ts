@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 7, 2026",
   reviewedDate: "December 7, 2026",
   primaryKeyword: "tretinoin purge vs breakout",
-  directAnswer: "A retinoid purge is an accelerated expulsion of pre-existing subclinical microcomedones triggered by increased keratinocyte turnover. It occurs exclusively in areas where you historically break out, consists of inflammatory papules and whiteheads that resolve faster than usual (within 5–10 days each), and peaks between weeks 3 and 6 before clearing by week 10–12. Conversely, a true breakout or barrier-induced flare presents in novel anatomical zones, causes diffuse erythema, pruritus, or burning, and worsens with repeated retinoid application.",
+  directAnswer: "Tretinoin can temporarily worsen acne during the first weeks of treatment, particularly in usual acne-prone areas. New eruptions accompanied by burning, itching, diffuse redness or scaling may instead indicate irritation or another diagnosis. Persistent or severe worsening warrants clinical assessment rather than automatically increasing treatment frequency.",
   decisionRows: [
     {
       concern: "True Retinoid Purge (Accelerated follicular clearance)",
