@@ -65,7 +65,7 @@ const scopeItems = [
 
 function QualificationsPage() {
   return (
-    <div className="page-wrap cluster0-page">
+    <div className="page-wrap cluster0-page v3-qualifications">
       <nav className="cluster0-breadcrumb" aria-label="Breadcrumb">
         <Link to="/about">About Dr. Zoya</Link>
         <span aria-hidden="true">/</span>
@@ -80,6 +80,7 @@ function QualificationsPage() {
           and clinical scope of practice — established for patient safety and Google E-E-A-T authority.
         </p>
       </header>
+      <nav className="v3-guide-nav" aria-label="Qualifications sections"><a href="#creds-heading">Credentials</a><a href="#scope-heading">Scope of practice</a><a href="#seals-heading">Registration and training</a></nav>
 
       <section aria-labelledby="creds-heading">
         <h2 id="creds-heading" style={{ fontFamily: '"Playfair Display",serif', fontSize: "1.35rem", fontWeight: 500, color: "#2C2C2C", margin: "0 0 1rem" }}>
