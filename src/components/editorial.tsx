@@ -240,7 +240,7 @@ export function ArticleCard({ article, featured = false, showDate = false }: { a
     <article className={`article-card${featured ? " article-card-featured" : ""}`}>
       {article.image ? (
       <Link to="/articles/$slug" params={{ slug: article.slug }} className="article-image-link" aria-label={`Read ${article.title}`}>
-        <img src={article.image} alt={article.imageAlt ?? ""} loading="lazy" />
+        <img src={article.image} alt={article.imageAlt ?? ""} loading="lazy" decoding="async" width={article.imageWidth} height={article.imageHeight} />
       </Link>
       ) : null}
       <div className="article-card-copy">
