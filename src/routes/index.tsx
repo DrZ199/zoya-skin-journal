@@ -1,9 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowDown, ArrowRight, Check } from "lucide-react";
-import { useCallback, useEffect, useRef, useState } from "react";
 import portraitCover from "@/assets/home-cover-portrait.webp";
-import studioCover from "@/assets/home-cover-studio.webp";
-import barrierImage from "@/assets/barrier-story.png";
 import { DrZoyaPortrait } from "@/components/dr-zoya-portrait";
 import {
   ArticleCard,
@@ -43,153 +40,28 @@ export const Route = createFileRoute("/")({
   component: HomePage,
 });
 
-type Slide = {
-  src: string;
-  alt: string;
-  caption: string;
-  subcaption: string;
-};
-
-const slides: ReadonlyArray<Slide> = [
-  {
-    src: portraitCover,
-    alt: "Side profile of a woman in soft window light",
-    caption: "Clinical Dermatology & Laser Aesthetics",
-    subcaption: "Evidence-informed care for every skin tone",
-  },
-  {
-    src: studioCover,
-    alt: "Frosted skincare bottle on a limestone tray",
-    caption: "Precision Melanin-Safe Protocols",
-    subcaption: "Fitzpatrick III–VI specialist approach",
-  },
-  {
-    src: barrierImage,
-    alt: "Warm botanical still life in natural light",
-    caption: "Holistic Skin & Barrier Health",
-    subcaption: "Where nutrition meets dermatology",
-  },
-];
-
-const SLIDE_INTERVAL = 6000;
-
 function HomePage() {
-  const [currentSlide, setCurrentSlide] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
-  const touchStartX = useRef<number | null>(null);
-
-  const nextSlide = useCallback(() => {
-    setCurrentSlide((prev) => (prev + 1) % slides.length);
-  }, []);
-
-  const prevSlide = useCallback(() => {
-    setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length);
-  }, []);
-
-  useEffect(() => {
-    if (isPaused) return;
-    const timer = window.setInterval(nextSlide, SLIDE_INTERVAL);
-    return () => window.clearInterval(timer);
-  }, [isPaused, nextSlide]);
-
-  const handleKeyDown = useCallback(
-    (e: React.KeyboardEvent) => {
-      if (e.key === "ArrowRight") nextSlide();
-      if (e.key === "ArrowLeft") prevSlide();
-    },
-    [nextSlide, prevSlide],
-  );
-
-  const handleTouchStart = (e: React.TouchEvent) => {
-    touchStartX.current = e.touches[0]?.clientX ?? null;
-  };
-
-  const handleTouchEnd = (e: React.TouchEvent) => {
-    if (touchStartX.current === null) return;
-    const endX = e.changedTouches[0]?.clientX ?? touchStartX.current;
-    const diff = touchStartX.current - endX;
-    if (Math.abs(diff) > 50) {
-      if (diff > 0) nextSlide();
-      else prevSlide();
-    }
-    touchStartX.current = null;
-  };
-
   const articles = Route.useLoaderData();
   return (
     <div className="home-page">
-      {/* ── Hero carousel ── */}
-      <section
-        className="hero-cover hero-carousel"
-        aria-labelledby="cover-title"
-        aria-roledescription="carousel"
-        onMouseEnter={() => setIsPaused(true)}
-        onMouseLeave={() => setIsPaused(false)}
-        onFocus={() => setIsPaused(true)}
-        onBlur={() => setIsPaused(false)}
-        onKeyDown={handleKeyDown}
-        onTouchStart={handleTouchStart}
-        onTouchEnd={handleTouchEnd}
-        tabIndex={0}
-      >
-        <div className="hero-slides">
-          {slides.map((slide, index) => (
-            <div
-              key={slide.alt}
-              className={`hero-slide${index === currentSlide ? " active" : ""}`}
-              aria-hidden={index !== currentSlide}
-              role="group"
-              aria-roledescription="slide"
-              aria-label={`${index + 1} of ${slides.length}`}
-            >
-              <img
-                src={slide.src}
-                alt={slide.alt}
-                fetchPriority={index === 0 ? "high" : "auto"}
-                loading={index === 0 ? "eager" : "lazy"}
-              />
-            </div>
-          ))}
-        </div>
-        <div className="hero-overlay" />
-
+      <section className="hero-cover v3-hero" aria-labelledby="cover-title">
         <div className="hero-copy">
-          <p className="hero-kicker">THE SKIN JOURNAL</p>
-          <h1 id="cover-title">
-            Good skin begins with <em>understanding.</em>
-          </h1>
-          <p className="hero-description">
-            A considered guide to skin health, aesthetic medicine and the small rituals that help
-            you feel at home in your skin.
-          </p>
+          <p className="hero-kicker">PHYSICIAN-LED SKINCARE</p>
+          <h1 id="cover-title">Healthy skin begins with <em>understanding.</em></h1>
+          <p className="hero-description">Evidence-informed skin health, aesthetic medicine and personalised online consultations with Dr. Zoya Arshad.</p>
           <div className="hero-cta-row">
-            <Link to="/articles" className="button button-ivory">
-              Explore the journal <ArrowRight aria-hidden="true" />
-            </Link>
-            <span className="hero-byline">Curated by Dr. Zoya Arshad</span>
+            <Link to="/consultation" className="button button-dark">Request a consultation <ArrowRight aria-hidden="true" /></Link>
+            <Link to="/articles" className="button button-ivory">Explore the journal <ArrowRight aria-hidden="true" /></Link>
           </div>
-          <div className="hero-caption-overlay" aria-live="polite">
-            <div key={currentSlide} className="hero-caption-inner">
-              <p className="hero-caption-title">{slides[currentSlide]?.caption}</p>
-              <p className="hero-caption-sub">{slides[currentSlide]?.subcaption}</p>
-            </div>
-          </div>
+          <span className="hero-byline">Dr. Zoya Arshad · Aesthetic Physician &amp; Laser Specialist</span>
         </div>
-
-        <div className="hero-dots" role="tablist" aria-label="Choose hero slide">
-          {slides.map((slide, index) => (
-            <button
-              key={slide.alt}
-              type="button"
-              role="tab"
-              aria-selected={index === currentSlide}
-              aria-label={`Go to slide ${index + 1}: ${slide.caption}`}
-              className={`hero-dot${index === currentSlide ? " active" : ""}`}
-              onClick={() => setCurrentSlide(index)}
-            />
-          ))}
-        </div>
+        <div className="v3-hero-image"><img src={portraitCover} alt="Side profile of a woman in soft window light" fetchPriority="high" loading="eager" /></div>
       </section>
+      <div className="v3-trust-strip" aria-label="Our clinical approach">
+        <Link to="/about/medical-review"><Check aria-hidden="true" /> Physician-led editorial review</Link>
+        <Link to="/editorial"><Check aria-hidden="true" /> Evidence-informed guidance</Link>
+        <Link to="/consultation/process"><Check aria-hidden="true" /> Online consultations</Link>
+      </div>
 
       <section className="section-shell editorial-intro">
         <div>
@@ -204,20 +76,6 @@ function HomePage() {
           Thoughtful, clinician-led stories to help you navigate skin health with greater
           clarity—grounded in evidence, never in pressure.
         </p>
-      </section>
-
-      <section className="section-shell stories-section">
-        <SectionHeading
-          eyebrow="THE JOURNAL"
-          title="Newly published"
-          linkTo="/articles"
-          linkText="All journal articles"
-        />
-        <div className="story-grid">
-          {articles.slice(0, 3).map((article) => (
-            <ArticleCard key={article.slug} article={article} showDate />
-          ))}
-        </div>
       </section>
 
       <section className="section-shell discovery-section" id="discover">
@@ -235,6 +93,20 @@ function HomePage() {
             <span><strong>Request a consultation</strong><small>Ask the practice about availability and next steps.</small></span>
             <ArrowRight aria-hidden="true" />
           </Link>
+        </div>
+      </section>
+
+      <section className="section-shell stories-section">
+        <SectionHeading
+          eyebrow="THE JOURNAL"
+          title="Newly published"
+          linkTo="/articles"
+          linkText="All journal articles"
+        />
+        <div className="story-grid">
+          {articles.slice(0, 3).map((article) => (
+            <ArticleCard key={article.slug} article={article} showDate />
+          ))}
         </div>
       </section>
 
