@@ -214,7 +214,7 @@ function HomePage() {
           linkText="All journal articles"
         />
         <div className="story-grid">
-          {articles.slice(0, 3).map((article => (
+          {articles.slice(0, 3).map((article) => (
             <ArticleCard key={article.slug} article={article} showDate />
           ))}
         </div>
