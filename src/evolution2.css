@@ -496,3 +496,28 @@ body { background:var(--v3-ivory); }
 .v3-qualifications .credentials-matrix { border-left:2px solid var(--v3-gold); padding-left:20px; }
 .v3-qualifications .credential-row { border:1px solid var(--v3-line); border-radius:8px; margin-bottom:14px; padding:18px; }
 @media(max-width:760px) { .v3-treatment-library .treatment-list { grid-template-columns:minmax(0,1fr); } .v3-guide-nav { gap:6px; } .v3-guide-nav a { font-size:.8rem; } }
+
+/* V3 phase 4 — patient experience */
+.v3-patient-tool :is(.checker-tool,.checker-legend,.quiz-intro,.quiz-step,.quiz-results) { border:1px solid var(--v3-line); border-radius:12px; padding:clamp(20px,4vw,40px); background:var(--v3-ivory); }
+.v3-patient-tool .checker-selectors { gap:16px; }
+.v3-patient-tool :is(.checker-field select,.glossary-search input) { min-height:48px; border-radius:6px; max-width:100%; }
+.v3-patient-tool .checker-result { border-radius:10px; overflow-wrap:anywhere; }
+.v3-patient-tool .ingredient-glossary { gap:16px; }
+.v3-patient-tool .ingredient-card { display:flex; flex-direction:column; gap:8px; }
+.v3-patient-tool .ingredient-compare { margin-top:auto; }
+.v3-patient-tool .quiz-option { border-radius:8px; min-height:52px; }
+.v3-patient-tool .quiz-option.is-selected { border-color:var(--v3-sage); background:#e7ede4; }
+.v3-patient-tool .quiz-progress__fill { background:var(--v3-sage); }
+.v3-patient-tool .quiz-button { border-radius:6px; min-height:44px; }
+.v3-patient-tool [id] { scroll-margin-top:110px; }
+.v3-consult-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:28px 0; }
+.v3-consult-steps article { border:1px solid var(--v3-line); border-radius:10px; padding:24px; background:var(--v3-ivory); }
+.v3-consult-steps article > span { color:var(--v3-sage); font:500 1.6rem Georgia,serif; }
+.v3-consult-steps h2 { font-size:1.4rem; margin:12px 0; }
+.v3-consult-steps p { line-height:1.65; }
+.v3-consultation .consultation-heading { padding:clamp(20px,4vw,40px); border:1px solid var(--v3-line); border-radius:10px; background:#eee7db; }
+.v3-consultation .consultation-heading .button { white-space:normal; max-width:100%; }
+.v3-process-steps { counter-reset:consult-step; }
+.v3-process-steps .framework-pillar { counter-increment:consult-step; border:1px solid var(--v3-line); border-radius:10px; padding:24px; margin-bottom:16px; }
+.v3-process-steps .framework-pillar::before { content:counter(consult-step,decimal-leading-zero); color:var(--v3-sage); font:500 1.6rem Georgia,serif; }
+@media(max-width:760px) { .v3-consult-steps { grid-template-columns:minmax(0,1fr); } .v3-patient-tool .quiz-nav { flex-wrap:wrap; } }
