@@ -6,7 +6,7 @@ const article: Article = {
   authorCredentials: credentials,
   slug: "salicylic-acid-vs-glycolic-acid-peels-comparison",
   title: "Salicylic vs Glycolic Acid Peels: Clinical Comparison (2026)",
-  seoTitle: "Salicylic vs Glycolic Acid Peels: Which Is Better? (2026) | Dr. Zoya",
+  seoTitle: "Salicylic vs Glycolic Peels: Which Is Best? | Dr. Zoya",
   primaryKeyword: "salicylic acid vs glycolic acid peel",
   excerpt: "A physician comparison of salicylic (BHA) and glycolic (AHA) acid peels: molecular biology, sebaceous penetration, depth control, acne clearance, and pigment risks.",
   topic: "Chemical Peels & Resurfacing",

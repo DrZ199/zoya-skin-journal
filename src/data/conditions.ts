@@ -279,7 +279,12 @@ export const skinConditions: SkinCondition[] = [
     whenToSeeDoctor:
       "If pigmentation is spreading rapidly, appears after starting a new medication, or if a single dark patch changes in size, shape, or colour — book a clinical assessment to rule out other causes. Melasma that does not respond to 8–12 weeks of topical management needs a dermatologist's review.",
     relatedTreatments: ["Chemical peels", "Laser resurfacing", "Microneedling"],
-    relatedArticleSlugs: ["microneedling-benefits-sessions-recovery-results"],
+    relatedArticleSlugs: [
+      "chemical-peels-for-melasma-pigment-protocol",
+      "pre-peel-priming-tyrosinase-inhibitors-protocol",
+      "chemical-peels-depths-acids-guide",
+      "microneedling-benefits-sessions-recovery-results",
+    ],
   },
   {
     slug: "post-inflammatory-hyperpigmentation",
@@ -316,6 +321,8 @@ export const skinConditions: SkinCondition[] = [
       "If dark marks are spreading without an obvious trigger, if a pigmented patch is raised or changing, or if PIH has not improved after 3 months of consistent skincare — seek a dermatologist's assessment to confirm the diagnosis and rule out other pigmentation disorders.",
     relatedTreatments: ["Microneedling", "Chemical peels", "Laser resurfacing"],
     relatedArticleSlugs: [
+      "chemical-peel-burns-pih-complications-triage",
+      "pre-peel-priming-tyrosinase-inhibitors-protocol",
       "is-microneedling-safe-for-dark-skin",
       "microneedling-for-acne-scars-how-many-sessions",
     ],
@@ -485,7 +492,10 @@ export const skinConditions: SkinCondition[] = [
     whenToSeeDoctor:
       "If comedonal acne is spreading, becoming inflamed (red, tender, pus-filled), or not improving after 8–12 weeks of over-the-counter retinoids and salicylic acid, book a dermatology consultation. Early professional treatment prevents scarring and PIH.",
     relatedTreatments: ["Chemical peels"],
-    relatedArticleSlugs: ["microneedling-for-acne-scars-how-many-sessions"],
+    relatedArticleSlugs: [
+      "salicylic-acid-vs-glycolic-acid-peels-comparison",
+      "chemical-peels-depths-acids-guide",
+    ],
   },
   {
     slug: "inflammatory-cystic-acne",
@@ -558,6 +568,7 @@ export const skinConditions: SkinCondition[] = [
       "If acne scars are causing distress, if you want to know which scar types you have and what is realistically improvable, or if PIH around scars is not fading after 3 months — book a clinical assessment. A tailored plan depends on accurate scar-type identification, which requires in-person examination.",
     relatedTreatments: ["Microneedling", "Chemical peels", "Laser resurfacing"],
     relatedArticleSlugs: [
+      "tca-cross-ice-pick-acne-scars",
       "microneedling-for-acne-scars-how-many-sessions",
       "microneedling-before-and-after-week-by-week",
       "is-microneedling-safe-for-dark-skin",

@@ -11,7 +11,7 @@ import {
   Sun,
 } from "lucide-react";
 import { type ReactNode } from "react";
-import { medicalNotice } from "@/data/editorial";
+import { articles, medicalNotice } from "@/data/editorial";
 import {
   conditionsAuthor,
   type SkinCondition,
@@ -343,7 +343,8 @@ function RelatedResources({ condition }: { condition: SkinCondition }) {
               {condition.relatedArticleSlugs.map((slug) => (
                 <li key={slug}>
                   <Link to="/articles/$slug" params={{ slug }}>
-                    <BookOpen aria-hidden="true" size={15} /> Read guide
+                    <BookOpen aria-hidden="true" size={15} />{" "}
+                    {articles.find((article) => article.slug === slug)?.title ?? "Read guide"}
                     <ArrowRight aria-hidden="true" size={14} />
                   </Link>
                 </li>

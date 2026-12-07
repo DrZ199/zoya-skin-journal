@@ -6,7 +6,7 @@ const article: Article = {
   authorCredentials: credentials,
   slug: "chemical-peel-burns-pih-complications-triage",
   title: "Chemical Peel Burns & PIH: Clinical Triage Guide (2026)",
-  seoTitle: "Chemical Peel Burns & PIH: First Aid & Triage (2026) | Dr. Zoya",
+  seoTitle: "Chemical Peel Burns & PIH Triage (2026) | Dr. Zoya",
   primaryKeyword: "chemical peel burns pih treatment",
   excerpt: "A physician clinical triage protocol for chemical peel complications: differentiating frost from burns, acute first-aid management, barrier resuscitation, and post-inflammatory hyperpigmentation correction.",
   topic: "Chemical Peels & Resurfacing",

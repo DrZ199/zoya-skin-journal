@@ -121,6 +121,14 @@ const article: Article = {
         "If pigmentation gets darker after a peel, contact the clinician and explain when the change appeared. Take a photograph in natural light. Do not add exfoliants or lightening products without clinical guidance — they can worsen the reaction.",
       ],
     },
+    {
+      id: "related-chemical-peel-guides",
+      title: "Related chemical peel guides",
+      paragraphs: [
+        "Compare [chemical peel depths, acids and safety](/articles/chemical-peels-depths-acids-guide) for different skin phototypes.",
+        "Explore [pre-peel preparation](/articles/pre-peel-priming-tyrosinase-inhibitors-protocol) and learn where [chemical peels fit into melasma care](/articles/chemical-peels-for-melasma-pigment-protocol).",
+      ],
+    },
   ],
   references: peelsReferences,
 };

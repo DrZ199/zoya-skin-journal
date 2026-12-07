@@ -12,7 +12,7 @@ import {
   BookOpen,
 } from "lucide-react";
 import type { ReactNode } from "react";
-import { medicalNotice } from "@/data/editorial";
+import { articles, medicalNotice } from "@/data/editorial";
 import { skinConditions } from "@/data/conditions";
 import { treatmentsData, type Treatment } from "@/data/treatments";
 import { treatmentSafety } from "@/data/treatment-safety";
@@ -290,7 +290,7 @@ function RelatedArticles({ treatment }: { treatment: Treatment }) {
           <li key={slug}>
             <Link to="/articles/$slug" params={{ slug }}>
               <BookOpen aria-hidden="true" size={16} />
-              <span>Read the journal guide</span>
+              <span>{articles.find((article) => article.slug === slug)?.title ?? "Read the journal guide"}</span>
               <ArrowRight aria-hidden="true" size={15} />
             </Link>
           </li>

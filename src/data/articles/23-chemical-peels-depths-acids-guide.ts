@@ -6,7 +6,7 @@ const article: Article = {
   authorCredentials: credentials,
   slug: "chemical-peels-depths-acids-guide",
   title: "Chemical Peels: Depths, Acids, and Phototype Safety (2026)",
-  seoTitle: "Chemical Peels Guide: Depths, Acids & Safety (2026) | Dr. Zoya",
+  seoTitle: "Chemical Peels Guide: Depths & Safety (2026) | Dr. Zoya",
   excerpt: "A physician's guide to chemical peels across Fitzpatrick phototypes I–VI. Understand acid biochemistry, peel depths, keratolysis, and how to avoid post-inflammatory hyperpigmentation.",
   topic: "Chemical Peels",
   category: "Chemical Peels",
@@ -123,7 +123,7 @@ const article: Article = {
       paragraphs: [
         "While mild redness, warmth, and light flaking are expected post-peel sequelae, true complications require immediate clinical triage.",
         "Contact your doctor immediately if you notice: (1) localized honey-coloured crusting or pustules suggestive of secondary impetigo, (2) painful, clustered micro-vesicles indicating herpes simplex virus reactivation, (3) sharply bordered greyish-white skin with complete loss of sensation, or (4) persistent erythema exceeding 5 days that turns deeply hyperpigmented.",
-        "Explore our targeted clinical guides on [TCA Cross for ice pick scars](/articles/tca-cross-ice-pick-acne-scars), [medical peels for melasma](/articles/chemical-peels-for-melasma-pigment-protocol), and [pre-peel tyrosinase inhibitor priming](/articles/pre-peel-priming-tyrosinase-inhibitors-protocol). For bespoke clinical assessment, schedule an [Online Consultation with Dr. Zoya Arshad](/consultation)."
+        "Explore our targeted clinical guides on [TCA Cross for ice pick scars](/articles/tca-cross-ice-pick-acne-scars), [medical peels for melasma](/articles/chemical-peels-for-melasma-pigment-protocol), and [pre-peel tyrosinase inhibitor priming](/articles/pre-peel-priming-tyrosinase-inhibitors-protocol). For advice on uneven tone and recovery, read our [guide to chemical peels and pigmentation in melanin-rich skin](/articles/chemical-peels-pigmentation-brown-skin). For bespoke clinical assessment, schedule an [Online Consultation with Dr. Zoya Arshad](/consultation)."
       ]
     }
   ],

@@ -85,7 +85,16 @@ export const treatmentsData: Treatment[] = [
       "photoaging-elastosis",
       "keratosis-pilaris",
     ],
-    relatedArticleSlugs: ["chemical-peels-pigmentation-brown-skin"],
+    relatedArticleSlugs: [
+      "chemical-peels-depths-acids-guide",
+      "chemical-peels-for-melasma-pigment-protocol",
+      "tca-cross-ice-pick-acne-scars",
+      "pre-peel-priming-tyrosinase-inhibitors-protocol",
+      "salicylic-acid-vs-glycolic-acid-peels-comparison",
+      "chemical-peel-burns-pih-complications-triage",
+      "chemical-peels-vs-microneedling-vs-laser-comparison",
+      "chemical-peels-pigmentation-brown-skin",
+    ],
     medicalReviewer: treatmentsReviewer,
   },
 

@@ -6,7 +6,7 @@ const article: Article = {
   authorCredentials: credentials,
   slug: "pre-peel-priming-tyrosinase-inhibitors-protocol",
   title: "Pre-Peel Priming & Tyrosinase Inhibitors: Clinical Protocol (2026)",
-  seoTitle: "Pre-Peel Priming: Tyrosinase Inhibitor Protocols (2026) | Dr. Zoya",
+  seoTitle: "Pre-Peel Priming & Tyrosinase Guide (2026) | Dr. Zoya",
   primaryKeyword: "pre peel priming tyrosinase inhibitors",
   excerpt: "A physician-authored protocol on pre-peel cutaneous conditioning: tyrosinase inhibition mechanisms, barrier preparation, retinoid cycling, and post-inflammatory pigment prevention.",
   topic: "Chemical Peels & Resurfacing",
