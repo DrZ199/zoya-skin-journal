@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 7, 2026",
   reviewedDate: "December 7, 2026",
   primaryKeyword: "tretinoin sandwich method",
-  directAnswer: "The tretinoin sandwich method—applying a lightweight moisturizer, allowing it to dry for 10–15 minutes, applying a pea-sized dose of tretinoin, and sealing with a second lipid layer—does not meaningfully compromise long-term clinical efficacy. While it moderates peak transdermal flux rate and flattens the absorption curve across the stratum corneum, it dramatically reduces irritant contact dermatitis, flaking, and transepidermal water loss. Because retinoid efficacy in acne and collagen synthesis depends on cumulative retinoic acid receptor (RAR) gene transcription over months rather than rapid surface penetration, buffering markedly improves clinical outcomes by preventing treatment abandonment.",
+  directAnswer: "The tretinoin sandwich method places moisturizer before and after a thin application of prescribed tretinoin to improve tolerability. It may reduce dryness and irritation, although effects on absorption vary by formulation and direct comparative evidence is limited. Consistent use at a tolerated frequency is more important than rapid escalation.",
   decisionRows: [
     {
       concern: "Retinoid-Naive or Hyper-Reactive Skin (Weeks 1 to 6)",
