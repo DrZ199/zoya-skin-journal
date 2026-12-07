@@ -402,3 +402,19 @@
     transition: none;
   }
 }
+
+/* Shared header and footer alignment */
+.site-header { gap: clamp(12px, 2vw, 28px); padding-inline: clamp(18px, 3vw, 48px); }
+.site-header .brand-lockup, .site-header .header-actions { flex-shrink: 0; }
+.site-header .desktop-nav { gap: clamp(12px, 1.5vw, 24px); }
+.site-header .desktop-nav a, .site-header .header-cta { white-space: nowrap; }
+.site-header .header-actions { gap: 10px; }
+.site-header .header-cta { padding-inline: 14px; }
+.button { border-radius: 6px; }
+.footer-links > details, .footer-links > button { font: inherit; font-size: 11px; color: #68655b; }
+.footer-links > button { background: none; border: 0; padding: 0; }
+.footer-links > details summary:hover, .footer-links > button:hover { color: #a17c39; }
+@media (max-width: 1050px) {
+  .site-header .desktop-nav, .site-header .header-cta { display: none; }
+  .site-header .mobile-menu-trigger { display: inline-flex; }
+}
