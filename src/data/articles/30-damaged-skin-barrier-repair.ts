@@ -133,4 +133,29 @@ const article: Article = {
       ]
     }
   ],
-  references
+  references: [
+    {
+      citation: "Elias PM. Skin barrier function: basic concepts and clinical applications. Dermatol Clin. 2005;23(4):645-654.",
+      url: "https://pubmed.ncbi.nlm.nih.gov/16112439/",
+      year: 2005
+    },
+    {
+      citation: "Proksch E, Brandner JM, Jensen JM. The skin: an indispensable barrier. Exp Dermatol. 2008;17(12):1063-1072.",
+      url: "https://pubmed.ncbi.nlm.nih.gov/19043850/",
+      year: 2008
+    },
+    {
+      citation: "Krutmann J, et al. The skin aging exposome: impact of air pollution and solar radiation. J Dermatol Sci. 2017;85(3):152-161.",
+      url: "https://pubmed.ncbi.nlm.nih.gov/28110996/",
+      year: 2017
+    },
+    {
+      citation: "Bouwstra JA, Ponec M. The skin barrier in healthy and diseased state. Biochim Biophys Acta. 2006;1758(12):2080-2095.",
+      url: "https://pubmed.ncbi.nlm.nih.gov/17094939/",
+      year: 2006
+    }
+  ]
+};
+
+export default article;
+
