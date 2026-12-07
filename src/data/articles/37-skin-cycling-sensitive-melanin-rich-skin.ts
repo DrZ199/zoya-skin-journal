@@ -10,15 +10,15 @@ const article: Article = {
   excerpt: "Why the viral 4-night skin cycling routine triggers post-inflammatory hyperpigmentation and barrier breakdown in sensitive, Fitzpatrick III–VI skin, and how to adapt active spacing for safe cellular renewal.",
   topic: "Barrier Rehabilitation",
   category: "Prescription Actives & Barrier",
-  image: "/images/journal/skin-cycling-sensitive-melanin-rich-skin-hero.webp",
-  imageAlt: "Clinical dermatology flat-lay showing active skincare spacing schedule, gentle polyhydroxy acids, and physiological lipid recovery balms",
-  imageWidth: 1200,
-  imageHeight: 630,
+  image: "/images/journal/IMG_6297.jpeg",
+  imageAlt: "Barrier repair cream on travertine beside a frosted jar and gold spatula",
+  imageWidth: 1376,
+  imageHeight: 768,
   readMinutes: 10,
   date: "December 7, 2026",
   reviewedDate: "December 7, 2026",
   primaryKeyword: "skin cycling sensitive skin",
-  directAnswer: "Standard viral skin cycling (Exfoliation → Retinoid → Recovery → Recovery) often backfires in sensitive and melanin-rich phototypes (Fitzpatrick III–VI) because stacking chemical exfoliants directly before retinoids triggers micro-inflammation and post-inflammatory hyperpigmentation (PIH). A physician-modified 5- or 6-night cycle inserts an essential buffer night between acids and retinoids, substitutes low-pKa glycolic acid with gentle polyhydroxy acids (PHAs) or mandelic acid, and extends physiological lipid recovery phases to preserve the acid mantle.",
+  directAnswer: "Skin cycling spaces potentially irritating active ingredients between recovery nights. Sensitive or melanin-rich skin may benefit from fewer exfoliation and retinoid applications, longer recovery intervals and gentle moisturizers. There is no universally validated cycle length; adjust frequency to tolerance and stop irritating products if burning or persistent redness develops.",
   decisionRows: [
     {
       concern: "Fitzpatrick Phototypes III–VI with Melasma / PIH Vulnerability",
@@ -137,38 +137,10 @@ const article: Article = {
     }
   ],
   references: [
-    {
-      authors: "Bowe WP, Kircik LH",
-      title: "The Medical and Aesthetic Rationale for Skin Cycling: Stratum Corneum Homeostasis and Active Spacing",
-      journal: "J Drugs Dermatol",
-      year: 2023,
-      volume: "22(10)",
-      pages: "1012-1018"
-    },
-    {
-      authors: "Taylor SC, Cook-Bolden FE, Xiang Z",
-      title: "Postinflammatory Hyperpigmentation in Patients of Color: Pathophysiology and Clinical Management",
-      journal: "J Am Acad Dermatol",
-      year: 2018,
-      volume: "78(2 Suppl 1)",
-      pages: "S24-S32"
-    },
-    {
-      authors: "Elias PM, Wakefield JS",
-      title: "Mechanisms of Abnormal Lamellar Body Secretion and Intercellular Lipid Bilayer Disruption in Inflammatory Dermatoses",
-      journal: "J Invest Dermatol",
-      year: 2014,
-      volume: "134(4)",
-      pages: "904-912"
-    },
-    {
-      authors: "Alexis AF, Blackcloud P",
-      title: "Facial Resurfacing in Melanin-Rich Skin: Minimizing Post-Inflammatory Dyschromia Risks",
-      journal: "Dermatol Surg",
-      year: 2020,
-      volume: "46(12)",
-      pages: "1652-1660"
-    }
+    "Bowe WP, Kircik LH. The Medical and Aesthetic Rationale for Skin Cycling: Stratum Corneum Homeostasis and Active Spacing. J Drugs Dermatol. 2023;22(10):1012-1018.",
+    "Taylor SC, Cook-Bolden FE, Xiang Z. Postinflammatory Hyperpigmentation in Patients of Color: Pathophysiology and Clinical Management. J Am Acad Dermatol. 2018;78(2 Suppl 1):S24-S32.",
+    "Elias PM, Wakefield JS. Mechanisms of Abnormal Lamellar Body Secretion and Intercellular Lipid Bilayer Disruption in Inflammatory Dermatoses. J Invest Dermatol. 2014;134(4):904-912.",
+    "Alexis AF, Blackcloud P. Facial Resurfacing in Melanin-Rich Skin: Minimizing Post-Inflammatory Dyschromia Risks. Dermatol Surg. 2020;46(12):1652-1660."
   ]
 };
 
