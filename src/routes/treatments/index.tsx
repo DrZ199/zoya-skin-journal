@@ -49,13 +49,14 @@ const treatmentIcons: Record<string, ReactNode> = {
 
 function TreatmentsIndexPage() {
   return (
-    <div className="page-wrap">
+    <div className="page-wrap v3-treatment-library">
       <PageIntro
-        eyebrow="IN-CLINIC TREATMENTS"
-        title="Treatments, considered."
+        eyebrow="CLINICAL TREATMENT GUIDES"
+        title="Precision care, informed choices."
         description="A focused portfolio of evidence-informed in-clinic treatments, calibrated for diverse skin phototypes and melanin-rich skin (Fitzpatrick III–VI). Every protocol is reviewed by Dr. Zoya Arshad and tailored to your skin type, history, and goals in a one-to-one consultation."
       />
 
+      <div className="v3-library-note"><strong>Understand your options before treatment</strong><p>These guides explain procedures, recovery and safety considerations. Consult Dr. Zoya online to discuss individual suitability and service availability.</p><Link to="/consultation/process" className="text-link">How consultations work <ArrowRight aria-hidden="true" size={16} /></Link></div>
       {/* ── Treatment catalogue ── */}
       <section className="treatment-list" aria-label="Treatment catalogue">
         {treatmentsData.map((treatment, index) => (
