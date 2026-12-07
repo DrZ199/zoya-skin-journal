@@ -1,16 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDown, ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, Beaker, ScanLine } from "lucide-react";
 import portraitCover from "@/assets/home-cover-portrait.webp";
 import { DrZoyaPortrait } from "@/components/dr-zoya-portrait";
-import {
-  ArticleCard,
-  ConsultationCta,
-  Eyebrow,
-  SectionHeading,
-} from "@/components/editorial";
-import { conditions } from "@/data/editorial";
+import { ArticleCard } from "@/components/editorial";
 
-import homeCss from "../home-editorial.css?url";
+import homeCss from "../home-v3.css?url";
 
 import { listArticles } from "@/features/journal.functions";
 
@@ -43,174 +37,30 @@ export const Route = createFileRoute("/")({
 function HomePage() {
   const articles = Route.useLoaderData();
   return (
-    <div className="home-page">
-      <section className="hero-cover v3-hero" aria-labelledby="cover-title">
-        <div className="hero-copy">
-          <p className="hero-kicker">PHYSICIAN-LED SKINCARE</p>
+    <div className="premium-home">
+      <section className="ph-hero" aria-labelledby="cover-title">
+        <div className="ph-hero-copy">
+          <p className="ph-kicker">PHYSICIAN-LED SKINCARE</p>
           <h1 id="cover-title">Healthy skin begins with <em>understanding.</em></h1>
-          <p className="hero-description">Evidence-informed skin health, aesthetic medicine and personalised online consultations with Dr. Zoya Arshad.</p>
-          <div className="hero-cta-row">
-            <Link to="/consultation" className="button button-dark">Request a consultation <ArrowRight aria-hidden="true" /></Link>
-            <Link to="/articles" className="button button-ivory">Explore the journal <ArrowRight aria-hidden="true" /></Link>
-          </div>
-          <span className="hero-byline">Dr. Zoya Arshad · Aesthetic Physician &amp; Laser Specialist</span>
+          <p className="ph-lede">Evidence-informed skin health, aesthetic medicine and personalised online consultations with Dr. Zoya Arshad.</p>
+          <div className="ph-actions"><Link to="/consultation" className="ph-button">Request a consultation <ArrowRight size={18} /></Link><Link to="/articles" className="ph-outline">Explore the journal <ArrowRight size={18} /></Link></div>
+          <p className="ph-byline">Dr. Zoya Arshad · Aesthetic Physician &amp; Laser Specialist</p>
         </div>
-        <div className="v3-hero-image"><img src={portraitCover} alt="Side profile of a woman in soft window light" fetchPriority="high" loading="eager" /></div>
+        <div className="ph-hero-photo"><img src={portraitCover} alt="Natural skin in soft window light" fetchPriority="high" loading="eager" /></div>
       </section>
-      <div className="v3-trust-strip" aria-label="Our clinical approach">
-        <Link to="/about/medical-review"><Check aria-hidden="true" /> Physician-led editorial review</Link>
-        <Link to="/editorial"><Check aria-hidden="true" /> Evidence-informed guidance</Link>
-        <Link to="/consultation/process"><Check aria-hidden="true" /> Online consultations</Link>
-      </div>
-
-      <section className="section-shell editorial-intro">
-        <div>
-          <Eyebrow>THE JOURNAL</Eyebrow>
-          <h2>
-            A little more insight.
-            <br />
-            <em>A lot more intention.</em>
-          </h2>
+      <div className="ph-trust"><Link to="/about/medical-review"><Check size={17} /> Physician-led editorial review</Link><Link to="/about/qualifications"><Check size={17} /> Clinical expertise</Link><Link to="/consultation/process"><Check size={17} /> Online consultations</Link></div>
+      <section className="ph-section">
+        <p className="ph-kicker">THE SKIN LIBRARY</p><div className="ph-heading"><h2>Find clarity for <em>your skin.</em></h2><Link to="/conditions" className="ph-link">Explore the A–Z library <ArrowRight size={17} /></Link></div>
+        <div className="ph-concerns">
+          <Link to="/conditions/$slug" params={{slug:"melasma"}}><img src="/images/journal/IMG_6294.jpeg" alt="" loading="lazy" decoding="async" /><div><h3>Pigmentation</h3><p>Melasma and uneven skin tone</p><ArrowRight size={19} /></div></Link>
+          <Link to="/conditions/$slug" params={{slug:"atrophic-acne-scars"}}><img src="/images/journal/acne-scars-sessions-hero.webp" alt="" loading="lazy" decoding="async" /><div><h3>Acne &amp; scars</h3><p>Texture and acne-related concerns</p><ArrowRight size={19} /></div></Link>
+          <Link to="/conditions/$slug" params={{slug:"impaired-skin-barrier"}}><img src="/images/journal/IMG_6297.jpeg" alt="" loading="lazy" decoding="async" /><div><h3>Barrier repair</h3><p>Sensitivity and skin recovery</p><ArrowRight size={19} /></div></Link>
         </div>
-        <p>
-          Thoughtful, clinician-led stories to help you navigate skin health with greater
-          clarity—grounded in evidence, never in pressure.
-        </p>
+        <div className="ph-tools"><Link to="/treatments"><ArrowRight size={22}/><span><strong>Compare treatments</strong><small>Procedures, recovery and safety</small></span></Link><Link to="/checker"><Beaker size={22}/><span><strong>Ingredient checker</strong><small>Understand skincare combinations</small></span></Link><Link to="/quiz"><ScanLine size={22}/><span><strong>Skin assessment</strong><small>Explore your sun-response phototype</small></span></Link></div>
       </section>
-
-      <section className="section-shell discovery-section" id="discover">
-        <SectionHeading eyebrow="A PLACE TO BEGIN" title="What would you like to do?" />
-        <div className="condition-grid">
-          <Link className="condition-tile" to="/conditions">
-            <span><strong>Find a skin concern</strong><small>Browse the A–Z skin library.</small></span>
-            <ArrowRight aria-hidden="true" />
-          </Link>
-          <Link className="condition-tile" to="/treatments">
-            <span><strong>Compare treatments</strong><small>Explore sessions, recovery and what each treatment feels like.</small></span>
-            <ArrowRight aria-hidden="true" />
-          </Link>
-          <Link className="condition-tile" to="/consultation">
-            <span><strong>Request a consultation</strong><small>Ask the practice about availability and next steps.</small></span>
-            <ArrowRight aria-hidden="true" />
-          </Link>
-        </div>
-      </section>
-
-      <section className="section-shell stories-section">
-        <SectionHeading
-          eyebrow="THE JOURNAL"
-          title="Newly published"
-          linkTo="/articles"
-          linkText="All journal articles"
-        />
-        <div className="story-grid">
-          {articles.slice(0, 3).map((article) => (
-            <ArticleCard key={article.slug} article={article} showDate />
-          ))}
-        </div>
-      </section>
-
-      <section className="section-shell conditions-section">
-        <SectionHeading
-          eyebrow="THE SKIN LIBRARY"
-          title="Clearer answers, at your pace"
-          linkTo="/conditions"
-          linkText="Explore the A–Z library"
-        />
-        <div className="condition-grid">
-          {conditions.map((condition) => (
-            <Link className="condition-tile" to="/conditions" key={condition.name}>
-              <span className="condition-initial">{condition.letter}</span>
-              <span>
-                <strong>{condition.name}</strong>
-                <small>{condition.description}</small>
-              </span>
-              <ArrowRight aria-hidden="true" />
-            </Link>
-          ))}
-        </div>
-        <div className="treatment-teaser">
-          <div>
-            <Eyebrow>CARE, EXPLAINED</Eyebrow>
-            <h3>Curious about a treatment?</h3>
-            <p>
-              Explore clear, balanced guides to aesthetic procedures—what to ask, what to expect and
-              how to make an informed choice.
-            </p>
-          </div>
-          <Link to="/treatments" className="text-link">
-            Read treatment guides <ArrowRight aria-hidden="true" />
-          </Link>
-        </div>
-      </section>
-
-      {/* ── Doctor feature with real portrait ── */}
-      <section className="doctor-feature">
-        <div className="doctor-photo">
-          <DrZoyaPortrait size="large" alt="Dr. Zoya Arshad — Aesthetic Physician & Laser Specialist" />
-          
-        </div>
-        <div className="doctor-copy">
-          <Eyebrow>CLINICAL DIRECTION</Eyebrow>
-          <h2>
-            Skin health demands patience, precision, and medical honesty.
-          </h2>
-          <p>
-            Trained in general medicine, advanced UK aesthetic dermatology, and holistic nutrition at
-            LUMS, Dr. Zoya Arshad helps patients navigate acne, pigmentation, and barrier recovery
-            with measured, evidence-informed care. No aggressive upselling — just physician-guided
-            clarity.
-          </p>
-          <p className="credentials">Dr. Zoya Arshad · MBBS, RMP, UK Certified</p>
-          <div className="doctor-links">
-            <Link to="/about" className="button button-dark">
-              Meet Dr. Zoya <ArrowRight aria-hidden="true" />
-            </Link>
-            <Link to="/consultation" className="button button-ivory">
-              Book Consultation <ArrowRight aria-hidden="true" />
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="section-shell values-section">
-        <div>
-          <Eyebrow>OUR EDITORIAL PROMISE</Eyebrow>
-          <h2>
-            Less noise.
-            <br />
-            <em>More knowing.</em>
-          </h2>
-        </div>
-        <div className="values-list">
-          <div>
-            <span>01</span>
-            <p>
-              <strong>Evidence over trends</strong>We make space for nuance and trusted sources.
-            </p>
-            <Check aria-hidden="true" />
-          </div>
-          <div>
-            <span>02</span>
-            <p>
-              <strong>Care without pressure</strong>Your questions deserve a thoughtful, unhurried
-              answer.
-            </p>
-            <Check aria-hidden="true" />
-          </div>
-          <div>
-            <span>03</span>
-            <p>
-              <strong>Every skin is individual</strong>Education informs care—it never replaces it.
-            </p>
-            <Check aria-hidden="true" />
-          </div>
-        </div>
-      </section>
-      <ConsultationCta />
-      <Link className="back-to-discover" to="/articles">
-        <ArrowDown aria-hidden="true" /> Take a moment, find your next read
-      </Link>
+      <section className="ph-journal"><div className="ph-section"><p className="ph-kicker">THE CLINICAL JOURNAL</p><div className="ph-heading"><h2>Knowledge is <em>part of care.</em></h2><Link to="/articles" className="ph-link">All journal articles <ArrowRight size={17}/></Link></div><div className="ph-stories">{articles.slice(0,3).map((article,index)=><ArticleCard key={article.slug} article={article} featured={index===0} showDate />)}</div></div></section>
+      <section className="ph-section ph-doctor"><div className="ph-doctor-photo"><DrZoyaPortrait size="large" alt="Dr. Zoya Arshad" /></div><div><p className="ph-kicker">MEET YOUR PHYSICIAN</p><h2>Precision. Patience. <em>Medical honesty.</em></h2><p className="ph-lede">Dr. Zoya Arshad helps patients navigate acne, pigmentation and barrier recovery with measured, evidence-informed care.</p><p className="ph-byline">MBBS · RMP · UK Certified</p><div className="ph-actions"><Link to="/about" className="ph-button">Meet Dr. Zoya <ArrowRight size={18}/></Link><Link to="/about/qualifications" className="ph-link">Qualifications <ArrowRight size={17}/></Link></div></div></section>
+      <section className="ph-consult"><p className="ph-kicker">PERSONALISED CARE</p><h2>Good care begins with <em>a conversation.</em></h2><p>Discuss your skin concerns and ask about online consultation availability.</p><Link to="/consultation" className="ph-button">Request a consultation <ArrowRight size={18}/></Link></section>
     </div>
   );
 }
