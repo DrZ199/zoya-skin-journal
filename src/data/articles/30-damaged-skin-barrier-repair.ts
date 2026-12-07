@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 7, 2026",
   reviewedDate: "December 7, 2026",
   primaryKeyword: "how to repair damaged skin barrier",
-  directAnswer: "Repairing a damaged skin barrier requires immediate cessation of all chemical exfoliants, retinoids, and cleansing brushes for 14 to 28 days. Treatment centers on restoring the stratum corneum lipid bilayer using physiological lipids (a 3:1:1 molar ratio of ceramides, cholesterol, and free fatty acids) alongside humectants and petrolatum occlusives to suppress transepidermal water loss.",
+  directAnswer: "Repair a damaged skin barrier by pausing irritating exfoliants and retinoids, using a gentle cleanser, and applying a fragrance-free moisturizer containing ceramides, cholesterol and fatty acids. Petrolatum can help dry patches retain moisture. Recovery varies with severity; persistent burning, rash or worsening symptoms warrant clinical assessment.",
   decisionRows: [
     {
       concern: "Acute chemical over-exfoliation (stinging with plain water, erythema)",
@@ -134,26 +134,10 @@ const article: Article = {
     }
   ],
   references: [
-    {
-      citation: "Elias PM. Skin barrier function: basic concepts and clinical applications. Dermatol Clin. 2005;23(4):645-654.",
-      url: "https://pubmed.ncbi.nlm.nih.gov/16112439/",
-      year: 2005
-    },
-    {
-      citation: "Proksch E, Brandner JM, Jensen JM. The skin: an indispensable barrier. Exp Dermatol. 2008;17(12):1063-1072.",
-      url: "https://pubmed.ncbi.nlm.nih.gov/19043850/",
-      year: 2008
-    },
-    {
-      citation: "Krutmann J, et al. The skin aging exposome: impact of air pollution and solar radiation. J Dermatol Sci. 2017;85(3):152-161.",
-      url: "https://pubmed.ncbi.nlm.nih.gov/28110996/",
-      year: 2017
-    },
-    {
-      citation: "Bouwstra JA, Ponec M. The skin barrier in healthy and diseased state. Biochim Biophys Acta. 2006;1758(12):2080-2095.",
-      url: "https://pubmed.ncbi.nlm.nih.gov/17094939/",
-      year: 2006
-    }
+    "Elias PM. Skin barrier function: basic concepts and clinical applications. Dermatol Clin. 2005;23(4):645-654. https://pubmed.ncbi.nlm.nih.gov/16112439/",
+    "Proksch E, Brandner JM, Jensen JM. The skin: an indispensable barrier. Exp Dermatol. 2008;17(12):1063-1072. https://pubmed.ncbi.nlm.nih.gov/19043850/",
+    "Krutmann J, et al. The skin aging exposome: impact of air pollution and solar radiation. J Dermatol Sci. 2017;85(3):152-161. https://pubmed.ncbi.nlm.nih.gov/28110996/",
+    "Bouwstra JA, Ponec M. The skin barrier in healthy and diseased state. Biochim Biophys Acta. 2006;1758(12):2080-2095. https://pubmed.ncbi.nlm.nih.gov/17094939/"
   ]
 };
 
