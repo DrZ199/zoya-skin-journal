@@ -750,13 +750,15 @@ function CheckerPage() {
   }
 
   return (
-    <div className="page-wrap checker-page">
+    <div className="page-wrap checker-page v3-patient-tool">
       <PageIntro
         eyebrow="CLINICAL TOOL · SKIN ROUTINE"
         title="Ingredient Compatibility Checker"
         description="Compare two skincare ingredients, then look up common label names in the glossary. Strength, formulation and your skin’s response can change how a pairing feels."
       />
 
+      <nav className="v3-guide-nav" aria-label="Ingredient tool sections"><a href="#compare-ingredients">Compare ingredients</a><a href="#ingredient-legend">Interpret results</a><a href="#ingredient-glossary">Search glossary</a></nav>
+      <div className="v3-library-note"><strong>Compatibility is not a guarantee of individual tolerance</strong><p>Concentration, formulation, prescription instructions and your skin barrier all influence suitability. This tool is educational and does not prescribe a regimen.</p></div>
       <section id="compare-ingredients" className="checker-tool" aria-label="Ingredient compatibility selector">
         <div className="checker-selectors">
           <IngredientSelector
@@ -802,7 +804,7 @@ function CheckerPage() {
         )}
       </section>
 
-      <section className="checker-legend" aria-label="Compatibility status legend">
+      <section id="ingredient-legend" className="checker-legend" aria-label="Compatibility status legend">
         <h2>How to read the results</h2>
         <div className="legend-grid">
           <LegendItem
@@ -826,7 +828,7 @@ function CheckerPage() {
         </div>
       </section>
 
-      <section className="checker-ingredients" aria-label="Ingredient glossary">
+      <section id="ingredient-glossary" className="checker-ingredients" aria-label="Ingredient glossary">
         <h2>Ingredient glossary</h2>
         <label className="glossary-search">Find an ingredient or label name
           <input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Try glycerol, BHA or ceramide NP" />
