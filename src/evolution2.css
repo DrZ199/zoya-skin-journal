@@ -418,3 +418,31 @@
   .site-header .desktop-nav, .site-header .header-cta { display: none; }
   .site-header .mobile-menu-trigger { display: inline-flex; }
 }
+
+/* V3 — premium clinical editorial system */
+:root { --v3-ivory:#fdfcf7; --v3-linen:#eee7db; --v3-sage:#2d4a3e; --v3-ink:#2c2c2c; --v3-line:#ded8cc; --v3-gold:#c9a96a; }
+body { background:var(--v3-ivory); }
+.site-header { background:var(--v3-ivory); border-bottom:1px solid var(--v3-line); }
+.site-header .desktop-nav a { font-size:.875rem; font-weight:500; }
+.button, .header-cta { border-radius:6px; min-height:44px; }
+:where(a,button,input,select,textarea,summary):focus-visible { outline:2px solid #416650; outline-offset:4px; }
+:where(.library-grid,.reference-grid,.pillar-grid,.authority-cards) { gap:clamp(16px,2vw,24px); }
+:is(.article-card,.reference-card,.treatment-card,.ingredient-card,.authority-card) { min-width:0; border:1px solid var(--v3-line); border-radius:10px; background:var(--v3-ivory); overflow-wrap:anywhere; }
+.article-card { padding:0 0 1rem; overflow:hidden; }
+.article-card .article-image-link { display:block; aspect-ratio:16/9; overflow:hidden; border-radius:0; }
+.article-card .article-image-link img { display:block; width:100%; height:100%; object-fit:cover; }
+.article-card > :not(.article-image-link) { margin-inline:1rem; }
+:is(.reference-card,.treatment-card,.ingredient-card,.authority-card) { padding:clamp(16px,2vw,24px); }
+:is(.article-body,.about-editorial-hero) { overflow-wrap:break-word; }
+.article-body { font-size:clamp(1rem,1.2vw,1.125rem); line-height:1.8; }
+.article-body h2 { margin-top:2.2rem; line-height:1.2; }
+.article-body h3 { line-height:1.35; }
+.article-body img { max-width:100%; height:auto; }
+.article-faqs details,.references-details { border:1px solid var(--v3-line); border-radius:8px; padding:1rem; margin-block:.65rem; }
+.article-faqs summary,.references-details summary { cursor:pointer; }
+.consultation-callout { background:var(--v3-linen); border:1px solid var(--v3-line); border-left:3px solid var(--v3-sage); border-radius:8px; padding:clamp(18px,3vw,32px); }
+:is(.checker-result-label,.quiz-intro__title,.quiz-recommendations__title) { color:var(--v3-sage); text-wrap:balance; }
+:is(.mobile-menu-trigger,.mobile-nav-close) { min-width:44px; min-height:44px; border-radius:6px; }
+.v3-skip-link { position:absolute; top:0; left:1rem; transform:translateY(-150%); z-index:2000; padding:12px 18px; background:var(--v3-sage); color:white; border-radius:6px; }
+.v3-skip-link:focus { transform:translateY(8px); }
+@media (prefers-reduced-motion:reduce) { :is(.article-card,.article-image-link img,.button,.mobile-nav-drawer) { transition:none; animation:none; } }
