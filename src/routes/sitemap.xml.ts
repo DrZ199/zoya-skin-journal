@@ -11,7 +11,6 @@ const STATIC_ROUTES: ReadonlyArray<{
   changefreq: string;
 }> = [
   { path: "", priority: "1.0", changefreq: "weekly" },
-  { path: "/editorial", priority: "0.7", changefreq: "monthly" },
   { path: "/about", priority: "0.9", changefreq: "monthly" },
   { path: "/about/qualifications", priority: "0.8", changefreq: "monthly" },
   { path: "/about/medical-review", priority: "0.8", changefreq: "monthly" },
