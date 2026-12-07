@@ -29,8 +29,7 @@ const article: Article = {
     "Aggressive double cleansing with foaming surfactants exacerbates smog-induced barrier collapse; lipid-replenishing micellar or balm cleansers are clinically essential.",
     "Effective environmental defense requires a triad: non-enzymatic antioxidants (Ectoin, L-ascorbic acid, ferulic acid), bio-identical ceramide replenishment, and physical particulate shielding."
   ],
-  directAnswer:
-    "Atmospheric smog and PM2.5 particulate matter cause acute barrier collapse by activating the Aryl Hydrocarbon Receptor (AhR) and unleashing massive reactive oxygen species (ROS) cascades. These ultrafine particles peroxidise natural sebum squalene, degrade intercellular lipid bilayers, and suppress filaggrin production, leading to severe micro-inflammation, xerosis, eczema exacerbations, and accelerated melasma. Defending the skin requires lipid-preserving cleansing, ectoin and antioxidant shielding, and high-density ceramide barrier restoration.",
+  directAnswer: "Air pollution and winter dryness can contribute to oxidative stress, inflammation and impaired skin barrier function. Gentle cleansing, fragrance-free moisturizers and daily sunscreen can support barrier recovery without adding irritation. Reduce exposure where practical, and pause irritating active ingredients if skin becomes persistently dry, red or uncomfortable.",
   decisionRows: [
     {
       concern: "Severe Stinging, Tightness & Dehydration During Smog Spikes",
