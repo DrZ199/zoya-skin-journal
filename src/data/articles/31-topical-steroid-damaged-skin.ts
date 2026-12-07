@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 7, 2026",
   reviewedDate: "December 7, 2026",
   primaryKeyword: "topical steroid damaged skin",
-  directAnswer: "Topical steroid damaged skin results from prolonged application of corticosteroids or unlabelled OTC 'whitening' formula creams, causing epidermal atrophy, collagen depletion, telangiectasia, and rebound dermatitis. Recovery requires medically supervised tapering, non-steroidal anti-inflammatory agents (such as calcineurin inhibitors), and restorative physiological lipid barriers, avoiding abrupt cold-turkey cessation when super-potent steroids were used.",
+  directAnswer: "Prolonged or inappropriate topical corticosteroid use can cause skin thinning, visible blood vessels and rebound inflammation. Recovery depends on the steroid potency, duration and underlying diagnosis. A clinician can guide withdrawal or tapering, select appropriate non-steroidal treatments and recommend gentle barrier support. Avoid restarting potent steroids without medical advice.",
   decisionRows: [
     {
       concern: "Steroid addiction / dependency with acute burning upon missed dose",
@@ -141,26 +141,10 @@ const article: Article = {
     }
   ],
   references: [
-    {
-      citation: "Hajar T, et al. A systematic review of topical corticosteroid withdrawal ('steroid addiction') in patients with atopic dermatitis and other dermatoses. J Am Acad Dermatol. 2015;72(3):541-549.",
-      url: "https://pubmed.ncbi.nlm.nih.gov/25592622/",
-      year: 2015
-    },
-    {
-      citation: "Dhar S, et al. Topical corticosteroid abuse on the face: a prospective, multicentre study of 2948 patients. Br J Dermatol. 2014;171(5):1178-1185.",
-      url: "https://pubmed.ncbi.nlm.nih.gov/24702580/",
-      year: 2014
-    },
-    {
-      citation: "Coondoo A, et al. Side-effects of topical steroids: A long overdue revisit. Indian Dermatol Online J. 2014;5(4):416-425.",
-      url: "https://pubmed.ncbi.nlm.nih.gov/25396123/",
-      year: 2014
-    },
-    {
-      citation: "Sarkar R, et al. Hydroquinone and steroid-induced exogenous ochronosis: clinical patterns and management. J Cutan Aesthet Surg. 2012;5(2):83-94.",
-      url: "https://pubmed.ncbi.nlm.nih.gov/22977288/",
-      year: 2012
-    }
+    "Hajar T, et al. A systematic review of topical corticosteroid withdrawal ('steroid addiction') in patients with atopic dermatitis and other dermatoses. J Am Acad Dermatol. 2015;72(3):541-549. https://pubmed.ncbi.nlm.nih.gov/25592622/",
+    "Dhar S, et al. Topical corticosteroid abuse on the face: a prospective, multicentre study of 2948 patients. Br J Dermatol. 2014;171(5):1178-1185. https://pubmed.ncbi.nlm.nih.gov/24702580/",
+    "Coondoo A, et al. Side-effects of topical steroids: A long overdue revisit. Indian Dermatol Online J. 2014;5(4):416-425. https://pubmed.ncbi.nlm.nih.gov/25396123/",
+    "Sarkar R, et al. Hydroquinone and steroid-induced exogenous ochronosis: clinical patterns and management. J Cutan Aesthet Surg. 2012;5(2):83-94. https://pubmed.ncbi.nlm.nih.gov/22977288/"
   ]
 };
 
