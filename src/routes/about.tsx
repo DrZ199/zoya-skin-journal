@@ -90,7 +90,7 @@ function AboutRoute() {
 
 function AboutPage() {
   return (
-    <div className="page-wrap about-editorial">
+    <div className="page-wrap about-editorial v3-physician">
       {/* ── A. Hero & Personal Clinical Perspective ── */}
       <header className="about-editorial-hero">
         <DrZoyaPortrait size="hero" alt="Portrait of Dr. Zoya Arshad" />
@@ -110,6 +110,7 @@ function AboutPage() {
           </p>
         </div>
       </header>
+      <nav className="v3-guide-nav" aria-label="Physician profile sections"><a href="#philosophy-heading">Clinical philosophy</a><a href="#training-heading">Training</a><a href="#consultation-heading">Consultations</a><Link to="/about/qualifications">Qualifications</Link><Link to="/about/medical-review">Medical review</Link></nav>
 
       {/* ── B. Clinical Philosophy: Restraint Over Aggression ── */}
       <section className="about-editorial-section" aria-labelledby="philosophy-heading">
