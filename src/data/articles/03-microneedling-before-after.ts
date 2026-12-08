@@ -11,6 +11,11 @@ const article: Article = {
     slug: "microneedling-before-and-after-week-by-week",
     title: "Microneedling Results Week-by-Week: Before and After Timeline",
     excerpt: "Wondering when microneedling results appear? This week-by-week timeline explains what to expect from healing to final results, with realistic before and after expectations.",
+    relatedGuideLinks: [{
+      slug: "microneedling-recovery-day-by-day",
+      terms: ["microneedling-recovery-day-by-day"],
+      fallback: "/articles/microneedling-aftercare-first-7-days",
+    }],
     topic: microneedlingTopic,
     image: "/images/journal/microneedling-before-and-after-week-by-week-hero.webp",
     imageAlt: "An illustrated microneedling timeline with a notebook and three skin models",
@@ -107,6 +112,7 @@ const article: Article = {
     "id": "days-1-3",
     "title": "Days 1 to 3: Redness and Swelling",
     "paragraphs": [
+      "For a breakdown of the first week, see the [day-by-day microneedling recovery guide](/articles/microneedling-recovery-day-by-day).",
       "During the first few days, redness and mild swelling are normal. Many people notice that the skin feels tender and looks slightly flushed, similar to a moderate sunburn. Some may experience light peeling or dryness.",
       "What to do during this period:",
       "- Keep the skin clean and gently pat it dry\n- Use only the products your practitioner recommends\n- Apply sunscreen daily and avoid direct sun exposure\n- Skip exercise that causes heavy sweating for the first day or two\n- Avoid picking at any dry or flaking skin",
