@@ -99,7 +99,8 @@ const article: Article = {
       paragraphs: [
         "[Cysteamine cream vs hydroquinone](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide) · [Topical steroid damaged skin recovery](/articles/topical-steroid-damaged-skin-recovery-protocol) · [Tranexamic acid for dark spots](/articles/tranexamic-acid-melasma-dark-spots-protocol) · [Damaged skin barrier repair](/articles/damaged-skin-barrier-repair-protocol)"
       ]
-    }
+    },
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [kojic acid, arbutin and glabridin](/articles/kojic-acid-alpha-arbutin-glabridin-tyrosinase-inhibitors). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   faqs: [
     {
@@ -118,7 +119,6 @@ const article: Article = {
       question: "What is the safest non-hydroquinone cream to use after finishing my hydroquinone course?",
       answer: "Prescription 15% to 20% azelaic acid and 5% cysteamine cream are the two most evidence-backed, non-cytotoxic alternatives. Both effectively suppress tyrosinase without destroying melanocytes or causing ochronosis, making them safe for long-term year-round maintenance."
     }
-    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [kojic acid, arbutin and glabridin](/articles/kojic-acid-alpha-arbutin-glabridin-tyrosinase-inhibitors). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   references: [
     "Ishack S, Lipner SR. Exogenous ochronosis associated with hydroquinone: a systematic review. PMID: 34486734.",

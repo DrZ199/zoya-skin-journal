@@ -94,7 +94,8 @@ const article: Article = {
       paragraphs: [
         "[Tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol) · [Cysteamine vs hydroquinone](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide) · [Chemical peels for pigmentation](/articles/chemical-peels-pigmentation-brown-skin) · [Damaged skin barrier repair](/articles/damaged-skin-barrier-repair-protocol)"
       ]
-    }
+    },
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [hydroquinone rebound and ochronosis](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   faqs: [
     {
@@ -113,7 +114,6 @@ const article: Article = {
       question: "How long does it take for an upper lip melasma mustache to fade?",
       answer: "With complete cessation of waxing, compliant twice-daily use of targeted tyrosinase inhibitors (such as azelaic acid, tranexamic acid, or cysteamine), and reapplication of tinted mineral SPF, visible lightening typically begins within 6 to 8 weeks, with substantial resolution achieved by 12 to 16 weeks."
     }
-    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [hydroquinone rebound and ochronosis](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   references: [
     "1. Handel, A. C., Miot, L. D., & Miot, H. A. (2014). 'Melasma: a clinical and enzymological review.' Anais Brasileiros de Dermatologia, 89(5), 771-782.",

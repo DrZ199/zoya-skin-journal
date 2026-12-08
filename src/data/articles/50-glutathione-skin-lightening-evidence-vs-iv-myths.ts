@@ -97,7 +97,8 @@ const article: Article = {
       paragraphs: [
         "[Tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol) · [Cysteamine vs hydroquinone](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide) · [Chemical peels for pigmentation](/articles/chemical-peels-pigmentation-brown-skin) · [Damaged skin barrier repair](/articles/damaged-skin-barrier-repair-protocol)"
       ]
-    }
+    },
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [dermal and epidermal melasma](/articles/dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   faqs: [
     {
@@ -116,7 +117,6 @@ const article: Article = {
       question: "How long do the results of glutathione skin lightening last?",
       answer: "Any skin lightening achieved through glutathione is temporary. Because glutathione has a half-life of only a few minutes in blood and melanogenesis continually resets, pigment returns to its genetic baseline within 4 to 8 weeks after stopping supplementation. Safe, permanent pigment control requires daily broad-spectrum photoprotection and topical tyrosinase inhibitors."
     }
-    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [dermal and epidermal melasma](/articles/dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   references: [
     "Dilokthornsakul et al. The clinical effect of glutathione on skin color and other related skin conditions: a systematic review. PMID: 30895708.",
