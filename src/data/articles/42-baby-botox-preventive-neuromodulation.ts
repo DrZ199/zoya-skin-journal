@@ -102,7 +102,8 @@ const article: Article = {
       "While micro-dosing carries an exceptional safety profile, precise clinical technique remains essential:",
       "1. **Avoid Inadvertent Spread**: Patients must remain upright for at least 4 hours post-procedure and refrain from vigorous cardiovascular exercise, saunas, and firm facial massage for 24 hours to prevent migration of the toxin into the orbit.\n2. **Eyelid Ptosis Risk**: Caused by diffusion of toxin through the orbital septum into the *levator palpebrae superioris*. While extremely rare with micro-dosing, if mild ptosis occurs, it can be managed with prescription alpha-adrenergic agonist ophthalmic drops (such as apraclonidine 0.5% or oxymetazoline 0.1%), which stimulate Müller's muscle to elevate the lid by 1 to 2 mm while the neurotoxin gradually clears.\n3. **The 14-Day Review**: Neuromodulators require 10 to 14 days to achieve peak clinical effect. Patients should be reviewed at two weeks post-injection. If slight asymmetry or persistent dynamic movement is observed, precise 1-unit touch-ups can be placed without risking over-treatment."
     ]
-  }
+  },
+{"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Masseter Botox](/articles/masseter-botox-jawline-slimming-bruxism-protocol) · [Skin boosters compared](/articles/skin-boosters-compared-restylane-volite-profhilo)"]}
 ],
   faqs: [
     {
