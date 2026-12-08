@@ -10,10 +10,10 @@ const article: Article = {
   excerpt: "A clinical guide to periorbital polynucleotide (PDRN) therapy. Discover how DNA fractions stimulate A2A receptors, restore eyelid dermis, and eliminate Tyndall risks associated with under-eye fillers.",
   topic: "Regenerative Aesthetics & Polynucleotides",
   category: "Injectables & Skin Boosters",
-  image: "/images/journal/IMG_6298.jpeg",
-  imageAlt: "Intradermal micro-droplet regenerative mesotherapy in the periorbital infraorbital zone",
-  imageWidth: 1376,
-  imageHeight: 768,
+  image: "/images/journal/IMG_6308.jpeg",
+  imageAlt: "Illustrative under-eye treatment scene with syringe and decorative grid",
+  imageWidth: 1344,
+  imageHeight: 756,
   readMinutes: 10,
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
@@ -99,7 +99,8 @@ const article: Article = {
         "Other absolute and relative contraindications include:\n- Active herpes simplex infections or acute bacterial blepharitis / conjunctivitis.\n- Uncontrolled autoimmune connective tissue diseases.\n- Pregnancy and lactation (due to ethical absence of clinical trial data).\n- Concomitant anticoagulant therapy (relative contraindication due to heightened bruising risk).",
         "Patients with persistent periorbital skin irritation or impaired lipid barrier function benefit from stabilizing their skin with a [physician barrier recovery protocol](/articles/damaged-skin-barrier-repair-protocol) for 2 to 4 weeks prior to commencing injectable periorbital rejuvenation."
       ]
-    }
+    },
+    {"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Profhilo vs dermal fillers](/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide) · [Skin boosters compared](/articles/skin-boosters-compared-restylane-volite-profhilo) · [Filler vascular occlusion](/articles/dermal-filler-complications-vascular-occlusion-triage)"]}
   ],
   faqs: [
     {
