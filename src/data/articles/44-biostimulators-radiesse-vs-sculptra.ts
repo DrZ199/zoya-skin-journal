@@ -10,10 +10,10 @@ const article: Article = {
   excerpt: "A comprehensive clinical comparison of Radiesse (CaHA) and Sculptra (PLLA). Understand cellular neo-collagenesis mechanisms, hyper-dilution protocols, longevity, and nodule prevention.",
   topic: "Biostimulators & Regenerative Aesthetics",
   category: "Injectables & Skin Boosters",
-  image: "/images/journal/IMG_6246.png",
-  imageAlt: "Comparative clinical demonstration of biostimulatory dermal injection and collagen scaffold remodeling",
-  imageWidth: 1376,
-  imageHeight: 768,
+  image: "/images/journal/IMG_6303.jpeg",
+  imageAlt: "Conceptual comparison of calcium hydroxylapatite, poly-L-lactic acid and collagen matrix",
+  imageWidth: 1344,
+  imageHeight: 756,
   readMinutes: 12,
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
@@ -48,99 +48,55 @@ const article: Article = {
     "Radiesse stimulates both Type I collagen and elastin; Sculptra predominantly drives dense Type I collagen neogenesis via a controlled macrophage response.",
     "Hyper-dilute Radiesse (1:2 to 1:4) is the gold-standard protocol for cutaneous tightening and elastosis on the neck and body without adding unwanted facial fullness."
   ],
-  content: `## The Biostimulatory Shift: Regenerating Tissue vs. Filling Space
-
-Traditional aesthetic volumization relies on cross-linked hyaluronic acid (HA) gels that act as inert, hydrophilic space-occupiers. While HA remains invaluable for precise facial sculpting and lip augmentation, excessive or repeated filling can lead to tissue distortion, fluid retention, and the unnatural appearance commonly known as "filler fatigue."
-
-**Injectable biostimulators** represent a paradigm shift from passive volumization to active cellular regeneration. Rather than simply occupying space, biostimulatory agents trigger a targeted biological cascade that stimulates host fibroblasts to synthesize fresh, autologous extracellular matrix (ECM)—predominantly **Type I collagen, Type III collagen, elastin, and proteoglycans**.
-
-The two primary FDA-approved biostimulators are **Radiesse** (Calcium Hydroxylapatite) and **Sculptra** (Poly-L-Lactic Acid). While both stimulate collagen neogenesis, their biochemical profiles, physical carriers, cellular kinetics, and clinical indications differ fundamentally.
-
----
-
-## Biochemical Composition and Cellular Mechanisms of Action
-
-\`\`\`
-Radiesse (CaHA):
-  30% Smooth Microspheres (25–45 µm) + 70% CMC Carrier Gel
-  ↓ Immediate Lift (CMC Gel) + Scaffolding Contact
-  Fibroblast Attachment → Direct Neo-Collagenesis + Elastin Synthesis
-
-Sculptra (PLLA):
-  Micro-crystalline Particles (40–63 µm) + Reconstitution Diluent (SWFI)
-  ↓ Water absorbs in 48 hours (Zero Immediate Volume)
-  Subclinical Macrophage Infiltration → Fibroblast Activation → Gradual Collagen Neogenesis
-\`\`\`
-
-### 1. Radiesse: Calcium Hydroxylapatite (CaHA)
-- **Composition**: Synthetic, smooth spherical micro-particles of Calcium Hydroxylapatite (25–45 µm in diameter) suspended homogeneously in an aqueous Carboxymethylcellulose (CMC) carrier gel (30% CaHA, 70% CMC).
-- **Dual-Action Kinetic Profile**:
-  1. *Immediate Phase*: The CMC gel provides instant mechanical projection, volume replacement, and tissue lifting immediately upon injection.
-  2. *Regenerative Phase*: Over 8 to 12 weeks, resident tissue macrophages clear the aqueous CMC gel. Simultaneously, the smooth CaHA microspheres act as an active physical scaffold. Fibroblasts attach directly to the microspheres, triggering the synthesis of **Type I and Type III collagen**, as well as **elastin** fibers and **angiogenesis** (neovascularization).
-- **Metabolic Fate**: CaHA particles are metabolised via native calcium and phosphate clearance pathways into harmless calcium and phosphate ions over 12 to 18 months.
-
-### 2. Sculptra: Poly-L-Lactic Acid (PLLA)
-- **Composition**: Lyophilised crystalline micro-particles of Poly-L-Lactic Acid (40–63 µm) reconstituted prior to injection with Sterile Water for Injection (SWFI) and 1% lidocaine.
-- **Purely Delayed Cellular Mechanism**:
-  1. *Immediate Phase*: The carrier fluid transiently expands the tissue for 24 to 48 hours. Once the water is absorbed, the patient returns completely to their pre-treatment baseline appearance.
-  2. *Subclinical Foreign-Body Cascade*: The irregularly shaped PLLA micro-crystals elicit a controlled, subclinical histiocytic inflammatory response. Tissue macrophages phagocytose the micro-particles, releasing growth factors (TGF-beta) that recruit fibroblasts. These fibroblasts progressively lay down a dense network of **Type I collagen** over a 3- to 6-month period.
-- **Metabolic Fate**: PLLA degrades via non-enzymatic hydrolysis into lactic acid monomers, which are cleared via the Krebs cycle into carbon dioxide and water.
-
----
-
-## Clinical Comparison Matrix: Radiesse vs. Sculptra
-
-| Clinical Parameter | Radiesse (CaHA) | Sculptra (PLLA) |
-| :--- | :--- | :--- |
-| **Primary Mechanism** | Direct physical scaffold + immediate CMC gel lift | Controlled macrophage-mediated fibroblast stimulation |
-| **Immediate Volumetric Effect** | Immediate 1:1 volume from CMC carrier gel | None (reconstitution fluid absorbs within 48 hours) |
-| **Time to Visible Collagen Effect** | 4 to 8 weeks; peaks at 4 to 6 months | 8 to 12 weeks; peaks at 6 to 9 months across multiple sessions |
-| **Collagen Types Stimulated** | Type I, Type III, Elastin, and Neovascularization | Predominantly dense Type I collagen |
-| **Number of Treatment Sessions** | Typically 1 to 2 sessions | Series of 2 to 4 sessions spaced 6 to 8 weeks apart |
-| **Clinical Longevity** | 12 to 18 months (longer in hyper-dilute passes) | 24+ months (long-term autologous collagen retention) |
-| **Reversibility** | **Irreversible** (Non-HA; hyaluronidase ineffective) | **Irreversible** (Non-HA; hyaluronidase ineffective) |
-| **Ideal Clinical Indications** | Bony jawline contouring, hands, neck skin laxity | Gaunt temporal hollows, sunken cheeks, broad facial atrophy |
-
----
-
-## Hyper-Dilution Protocols: Skin Tightening Without Bulking
-
-One of the most significant advances in regenerative aesthetics is the use of **Hyper-Dilute Radiesse (HD-CaHA)**:
-
-\`\`\`
-Undiluted / 1:1 Dilution (Structural Volumization)
-  Deep Supraperiosteal Bolus → Chin, Jawline & Malar Projection
-
-Hyper-Dilute 1:2 to 1:4 (Pure Tissue Regeneration)
-  Superficial Sub-Dermal Cannula Fanning → Neck, Décolletage & Cutaneous Tightening
-\`\`\`
-
-When Radiesse is diluted with bacteriostatic 0.9% sodium chloride and 1% lidocaine at ratios of **1:2 (1 syringe Radiesse + 3 mL diluent)**, **1:4**, or **1:6**, the CMC carrier gel loses its bulk-forming volumetric capacity. 
-
-When delivered via a blunt cannula (22G or 25G) into the superficial sub-dermal plane across the neck, décolletage, or inner arms, hyper-dilute Radiesse distributes CaHA microspheres broadly across the dermal-subcutaneous junction. This maximizes fibroblast surface contact, inducing significant collagen remodeling and elastin synthesis to thicken thin, creased, sun-damaged skin without adding artificial fullness.
-
----
-
-## Complication Mitigation: Avoiding Nodules and Granulomas
-
-Because neither CaHA nor PLLA can be dissolved with hyaluronidase, preventing particulate clumping and foreign-body granuloma formation requires strict adherence to anatomical rules:
-
-### 1. Absolute Anatomical Contraindications
-- **Lips & Perioral Sphincter**: The continuous dynamic squeezing of the *orbicularis oris* aggregates non-dissolvable micro-particles into palpable, visible white nodules.
-- **Tear Troughs & Eyelids**: The delicate, paper-thin skin of the lower eyelid reveals even minuscule particle aggregates and risks prolonged lymphatic edema.
-- **Glabella**: High risk of vascular compromise without an enzymatic antidote.
-
-### 2. Sculptra's Mandatory "5-5-5" Rule
-To prevent PLLA crystals from clustering during the early fibroblastic phase, patients must perform firm manual massage:
-- **5 minutes per massage session**
-- **5 times daily**
-- **For 5 consecutive days post-procedure**
-
-### 3. Management of Late-Onset Nodules
-If a non-inflammatory nodule develops:
-- *Early (<4 weeks)*: Vigorous focal massage, disruption with a high-gauge needle, and high-volume saline hydration to disperse crystals.
-- *Late Granulomas (>6 months)*: Intralesional micro-injections of **Triamcinolone Acetonide (TAC, 2.5–10 mg/mL)** combined with **5-Fluorouracil (5-FU, 50 mg/mL)** to suppress localized hyperactive fibroblastic proliferation without causing overlying cutaneous atrophy.`
-  ,
+  sections: [
+  {
+    "id": "clinical-section-1",
+    "title": "The Biostimulatory Shift: Regenerating Tissue vs. Filling Space",
+    "paragraphs": [
+      "Traditional aesthetic volumization relies on cross-linked hyaluronic acid (HA) gels that act as inert, hydrophilic space-occupiers. While HA remains invaluable for precise facial sculpting and lip augmentation, excessive or repeated filling can lead to tissue distortion, fluid retention, and the unnatural appearance commonly known as \"filler fatigue.\"",
+      "**Injectable biostimulators** represent a paradigm shift from passive volumization to active cellular regeneration. Rather than simply occupying space, biostimulatory agents trigger a targeted biological cascade that stimulates host fibroblasts to synthesize fresh, autologous extracellular matrix (ECM)—predominantly **Type I collagen, Type III collagen, elastin, and proteoglycans**.",
+      "The two primary FDA-approved biostimulators are **Radiesse** (Calcium Hydroxylapatite) and **Sculptra** (Poly-L-Lactic Acid). While both stimulate collagen neogenesis, their biochemical profiles, physical carriers, cellular kinetics, and clinical indications differ fundamentally."
+    ]
+  },
+  {
+    "id": "clinical-section-2",
+    "title": "Biochemical Composition and Cellular Mechanisms of Action",
+    "paragraphs": [
+      "```\nRadiesse (CaHA):\n  30% Smooth Microspheres (25–45 µm) + 70% CMC Carrier Gel\n  ↓ Immediate Lift (CMC Gel) + Scaffolding Contact\n  Fibroblast Attachment → Direct Neo-Collagenesis + Elastin Synthesis",
+      "Sculptra (PLLA):\n  Micro-crystalline Particles (40–63 µm) + Reconstitution Diluent (SWFI)\n  ↓ Water absorbs in 48 hours (Zero Immediate Volume)\n  Subclinical Macrophage Infiltration → Fibroblast Activation → Gradual Collagen Neogenesis\n```",
+      "### 1. Radiesse: Calcium Hydroxylapatite (CaHA)\n- **Composition**: Synthetic, smooth spherical micro-particles of Calcium Hydroxylapatite (25–45 µm in diameter) suspended homogeneously in an aqueous Carboxymethylcellulose (CMC) carrier gel (30% CaHA, 70% CMC).\n- **Dual-Action Kinetic Profile**:\n  1. *Immediate Phase*: The CMC gel provides instant mechanical projection, volume replacement, and tissue lifting immediately upon injection.\n  2. *Regenerative Phase*: Over 8 to 12 weeks, resident tissue macrophages clear the aqueous CMC gel. Simultaneously, the smooth CaHA microspheres act as an active physical scaffold. Fibroblasts attach directly to the microspheres, triggering the synthesis of **Type I and Type III collagen**, as well as **elastin** fibers and **angiogenesis** (neovascularization).\n- **Metabolic Fate**: CaHA particles are metabolised via native calcium and phosphate clearance pathways into harmless calcium and phosphate ions over 12 to 18 months.",
+      "### 2. Sculptra: Poly-L-Lactic Acid (PLLA)\n- **Composition**: Lyophilised crystalline micro-particles of Poly-L-Lactic Acid (40–63 µm) reconstituted prior to injection with Sterile Water for Injection (SWFI) and 1% lidocaine.\n- **Purely Delayed Cellular Mechanism**:\n  1. *Immediate Phase*: The carrier fluid transiently expands the tissue for 24 to 48 hours. Once the water is absorbed, the patient returns completely to their pre-treatment baseline appearance.\n  2. *Subclinical Foreign-Body Cascade*: The irregularly shaped PLLA micro-crystals elicit a controlled, subclinical histiocytic inflammatory response. Tissue macrophages phagocytose the micro-particles, releasing growth factors (TGF-beta) that recruit fibroblasts. These fibroblasts progressively lay down a dense network of **Type I collagen** over a 3- to 6-month period.\n- **Metabolic Fate**: PLLA degrades via non-enzymatic hydrolysis into lactic acid monomers, which are cleared via the Krebs cycle into carbon dioxide and water."
+    ]
+  },
+  {
+    "id": "clinical-section-3",
+    "title": "Clinical Comparison Matrix: Radiesse vs. Sculptra",
+    "paragraphs": [
+      "| Clinical Parameter | Radiesse (CaHA) | Sculptra (PLLA) |\n| :--- | :--- | :--- |\n| **Primary Mechanism** | Direct physical scaffold + immediate CMC gel lift | Controlled macrophage-mediated fibroblast stimulation |\n| **Immediate Volumetric Effect** | Immediate 1:1 volume from CMC carrier gel | None (reconstitution fluid absorbs within 48 hours) |\n| **Time to Visible Collagen Effect** | 4 to 8 weeks; peaks at 4 to 6 months | 8 to 12 weeks; peaks at 6 to 9 months across multiple sessions |\n| **Collagen Types Stimulated** | Type I, Type III, Elastin, and Neovascularization | Predominantly dense Type I collagen |\n| **Number of Treatment Sessions** | Typically 1 to 2 sessions | Series of 2 to 4 sessions spaced 6 to 8 weeks apart |\n| **Clinical Longevity** | 12 to 18 months (longer in hyper-dilute passes) | 24+ months (long-term autologous collagen retention) |\n| **Reversibility** | **Irreversible** (Non-HA; hyaluronidase ineffective) | **Irreversible** (Non-HA; hyaluronidase ineffective) |\n| **Ideal Clinical Indications** | Bony jawline contouring, hands, neck skin laxity | Gaunt temporal hollows, sunken cheeks, broad facial atrophy |"
+    ]
+  },
+  {
+    "id": "clinical-section-4",
+    "title": "Hyper-Dilution Protocols: Skin Tightening Without Bulking",
+    "paragraphs": [
+      "One of the most significant advances in regenerative aesthetics is the use of **Hyper-Dilute Radiesse (HD-CaHA)**:",
+      "```\nUndiluted / 1:1 Dilution (Structural Volumization)\n  Deep Supraperiosteal Bolus → Chin, Jawline & Malar Projection",
+      "Hyper-Dilute 1:2 to 1:4 (Pure Tissue Regeneration)\n  Superficial Sub-Dermal Cannula Fanning → Neck, Décolletage & Cutaneous Tightening\n```",
+      "When Radiesse is diluted with bacteriostatic 0.9% sodium chloride and 1% lidocaine at ratios of **1:2 (1 syringe Radiesse + 3 mL diluent)**, **1:4**, or **1:6**, the CMC carrier gel loses its bulk-forming volumetric capacity. ",
+      "When delivered via a blunt cannula (22G or 25G) into the superficial sub-dermal plane across the neck, décolletage, or inner arms, hyper-dilute Radiesse distributes CaHA microspheres broadly across the dermal-subcutaneous junction. This maximizes fibroblast surface contact, inducing significant collagen remodeling and elastin synthesis to thicken thin, creased, sun-damaged skin without adding artificial fullness."
+    ]
+  },
+  {
+    "id": "clinical-section-5",
+    "title": "Complication Mitigation: Avoiding Nodules and Granulomas",
+    "paragraphs": [
+      "Because neither CaHA nor PLLA can be dissolved with hyaluronidase, preventing particulate clumping and foreign-body granuloma formation requires strict adherence to anatomical rules:",
+      "### 1. Absolute Anatomical Contraindications\n- **Lips & Perioral Sphincter**: The continuous dynamic squeezing of the *orbicularis oris* aggregates non-dissolvable micro-particles into palpable, visible white nodules.\n- **Tear Troughs & Eyelids**: The delicate, paper-thin skin of the lower eyelid reveals even minuscule particle aggregates and risks prolonged lymphatic edema.\n- **Glabella**: High risk of vascular compromise without an enzymatic antidote.",
+      "### 2. Sculptra's Mandatory \"5-5-5\" Rule\nTo prevent PLLA crystals from clustering during the early fibroblastic phase, patients must perform firm manual massage:\n- **5 minutes per massage session**\n- **5 times daily**\n- **For 5 consecutive days post-procedure**",
+      "### 3. Management of Late-Onset Nodules\nIf a non-inflammatory nodule develops:\n- *Early (<4 weeks)*: Vigorous focal massage, disruption with a high-gauge needle, and high-volume saline hydration to disperse crystals.\n- *Late Granulomas (>6 months)*: Intralesional micro-injections of **Triamcinolone Acetonide (TAC, 2.5–10 mg/mL)** combined with **5-Fluorouracil (5-FU, 50 mg/mL)** to suppress localized hyperactive fibroblastic proliferation without causing overlying cutaneous atrophy."
+    ]
+  }
+],
   faqs: [
     {
       question: "Which lasts longer: Radiesse or Sculptra?",
