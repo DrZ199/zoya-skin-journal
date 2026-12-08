@@ -10,10 +10,10 @@ const article: Article = {
   excerpt: "A clinical comparison of thermally stabilized hybrid hyaluronic acid complexes (Profhilo) versus BDDE-crosslinked dermal fillers. Understand rheology, cellular bio-remodelling, and tissue integration.",
   topic: "Injectables & Bio-Remodelling",
   category: "Injectables & Skin Boosters",
-  image: "/images/journal/IMG_6297.jpeg",
-  imageAlt: "Clinical preparation of high-concentration hyaluronic acid injectable syringes on a sterile stainless tray",
-  imageWidth: 1376,
-  imageHeight: 768,
+  image: "/images/journal/IMG_6309.jpeg",
+  imageAlt: "Two illustrative injectable syringes on a champagne metal tray",
+  imageWidth: 1344,
+  imageHeight: 756,
   readMinutes: 10,
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
@@ -99,7 +99,8 @@ const article: Article = {
         "Dermal fillers require longer stabilization. Mild swelling, asymmetry due to post-injection oedema, and localized haematomas can persist for 5 to 14 days before the final aesthetic integration is assessed at a 2-week follow-up.",
         "**Safety Considerations**: Dermal fillers carry a well-documented risk of delayed inflammatory nodules, granulomatous reactions, and, in catastrophic instances of intravascular embolization, vascular occlusion and tissue necrosis. Because Profhilo contains zero synthetic BDDE cross-linkers, the incidence of late-onset immune-mediated granulomas is near zero. While vascular occlusion remains theoretically possible if any fluid is injected under immense pressure into an end-arteriole, the low extrusion force and non-cohesive nature of NAHYCO® makes such events exceptionally rare."
       ]
-    }
+    },
+    {"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Skin boosters compared](/articles/skin-boosters-compared-restylane-volite-profhilo) · [Filler vascular occlusion](/articles/dermal-filler-complications-vascular-occlusion-triage) · [Radiesse vs Sculptra](/articles/radiesse-vs-sculptra-biostimulator-collagen-guide)"]}
   ],
   faqs: [
     {
