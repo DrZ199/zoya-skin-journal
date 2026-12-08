@@ -496,3 +496,83 @@
   .condition-library .category-tab { padding: .55rem .8rem; }
   .condition-library .alpha-letter { width: 2rem; height: 2rem; }
 }
+
+/* Condition directory shortcuts and filter controls */
+.condition-featured {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto 2rem;
+}
+
+.condition-featured h2 {
+  margin: 0 0 .75rem;
+  font: 400 1.5rem/1.2 "Playfair Display", Georgia, serif;
+}
+
+.condition-featured ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .65rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.condition-featured a {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .75rem .9rem;
+  border: 1px solid #d8ded2;
+  border-radius: .4rem;
+  background: #f6f7f1;
+  color: #284537;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.condition-featured a:hover {
+  background: #edf0e7;
+  border-color: #809582;
+}
+
+.condition-featured svg,
+.conditions-tools .library-search svg {
+  flex-shrink: 0;
+}
+
+.conditions-tools .library-search input {
+  min-width: 0;
+  scroll-margin-top: 7rem;
+}
+
+.condition-alphabet summary {
+  width: fit-content;
+  padding: .4rem 0;
+  color: #284537;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.condition-library .condition-alphabet summary:focus-visible {
+  outline: 2px solid #96773e;
+  outline-offset: 3px;
+}
+
+.condition-library .alpha-letter.selected {
+  color: #fff;
+  background: #365548;
+  border-color: #365548;
+}
+
+@media (max-width: 680px) {
+  .condition-featured ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .condition-featured a {
+    min-height: 44px;
+    font-size: .85rem;
+  }
+}

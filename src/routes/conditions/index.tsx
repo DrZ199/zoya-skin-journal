@@ -12,7 +12,6 @@ import { type MouseEvent, type ReactNode, useEffect, useMemo, useRef, useState }
 import libraryCover from "@/assets/home-cover-portrait.webp";
 import { medicalNotice } from "@/data/editorial";
 import {
-  activeLetters,
   categoryTabs,
   type ConditionCategory,
   type SkinCondition,
@@ -44,38 +43,69 @@ export const Route = createFileRoute("/conditions/")({
   component: ConditionsPage,
 });
 
+const featuredGuides = [
+  { slug: "melasma", label: "Melasma" },
+  { slug: "atrophic-acne-scars", label: "Acne scars" },
+  { slug: "impaired-skin-barrier", label: "Damaged skin barrier" },
+  { slug: "rosacea", label: "Rosacea" },
+];
+
+const normalizeSearch = (value: string) => value.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+
 function ConditionsPage() {
   const [search, setSearch] = useState("");
   const [activeCategory, setActiveCategory] = useState<ConditionCategory | "All">("All");
   const [activeLetter, setActiveLetter] = useState<string | null>(null);
   const [selected, setSelected] = useState<SkinCondition | null>(null);
 
-  const filtered = useMemo(() => {
-    const q = search.toLowerCase().trim();
-    return skinConditions
-      .filter((c) => activeCategory === "All" || c.category === activeCategory)
-      .filter((c) => activeLetter === null || c.letter.toUpperCase() === activeLetter)
-      .filter(
-        (c) =>
-          q === "" ||
-          `${c.name} ${c.medicalTerm} ${c.shortDescription} ${c.clinicalOverview} ${c.keyTriggers.join(" ")} ${c.category}`
-            .toLowerCase()
-            .includes(q),
-      )
-      .sort((a, b) => a.name.localeCompare(b.name));
-  }, [search, activeCategory, activeLetter]);
+  const matches = useMemo(() => {
+    const query = normalizeSearch(search);
+    const terms = query.split(" ").filter(Boolean);
+    return skinConditions.flatMap((condition) => {
+      const title = normalizeSearch(`${condition.name} ${condition.medicalTerm}`);
+      const details = normalizeSearch(`${title} ${condition.shortDescription} ${condition.clinicalOverview} ${condition.keyTriggers.join(" ")} ${condition.category}`);
+      if (!terms.every((term) => details.includes(term))) return [];
+      const relevance = query && title.includes(query) ? 2 : terms.length && terms.every((term) => title.includes(term)) ? 1 : 0;
+      return [{ condition, relevance }];
+    }).sort((a, b) => b.relevance - a.relevance || a.condition.name.localeCompare(b.condition.name));
+  }, [search]);
+
+  const categoryMatches = matches.filter(({ condition }) => activeCategory === "All" || condition.category === activeCategory);
+  const availableLetters = new Set(categoryMatches.map(({ condition }) => condition.letter.toUpperCase()));
+  const filtered = categoryMatches
+    .filter(({ condition }) => activeLetter === null || condition.letter.toUpperCase() === activeLetter)
+    .map(({ condition }) => condition);
+
+  function resetFilters() {
+    setSearch("");
+    setActiveCategory("All");
+    setActiveLetter(null);
+  }
 
   return (
     <div className="page-wrap condition-library v3-condition-library">
       <header className="condition-library-cover">
         <div className="condition-library-intro">
           <p className="eyebrow">Dermatology A–Z</p>
-          <h1>The skin conditions library</h1>
+          <h1>Clinical condition guides</h1>
           <p>Explore {skinConditions.length} guides to skin, hair and scalp concerns, with care options and signs that deserve a closer look.</p>
           <a className="cover-browse" href="#condition-search">Find a condition <ArrowRight size={17} aria-hidden="true" /></a>
         </div>
         <img src={libraryCover} alt="" width="800" height="600" fetchPriority="high" />
       </header>
+
+      <nav className="condition-featured" aria-label="Featured condition guides">
+        <h2>Start with a guide</h2>
+        <ul>
+          {featuredGuides.map(({ slug, label }) => (
+            <li key={slug}>
+              <Link to="/conditions/$slug" params={{ slug }}>
+                {label} <ArrowRight size={16} aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
 
       {/* ── Toolbar: search + category tabs + A-Z nav ── */}
       <section className="library-tools conditions-tools" aria-label="Filter the skin library">
@@ -87,7 +117,7 @@ function ConditionsPage() {
             type="search"
             placeholder="Try “dandruff”, “white bumps” or “thinning edges”"
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={(e) => { setSearch(e.target.value); setActiveLetter(null); }}
           />
         </label>
 
@@ -97,16 +127,18 @@ function ConditionsPage() {
               key={tab.value}
               aria-pressed={activeCategory === tab.value}
               className={`category-tab${activeCategory === tab.value ? " active" : ""}`}
-              onClick={() => setActiveCategory(tab.value)}
+              onClick={() => { setActiveCategory(tab.value); setActiveLetter(null); }}
             >
-              {tab.label} <span className="v3-collection-count">{tab.value === "All" ? skinConditions.length : skinConditions.filter(c => c.category === tab.value).length}</span>
+              {tab.label} <span className="v3-collection-count">{tab.value === "All" ? matches.length : matches.filter(({ condition }) => condition.category === tab.value).length}</span>
             </button>
           ))}
         </div>
 
-        <nav className="alphabet-bar alphabet-bar-interactive" aria-label="Filter by first letter">
+        <details className="condition-alphabet">
+          <summary>Browse A–Z{activeLetter && ` · ${activeLetter}`}</summary>
+        <div className="alphabet-bar alphabet-bar-interactive" role="group" aria-label="Filter by first letter">
           {"ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").map((letter) => {
-            const isActive = activeLetters.includes(letter);
+            const isActive = availableLetters.has(letter);
             const isSelected = activeLetter === letter;
             return (
               <button
@@ -130,9 +162,10 @@ function ConditionsPage() {
               <X aria-hidden="true" size={14} /> Clear
             </button>
           )}
-        </nav>
+        </div>
+        </details>
 
-        {(search || activeCategory !== "All" || activeLetter) && <button type="button" className="text-link" onClick={() => { setSearch(""); setActiveCategory("All"); setActiveLetter(null); }}>Reset filters</button>}
+        {(search || activeCategory !== "All" || activeLetter) && <button type="button" className="text-link" onClick={resetFilters}>Reset filters</button>}
         <span className="result-count" aria-live="polite">
           {filtered.length} {filtered.length === 1 ? "condition" : "conditions"}
         </span>
@@ -151,7 +184,7 @@ function ConditionsPage() {
         </section>
       ) : (
         <p className="empty-results">
-          No conditions match these filters.{" "}<button type="button" className="text-link" onClick={() => { setSearch(""); setActiveCategory("All"); setActiveLetter(null); }}>Show all conditions</button>
+          No conditions match these filters.{" "}<button type="button" className="text-link" onClick={resetFilters}>Show all conditions</button>
         </p>
       )}
 
@@ -164,6 +197,7 @@ function ConditionsPage() {
           <p className="eyebrow">CLINICAL AUTHORSHIP</p>
           <h2>About {conditionsAuthor.name}</h2>
           <p className="authorship-credentials">{conditionsAuthor.credentials}</p>
+          <Link className="text-link" to="/about">Meet {conditionsAuthor.name} <ArrowRight size={15} aria-hidden="true" /></Link>
           <p className="authorship-note">
             This library is written for general educational purposes and focuses on the
             considerations of Fitzpatrick skin types III–VI, including melanin-rich skin. It is not a diagnosis and not a substitute for individual medical advice.
@@ -198,7 +232,6 @@ function ConditionCard({
 }) {
   return (
     <article className="reference-card condition-card">
-      <span className="v3-condition-initial" aria-hidden="true">{condition.letter}</span>
       <p className="condition-category-line">{condition.category}</p>
       <h2 className="condition-card-title">
         <Link
@@ -209,7 +242,9 @@ function ConditionCard({
           {condition.name}
         </Link>
       </h2>
-      <p className="condition-medical-term">{condition.medicalTerm}</p>
+      {normalizeSearch(condition.medicalTerm) !== normalizeSearch(condition.name) && (
+        <p className="condition-medical-term">{condition.medicalTerm}</p>
+      )}
       <p>{condition.shortDescription}</p>
       <div className="condition-card-actions">
         <button
