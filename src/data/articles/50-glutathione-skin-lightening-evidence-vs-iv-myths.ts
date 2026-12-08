@@ -10,8 +10,8 @@ const article: Article = {
   excerpt: "A clinical investigation into glutathione for cutaneous depigmentation. Contrast the physiological pheomelanin shift against the grave medical risks of commercial IV drips.",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
-  image: "/images/journal/IMG_6298.jpeg",
-  imageAlt: "Clinical medical intravenous drip vial and laboratory research notes on cellular antioxidants",
+  image: "/images/journal/Code_Generated_Image (5).webp",
+  imageAlt: "Amber supplement bottle and capsules illustrating oral glutathione",
   imageWidth: 1344,
   imageHeight: 756,
   readMinutes: 11,
@@ -116,8 +116,10 @@ const article: Article = {
       question: "How long do the results of glutathione skin lightening last?",
       answer: "Any skin lightening achieved through glutathione is temporary. Because glutathione has a half-life of only a few minutes in blood and melanogenesis continually resets, pigment returns to its genetic baseline within 4 to 8 weeks after stopping supplementation. Safe, permanent pigment control requires daily broad-spectrum photoprotection and topical tyrosinase inhibitors."
     }
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [dermal and epidermal melasma](/articles/dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   references: [
+    "Dilokthornsakul et al. The clinical effect of glutathione on skin color and other related skin conditions: a systematic review. PMID: 30895708.",
     "1. Sonthalia, S., Daulatabad, D., & Sarkar, R. (2016). 'Glutathione as a skin whitening agent: Facts, myths, evidence and controversies.' Indian Journal of Dermatology, Venereology and Leprology, 82(3), 262-272.",
     "2. Weschawalit, S., Thongthip, S., Phutrakool, P., & Kulthanan, K. (2017). 'Glutathione and its antiaging and antimelanogenic effects.' Clinical, Cosmetic and Investigational Dermatology, 10, 147-153.",
     "3. Malathi, M., & Thappa, D. M. (2013). 'Systemic skin whitening agents: What is the evidence?' Indian Journal of Dermatology, Venereology and Leprology, 79(6), 842-846.",

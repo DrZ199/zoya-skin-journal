@@ -44,6 +44,7 @@ const article: Article = {
     "Peels are an adjunctive secondary phase; ongoing maintenance and medical home care represent 80% of long-term pigment control."
   ],
   sections: [
+    {"id":"related-pigment-guide","title":"Related pigment guide","paragraphs":["For more on this topic, see our guide to [dermal and epidermal melasma](/articles/dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy)."]},
     {"id":"chemical-peels-cluster","title":"Explore the chemical peels and melasma guides","paragraphs":["- [Chemical peel depths and safety](/articles/chemical-peels-depths-acids-guide)\n- [Pre-peel priming](/articles/pre-peel-priming-tyrosinase-inhibitors-protocol)"]},
     {
       id: "melasma-pathophysiology",

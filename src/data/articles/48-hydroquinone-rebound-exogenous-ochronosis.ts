@@ -10,8 +10,8 @@ const article: Article = {
   excerpt: "A clinical guide to managing hydroquinone rebound hyperpigmentation and exogenous ochronosis. Discover cellular tapering schedules, dermoscopic signs, and non-toxic maintenance.",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
-  image: "/images/journal/IMG_6296.jpeg",
-  imageAlt: "Dermatological clinical assessment of facial hyperpigmentation using cross-polarized lighting",
+  image: "/images/journal/Code_Generated_Image (3).webp",
+  imageAlt: "Dermoscopy instrument beside a cream jar illustrating hydroquinone-associated ochronosis assessment",
   imageWidth: 1344,
   imageHeight: 756,
   readMinutes: 11,
@@ -118,8 +118,10 @@ const article: Article = {
       question: "What is the safest non-hydroquinone cream to use after finishing my hydroquinone course?",
       answer: "Prescription 15% to 20% azelaic acid and 5% cysteamine cream are the two most evidence-backed, non-cytotoxic alternatives. Both effectively suppress tyrosinase without destroying melanocytes or causing ochronosis, making them safe for long-term year-round maintenance."
     }
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [kojic acid, arbutin and glabridin](/articles/kojic-acid-alpha-arbutin-glabridin-tyrosinase-inhibitors). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   references: [
+    "Ishack S, Lipner SR. Exogenous ochronosis associated with hydroquinone: a systematic review. PMID: 34486734.",
     "1. Kramer, K. E., Lopez, A., & Sanchez, M. (2018). 'Exogenous Ochronosis: A Comprehensive Review of Pathogenesis, Clinical Presentation, and Treatment Options.' Journal of Clinical and Aesthetic Dermatology, 11(8), 31-39.",
     "2. Simmons, B. J., Griffith, R. D., Bray, F. N., & Falto-Aizpurua, L. A. (2015). 'Exogenous ochronosis: a review.' Journal of the European Academy of Dermatology and Venereology, 29(11), 2091-2104.",
     "3. Charlín, R., Barcaui, C. B., Kac, B. K., et al. (2008). 'Hydroquinone-induced exogenous ochronosis: a dermatoscopic approach.' Journal of the American Academy of Dermatology, 59(5), S105-S107.",

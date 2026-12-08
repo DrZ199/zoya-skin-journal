@@ -60,6 +60,14 @@ import cluster5Article4 from "@/data/articles/42-baby-botox-preventive-neuromodu
 import cluster5Article5 from "@/data/articles/43-dermal-filler-complications-vascular-occlusion";
 import cluster5Article6 from "@/data/articles/44-biostimulators-radiesse-vs-sculptra";
 
+import tranexamicAcidMelasma from "@/data/articles/45-tranexamic-acid-melasma-dark-spots";
+import cysteamineCream from "@/data/articles/46-cysteamine-cream-vs-hydroquinone";
+import melasmaMustache from "@/data/articles/47-melasma-mustache-upper-lip-pigmentation-treatment";
+import hydroquinoneRebound from "@/data/articles/48-hydroquinone-rebound-exogenous-ochronosis";
+import kojicAcidArbutin from "@/data/articles/49-kojic-acid-alpha-arbutin-glabridin";
+import glutathioneLightening from "@/data/articles/50-glutathione-skin-lightening-evidence-vs-iv-myths";
+import dermalMelasma from "@/data/articles/51-dermal-melasma-vs-epidermal-pigment";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -152,6 +160,13 @@ export const articles: Article[] = [
   cluster5Article4,
   cluster5Article5,
   cluster5Article6,
+  tranexamicAcidMelasma,
+  cysteamineCream,
+  melasmaMustache,
+  hydroquinoneRebound,
+  kojicAcidArbutin,
+  glutathioneLightening,
+  dermalMelasma,
 ].map((article) => ({ ...article, reviewedDate: article.reviewedDate ?? "December 7, 2026" }));
 
 export const conditions = [

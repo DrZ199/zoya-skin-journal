@@ -10,8 +10,8 @@ const article: Article = {
   excerpt: "A clinical guide to diagnosing the anatomical depth of facial hyperpigmentation. Master Wood's lamp examination, polarized dermoscopy, and depth-targeted treatment protocols.",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
-  image: "/images/journal/IMG_6269.webp",
-  imageAlt: "Dermatologist conducting specialized polarized dermoscopy examination of facial pigmentation",
+  image: "/images/journal/Code_Generated_Image (6).webp",
+  imageAlt: "Wood’s lamp and dermoscopy instrument illustrating pigment assessment in melasma",
   imageWidth: 1344,
   imageHeight: 756,
   readMinutes: 11,
@@ -81,7 +81,7 @@ const article: Article = {
       title: "Therapeutic Implications: Depth-Targeted Clinical Protocols",
       paragraphs: [
         "Matching the treatment modality to the anatomical depth of the pigment determines clinical success:",
-        "**Protocol for Epidermal Melasma**:\nBecause epidermal melanin is carried upward by keratinocyte differentiation and sloughs every 28 to 40 days, epidermal pigment responds rapidly to topicals:\n- **Chemical Peeling**: Superficial [chemical peels for melasma](/articles/chemical-peels-for-melasma) (20% mandelic acid, 30% salicylic acid, or modified Jessner's) accelerate the turnover of pigmented keratinocytes.\n- **Topical Regimens**: Prescription 15%–20% azelaic acid, alpha arbutin, and topical tranexamic acid prevent new melanin synthesis.",
+        "**Protocol for Epidermal Melasma**:\nBecause epidermal melanin is carried upward by keratinocyte differentiation and sloughs every 28 to 40 days, epidermal pigment responds rapidly to topicals:\n- **Chemical Peeling**: Superficial [chemical peels for melasma](/articles/chemical-peels-for-melasma-pigment-protocol) (20% mandelic acid, 30% salicylic acid, or modified Jessner's) accelerate the turnover of pigmented keratinocytes.\n- **Topical Regimens**: Prescription 15%–20% azelaic acid, alpha arbutin, and topical tranexamic acid prevent new melanin synthesis.",
         "**Protocol for Dermal Melasma**:\nBecause dermal melanophages are trapped beneath the basement membrane, **chemical peels and surface exfoliants are completely ineffective and strictly contraindicated**.\n- **Oral Tranexamic Acid**: As detailed in our [tranexamic acid protocol](/articles/tranexamic-acid-melasma-dark-spots-protocol), low-dose oral TXA (250 mg twice daily) penetrates systemically to suppress both the dermal microvasculature and mast cell inflammation.\n- **Cysteamine Short-Contact Therapy**: [Cysteamine 5% cream](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide) downregulates tyrosinase and peroxidase without cellular cytotoxicity.\n- **Photoacoustic Picosecond Lasers**: Low-fluence 1064 nm picosecond Nd:YAG lasers mechanically shatter dermal melanophages via acoustic shockwaves without generating bulk thermal heat.",
         "For a clinical diagnostic assessment or customized depth-targeted plan, schedule an [Online Consultation with Dr. Zoya Arshad](/consultation) or learn more [about Dr. Zoya's qualifications](/about)."
       ]
@@ -90,7 +90,7 @@ const article: Article = {
       id: "related-clinical-guides",
       title: "Related clinical guides",
       paragraphs: [
-        "[Tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol) · [Cysteamine vs hydroquinone](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide) · [Hydroquinone rebound and ochronosis](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide) · [Chemical peels for melasma](/articles/chemical-peels-for-melasma)"
+        "[Tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol) · [Cysteamine vs hydroquinone](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide) · [Hydroquinone rebound and ochronosis](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide) · [Chemical peels for melasma](/articles/chemical-peels-for-melasma-pigment-protocol)"
       ]
     }
   ],
@@ -111,6 +111,7 @@ const article: Article = {
       question: "What does it mean if my melasma has a vascular component?",
       answer: "A vascular component means your pigment patches are underpinned by dilated micro-capillaries and elevated blood flow. These abnormal blood vessels release inflammatory factors (such as VEGF) that constantly stimulate overlying melanocytes. Treating vascular melasma requires therapies like oral tranexamic acid that simultaneously target both blood vessels and pigment."
     }
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [hydroquinone rebound and ochronosis](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   references: [
     "1. Kang, H. Y., & Ortonne, J. P. (2010). 'What should be considered in treatment of melasma.' Annals of Dermatology, 22(4), 373-378.",

@@ -10,8 +10,8 @@ const article: Article = {
   excerpt: "A clinical analysis of tranexamic acid (TXA) for resistant melasma and post-inflammatory hyperpigmentation. Explore plasminogen inhibition, oral vs topical efficacy, and safety screening.",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
-  image: "/images/journal/IMG_6293.jpeg",
-  imageAlt: "Clinical dermatological dropper bottle with amber glass formulation beside raw active ingredients",
+  image: "/images/journal/Code_Generated_Image.webp",
+  imageAlt: "Dropper bottle illustrating topical tranexamic acid for melasma",
   imageWidth: 1344,
   imageHeight: 756,
   readMinutes: 11,
@@ -117,6 +117,7 @@ const article: Article = {
       question: "Does oral tranexamic acid cause blood clots in healthy individuals?",
       answer: "Extensive dermatological studies show that low-dose oral TXA (500 mg daily) does not significantly alter systemic coagulation parameters in carefully screened patients without pre-existing thrombophilic risk factors. However, strict medical screening before treatment is mandatory to rule out personal or familial clotting disorders."
     }
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [cysteamine and hydroquinone](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide), [upper-lip pigmentation](/articles/melasma-mustache-upper-lip-pigmentation-treatment), [hydroquinone rebound and ochronosis](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide), [kojic acid, arbutin and glabridin](/articles/kojic-acid-alpha-arbutin-glabridin-tyrosinase-inhibitors), [glutathione and skin lightening](/articles/glutathione-skin-lightening-evidence-vs-iv-myths), [dermal and epidermal melasma](/articles/dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   references: [
     "1. Del Rosario, E., Florez-Pollack, S., Zapata, L., et al. (2018). 'Randomized, placebo-controlled, double-blind study of oral tranexamic acid in the treatment of moderate-to-severe melasma.' Journal of the American Academy of Dermatology, 78(2), 363-369.",

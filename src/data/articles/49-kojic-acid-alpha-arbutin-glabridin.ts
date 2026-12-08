@@ -10,8 +10,8 @@ const article: Article = {
   excerpt: "A clinical comparison of botanical and bio-fermented tyrosinase inhibitors: kojic acid, alpha arbutin, and glabridin. Understand copper chelation, hydrolysis, and allergic contact dermatitis.",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
-  image: "/images/journal/IMG_6297.jpeg",
-  imageAlt: "Laboratory glass beaker with botanical active botanicals beside luxury cosmetic formulation",
+  image: "/images/journal/Code_Generated_Image (4).webp",
+  imageAlt: "Botanical skincare bottles illustrating kojic acid, arbutin and glabridin",
   imageWidth: 1344,
   imageHeight: 756,
   readMinutes: 10,
@@ -115,8 +115,10 @@ const article: Article = {
       question: "Why does my kojic acid serum turn orange or dark brown over time?",
       answer: "Kojic acid is highly sensitive to light and air. When exposed to oxygen, it undergoes auto-oxidation, forming quinone-like colored by-products that darken the serum. Once a kojic acid product turns deep brown, its depigmenting potency is compromised and its risk of skin irritation increases; it should be replaced."
     }
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [glutathione and skin lightening](/articles/glutathione-skin-lightening-evidence-vs-iv-myths). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   references: [
+    "Split-face randomized pilot study of topical alpha-arbutin and kojic acid versus triple combination cream for melasma. PMID: 39555866.",
     "1. Saeedi, M., Eslamifar, M., & Khezri, K. (2019). 'Kojic acid applications in cosmetic and pharmaceutical preparations.' Biomedicine & Pharmacotherapy, 110, 582-593.",
     "2. Boo, Y. C. (2021). 'Arbutin as a Skin Depigmenting Agent: Systematic Review of Evidence from In Vitro, In Vivo and Clinical Studies.' International Journal of Molecular Sciences, 22(18), 9870.",
     "3. Yokota, T., Nishio, H., Kubota, Y., & Mizoguchi, M. (1998). 'The inhibitory effect of glabridin from licorice extracts on melanogenesis and inflammation.' Pigment Cell Research, 11(6), 355-361.",

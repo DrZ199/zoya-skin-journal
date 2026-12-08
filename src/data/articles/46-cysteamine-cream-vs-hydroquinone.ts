@@ -10,8 +10,8 @@ const article: Article = {
   excerpt: "A clinical comparison of cysteamine 5% cream versus 4% hydroquinone. Discover the biochemical mechanism, the 15-minute short-contact protocol, and ochronosis prevention.",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
-  image: "/images/journal/IMG_6294.jpeg",
-  imageAlt: "Aesthetic clinical consultation scene with depigmenting topical formulation and diagnostic chart",
+  image: "/images/journal/Code_Generated_Image (1).webp",
+  imageAlt: "Cream beside an amber jar illustrating cysteamine and hydroquinone options",
   imageWidth: 1344,
   imageHeight: 756,
   readMinutes: 11,
@@ -113,6 +113,7 @@ const article: Article = {
       question: "Is cysteamine cream safe for dark and melanin-rich skin types?",
       answer: "Yes. Cysteamine has been extensively studied across Fitzpatrick skin phototypes III through VI. Because it normalizes melanin synthesis without killing melanocytes or inducing severe inflammation, it carries an exceptionally low risk of post-inflammatory hyperpigmentation compared to hydroquinone or chemical peels."
     }
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [upper-lip pigmentation](/articles/melasma-mustache-upper-lip-pigmentation-treatment). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   references: [
     "1. Mansouri, P., Farshi, S., Hashemi, Z., & Mansouri, Z. (2015). 'Evaluation of the efficacy of cysteamine 5% cream in the treatment of epidermal melasma: a randomized double-blind placebo-controlled trial.' British Journal of Dermatology, 173(1), 209-217.",

@@ -67,6 +67,7 @@ const article: Article = {
     }
   ],
   sections: [
+    {"id":"related-pigment-guide","title":"Related pigment guide","paragraphs":["For more on this topic, see our guide to [hydroquinone rebound and ochronosis](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide)."]},
     {
       id: "cluster-navigation",
       title: "Explore the Actives & Barrier Rehabilitation Series",

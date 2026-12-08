@@ -67,6 +67,7 @@ const article: Article = {
     }
   ],
   sections: [
+    {"id":"related-pigment-guide","title":"Related pigment guide","paragraphs":["For more on this topic, see our guide to [kojic acid, arbutin and glabridin](/articles/kojic-acid-alpha-arbutin-glabridin-tyrosinase-inhibitors)."]},
     {
       id: "cluster-navigation",
       title: "Explore the Actives & Barrier Rehabilitation Series",
