@@ -5,10 +5,11 @@ import { medicalNotice } from "@/data/editorial";
 
 import { listArticles } from "@/features/journal.functions";
 
-const collections = ["Microneedling", "Laser Hair Removal", "Chemical Peels & Melasma", "Prescription Actives & Barrier"] as const;
+const collections = ["Microneedling", "Laser Hair Removal", "Chemical Peels & Melasma", "Prescription Actives & Barrier", "Injectables, Skin Boosters & Biostimulation"] as const;
 const allTopics = "All topics";
 
 function displayTopic(topic: string) {
+  if (/injectables|bio-remodelling|polynucleotides|skin boosters|neuromodulators|complications & reversal|biostimulators|regenerative aesthetics/i.test(topic)) return collections[4];
   if (/barrier|prescription actives|skin cycling/i.test(topic)) return collections[3];
   switch (topic) {
     case "Chemical Peels":
