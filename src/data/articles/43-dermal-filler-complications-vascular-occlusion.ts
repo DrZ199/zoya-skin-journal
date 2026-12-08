@@ -96,7 +96,8 @@ const article: Article = {
       "The most devastating complication of facial filler injection is retrograde arterial embolization causing central retinal artery occlusion (CRAO). If high injection pressure in the glabella, nose, or forehead forces filler backwards through the supratrochlear or angular arteries against systemic pressure into the ophthalmic artery, the embolus can lodge in the central retinal artery.",
       "**Emergency Actions for Sudden Visual Disturbance**:\n- The human retina suffers permanent, irreversible ischemic damage within **90 minutes** of complete arterial occlusion.\n- Call emergency medical services immediately for direct transfer to an ophthalmic hospital emergency unit.\n- Emergency measures performed by specialized ophthalmologists include retrobulbar hyaluronidase injection into the orbital apex, anterior chamber paracentesis to lower intraocular pressure, ocular massage, and sublingual nitrates."
     ]
-  }
+  },
+{"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Profhilo vs dermal fillers](/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide) · [Radiesse vs Sculptra](/articles/radiesse-vs-sculptra-biostimulator-collagen-guide)"]}
 ],
   faqs: [
     {
