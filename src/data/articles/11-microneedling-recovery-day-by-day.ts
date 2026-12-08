@@ -9,7 +9,8 @@ import {
 const article: Article = {
   slug: "microneedling-recovery-day-by-day",
   title: "Microneedling Healing Stages: Day-by-Day Visual Recovery Guide",
-  seoTitle: "Microneedling Recovery Day by Day: Days 1–7",
+  seoTitle: "Microneedling Recovery Day by Day: Healing Stages",
+  directAnswerHeading: "Microneedling healing stages from day 1 to day 7",
   excerpt: "See what to expect on days 1–7 after microneedling, including redness, swelling and flaking. Learn when to resume skincare and when to seek help.",
   topic: "Microneedling",
     image: "/images/journal/microneedling-recovery-day-by-day.webp",
@@ -25,14 +26,19 @@ const article: Article = {
     directAnswer: "After microneedling, temporary redness, warmth, swelling and tightness may occur during the first few days, followed by mild dryness or flaking. Symptoms should generally improve rather than intensify. Recovery varies with treatment intensity and phototype; spreading redness, increasing pain, discharge or fever requires prompt medical assessment.",
     decisionRows: [
   {
-    "concern": "Day one",
+    "concern": "Day 1",
     "typicalPlan": "Observe warmth and swelling",
     "clinicalNote": "Should trend toward improvement"
   },
   {
-    "concern": "Days two to three",
+    "concern": "Days 2–3",
     "typicalPlan": "Monitor dryness or flakes",
     "clinicalNote": "Do not pick"
+  },
+  {
+    "concern": "Days 4–7",
+    "typicalPlan": "Check that warmth and tenderness are easing",
+    "clinicalNote": "Follow your clinic’s plan for restarting products"
   },
   {
     "concern": "Worsening symptoms",
@@ -68,7 +74,7 @@ const article: Article = {
     {"id":"quick-planning","title":"What to check on day 7","paragraphs":["Compare how the area feels today with earlier in the week. If warmth and tenderness are easing, follow your clinic’s plan for restarting products. Increasing pain, spreading warmth or discharge needs prompt assessment."]},
   {
     "id": "clinical-1",
-    "title": "Day one: notice warmth, tightness and the overall trend",
+    "title": "Day 1: notice warmth, tightness and the overall trend",
     "paragraphs": [
       "Skin may feel warm or tight after a professional microneedling session. Small areas of swelling, temporary redness and pinpoint bleeding can occur. Redness can be less obvious in deeper skin tones, where the area may look darker or feel warmer and more tender. Compare how your skin feels with how it felt earlier that day. Mild warmth that gradually eases fits a common recovery pattern. Escalating pain, a sharply worsening patch or persistent bleeding deserves a call to the clinic.",
       "Ask before leaving when to wash the area, what products the clinician permits and whom to contact outside office hours. Different devices, treatment depths and sites can come with different instructions. Keep hands off the treated skin and avoid pressure from a tight mask or headband where possible. If cleansing is allowed, use clean hands and lukewarm water, and pat dry without rubbing. When the clinician allows a moisturiser, use one you already tolerate. Avoid trying several new products because that makes it difficult to identify the cause of irritation.",
@@ -77,7 +83,7 @@ const article: Article = {
   },
   {
     "id": "clinical-2",
-    "title": "Days two and three: dryness, mild swelling and overnight changes",
+    "title": "Days 2–3: dryness, mild swelling and overnight changes",
     "paragraphs": [
       "Some people look and feel near baseline after a day or two. Others notice dry patches, a little roughness or fine flaking. The treated area should generally feel less hot and less sore as time passes. Take one photograph under the same lighting each day if you are unsure about colour. Compare a warm patch with nearby untreated skin by how it feels, and note whether it is spreading. Increasing warmth or tenderness can be easier to detect than redness in melanin-rich skin.",
       "Let flakes detach on their own. Pulling at the edges can leave raw spots and trigger dark marks. Pause cleansing brushes, scrubs and exfoliating pads. If the skin tolerates washing, keep it brief and avoid working a cloth across the surface. When moisturiser is permitted, use a thin layer of a plain fragrance-free product. If it stings persistently, stop applying it and call the clinic if discomfort continues or the area becomes more inflamed.",
@@ -86,7 +92,7 @@ const article: Article = {
   },
   {
     "id": "clinical-3",
-    "title": "Days four to seven: resume products based on healing",
+    "title": "Days 4–7: resume products based on healing",
     "paragraphs": [
       "| What you notice | What it may mean | What to do |\n| --- | --- | --- |\n| Less warmth and swelling each day | Common recovery pattern | Continue gentle care and follow clinic instructions. |\n| Mild flakes over otherwise comfortable skin | Dryness and surface shedding | Leave flakes alone and use an approved moisturiser. |\n| Flat marks becoming darker after redness fades | Possible post-inflammatory pigment change | Protect from sun and ask the clinic to review if it persists or spreads. |\n| Increasing pain, spreading warmth, pus or blisters | Possible complication | Seek prompt medical assessment. |",
       "Return to your usual products one at a time when the skin has settled and the clinic approves. Start with products that were well tolerated before treatment, such as a plain cleanser and moisturiser. If prescribed tretinoin or other actives are part of your usual regimen, ask when to restart them. A calendar alone cannot tell you whether your skin is ready. Burning with water, raw patches and tenderness with gentle touch are reasons to hold off and seek advice if they persist.",
