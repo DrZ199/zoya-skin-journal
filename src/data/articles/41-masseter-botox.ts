@@ -10,10 +10,10 @@ const article: Article = {
   excerpt: "A clinical guide to masseter neuromodulation for jawline narrowing, clenching, and TMJ relief. Understand dosing, anatomical boundaries, risorius protection, and paradoxical bulging management.",
   topic: "Neuromodulators & Facial Contouring",
   category: "Injectables & Skin Boosters",
-  image: "/images/journal/IMG_6296.jpeg",
-  imageAlt: "Clinical facial marking of the masseter safety quadrant and mandibular border",
-  imageWidth: 1376,
-  imageHeight: 768,
+  image: "/images/journal/IMG_6306.jpeg",
+  imageAlt: "Illustrative jawline portrait with decorative geometric overlay",
+  imageWidth: 1344,
+  imageHeight: 756,
   readMinutes: 11,
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
@@ -99,7 +99,8 @@ const article: Article = {
         "**Ideal Candidates**:\n- Patients with confirmed prominent masseter bulk on active clenching (palpable muscle volume exceeding 1.5 cm on forced bite).\n- Chronic sufferers of bruxism, jaw clenching, TMJ myofascial pain, or related tension headaches.\n- Patients with firm cutaneous elasticity and good midface bony projection who desire lower-face tapering.",
         "**Patients Who Require Caution or Alternatives**:\n- **Prominent Parotid Gland Enlargement**: If lower-face fullness is driven by parotid sialomegaly (enlarged salivary glands) rather than muscle, masseter Botox will not resolve the fullness.\n- **Lower-Face Subcutaneous Fat (Adiposity)**: If fullness is primarily adipose tissue rather than muscle bulk, dietary adjustments or targeted fat-dissolving therapies are appropriate before neurotoxin.\n- **Sunken Submalar Cheeks**: In patients with hollow cheeks, slimming the masseter can create a skeletal, overly gaunt appearance.\n- **Absolute Contraindications**: Myasthenia gravis, Lambert-Eaton syndrome, ALS, active infection at the injection site, and pregnancy or breastfeeding."
       ]
-    }
+    },
+    {"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Baby Botox](/articles/baby-botox-preventive-neuromodulation-dosing-guide) · [Profhilo vs dermal fillers](/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide)"]}
   ],
   faqs: [
     {
