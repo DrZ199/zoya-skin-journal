@@ -52,6 +52,14 @@ import barrierVsPerioralDermatitis from "@/data/articles/36-damaged-barrier-vs-p
 
 import skinCyclingProtocol from "@/data/articles/37-skin-cycling-sensitive-melanin-rich-skin";
 
+import cluster5Article0 from "@/data/articles/38-profhilo-vs-dermal-fillers";
+import cluster5Article1 from "@/data/articles/39-polynucleotides-under-eyes";
+import cluster5Article2 from "@/data/articles/40-skin-boosters-compared";
+import cluster5Article3 from "@/data/articles/41-masseter-botox";
+import cluster5Article4 from "@/data/articles/42-baby-botox-preventive-neuromodulation";
+import cluster5Article5 from "@/data/articles/43-dermal-filler-complications-vascular-occlusion";
+import cluster5Article6 from "@/data/articles/44-biostimulators-radiesse-vs-sculptra";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -137,7 +145,14 @@ export const articles: Article[] = [
   winterSmogBarrier,
   barrierVsPerioralDermatitis,
   skinCyclingProtocol,
-].map((article) => ({ ...article, reviewedDate: "December 7, 2026" }));
+  cluster5Article0,
+  cluster5Article1,
+  cluster5Article2,
+  cluster5Article3,
+  cluster5Article4,
+  cluster5Article5,
+  cluster5Article6,
+].map((article) => ({ ...article, reviewedDate: article.reviewedDate ?? "December 7, 2026" }));
 
 export const conditions = [
   {
