@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Check, Beaker, ScanLine } from "lucide-react";
+import { ArrowRight, Check, Beaker, Pause, Play, ScanLine } from "lucide-react";
+import { useEffect, useState } from "react";
+import physicianPortrait from "@/assets/718fc302-8089-4676-bf91-f2db44295b76.jpeg";
 import portraitCover from "@/assets/home-cover-portrait.webp";
 import { DrZoyaPortrait } from "@/components/dr-zoya-portrait";
 import { ArticleCard } from "@/components/editorial";
@@ -34,6 +36,75 @@ export const Route = createFileRoute("/")({
   component: HomePage,
 });
 
+const heroImages = [
+  { src: portraitCover, label: "Skin in natural light", alt: "Natural skin in soft window light" },
+  { src: physicianPortrait, label: "Dr. Zoya Arshad", alt: "Dr. Zoya Arshad", position: "50% 30%" },
+  { src: "/images/journal/IMG_6297.jpeg", label: "Skin barrier care", alt: "" },
+];
+
+function HeroImageSequence() {
+  const [active, setActive] = useState(0);
+  const [playing, setPlaying] = useState(true);
+  const [canAnimate, setCanAnimate] = useState(false);
+
+  useEffect(() => {
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const update = () => setCanAnimate(!motion.matches && !document.hidden);
+    update();
+    motion.addEventListener("change", update);
+    document.addEventListener("visibilitychange", update);
+    return () => {
+      motion.removeEventListener("change", update);
+      document.removeEventListener("visibilitychange", update);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!playing || !canAnimate) return;
+    const timer = window.setInterval(() => {
+      setActive((previous) => (previous + 1) % heroImages.length);
+    }, 6000);
+    return () => window.clearInterval(timer);
+  }, [playing, canAnimate]);
+
+  return (
+    <div className="ph-hero-photo" role="group" aria-label="Homepage images">
+      {heroImages.map((image, index) => (
+        <img
+          key={image.src}
+          src={image.src}
+          alt={image.alt}
+          aria-hidden={active !== index}
+          className={active === index ? "is-current" : undefined}
+          style={{ objectPosition: image.position }}
+          fetchPriority={index === 0 ? "high" : "low"}
+          decoding={index === 0 ? "auto" : "async"}
+        />
+      ))}
+      <div className="ph-hero-controls">
+        {heroImages.map((image, index) => (
+          <button
+            key={image.src}
+            type="button"
+            className="ph-hero-step"
+            aria-label={`Image ${index + 1} of ${heroImages.length}: ${image.label}`}
+            aria-pressed={active === index}
+            onClick={() => { setActive(index); setPlaying(false); }}
+          />
+        ))}
+        <button
+          type="button"
+          className="ph-hero-play"
+          aria-label={playing ? "Pause image rotation" : "Play image rotation"}
+          onClick={() => setPlaying(!playing)}
+        >
+          {playing ? <Pause size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />}
+        </button>
+      </div>
+    </div>
+  );
+}
+
 function HomePage() {
   const articles = Route.useLoaderData();
   return (
@@ -46,7 +117,7 @@ function HomePage() {
           <div className="ph-actions"><Link to="/consultation" className="ph-button">Request a consultation <ArrowRight size={18} /></Link><Link to="/articles" className="ph-outline">Explore the journal <ArrowRight size={18} /></Link></div>
           <p className="ph-byline">Dr. Zoya Arshad · Aesthetic Physician &amp; Laser Specialist</p>
         </div>
-        <div className="ph-hero-photo"><img src={portraitCover} alt="Natural skin in soft window light" fetchPriority="high" loading="eager" /></div>
+        <HeroImageSequence />
       </section>
       <div className="ph-trust"><Link to="/about/medical-review"><Check size={17} /> Physician-led editorial review</Link><Link to="/about/qualifications"><Check size={17} /> Clinical expertise</Link><Link to="/consultation/process"><Check size={17} /> Online consultations</Link></div>
       <section className="ph-section">
