@@ -10,7 +10,8 @@ import {
 const article: Article = {
     slug: "who-should-not-have-microneedling",
     title: "Who Should Not Get Microneedling? Medical Contraindications Explained",
-    seoTitle: "Who Should Avoid Microneedling? When to Postpone",
+    seoTitle: "Who Should Avoid Microneedling? Contraindications",
+    directAnswerHeading: "When to postpone microneedling or ask for medical clearance",
     excerpt: "Active acne, infection, keloids or medication? Learn when to postpone microneedling and which health conditions or medicines to discuss before booking.",
     topic: microneedlingTopic,
     image: "/images/journal/who-should-not-have-microneedling-clinical.webp",
@@ -72,7 +73,7 @@ const article: Article = {
     sections: [
     {"id":"quick-planning","title":"Preparing for a consultation","paragraphs":["Bring a list of medicines and tell the clinician about previous raised scars, cold sores or delayed healing. If you already have an appointment, ask whether the treatment area needs to be examined first."]},
   {
-    "id": "introduction",
+    "id": "screening-overview",
     "title": "Introduction",
     "paragraphs": [
       "Microneedling is a well-established procedure for acne scars, texture, and fine lines, but it is not appropriate for every person or every skin condition. Because the treatment creates controlled punctures in the skin, certain medical conditions, medications, and skin problems can raise the risk of infection, poor healing, scarring, or pigment changes. This guide explains the main contraindications, the conditions that call for caution, and the questions to bring to your consultation. It is intended to help you prepare, not to replace an assessment by a qualified clinician."
