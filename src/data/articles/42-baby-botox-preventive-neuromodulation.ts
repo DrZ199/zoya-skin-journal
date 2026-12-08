@@ -10,10 +10,10 @@ const article: Article = {
   excerpt: "A clinical guide to preventive neuromodulation. Discover micro-dosing protocols (10–25U), dynamic versus static rhytid biology, frontalis balance, and how to avoid frozen brows.",
   topic: "Neuromodulators & Facial Contouring",
   category: "Injectables & Skin Boosters",
-  image: "/images/journal/IMG_6297.jpeg",
-  imageAlt: "Aesthetic physician marking subtle micro-droplet injection points on the forehead",
-  imageWidth: 1376,
-  imageHeight: 768,
+  image: "/images/journal/IMG_6305.jpeg",
+  imageAlt: "Illustrative forehead portrait with decorative gold markers",
+  imageWidth: 1344,
+  imageHeight: 756,
   readMinutes: 10,
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
@@ -48,81 +48,62 @@ const article: Article = {
     "Micro-dosing results in slightly shorter clinical longevity (2.5 to 3.5 months) compared to standard neurotoxin protocols (3.5 to 5 months) due to reduced receptor blockade.",
     "Precise anatomical placement at least 2 cm superior to the orbital margin is essential to prevent brow heaviness and maintain baseline brow arch elevation."
   ],
-  content: `## The Evolution of Neuromodulation: Why Less Is More
-
-For decades, the dominant aesthetic standard for upper-face neuromodulation prioritized absolute paralysis. High unit volumes (often 20 to 30 units in the glabella, 20 units across the frontalis, and 24 units in the crow's feet) effectively eradicated every trace of superficial movement. However, this total effacement often came at the cost of emotional expressiveness, causing unnatural brow immobility, artificial skin shine, and compensatory over-activation of adjacent facial muscles.
-
-In contemporary clinical aesthetic practice, the paradigm has decisively shifted toward **micro-neuromodulation**, popularly termed "Baby Botox." Rather than freezing muscle complexes, this technique introduces minute, fractional micro-droplets of Botulinum Toxin Type A (OnabotulinumtoxinA, AbobotulinumtoxinA, or IncobotulinumtoxinA) targeted into superficial muscular planes.
-
-The goal of preventive neuromodulation is biomechanical: reduce the peak force of facial skin folding just enough to spare dermal collagen fibers from mechanical breakdown, while preserving natural animation, brow elevation, and micro-expressions.
-
----
-
-## Dynamic Rhytids vs. Static Rhytids: The Cellular Rationale for Prevention
-
-Understanding when to initiate neuromodulator therapy requires distinguishing between two distinct pathophysiological stages of facial wrinkling:
-
-\`\`\`
-Dynamic Skin Folding (Hyperkinetic Phase)
-  ↓ Repetitive mechanical stress breaks dermal elastin & collagen
-Superficial Matrix Micro-Fracture
-  ↓ Fibroblasts fail to bridge the repeating fold
-Permanent Static Rhytid (Established Crease at Rest)
-\`\`\`
-
-1. **Dynamic Rhytids**: These lines appear exclusively during active facial mimetic muscle contraction—such as horizontal forehead folds when raising the eyebrows, vertical '11' lines when furrowing the brow, or radial periorbital crinkles when smiling. At rest, the skin surface remains completely smooth. At this stage, the dermal extracellular matrix (ECM) is structurally intact.
-2. **Static Rhytids**: When dynamic folding repeats thousands of times daily over years, the repeated mechanical stress fractures the underlying collagen and elastin architecture. Dermal fibroblasts along the fold line undergo senescence and downregulate collagen production. The line becomes permanently etched into the skin, visible even when sleeping or completely expressionless.
-
-**The Preventive Window**: Once a static rhytid forms, neurotoxins alone cannot erase it. The toxin can only relax the folding muscle; the physical dermal scar remains visible and requires skin boosters, fractional lasers, or polynucleotides to repair. Baby Botox acts inside the preventive window—typically between ages 24 and 35—softening the repetitive fold to permanently stave off static dermal fracturing.
-
----
-
-## Dosing Architecture: Baby Botox vs. Conventional Therapeutic Dosing
-
-Baby Botox is not an inferior or diluted substance; it utilizes identical pharmaceutical-grade Botulinum Toxin Type A, but distributes significantly lower unit counts across more discrete micro-injection sites:
-
-| Anatomical Muscle Group | Primary Clinical Action | Conventional Dosing (Units) | Baby Botox Micro-Dose (Units) | Injection Depth |
-| :--- | :--- | :--- | :--- | :--- |
-| **Glabella Complex** (*Corrugator Supercilii & Procerus*) | Frowning, vertical '11' lines, brow depression | 20 – 30 U | 8 – 14 U | Deep intramuscular at medial head; superficial at lateral tail |
-| **Frontalis** | Forehead elevation, horizontal surprise lines | 10 – 20 U | 4 – 8 U | Intradermal or superficial intramuscular (>2 cm above brow) |
-| **Lateral Orbicularis Oculi** | Periorbital squinting, radial crow's feet | 12 – 24 U (bilateral) | 6 – 10 U (bilateral) | Very superficial intradermal wheal (subdermal) |
-| **Total Upper-Face Dose** | Comprehensive expression modulation | **42 – 74 U** | **18 – 32 U** | Multi-plane micro-aliquots |
-
----
-
-## Anatomical Precision: Preserving the Frontalis Muscle
-
-The frontalis muscle is the sole elevator of the upper face and eyebrows. Its motor fibers pull the eyebrow upward, opposing the collective downward pull of the brow depressors (corrugators, procerus, and orbicularis oculi). This delicate biomechanical balance explains why inappropriate forehead dosing produces disappointing aesthetic outcomes.
-
-### Avoiding Brow Heaviness (Ptosis)
-When an injector delivers high-dose neurotoxin into the lower third of the frontalis (within 2 cm of the supraorbital rim), the muscle fibers responsible for maintaining resting brow posture are denervated. The patient's eyebrows sink downward, hooding the upper eyelids and creating a fatigued appearance.
-
-In a Baby Botox protocol, micro-aliquots (0.5 to 1.0 unit per injection point) are placed strictly within the mid-to-upper forehead plane, at least 2 to 2.5 cm superior to the orbital margin. This leaves the lower frontalis fibers fully functional, preserving natural brow elevation while smoothing horizontal creases across the upper forehead.
-
-### Preventing the "Spock Eyebrow" (Lateral Brow Cocking)
-If the central frontalis is treated while the lateral fibers are left unmodulated, the untreated lateral muscle fibers overcompensate to pull the outer brow upward, resulting in an unnatural arched appearance. An experienced physician places subtle micro-units (0.5 to 1 unit) into the high lateral frontalis to balance resting muscle tension and ensure symmetrical movement.
-
----
-
-## Longevity and Metabolic Degradation: What Patients Must Expect
-
-A realistic expectation regarding treatment duration is critical for patient satisfaction:
-
-- **Conventional Dosing Duration**: 3.5 to 5 months. High unit doses saturate neuromuscular junctions, requiring an extended timeframe for nerve terminal sprouting and functional synaptic recovery.
-- **Baby Botox Duration**: 2 to 3.5 months. Because fewer SNAP-25 proteins are cleaved within the presynaptic axon terminals, the neuromuscular junctions recover voluntary contractile transmission more rapidly.
-
-Patients who metabolize neurotoxin rapidly—such as high-intensity endurance athletes, individuals with elevated basal metabolic rates, or those taking specific stimulants—may observe functional movement returning closer to the 8-to-10-week mark. Micro-dosing is therefore a deliberate trade-off: **patients exchange extended clinical longevity for complete expressive naturalness and zero downtime**.
-
----
-
-## Clinical Safety and Complication Management
-
-While micro-dosing carries an exceptional safety profile, precise clinical technique remains essential:
-
-1. **Avoid Inadvertent Spread**: Patients must remain upright for at least 4 hours post-procedure and refrain from vigorous cardiovascular exercise, saunas, and firm facial massage for 24 hours to prevent migration of the toxin into the orbit.
-2. **Eyelid Ptosis Risk**: Caused by diffusion of toxin through the orbital septum into the *levator palpebrae superioris*. While extremely rare with micro-dosing, if mild ptosis occurs, it can be managed with prescription alpha-adrenergic agonist ophthalmic drops (such as apraclonidine 0.5% or oxymetazoline 0.1%), which stimulate Müller's muscle to elevate the lid by 1 to 2 mm while the neurotoxin gradually clears.
-3. **The 14-Day Review**: Neuromodulators require 10 to 14 days to achieve peak clinical effect. Patients should be reviewed at two weeks post-injection. If slight asymmetry or persistent dynamic movement is observed, precise 1-unit touch-ups can be placed without risking over-treatment.`
-  ,
+  sections: [
+  {
+    "id": "clinical-section-1",
+    "title": "The Evolution of Neuromodulation: Why Less Is More",
+    "paragraphs": [
+      "For decades, the dominant aesthetic standard for upper-face neuromodulation prioritized absolute paralysis. High unit volumes (often 20 to 30 units in the glabella, 20 units across the frontalis, and 24 units in the crow's feet) effectively eradicated every trace of superficial movement. However, this total effacement often came at the cost of emotional expressiveness, causing unnatural brow immobility, artificial skin shine, and compensatory over-activation of adjacent facial muscles.",
+      "In contemporary clinical aesthetic practice, the paradigm has decisively shifted toward **micro-neuromodulation**, popularly termed \"Baby Botox.\" Rather than freezing muscle complexes, this technique introduces minute, fractional micro-droplets of Botulinum Toxin Type A (OnabotulinumtoxinA, AbobotulinumtoxinA, or IncobotulinumtoxinA) targeted into superficial muscular planes.",
+      "The goal of preventive neuromodulation is biomechanical: reduce the peak force of facial skin folding just enough to spare dermal collagen fibers from mechanical breakdown, while preserving natural animation, brow elevation, and micro-expressions."
+    ]
+  },
+  {
+    "id": "clinical-section-2",
+    "title": "Dynamic Rhytids vs. Static Rhytids: The Cellular Rationale for Prevention",
+    "paragraphs": [
+      "Understanding when to initiate neuromodulator therapy requires distinguishing between two distinct pathophysiological stages of facial wrinkling:",
+      "```\nDynamic Skin Folding (Hyperkinetic Phase)\n  ↓ Repetitive mechanical stress breaks dermal elastin & collagen\nSuperficial Matrix Micro-Fracture\n  ↓ Fibroblasts fail to bridge the repeating fold\nPermanent Static Rhytid (Established Crease at Rest)\n```",
+      "1. **Dynamic Rhytids**: These lines appear exclusively during active facial mimetic muscle contraction—such as horizontal forehead folds when raising the eyebrows, vertical '11' lines when furrowing the brow, or radial periorbital crinkles when smiling. At rest, the skin surface remains completely smooth. At this stage, the dermal extracellular matrix (ECM) is structurally intact.\n2. **Static Rhytids**: When dynamic folding repeats thousands of times daily over years, the repeated mechanical stress fractures the underlying collagen and elastin architecture. Dermal fibroblasts along the fold line undergo senescence and downregulate collagen production. The line becomes permanently etched into the skin, visible even when sleeping or completely expressionless.",
+      "**The Preventive Window**: Once a static rhytid forms, neurotoxins alone cannot erase it. The toxin can only relax the folding muscle; the physical dermal scar remains visible and requires skin boosters, fractional lasers, or polynucleotides to repair. Baby Botox acts inside the preventive window—typically between ages 24 and 35—softening the repetitive fold to permanently stave off static dermal fracturing."
+    ]
+  },
+  {
+    "id": "clinical-section-3",
+    "title": "Dosing Architecture: Baby Botox vs. Conventional Therapeutic Dosing",
+    "paragraphs": [
+      "Baby Botox is not an inferior or diluted substance; it utilizes identical pharmaceutical-grade Botulinum Toxin Type A, but distributes significantly lower unit counts across more discrete micro-injection sites:",
+      "| Anatomical Muscle Group | Primary Clinical Action | Conventional Dosing (Units) | Baby Botox Micro-Dose (Units) | Injection Depth |\n| :--- | :--- | :--- | :--- | :--- |\n| **Glabella Complex** (*Corrugator Supercilii & Procerus*) | Frowning, vertical '11' lines, brow depression | 20 – 30 U | 8 – 14 U | Deep intramuscular at medial head; superficial at lateral tail |\n| **Frontalis** | Forehead elevation, horizontal surprise lines | 10 – 20 U | 4 – 8 U | Intradermal or superficial intramuscular (>2 cm above brow) |\n| **Lateral Orbicularis Oculi** | Periorbital squinting, radial crow's feet | 12 – 24 U (bilateral) | 6 – 10 U (bilateral) | Very superficial intradermal wheal (subdermal) |\n| **Total Upper-Face Dose** | Comprehensive expression modulation | **42 – 74 U** | **18 – 32 U** | Multi-plane micro-aliquots |"
+    ]
+  },
+  {
+    "id": "clinical-section-4",
+    "title": "Anatomical Precision: Preserving the Frontalis Muscle",
+    "paragraphs": [
+      "The frontalis muscle is the sole elevator of the upper face and eyebrows. Its motor fibers pull the eyebrow upward, opposing the collective downward pull of the brow depressors (corrugators, procerus, and orbicularis oculi). This delicate biomechanical balance explains why inappropriate forehead dosing produces disappointing aesthetic outcomes.",
+      "### Avoiding Brow Heaviness (Ptosis)\nWhen an injector delivers high-dose neurotoxin into the lower third of the frontalis (within 2 cm of the supraorbital rim), the muscle fibers responsible for maintaining resting brow posture are denervated. The patient's eyebrows sink downward, hooding the upper eyelids and creating a fatigued appearance.",
+      "In a Baby Botox protocol, micro-aliquots (0.5 to 1.0 unit per injection point) are placed strictly within the mid-to-upper forehead plane, at least 2 to 2.5 cm superior to the orbital margin. This leaves the lower frontalis fibers fully functional, preserving natural brow elevation while smoothing horizontal creases across the upper forehead.",
+      "### Preventing the \"Spock Eyebrow\" (Lateral Brow Cocking)\nIf the central frontalis is treated while the lateral fibers are left unmodulated, the untreated lateral muscle fibers overcompensate to pull the outer brow upward, resulting in an unnatural arched appearance. An experienced physician places subtle micro-units (0.5 to 1 unit) into the high lateral frontalis to balance resting muscle tension and ensure symmetrical movement."
+    ]
+  },
+  {
+    "id": "clinical-section-5",
+    "title": "Longevity and Metabolic Degradation: What Patients Must Expect",
+    "paragraphs": [
+      "A realistic expectation regarding treatment duration is critical for patient satisfaction:",
+      "- **Conventional Dosing Duration**: 3.5 to 5 months. High unit doses saturate neuromuscular junctions, requiring an extended timeframe for nerve terminal sprouting and functional synaptic recovery.\n- **Baby Botox Duration**: 2 to 3.5 months. Because fewer SNAP-25 proteins are cleaved within the presynaptic axon terminals, the neuromuscular junctions recover voluntary contractile transmission more rapidly.",
+      "Patients who metabolize neurotoxin rapidly—such as high-intensity endurance athletes, individuals with elevated basal metabolic rates, or those taking specific stimulants—may observe functional movement returning closer to the 8-to-10-week mark. Micro-dosing is therefore a deliberate trade-off: **patients exchange extended clinical longevity for complete expressive naturalness and zero downtime**."
+    ]
+  },
+  {
+    "id": "clinical-section-6",
+    "title": "Clinical Safety and Complication Management",
+    "paragraphs": [
+      "While micro-dosing carries an exceptional safety profile, precise clinical technique remains essential:",
+      "1. **Avoid Inadvertent Spread**: Patients must remain upright for at least 4 hours post-procedure and refrain from vigorous cardiovascular exercise, saunas, and firm facial massage for 24 hours to prevent migration of the toxin into the orbit.\n2. **Eyelid Ptosis Risk**: Caused by diffusion of toxin through the orbital septum into the *levator palpebrae superioris*. While extremely rare with micro-dosing, if mild ptosis occurs, it can be managed with prescription alpha-adrenergic agonist ophthalmic drops (such as apraclonidine 0.5% or oxymetazoline 0.1%), which stimulate Müller's muscle to elevate the lid by 1 to 2 mm while the neurotoxin gradually clears.\n3. **The 14-Day Review**: Neuromodulators require 10 to 14 days to achieve peak clinical effect. Patients should be reviewed at two weeks post-injection. If slight asymmetry or persistent dynamic movement is observed, precise 1-unit touch-ups can be placed without risking over-treatment."
+    ]
+  }
+],
   faqs: [
     {
       question: "At what age should someone begin preventive Baby Botox?",
