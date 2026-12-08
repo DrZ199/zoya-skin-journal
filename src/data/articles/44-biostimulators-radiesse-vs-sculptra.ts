@@ -95,7 +95,8 @@ const article: Article = {
       "### 2. Sculptra's Mandatory \"5-5-5\" Rule\nTo prevent PLLA crystals from clustering during the early fibroblastic phase, patients must perform firm manual massage:\n- **5 minutes per massage session**\n- **5 times daily**\n- **For 5 consecutive days post-procedure**",
       "### 3. Management of Late-Onset Nodules\nIf a non-inflammatory nodule develops:\n- *Early (<4 weeks)*: Vigorous focal massage, disruption with a high-gauge needle, and high-volume saline hydration to disperse crystals.\n- *Late Granulomas (>6 months)*: Intralesional micro-injections of **Triamcinolone Acetonide (TAC, 2.5–10 mg/mL)** combined with **5-Fluorouracil (5-FU, 50 mg/mL)** to suppress localized hyperactive fibroblastic proliferation without causing overlying cutaneous atrophy."
     ]
-  }
+  },
+{"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Profhilo vs dermal fillers](/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide) · [Filler vascular occlusion](/articles/dermal-filler-complications-vascular-occlusion-triage)"]}
 ],
   faqs: [
     {
