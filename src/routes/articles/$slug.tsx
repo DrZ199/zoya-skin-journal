@@ -98,7 +98,7 @@ function EditorialFigure({ fig }: { fig: import("@/data/editorial").ArticleFigur
 
 function articleText(text: string, destinations: ReadonlyMap<string, string>) {
   const emphasis = (value: string, base: number) => value.split(/(\*\*[^*\n]+\*\*)/g).map((part, index) => part.startsWith("**") && part.endsWith("**") ? <strong key={`bold-${base}-${index}`}>{part.slice(2, -2)}</strong> : part);
-  const links = /\[([^\]\n]+)\]\((https:\/\/[^\s)]+|\/(?:articles|conditions|treatments)\/[a-z0-9-]+|\/about|\/consultation)\)/g;
+  const links = /\[([^\]\n]+)\]\((https:\/\/[^\s)]+|\/(?:articles|conditions|treatments)\/[a-z0-9-]+|\/about(?:\/(?:qualifications|medical-review))?|\/consultation(?:\/process)?)\)/g;
   const parts = [];
   let start = 0;
   for (const match of text.matchAll(links)) {

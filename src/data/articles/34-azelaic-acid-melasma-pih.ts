@@ -77,6 +77,7 @@ const article: Article = {
     }
   ],
   sections: [
+    {"id":"related-pigment-guide","title":"Related pigment guide","paragraphs":["For more on this topic, see our guide to [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol)."]},
     {
       id: "mechanism-of-action",
       title: "Cellular Mechanism: Selective Tyrosinase & Mitochondrial Inhibition",

@@ -280,6 +280,11 @@ export const skinConditions: SkinCondition[] = [
       "If pigmentation is spreading rapidly, appears after starting a new medication, or if a single dark patch changes in size, shape, or colour — book a clinical assessment to rule out other causes. Melasma that does not respond to 8–12 weeks of topical management needs a dermatologist's review.",
     relatedTreatments: ["Chemical peels", "Laser resurfacing", "Microneedling"],
     relatedArticleSlugs: [
+      "tranexamic-acid-melasma-dark-spots-protocol",
+      "cysteamine-cream-vs-hydroquinone-melasma-guide",
+      "melasma-mustache-upper-lip-pigmentation-treatment",
+      "hydroquinone-rebound-exogenous-ochronosis-tapering-guide",
+      "dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy",
       "chemical-peels-for-melasma-pigment-protocol",
       "pre-peel-priming-tyrosinase-inhibitors-protocol",
       "chemical-peels-depths-acids-guide",
@@ -455,7 +460,13 @@ export const skinConditions: SkinCondition[] = [
     whenToSeeDoctor:
       "If dark circles appear suddenly, are accompanied by swelling or itching (suggesting allergy), or if one eye is significantly more affected than the other, seek clinical assessment. Sudden periorbital pigmentation can occasionally signal underlying systemic issues that need investigation.",
     relatedTreatments: ["Microneedling"],
-    relatedArticleSlugs: [],
+    relatedArticleSlugs: [
+      "tranexamic-acid-melasma-dark-spots-protocol",
+      "cysteamine-cream-vs-hydroquinone-melasma-guide",
+      "melasma-mustache-upper-lip-pigmentation-treatment",
+      "hydroquinone-rebound-exogenous-ochronosis-tapering-guide",
+      "dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy",
+    ],
   },
   // ───────────────────── ACNE & TEXTURE ─────────────────────
   {

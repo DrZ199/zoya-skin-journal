@@ -10,8 +10,8 @@ const article: Article = {
   excerpt: "A clinical guide to clearing upper lip melasma and shadowing. Understand estrogen receptor density, hair removal trauma, targeted topical actives, and iron oxide photoprotection.",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
-  image: "/images/journal/IMG_6295.jpeg",
-  imageAlt: "Clinical dermatological examination focusing on facial skin pigmentation and targeted dermal analysis",
+  image: "/images/journal/Code_Generated_Image (2).webp",
+  imageAlt: "Side profile illustrating the upper-lip area discussed in the melasma guide",
   imageWidth: 1344,
   imageHeight: 756,
   readMinutes: 10,
@@ -94,7 +94,8 @@ const article: Article = {
       paragraphs: [
         "[Tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol) · [Cysteamine vs hydroquinone](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide) · [Chemical peels for pigmentation](/articles/chemical-peels-pigmentation-brown-skin) · [Damaged skin barrier repair](/articles/damaged-skin-barrier-repair-protocol)"
       ]
-    }
+    },
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [hydroquinone rebound and ochronosis](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   faqs: [
     {

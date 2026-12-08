@@ -43,6 +43,7 @@ const article: Article = {
     "Active exfoliating agents and retinoids must be paused 5–7 days prior to treatment day to safeguard against barrier hot-spotting."
   ],
   sections: [
+    {"id":"related-pigment-guide","title":"Related pigment guide","paragraphs":["For more on this topic, see our guide to [kojic acid, arbutin and glabridin](/articles/kojic-acid-alpha-arbutin-glabridin-tyrosinase-inhibitors)."]},
     {"id":"chemical-peels-cluster","title":"Explore the chemical peels and melasma guides","paragraphs":["- [Chemical peel depths and safety](/articles/chemical-peels-depths-acids-guide)\n- [Chemical peels for melasma](/articles/chemical-peels-for-melasma-pigment-protocol)\n- [Chemical peel burns and pigment changes](/articles/chemical-peel-burns-pih-complications-triage)"]},
     {
       id: "biological-rationale",

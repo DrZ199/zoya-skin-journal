@@ -10,8 +10,8 @@ const article: Article = {
   excerpt: "A clinical guide to managing hydroquinone rebound hyperpigmentation and exogenous ochronosis. Discover cellular tapering schedules, dermoscopic signs, and non-toxic maintenance.",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
-  image: "/images/journal/IMG_6296.jpeg",
-  imageAlt: "Dermatological clinical assessment of facial hyperpigmentation using cross-polarized lighting",
+  image: "/images/journal/Code_Generated_Image (3).webp",
+  imageAlt: "Dermoscopy instrument beside a cream jar illustrating hydroquinone-associated ochronosis assessment",
   imageWidth: 1344,
   imageHeight: 756,
   readMinutes: 11,
@@ -99,7 +99,8 @@ const article: Article = {
       paragraphs: [
         "[Cysteamine cream vs hydroquinone](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide) · [Topical steroid damaged skin recovery](/articles/topical-steroid-damaged-skin-recovery-protocol) · [Tranexamic acid for dark spots](/articles/tranexamic-acid-melasma-dark-spots-protocol) · [Damaged skin barrier repair](/articles/damaged-skin-barrier-repair-protocol)"
       ]
-    }
+    },
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [kojic acid, arbutin and glabridin](/articles/kojic-acid-alpha-arbutin-glabridin-tyrosinase-inhibitors). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   faqs: [
     {
@@ -120,6 +121,7 @@ const article: Article = {
     }
   ],
   references: [
+    "Ishack S, Lipner SR. Exogenous ochronosis associated with hydroquinone: a systematic review. PMID: 34486734.",
     "1. Kramer, K. E., Lopez, A., & Sanchez, M. (2018). 'Exogenous Ochronosis: A Comprehensive Review of Pathogenesis, Clinical Presentation, and Treatment Options.' Journal of Clinical and Aesthetic Dermatology, 11(8), 31-39.",
     "2. Simmons, B. J., Griffith, R. D., Bray, F. N., & Falto-Aizpurua, L. A. (2015). 'Exogenous ochronosis: a review.' Journal of the European Academy of Dermatology and Venereology, 29(11), 2091-2104.",
     "3. Charlín, R., Barcaui, C. B., Kac, B. K., et al. (2008). 'Hydroquinone-induced exogenous ochronosis: a dermatoscopic approach.' Journal of the American Academy of Dermatology, 59(5), S105-S107.",

@@ -10,8 +10,8 @@ const article: Article = {
   excerpt: "A clinical analysis of tranexamic acid (TXA) for resistant melasma and post-inflammatory hyperpigmentation. Explore plasminogen inhibition, oral vs topical efficacy, and safety screening.",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
-  image: "/images/journal/IMG_6293.jpeg",
-  imageAlt: "Clinical dermatological dropper bottle with amber glass formulation beside raw active ingredients",
+  image: "/images/journal/Code_Generated_Image.webp",
+  imageAlt: "Dropper bottle illustrating topical tranexamic acid for melasma",
   imageWidth: 1344,
   imageHeight: 756,
   readMinutes: 11,
@@ -98,7 +98,8 @@ const article: Article = {
       paragraphs: [
         "[Cysteamine cream vs hydroquinone](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide) · [The melasma mustache protocol](/articles/melasma-mustache-upper-lip-pigmentation-treatment) · [Azelaic acid for melasma and PIH](/articles/azelaic-acid-for-melasma-pih-clinical-protocol) · [Chemical peels for pigmentation](/articles/chemical-peels-pigmentation-brown-skin)"
       ]
-    }
+    },
+    {"id":"cluster-reading","title":"Related guides and consultation","paragraphs":["Related guides cover [cysteamine and hydroquinone](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide), [upper-lip pigmentation](/articles/melasma-mustache-upper-lip-pigmentation-treatment), [hydroquinone rebound and ochronosis](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide), [kojic acid, arbutin and glabridin](/articles/kojic-acid-alpha-arbutin-glabridin-tyrosinase-inhibitors), [glutathione and skin lightening](/articles/glutathione-skin-lightening-evidence-vs-iv-myths), [dermal and epidermal melasma](/articles/dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy). Browse the [melasma condition guide](/conditions/melasma) for an overview.","Learn about [Dr. Zoya Arshad](/about), her [qualifications](/about/qualifications) and the journal’s [medical review policy](/about/medical-review). For individual guidance, read [how consultations work](/consultation/process) or [request a consultation](/consultation)."]},
   ],
   faqs: [
     {
