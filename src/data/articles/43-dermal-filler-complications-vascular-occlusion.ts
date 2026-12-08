@@ -10,10 +10,10 @@ const article: Article = {
   excerpt: "An essential patient and clinical safety guide on dermal filler vascular compromise. Identify early signs of ischemia, high-risk arterial zones, capillary refill testing, and the DeLorenzi high-dose hyaluronidase reversal protocol.",
   topic: "Safety, Complications & Reversal",
   category: "Injectables & Skin Boosters",
-  image: "/images/journal/IMG_6298.jpeg",
-  imageAlt: "Clinical medical diagram illustrating facial arterial vasculature and danger zones",
-  imageWidth: 1376,
-  imageHeight: 768,
+  image: "/images/journal/IMG_6304.jpeg",
+  imageAlt: "Illustrative emergency treatment supplies beside a facial vascular diagram",
+  imageWidth: 1344,
+  imageHeight: 756,
   readMinutes: 12,
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
@@ -48,112 +48,56 @@ const article: Article = {
     "High-risk anatomical danger zones include the glabella, dorsal nasal bridge, alar base, and nasolabial folds, due to direct anastomoses with the ophthalmic arterial system.",
     "The gold-standard international treatment is the DeLorenzi High-Dose Pulsed Hyaluronidase (HDPH) protocol, infiltrating 500 to 1,500+ IU hourly until perfusion is fully restored."
   ],
-  content: `## What Is Vascular Occlusion? Pathophysiology and Mechanisms
-
-Dermal fillers—predominantly cross-linked hyaluronic acid (HA) hydrogels—are among the most popular non-surgical aesthetic procedures worldwide. When administered by experienced medical practitioners, their safety profile is exceptional. However, **vascular occlusion (VO)** represents the most critical acute medical complication in aesthetic medicine.
-
-Vascular compromise occurs via two primary biological mechanisms:
-
-\`\`\`
-Mechanism 1: Intravascular Embolization (Direct Injection)
-  Cannula or needle enters arterial lumen → HA gel embolus halts downstream flow → Acute Ischemia
-
-Mechanism 2: Extravascular Compression (Indirect Pressure)
-  Excessive bolus volume in closed anatomical space → Capillary bed compressed → Venous Congestion & Hypoxia
-\`\`\`
-
-1. **Intravascular Embolization**: The needle or cannula penetrates the arterial wall, and the operator injects cross-linked HA directly into the vascular lumen. The viscous gel forms an embolus that travels downstream, physically occluding arterioles and capillary beds.
-2. **Extravascular Compression**: High-volume, highly cohesive filler is deposited into a restricted, non-compliant anatomical compartment (such as the rigid pyriform aperture or nasal tip). The excessive tissue pressure compresses thin-walled capillaries and venules, inducing localized ischemia.
-
-Left untreated, uninterrupted ischemia leads to endothelial cell death, microvascular thrombosis, full-thickness cutaneous ulceration, permanent scarring, or in rare cataclysmic instances, irreversible amaurosis (blindness).
-
----
-
-## High-Risk Anatomical Danger Zones
-
-Every area of the human face possesses a unique vascular architecture. However, certain zones carry heightened risk due to terminal branching patterns, rigid compartments, and direct anastomotic pathways connecting external facial arteries to the internal carotid and ophthalmic systems.
-
-\`\`\`
-Internal Carotid System (Brain & Retina)
-  ↑ (Retrograde Flow under High Injection Pressure)
-Ophthalmic Artery
-  ↑
-Supratrochlear & Supraorbital & Dorsal Nasal Arteries
-  ↑ (Direct Anastomoses)
-Angular & Facial Arteries (External Carotid System)
-\`\`\`
-
-| Danger Zone | Primary Vessels at Risk | Anastomotic Danger | Clinical Complication Risk |
-| :--- | :--- | :--- | :--- |
-| **Glabella & Forehead** | Supratrochlear & Supraorbital Arteries | Direct retrograde pathway to Ophthalmic Artery | Highest risk of blindness and central forehead necrosis |
-| **Nose (Dorsum & Alar Base)** | Lateral Nasal Artery & Dorsal Nasal Artery | Direct communication with Angular & Ophthalmic branches | Alar rim necrosis, columella necrosis, ocular infarction |
-| **Nasolabial Fold (Upper Third)** | Angular Artery | Runs deep at alar crease before arborizing superficially | Midface ischemia, lateral alar breakdown, dental pain |
-| **Lips (Vermilion Border & Body)** | Superior & Inferior Labial Arteries | Runs within or posterior to the *orbicularis oris* muscle | Full-thickness lip ulceration, sloughing, mucosal necrosis |
-| **Temples** | Superficial Temporal Artery & Middle Temporal Vein | Deep branches communicate with orbit | Ocular compromise, scalp ischemic necrosis |
-
----
-
-## Diagnosing Vascular Compromise: The Triad of Clinical Signs
-
-Distinguishing between normal post-injection trauma (haematoma, edema) and early vascular occlusion is life-saving. Medical practitioners evaluate three cardinal diagnostic parameters:
-
-### 1. Pain Out of Proportion to Procedure
-Normal filler injection produces mild discomfort, tenderness, or a dull ache that improves within hours. Vascular occlusion typically causes **acute, intense, throbbing, or severe ischemic pain** that radiates across the angiosome. Note: Injections containing local anesthetics (e.g., lidocaine-prefilled syringes) may temporarily mask pain for the first 1 to 2 hours, making visual inspection paramount.
-
-### 2. Cutaneous Color Changes (Blanching to Livedo Reticularis)
-- **Immediate (0–6 Hours)**: The skin appears pale, chalky, or blanched compared to surrounding tissue, resembling localized frostbite.
-- **Subacute (6–48 Hours)**: As deoxygenated blood pools in stagnant venules, the tissue develops **livedo reticularis**—a characteristic dusky, blue-grey, reticulated, or marbled net-like rash.
-- **Late Stage (48–72+ Hours)**: Microvascular breakdown produces pustules, cutaneous breakdown, black eschar formation, and wet or dry necrosis.
-
-### 3. The Capillary Refill Time (CRT) Test
-To confirm microvascular patency, the clinician presses firmly on the affected tissue for 5 seconds to blanch the capillary bed, then releases:
-- **Normal CRT**: Reperfusion occurs within **1 to 2 seconds**.
-- **Ischemic CRT**: Reperfusion is prolonged (**>3 seconds**), sluggish, or completely absent. 
-- *Crucial Diagnostic Pearl*: In venous occlusion or congested pooling, the area may show a paradoxical "flash refill" (<0.5 seconds), where purple blood rushes immediately back into stagnant vessels without true arterial flow.
-
----
-
-## Emergency Treatment Protocol: The DeLorenzi High-Dose Pulsed Hyaluronidase Protocol
-
-When vascular occlusion from a hyaluronic acid filler is suspected, time is tissue. The internationally recognized gold standard for management is the **DeLorenzi High-Dose Pulsed Hyaluronidase (HDPH) Protocol**:
-
-\`\`\`
-Emergency Identification of Vascular Occlusion
-  ↓
-Cease injection immediately; aspirate remaining material
-  ↓
-High-Dose Pulsed Hyaluronidase (500–1,500+ IU)
-  Infiltrate deeply and superficially across the entire affected angiosome
-  ↓
-Vigorous mechanical massage & warm compress (5–10 minutes)
-  ↓
-Evaluate Capillary Refill Time (CRT) at 60 minutes
-  ├─ If CRT < 2s (Normal): Monitor closely, prescribe wound care
-  └─ If CRT > 2s (Sluggish): Repeat 500–1,500 IU Hyaluronidase hourly until perfusion restored
-\`\`\`
-
-### Step-by-Step Clinical Management Protocol
-1. **Immediate Cessation**: Stop injecting at the first indication of blanching or acute pain. Keep the needle/cannula in place momentarily to aspirate if feasible.
-2. **Flooding the Tissue with Hyaluronidase**: Hyaluronidase is an endoglycosidase enzyme that cleaves the beta-1,4-glycosidic bonds of hyaluronic acid, dissolving the obstructive gel within minutes. In an occlusion emergency, clinicians do not perform an allergy skin test; the risk of tissue necrosis vastly outweighs the risk of localized histamine reaction.
-   - Inject **500 to 1,500 units of reconstituted hyaluronidase** directly into the ischemic site, surrounding margins, and the anatomical course of the suspected vessel.
-   - The enzyme passes through intact capillary walls via hydrostatic concentration gradients, breaking down intravascular gel even if the vessel was not directly punctured.
-3. **Repeated Hourly Cycles**: The clinician reassesses capillary refill after 45 to 60 minutes. If sluggish flow persists, another pulse of 500 to 1,500 IU is injected. Cycles repeat until capillary refill normalizes.
-4. **Adjuvant Medical Therapies**:
-   - **Warm Compresses**: Apply gentle heat to promote microvascular vasodilation (never apply ice).
-   - **Oral Antiplatelet Therapy**: Administer oral aspirin (300 mg) to prevent secondary platelet aggregation and thrombosis within the damaged vessel.
-   - **Hyperbaric Oxygen Therapy (HBOT)**: In severe, delayed, or recalcitrant cases, HBOT provides 100% oxygen under pressure to oxygenate tissues independently of hemoglobin supply.
-
----
-
-## Retinal Embolism: The 90-Minute Window for Vision Loss
-
-The most devastating complication of facial filler injection is retrograde arterial embolization causing central retinal artery occlusion (CRAO). If high injection pressure in the glabella, nose, or forehead forces filler backwards through the supratrochlear or angular arteries against systemic pressure into the ophthalmic artery, the embolus can lodge in the central retinal artery.
-
-**Emergency Actions for Sudden Visual Disturbance**:
-- The human retina suffers permanent, irreversible ischemic damage within **90 minutes** of complete arterial occlusion.
-- Call emergency medical services immediately for direct transfer to an ophthalmic hospital emergency unit.
-- Emergency measures performed by specialized ophthalmologists include retrobulbar hyaluronidase injection into the orbital apex, anterior chamber paracentesis to lower intraocular pressure, ocular massage, and sublingual nitrates.`
-  ,
+  sections: [
+  {
+    "id": "clinical-section-1",
+    "title": "What Is Vascular Occlusion? Pathophysiology and Mechanisms",
+    "paragraphs": [
+      "Dermal fillers—predominantly cross-linked hyaluronic acid (HA) hydrogels—are among the most popular non-surgical aesthetic procedures worldwide. When administered by experienced medical practitioners, their safety profile is exceptional. However, **vascular occlusion (VO)** represents the most critical acute medical complication in aesthetic medicine.",
+      "Vascular compromise occurs via two primary biological mechanisms:",
+      "```\nMechanism 1: Intravascular Embolization (Direct Injection)\n  Cannula or needle enters arterial lumen → HA gel embolus halts downstream flow → Acute Ischemia",
+      "Mechanism 2: Extravascular Compression (Indirect Pressure)\n  Excessive bolus volume in closed anatomical space → Capillary bed compressed → Venous Congestion & Hypoxia\n```",
+      "1. **Intravascular Embolization**: The needle or cannula penetrates the arterial wall, and the operator injects cross-linked HA directly into the vascular lumen. The viscous gel forms an embolus that travels downstream, physically occluding arterioles and capillary beds.\n2. **Extravascular Compression**: High-volume, highly cohesive filler is deposited into a restricted, non-compliant anatomical compartment (such as the rigid pyriform aperture or nasal tip). The excessive tissue pressure compresses thin-walled capillaries and venules, inducing localized ischemia.",
+      "Left untreated, uninterrupted ischemia leads to endothelial cell death, microvascular thrombosis, full-thickness cutaneous ulceration, permanent scarring, or in rare cataclysmic instances, irreversible amaurosis (blindness)."
+    ]
+  },
+  {
+    "id": "clinical-section-2",
+    "title": "High-Risk Anatomical Danger Zones",
+    "paragraphs": [
+      "Every area of the human face possesses a unique vascular architecture. However, certain zones carry heightened risk due to terminal branching patterns, rigid compartments, and direct anastomotic pathways connecting external facial arteries to the internal carotid and ophthalmic systems.",
+      "```\nInternal Carotid System (Brain & Retina)\n  ↑ (Retrograde Flow under High Injection Pressure)\nOphthalmic Artery\n  ↑\nSupratrochlear & Supraorbital & Dorsal Nasal Arteries\n  ↑ (Direct Anastomoses)\nAngular & Facial Arteries (External Carotid System)\n```",
+      "| Danger Zone | Primary Vessels at Risk | Anastomotic Danger | Clinical Complication Risk |\n| :--- | :--- | :--- | :--- |\n| **Glabella & Forehead** | Supratrochlear & Supraorbital Arteries | Direct retrograde pathway to Ophthalmic Artery | Highest risk of blindness and central forehead necrosis |\n| **Nose (Dorsum & Alar Base)** | Lateral Nasal Artery & Dorsal Nasal Artery | Direct communication with Angular & Ophthalmic branches | Alar rim necrosis, columella necrosis, ocular infarction |\n| **Nasolabial Fold (Upper Third)** | Angular Artery | Runs deep at alar crease before arborizing superficially | Midface ischemia, lateral alar breakdown, dental pain |\n| **Lips (Vermilion Border & Body)** | Superior & Inferior Labial Arteries | Runs within or posterior to the *orbicularis oris* muscle | Full-thickness lip ulceration, sloughing, mucosal necrosis |\n| **Temples** | Superficial Temporal Artery & Middle Temporal Vein | Deep branches communicate with orbit | Ocular compromise, scalp ischemic necrosis |"
+    ]
+  },
+  {
+    "id": "clinical-section-3",
+    "title": "Diagnosing Vascular Compromise: The Triad of Clinical Signs",
+    "paragraphs": [
+      "Distinguishing between normal post-injection trauma (haematoma, edema) and early vascular occlusion is life-saving. Medical practitioners evaluate three cardinal diagnostic parameters:",
+      "### 1. Pain Out of Proportion to Procedure\nNormal filler injection produces mild discomfort, tenderness, or a dull ache that improves within hours. Vascular occlusion typically causes **acute, intense, throbbing, or severe ischemic pain** that radiates across the angiosome. Note: Injections containing local anesthetics (e.g., lidocaine-prefilled syringes) may temporarily mask pain for the first 1 to 2 hours, making visual inspection paramount.",
+      "### 2. Cutaneous Color Changes (Blanching to Livedo Reticularis)\n- **Immediate (0–6 Hours)**: The skin appears pale, chalky, or blanched compared to surrounding tissue, resembling localized frostbite.\n- **Subacute (6–48 Hours)**: As deoxygenated blood pools in stagnant venules, the tissue develops **livedo reticularis**—a characteristic dusky, blue-grey, reticulated, or marbled net-like rash.\n- **Late Stage (48–72+ Hours)**: Microvascular breakdown produces pustules, cutaneous breakdown, black eschar formation, and wet or dry necrosis.",
+      "### 3. The Capillary Refill Time (CRT) Test\nTo confirm microvascular patency, the clinician presses firmly on the affected tissue for 5 seconds to blanch the capillary bed, then releases:\n- **Normal CRT**: Reperfusion occurs within **1 to 2 seconds**.\n- **Ischemic CRT**: Reperfusion is prolonged (**>3 seconds**), sluggish, or completely absent. \n- *Crucial Diagnostic Pearl*: In venous occlusion or congested pooling, the area may show a paradoxical \"flash refill\" (<0.5 seconds), where purple blood rushes immediately back into stagnant vessels without true arterial flow."
+    ]
+  },
+  {
+    "id": "clinical-section-4",
+    "title": "Emergency Treatment Protocol: The DeLorenzi High-Dose Pulsed Hyaluronidase Protocol",
+    "paragraphs": [
+      "When vascular occlusion from a hyaluronic acid filler is suspected, time is tissue. The internationally recognized gold standard for management is the **DeLorenzi High-Dose Pulsed Hyaluronidase (HDPH) Protocol**:",
+      "```\nEmergency Identification of Vascular Occlusion\n  ↓\nCease injection immediately; aspirate remaining material\n  ↓\nHigh-Dose Pulsed Hyaluronidase (500–1,500+ IU)\n  Infiltrate deeply and superficially across the entire affected angiosome\n  ↓\nVigorous mechanical massage & warm compress (5–10 minutes)\n  ↓\nEvaluate Capillary Refill Time (CRT) at 60 minutes\n  ├─ If CRT < 2s (Normal): Monitor closely, prescribe wound care\n  └─ If CRT > 2s (Sluggish): Repeat 500–1,500 IU Hyaluronidase hourly until perfusion restored\n```",
+      "### Step-by-Step Clinical Management Protocol\n1. **Immediate Cessation**: Stop injecting at the first indication of blanching or acute pain. Keep the needle/cannula in place momentarily to aspirate if feasible.\n2. **Flooding the Tissue with Hyaluronidase**: Hyaluronidase is an endoglycosidase enzyme that cleaves the beta-1,4-glycosidic bonds of hyaluronic acid, dissolving the obstructive gel within minutes. In an occlusion emergency, clinicians do not perform an allergy skin test; the risk of tissue necrosis vastly outweighs the risk of localized histamine reaction.\n   - Inject **500 to 1,500 units of reconstituted hyaluronidase** directly into the ischemic site, surrounding margins, and the anatomical course of the suspected vessel.\n   - The enzyme passes through intact capillary walls via hydrostatic concentration gradients, breaking down intravascular gel even if the vessel was not directly punctured.\n3. **Repeated Hourly Cycles**: The clinician reassesses capillary refill after 45 to 60 minutes. If sluggish flow persists, another pulse of 500 to 1,500 IU is injected. Cycles repeat until capillary refill normalizes.\n4. **Adjuvant Medical Therapies**:\n   - **Warm Compresses**: Apply gentle heat to promote microvascular vasodilation (never apply ice).\n   - **Oral Antiplatelet Therapy**: Administer oral aspirin (300 mg) to prevent secondary platelet aggregation and thrombosis within the damaged vessel.\n   - **Hyperbaric Oxygen Therapy (HBOT)**: In severe, delayed, or recalcitrant cases, HBOT provides 100% oxygen under pressure to oxygenate tissues independently of hemoglobin supply."
+    ]
+  },
+  {
+    "id": "clinical-section-5",
+    "title": "Retinal Embolism: The 90-Minute Window for Vision Loss",
+    "paragraphs": [
+      "The most devastating complication of facial filler injection is retrograde arterial embolization causing central retinal artery occlusion (CRAO). If high injection pressure in the glabella, nose, or forehead forces filler backwards through the supratrochlear or angular arteries against systemic pressure into the ophthalmic artery, the embolus can lodge in the central retinal artery.",
+      "**Emergency Actions for Sudden Visual Disturbance**:\n- The human retina suffers permanent, irreversible ischemic damage within **90 minutes** of complete arterial occlusion.\n- Call emergency medical services immediately for direct transfer to an ophthalmic hospital emergency unit.\n- Emergency measures performed by specialized ophthalmologists include retrobulbar hyaluronidase injection into the orbital apex, anterior chamber paracentesis to lower intraocular pressure, ocular massage, and sublingual nitrates."
+    ]
+  }
+],
   faqs: [
     {
       question: "Can hyaluronidase dissolve fillers that are not made of hyaluronic acid?",
