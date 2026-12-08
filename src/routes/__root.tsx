@@ -14,7 +14,6 @@ import appCss from "../styles.css?url";
 import evolution2Css from "../evolution2.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteFooter, SiteHeader } from "@/components/editorial";
-import { WhatsAppConcierge } from "@/components/whatsapp-concierge";
 
 function NotFoundComponent() {
   return (
@@ -142,7 +141,6 @@ function RootShell({ children }: { children: ReactNode }) {
         <SiteHeader />
         <main id="main-content">{children}</main>
         <SiteFooter />
-        <WhatsAppConcierge />
         <Scripts />
       </body>
     </html>
