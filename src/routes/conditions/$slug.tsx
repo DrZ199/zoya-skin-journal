@@ -84,23 +84,39 @@ function ConditionDetailPage() {
           <ArrowLeft aria-hidden="true" size={16} /> Back to skin library
         </Link>
       </nav>
-      <div className="v3-library-note"><strong>Clinical condition guide</strong><p>Educational information, not an individual diagnosis.</p><Link to="/consultation" className="text-link">Discuss your skin concerns</Link></div>
-
       <ConditionHeader condition={condition} extension={extension} />
-      <ConditionOverview condition={condition} />
-      <WhatToAvoid extension={extension} />
-      <FitzpatrickConsiderations condition={condition} />
-      <DifferentialDiagnosis extension={extension} />
-      <TieredPathway extension={extension} />
-      <KeyTriggers condition={condition} />
-      <InClinicTreatments condition={condition} />
-      <RecommendedModalities condition={condition} />
-      <AtHomeManagement condition={condition} />
-      <WhenToSeeDoctor condition={condition} />
-      <RelatedResources condition={condition} />
-      {!!condition.citations?.length && <ConditionSection title="Sources and further reading">
-        <ul>{condition.citations.map((source) => <li key={source.url}><a className="text-link" href={source.url}>{source.label}</a></li>)}</ul>
-      </ConditionSection>}
+      <div className="condition-guide-layout">
+        <nav className="condition-guide-nav" aria-label="In this guide">
+          <h2>In this guide</h2>
+          <ul>
+            <li><a href="#overview-heading">Overview</a></li>
+            <li><a href="#doctor-heading">When to see a doctor</a></li>
+            <li><a href="#home-care-heading">At-home care</a></li>
+            <li><a href="#avoid-heading">What to avoid</a></li>
+            <li><a href="#clinic-heading">Treatment options</a></li>
+            <li><a href="#differential-heading">Similar conditions</a></li>
+          </ul>
+        </nav>
+
+        <div className="condition-guide-content">
+          <ConditionOverview condition={condition} />
+          <WhenToSeeDoctor condition={condition} />
+          <AtHomeManagement condition={condition} />
+          <WhatToAvoid extension={extension} />
+          <KeyTriggers condition={condition} />
+          <FitzpatrickConsiderations condition={condition} />
+          <InClinicTreatments condition={condition} />
+          <RecommendedModalities condition={condition} />
+          <TieredPathway extension={extension} />
+          <DifferentialDiagnosis extension={extension} />
+          <RelatedResources condition={condition} />
+          {!!condition.citations?.length && (
+            <ConditionSection title="Sources and further reading">
+              <ul>{condition.citations.map((source) => <li key={source.url}><a className="text-link" href={source.url}>{source.label}</a></li>)}</ul>
+            </ConditionSection>
+          )}
+        </div>
+      </div>
       <ConsultationCta condition={condition} />
       <ConditionDisclaimer />
     </div>
@@ -120,10 +136,17 @@ function ConditionHeader({
   return (
     <header className="condition-header">
       <p className="eyebrow">
-        {condition.category} <span aria-hidden="true">·</span> {condition.letter}
+        {condition.category}
       </p>
       <h1 className="condition-title">{condition.name}</h1>
-      <p className="condition-medical-term">{condition.medicalTerm}</p>
+      {condition.medicalTerm.toLowerCase() !== condition.name.toLowerCase() && (
+        <p className="condition-medical-term">{condition.medicalTerm}</p>
+      )}
+      <p className="condition-guide-summary">{condition.shortDescription}</p>
+      <p className="condition-guide-author">
+        <Link to="/about">{conditionsAuthor.name}</Link>
+        <span>Educational information for patients</span>
+      </p>
       <div className="condition-badges">
         {rating && <span
           className={safetyBadgeClass(rating)}
@@ -132,7 +155,6 @@ function ConditionHeader({
           <Shield aria-hidden="true" size={15} />
           {rating}
         </span>}
-        <span className="condition-category-badge">{condition.category}</span>
       </div>
     </header>
   );
@@ -150,7 +172,7 @@ function ConditionOverview({ condition }: { condition: SkinCondition }) {
   return (
     <section className="condition-section condition-overview" aria-labelledby="overview-heading">
       <h2 id="overview-heading" className="condition-section-title">
-        Clinical overview
+        Overview
       </h2>
       <p className="condition-overview-text">{condition.clinicalOverview}</p>
     </section>
@@ -287,7 +309,7 @@ function InClinicTreatments({ condition }: { condition: SkinCondition }) {
 
 function AtHomeManagement({ condition }: { condition: SkinCondition }) {
   return (
-    <ConditionSection title="At-home management">
+    <ConditionSection title="At-home care" headingId="home-care-heading">
       <ul className="condition-bullet-list">
         {condition.atHomeManagement.map((item) => (
           <li key={item}>{item}</li>
@@ -402,16 +424,16 @@ function ConditionDisclaimer() {
 
 function ConditionSection({
   title,
-  highlight = false,
+  headingId,
   children,
 }: {
   title: string;
-  highlight?: boolean;
+  headingId?: string;
   children: ReactNode;
 }) {
   return (
-    <section className={highlight ? "condition-section condition-highlight" : "condition-section"}>
-      <h2 className="condition-section-title">{title}</h2>
+    <section className="condition-section" aria-labelledby={headingId}>
+      <h2 id={headingId} className="condition-section-title">{title}</h2>
       {children}
     </section>
   );
@@ -420,5 +442,5 @@ function ConditionSection({
 function RecommendedModalities({ condition }: { condition: SkinCondition }) {
   const matches = treatmentsData.filter(t => t.conditionsTreated.includes(condition.slug));
   if (!matches.length) return null;
-  return <section className="condition-section"><h2 className="condition-section-title">Recommended Clinical In-Clinic Modalities</h2><p>Options to discuss after diagnosis; suitability is individual.</p><ul className="related-links">{matches.map(t => <li key={t.slug}><Link to="/treatments/$slug" params={{ slug: t.slug }}>{t.name}</Link></li>)}</ul></section>;
+  return <section className="condition-section"><h2 className="condition-section-title">Explore related procedures</h2><p>Options to discuss after diagnosis; suitability is individual.</p><ul className="related-links">{matches.map(t => <li key={t.slug}><Link to="/treatments/$slug" params={{ slug: t.slug }}>{t.name}</Link></li>)}</ul></section>;
 }
