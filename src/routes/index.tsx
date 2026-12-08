@@ -1,7 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Beaker, Pause, Play, ScanLine } from "lucide-react";
 import { useEffect, useState } from "react";
-import physicianPortrait from "@/assets/718fc302-8089-4676-bf91-f2db44295b76.jpeg";
 import portraitCover from "@/assets/home-cover-portrait.webp";
 import { DrZoyaPortrait } from "@/components/dr-zoya-portrait";
 import { ArticleCard } from "@/components/editorial";
@@ -37,9 +36,19 @@ export const Route = createFileRoute("/")({
 });
 
 const heroImages = [
-  { src: portraitCover, label: "Skin in natural light", alt: "Natural skin in soft window light" },
-  { src: physicianPortrait, label: "Dr. Zoya Arshad", alt: "Dr. Zoya Arshad", position: "50% 30%" },
-  { src: "/images/journal/IMG_6297.jpeg", label: "Skin barrier care", alt: "" },
+  { src: portraitCover, label: "Natural skin", alt: "Close-up of natural skin in soft window light", position: "center" },
+  {
+    src: "/images/journal/chemical-peels-depths-acids-guide-hero.webp",
+    label: "Clinical aesthetics",
+    alt: "Amber peel solution bottles beside a brush and ceramic bowl",
+    position: "center",
+  },
+  {
+    src: "/images/journal/IMG_6297.jpeg",
+    label: "Skin barrier care",
+    alt: "Barrier cream on travertine beside a frosted jar and gold spatula",
+    position: "center",
+  },
 ];
 
 function HeroImageSequence() {
