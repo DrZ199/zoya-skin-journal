@@ -10,10 +10,10 @@ const article: Article = {
   excerpt: "A clinical comparative audit of micro-crosslinked hyaluronic acid skin boosters versus hybrid bio-remodellers. Compare NASHA, VYCROSS, and NAHYCO technologies for hydration, elasticity, and dermal density.",
   topic: "Skin Boosters & Dermal Hydration",
   category: "Injectables & Skin Boosters",
-  image: "/images/journal/IMG_6295.jpeg",
-  imageAlt: "Clinical mesotherapy syringe and micro-injection grid for dermal skin booster therapy",
-  imageWidth: 1376,
-  imageHeight: 768,
+  image: "/images/journal/IMG_6307.jpeg",
+  imageAlt: "Three unbranded injectable vials and syringes on frosted glass",
+  imageWidth: 1344,
+  imageHeight: 756,
   readMinutes: 10,
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
@@ -101,7 +101,8 @@ const article: Article = {
         "3. **Choose Profhilo if**: Your primary concern is mild to moderate cutaneous laxity, 'crepey' sagging in the lower face or neck, and you desire collagen and elastin bio-remodelling without multiple needle puncture marks.",
         "4. **Combination Therapy**: Advanced clinical regimens frequently combine modalities. For example, a patient may receive Profhilo to address midface and neck tissue laxity, followed 4 weeks later by [Restylane Vital Light micro-injections](/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide) or [polynucleotide therapy](/articles/polynucleotides-under-eyes-pdrn-dark-circles-guide) to target persistent periorbital crinkling and tear trough crepiness."
       ]
-    }
+    },
+    {"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Profhilo vs dermal fillers](/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide) · [Polynucleotides under eyes](/articles/polynucleotides-under-eyes-pdrn-dark-circles-guide) · [Radiesse vs Sculptra](/articles/radiesse-vs-sculptra-biostimulator-collagen-guide)"]}
   ],
   faqs: [
     {
