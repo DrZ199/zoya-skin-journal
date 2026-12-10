@@ -68,6 +68,12 @@ import kojicAcidArbutin from "@/data/articles/49-kojic-acid-alpha-arbutin-glabri
 import glutathioneLightening from "@/data/articles/50-glutathione-skin-lightening-evidence-vs-iv-myths";
 import dermalMelasma from "@/data/articles/51-dermal-melasma-vs-epidermal-pigment";
 
+import darkInnerThighs from "@/data/articles/52-dark-inner-thighs-friction-acanthosis";
+import acanthosisNigricansVsDirtyNeck from "@/data/articles/53-acanthosis-nigricans-vs-dirty-neck";
+import glycolicAcidDarkUnderarms from "@/data/articles/54-glycolic-acid-dark-underarms";
+import crepeySkinOnArms from "@/data/articles/55-crepey-skin-on-arms";
+import darkNeckCausesTreatments from "@/data/articles/56-dark-neck-causes-and-treatments";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -99,7 +105,7 @@ export type Article = {
   imageHeight?: number;
   keyTakeaways?: string[];
   directAnswer?: string;
-  decisionRows?: { concern: string; typicalPlan: string; clinicalNote: string }[];
+  decisionRows?: { concern: string; typicalPlan: string; clinicalNote: string; recoveryEstimate?: string; suitablePhototypes?: string }[];
   clinicalWarning?: string;
   faqs?: { question: string; answer: string }[];
   readMinutes: number;
@@ -167,6 +173,11 @@ export const articles: Article[] = [
   kojicAcidArbutin,
   glutathioneLightening,
   dermalMelasma,
+  darkInnerThighs,
+  acanthosisNigricansVsDirtyNeck,
+  glycolicAcidDarkUnderarms,
+  crepeySkinOnArms,
+  darkNeckCausesTreatments,
 ].map((article) => ({ ...article, reviewedDate: article.reviewedDate ?? "December 7, 2026" }));
 
 export const conditions = [
