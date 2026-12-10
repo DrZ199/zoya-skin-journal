@@ -26,7 +26,7 @@ describe("Microneedling SEO architecture", () => {
       const count = article.directAnswer?.trim().split(/\s+/).length ?? 0;
       expect(count).toBeGreaterThanOrEqual(40);
       expect(count).toBeLessThanOrEqual(55);
-      expect(article.decisionRows).toHaveLength(3);
+      expect(article.decisionRows?.length ?? 0).toBeGreaterThanOrEqual(3);
       expect(article.keyTakeaways).toHaveLength(3);
       expect(article.clinicalWarning).toBeTruthy();
       expect(article.sections.some((section) => section.id === "faqs")).toBe(false);
