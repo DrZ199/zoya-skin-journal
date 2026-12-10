@@ -1,0 +1,30 @@
+Dr. Zoya Skin & Aesthetics
+> Evidence-based medical aesthetics, clinical dermatology, and skin of colour journal authored and medically reviewed by Dr. Zoya Arshad, MBBS, RMP, UK Certified Aesthetic Physician, Laser Specialist & Certified Holistic Nutritionist (LUMS).
+
+- Website: https://www.drzoyaskinaesthetics.com
+- Author: Dr. Zoya Arshad (MBBS, RMP)
+- Clinical Focus: High-tier clinical dermatology, Fitzpatrick phototypes III–VI, evidence-based treatments, laser parameters, chemical peels, pigment triage, barrier rehabilitation, and patient education.
+- Consultations: https://www.drzoyaskinaesthetics.com/consultation
+- Full Knowledge Index: https://www.drzoyaskinaesthetics.com/llms-full.txt
+- Canonical Sitemap: https://www.drzoyaskinaesthetics.com/sitemap.xml
+
+Clinical Content Clusters
+- [Microneedling & Collagen Induction](https://www.drzoyaskinaesthetics.com/articles/microneedling-benefits-sessions-recovery-results): Clinical depths, acne scar protocols, aftercare, and safety in dark skin.
+- [Medical Laser Hair Removal](https://www.drzoyaskinaesthetics.com/articles/laser-hair-removal-guide): 1064 nm Nd:YAG safety, paradoxical hypertrichosis, PCOS hirsutism, and complication triage.
+- [Chemical Peels & Resurfacing](https://www.drzoyaskinaesthetics.com/articles/chemical-peels-depths-acids-guide): Acid depths, TCA CROSS, melasma peeling, pre-peel priming, and burn triage.
+- [Prescription Actives & Barrier Rehabilitation](https://www.drzoyaskinaesthetics.com/articles/damaged-skin-barrier-repair-protocol): Steroid-damaged skin, tretinoin purging/sandwiching, azelaic acid, and smog barrier defense.
+- [Injectables & Biostimulators](https://www.drzoyaskinaesthetics.com/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide): Profhilo, PDRN polynucleotides under eyes, masseter Botox, and vascular occlusion emergency protocol.
+- [Advanced Melasma & Modern Pigment Blockers](https://www.drzoyaskinaesthetics.com/articles/tranexamic-acid-melasma-dark-spots-protocol): Tranexamic acid, cysteamine cream, melasma mustache, hydroquinone rebound, and Wood's lamp depth triage.
+- [Body Hyperpigmentation & Acanthosis Nigricans](https://www.drzoyaskinaesthetics.com/articles/dark-inner-thighs-friction-acanthosis-treatment): Inner thigh chafing, insulin resistance vs dirty neck, glycolic underarm safety, and arm skin crepiness.
+
+Primary Condition Guides
+- [Melasma](https://www.drzoyaskinaesthetics.com/conditions/melasma)
+- [Acanthosis Nigricans](https://www.drzoyaskinaesthetics.com/conditions/acanthosis-nigricans)
+- [Post-Inflammatory Hyperpigmentation](https://www.drzoyaskinaesthetics.com/conditions/post-inflammatory-hyperpigmentation)
+- [Atrophic Acne Scars](https://www.drzoyaskinaesthetics.com/conditions/atrophic-acne-scars)
+- [Impaired Skin Barrier](https://www.drzoyaskinaesthetics.com/conditions/impaired-skin-barrier)
+
+Editorial & Medical Authority
+- [About Dr. Zoya Arshad](https://www.drzoyaskinaesthetics.com/about)
+- [Physician Qualifications](https://www.drzoyaskinaesthetics.com/about/qualifications)
+- [Medical Review & Editorial Policy](https://www.drzoyaskinaesthetics.com/about/medical-review)
