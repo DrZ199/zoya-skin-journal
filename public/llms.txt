@@ -9,13 +9,15 @@ Dr. Zoya Skin & Aesthetics
 - Canonical Sitemap: https://www.drzoyaskinaesthetics.com/sitemap.xml
 
 Clinical Content Clusters
-- [Microneedling & Collagen Induction](https://www.drzoyaskinaesthetics.com/articles/microneedling-benefits-sessions-recovery-results): Clinical depths, acne scar protocols, aftercare, and safety in dark skin.
+- [Microneedling & Collagen Induction](https://www.drzoyaskinaesthetics.com/articles/microneedling-the-complete-clinical-guide): Clinical depths, acne scar protocols, aftercare, and safety in dark skin.
 - [Medical Laser Hair Removal](https://www.drzoyaskinaesthetics.com/articles/laser-hair-removal-guide): 1064 nm Nd:YAG safety, paradoxical hypertrichosis, PCOS hirsutism, and complication triage.
 - [Chemical Peels & Resurfacing](https://www.drzoyaskinaesthetics.com/articles/chemical-peels-depths-acids-guide): Acid depths, TCA CROSS, melasma peeling, pre-peel priming, and burn triage.
-- [Prescription Actives & Barrier Rehabilitation](https://www.drzoyaskinaesthetics.com/articles/damaged-skin-barrier-repair-protocol): Steroid-damaged skin, tretinoin purging/sandwiching, azelaic acid, and smog barrier defense.
-- [Injectables & Biostimulators](https://www.drzoyaskinaesthetics.com/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide): Profhilo, PDRN polynucleotides under eyes, masseter Botox, and vascular occlusion emergency protocol.
-- [Advanced Melasma & Modern Pigment Blockers](https://www.drzoyaskinaesthetics.com/articles/tranexamic-acid-melasma-dark-spots-protocol): Tranexamic acid, cysteamine cream, melasma mustache, hydroquinone rebound, and Wood's lamp depth triage.
-- [Body Hyperpigmentation & Acanthosis Nigricans](https://www.drzoyaskinaesthetics.com/articles/dark-inner-thighs-friction-acanthosis-treatment): Inner thigh chafing, insulin resistance vs dirty neck, glycolic underarm safety, and arm skin crepiness.
+- [Prescription Actives & Barrier Rehabilitation](https://www.drzoyaskinaesthetics.com/articles/damaged-skin-barrier-repair): Steroid-damaged skin, tretinoin purging/sandwiching, azelaic acid, and smog barrier defense.
+- [Injectables & Biostimulators](https://www.drzoyaskinaesthetics.com/articles/profhilo-vs-dermal-fillers): Profhilo, PDRN polynucleotides under eyes, masseter Botox, and vascular occlusion emergency protocol.
+- [Advanced Melasma & Modern Pigment Blockers](https://www.drzoyaskinaesthetics.com/articles/tranexamic-acid-melasma-dark-spots): Tranexamic acid, cysteamine cream, melasma mustache, hydroquinone rebound, and Wood's lamp depth triage.
+- [Body Hyperpigmentation & Acanthosis Nigricans](https://www.drzoyaskinaesthetics.com/articles/dark-inner-thighs-friction-acanthosis): Inner thigh chafing, insulin resistance vs dirty neck, glycolic underarm safety, and arm skin crepiness.
+- [Hormonal Acne, Hair Loss & PCOS Dermatology](https://www.drzoyaskinaesthetics.com/articles/pcos-acne-treatment-hormonal-guide): PCOS jawline acne, PIE vs PIH, fungal acne, post-pill rebound, spironolactone, inositol, FPHL, and zinc dosing.
+- [High-Intent Clinical Comparisons & Recovery Guides](https://www.drzoyaskinaesthetics.com/articles/retinal-vs-retinol-difference-strength-guide): Retinal vs retinol, mandelic vs azelaic, strawberry legs, buttock folliculitis, stretch marks, gummy smile Botox, exosomes vs PRP, PRP under-eye swelling, niacinamide breakouts, and fat-dissolving recovery.
 
 Primary Condition Guides
 - [Melasma](https://www.drzoyaskinaesthetics.com/conditions/melasma)

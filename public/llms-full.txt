@@ -12,7 +12,7 @@
 ## Clinical Content Clusters
 
 ### Cluster 1: Microneedling & Collagen Induction
-- URL: https://www.drzoyaskinaesthetics.com/articles/microneedling-benefits-sessions-recovery-results
+- URL: https://www.drzoyaskinaesthetics.com/articles/microneedling-the-complete-clinical-guide
 - Keyword: microneedling benefits
 - Direct answer: Microneedling (collagen induction therapy) uses fine needles to create controlled micro-injuries, triggering neocollagenesis. Most patients need 3–6 sessions spaced 4–6 weeks apart. Recovery takes 1–3 days of redness. Results appear gradually over 3–6 months as collagen remodels. It is one of the safest resurfacing options for Fitzpatrick III–VI skin because it uses mechanical injury without heat.
 - Clinical takeaway: Microneedling is safest for brown skin; pair with PRP for acne scars; SPF 50+ is non-negotiable.
@@ -30,28 +30,34 @@
 - Clinical takeaway: Mandelic > glycolic for brown skin; always prime with tyrosinase inhibitors first.
 
 ### Cluster 4: Prescription Actives & Barrier Rehabilitation
-- URL: https://www.drzoyaskinaesthetics.com/articles/damaged-skin-barrier-repair-protocol
+- URL: https://www.drzoyaskinaesthetics.com/articles/damaged-skin-barrier-repair
 - Keyword: damaged skin barrier repair
 - Direct answer: A damaged skin barrier presents with stinging, tightness, and flaking from transepidermal water loss. Recovery requires stopping all actives (retinoids, acids, vitamin C) for 2–4 weeks and focusing on ceramide-rich barrier repair. Tretinoin purging vs breaking out must be distinguished. The sandwich method (moisturiser-retinoid-moisturiser) builds retinoid tolerance.
 - Clinical takeaway: Stop all actives; ceramide repair first; retinoid sandwich method for tolerance.
 
 ### Cluster 5: Injectables & Biostimulators
-- URL: https://www.drzoyaskinaesthetics.com/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide
+- URL: https://www.drzoyaskinaesthetics.com/articles/profhilo-vs-dermal-fillers
 - Keyword: profhilo vs dermal fillers
 - Direct answer: Profhilo is a hyaluronic acid bio-remodelling treatment that stimulates collagen and elastin without adding volume, unlike traditional dermal fillers. PDRN polynucleotides are used under the eyes for skin quality improvement. Masseter Botox treats jaw slimming and TMJ. Vascular occlusion is a medical emergency requiring immediate hyaluronidase injection.
 - Clinical takeaway: Profhilo remodels; fillers volumise; vascular occlusion needs immediate hyaluronidase.
 
 ### Cluster 6: Advanced Melasma & Modern Pigment Blockers
-- URL: https://www.drzoyaskinaesthetics.com/articles/tranexamic-acid-melasma-dark-spots-protocol
+- URL: https://www.drzoyaskinaesthetics.com/articles/tranexamic-acid-melasma-dark-spots
 - Keyword: tranexamic acid for dark spots
 - Direct answer: Tranexamic acid (oral 250mg twice daily or topical 3–5%) reduces melasma by inhibiting UV-induced plasmin activity. Cysteamine cream is a safer alternative to hydroquinone without rebound risk. Hydroquinone rebound and exogenous ochronosis occur with prolonged unmonitored use. Kojic acid, alpha arbutin, and glabridin are gentle tyrosinase inhibitors for maintenance.
 - Clinical takeaway: Tranexamic acid and cysteamine are safer long-term than hydroquinone; Wood's lamp distinguishes dermal from epidermal melasma.
 
 ### Cluster 7: Body Hyperpigmentation & Acanthosis Nigricans
-- URL: https://www.drzoyaskinaesthetics.com/articles/dark-inner-thighs-friction-acanthosis-treatment
+- URL: https://www.drzoyaskinaesthetics.com/articles/dark-inner-thighs-friction-acanthosis
 - Keyword: dark inner thighs
 - Direct answer: Dark inner thighs stem from mechanical friction (chafing), post-inflammatory hyperpigmentation, or metabolic acanthosis nigricans driven by hyperinsulinaemia. Effective management pairs anti-chafing barrier balms with low-irritation keratolytics (10% lactic acid or 15% azelaic acid), avoiding aggressive scrubs that worsen pigmentary incontinence.
 - Clinical takeaway: Friction is the #1 cause; lactic acid > glycolic for body folds; acanthosis nigricans needs metabolic workup.
+
+### Cluster 8: High-Intent Clinical Comparisons & Recovery Guides
+- URL: https://www.drzoyaskinaesthetics.com/articles/retinal-vs-retinol-difference-strength-guide
+- Keyword: retinal vs retinol
+- Direct answer: Retinaldehyde (retinal) requires only one enzymatic step to become bioactive retinoic acid, while retinol requires two. Retinal works up to 11x faster, has direct antibacterial action against Cutibacterium acnes, and causes less irritation when encapsulated. Other cluster articles cover mandelic vs azelaic acid for sensitive skin, glycolic acid for strawberry legs/KP, buttock folliculitis vs butt acne, chemical peels and lasers for stretch marks, Botox for gummy smile (LLSAN/Yonsei point), exosomes vs PRP for skin and hair, PRP under-eye swelling timeline, niacinamide breakouts (concentration trap), and fat-dissolving injection recovery (deoxycholic acid/Kybella).
+- Clinical takeaway: Retinal > retinol for speed and antibacterial action; mandelic for follicular congestion, azelaic for rosacea/melasma; niacinamide 2-5% is the clinical sweet spot; fat-dissolving swelling is biologically mandatory for macrophage clearance.
 
 ## Primary Condition Guides
 
