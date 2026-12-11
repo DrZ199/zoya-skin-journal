@@ -89,6 +89,17 @@ import rosemaryOilVsMinoxidil from "@/data/articles/69-rosemary-oil-vs-minoxidil
 import prpVsGfcHair from "@/data/articles/70-prp-vs-gfc-hair-loss-therapy";
 import zincForAcne from "@/data/articles/71-zinc-for-hormonal-acne-dosage-forms";
 
+import retinalVsRetinol from "@/data/articles/72-retinal-vs-retinol-difference-strength-guide";
+import mandelicVsAzelaic from "@/data/articles/73-mandelic-acid-vs-azelaic-acid-sensitive-skin";
+import glycolicStrawberryLegs from "@/data/articles/74-glycolic-acid-strawberry-legs-keratosis-pilaris";
+import buttockFolliculitis from "@/data/articles/75-buttock-folliculitis-vs-butt-acne-treatment-guide";
+import stretchMarksPeelsLasers from "@/data/articles/76-chemical-peels-lasers-for-stretch-marks-striae-guide";
+import botoxGummySmile from "@/data/articles/77-botox-for-gummy-smile-llsan-anatomy-dosage";
+import exosomesVsPrp from "@/data/articles/78-exosomes-vs-prp-skin-rejuvenation-hair-loss";
+import prpUnderEyesSwelling from "@/data/articles/79-prp-under-eyes-swelling-timeline-malar-edema";
+import niacinamideBreakouts from "@/data/articles/80-niacinamide-causing-breakouts-concentration-purging-guide";
+import fatDissolvingSwelling from "@/data/articles/81-fat-dissolving-injections-swelling-timeline-safety-guide";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -207,7 +218,17 @@ export const articles: Article[] = [
   rosemaryOilVsMinoxidil,
   prpVsGfcHair,
   zincForAcne,
-].map((article) => ({ ...article, reviewedDate: article.reviewedDate ?? "December 10, 2026" }));
+  retinalVsRetinol,
+  mandelicVsAzelaic,
+  glycolicStrawberryLegs,
+  buttockFolliculitis,
+  stretchMarksPeelsLasers,
+  botoxGummySmile,
+  exosomesVsPrp,
+  prpUnderEyesSwelling,
+  niacinamideBreakouts,
+  fatDissolvingSwelling,
+].map((article) => ({ ...article, reviewedDate: article.reviewedDate ?? "December 12, 2026" }));
 
 export const conditions = [
   {
