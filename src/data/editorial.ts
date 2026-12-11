@@ -74,6 +74,21 @@ import glycolicAcidDarkUnderarms from "@/data/articles/54-glycolic-acid-dark-und
 import crepeySkinOnArms from "@/data/articles/55-crepey-skin-on-arms";
 import darkNeckCausesTreatments from "@/data/articles/56-dark-neck-causes-and-treatments";
 
+import pcosAcneHormonal from "@/data/articles/57-pcos-acne-treatment-hormonal-guide";
+import pieVsPih from "@/data/articles/58-pie-vs-pih-post-acne-marks";
+import fungalAcneVsComedones from "@/data/articles/59-fungal-acne-vs-closed-comedones";
+import postPillAcneRebound from "@/data/articles/60-post-pill-acne-rebound-causes";
+import spironolactonePurge from "@/data/articles/61-spironolactone-purge-breakout-timeline";
+import spearmintTeaAcne from "@/data/articles/62-spearmint-tea-hormonal-acne-evidence";
+import acneCosmeticaScale from "@/data/articles/63-acne-cosmetica-pore-clogging-comedogenic-scale";
+import stressCortisolAcne from "@/data/articles/64-stress-cortisol-acne-gut-skin-axis";
+import inositolPcosAcne from "@/data/articles/65-inositol-for-pcos-acne-dosage-ratio";
+import fphlHairLoss from "@/data/articles/67-female-pattern-hair-loss-fphl-vs-deficiencies";
+import dairyWheyAcne from "@/data/articles/68-dairy-whey-protein-acne-igf1-mTORC1";
+import rosemaryOilVsMinoxidil from "@/data/articles/69-rosemary-oil-vs-minoxidil-hair-loss";
+import prpVsGfcHair from "@/data/articles/70-prp-vs-gfc-hair-loss-therapy";
+import zincForAcne from "@/data/articles/71-zinc-for-hormonal-acne-dosage-forms";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -178,7 +193,21 @@ export const articles: Article[] = [
   glycolicAcidDarkUnderarms,
   crepeySkinOnArms,
   darkNeckCausesTreatments,
-].map((article) => ({ ...article, reviewedDate: article.reviewedDate ?? "December 7, 2026" }));
+  pcosAcneHormonal,
+  pieVsPih,
+  fungalAcneVsComedones,
+  postPillAcneRebound,
+  spironolactonePurge,
+  spearmintTeaAcne,
+  acneCosmeticaScale,
+  stressCortisolAcne,
+  inositolPcosAcne,
+  fphlHairLoss,
+  dairyWheyAcne,
+  rosemaryOilVsMinoxidil,
+  prpVsGfcHair,
+  zincForAcne,
+].map((article) => ({ ...article, reviewedDate: article.reviewedDate ?? "December 10, 2026" }));
 
 export const conditions = [
   {
