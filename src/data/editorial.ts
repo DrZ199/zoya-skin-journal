@@ -148,6 +148,46 @@ export type Article = {
 // Re-export shared constants for backwards compatibility with existing imports
 export { credentials, instagramUrl };
 
+// ─── 8 Clinical Pillars ───
+export const clinicalPillars = [
+  "Microneedling & Collagen Induction",
+  "Medical Laser & Energy Devices",
+  "Chemical Peels & Clinical Resurfacing",
+  "Prescription Actives & Barrier Science",
+  "Injectables, Neuromodulators & Bio-Remodelling",
+  "Melasma, Pigmentation & Body Discolouration",
+  "Hormonal Acne & Clinical Nutrition",
+  "Trichology & Scalp Health",
+] as const;
+
+// Map article number → pillar index (0-based into clinicalPillars)
+const pillarMap: Record<number, number> = {
+  // 1: Microneedling & Collagen Induction
+  1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 10: 0, 11: 0, 12: 0,
+  // 2: Medical Laser & Energy Devices
+  9: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1, 20: 1, 21: 1, 22: 1, 86: 1, 90: 1,
+  // 3: Chemical Peels & Clinical Resurfacing
+  8: 2, 23: 2, 24: 2, 25: 2, 27: 2, 28: 2, 29: 2, 73: 2, 76: 2,
+  // 4: Prescription Actives & Barrier Science
+  30: 3, 31: 3, 32: 3, 33: 3, 34: 3, 35: 3, 36: 3, 37: 3, 72: 3, 80: 3, 87: 3,
+  // 5: Injectables, Neuromodulators & Bio-Remodelling
+  38: 4, 39: 4, 40: 4, 41: 4, 42: 4, 43: 4, 44: 4, 77: 4, 79: 4, 81: 4, 82: 4, 83: 4, 84: 4, 89: 4,
+  // 6: Melasma, Pigmentation & Body Discolouration
+  45: 5, 46: 5, 47: 5, 48: 5, 49: 5, 50: 5, 51: 5, 52: 5, 53: 5, 54: 5, 55: 5, 56: 5, 74: 5, 75: 5, 88: 5,
+  // 7: Hormonal Acne & Clinical Nutrition
+  57: 6, 58: 6, 59: 6, 60: 6, 61: 6, 62: 6, 63: 6, 64: 6, 65: 6, 68: 6, 71: 6, 85: 6,
+  // 8: Trichology & Scalp Health
+  66: 7, 67: 7, 69: 7, 70: 7, 78: 7,
+};
+
+function pillarForSlug(slug: string): string | undefined {
+  const match = slug.match(/^(\d+)/);
+  if (!match) return undefined;
+  const num = parseInt(match[1], 10);
+  const idx = pillarMap[num];
+  return idx !== undefined ? clinicalPillars[idx] : undefined;
+}
+
 export const articles: Article[] = ([
   microneedlingPillar,
   microneedlingAcneScars,
@@ -243,7 +283,8 @@ export const articles: Article[] = ([
   // Normalize non-standard fields (warning, heading/content sections) from batch-generated articles
   const raw = article as Record<string, unknown>;
   const warning = raw["warning"] as { title?: string; description?: string; severity?: string } | undefined;
-  const clinicalWarning = article.clinicalWarning ?? warning?.description;
+  const warningDescription = warning?.description;
+  const clinicalWarning = article.clinicalWarning ?? (typeof warningDescription === "string" ? warningDescription : undefined);
 
   const sections = article.sections.map((s: Record<string, unknown>) => {
     const heading = s["heading"] as string | undefined;
@@ -253,7 +294,7 @@ export const articles: Article[] = ([
         .replace(/[^a-z0-9\s-]/g, "")
         .replace(/\s+/g, "-")
         .replace(/-+/g, "-")
-        .replace(/^-|-$ /g, "");
+        .replace(/^-|-$/g, "");
       const paragraphs = content
         .split(/\n\n/)
         .map((p: string) => p.trim().replace(/^#{1,6}\s+/gm, "**"))
@@ -263,10 +304,16 @@ export const articles: Article[] = ([
     return s as { id: string; title: string; paragraphs: string[]; subsections?: { id: string; title: string; paragraphs: string[] }[]; quote?: string };
   });
 
-  return {
+  // Override category and topic with standardized clinical pillar
+  const pillar = pillarForSlug(article.slug);
+
+  // Build result object, only including clinicalWarning if non-empty (for exactOptionalPropertyTypes)
+  const result: Article = {
     ...article,
     clinicalWarning,
     sections,
+    category: pillar ?? article.category,
+    topic: pillar ?? article.topic,
     reviewedDate: article.reviewedDate ?? "December 12, 2026",
     reviewedBy: article.reviewedBy ?? article.author ?? "Dr. Zoya Arshad",
     reviewedByTitle: article.reviewedByTitle ?? article.authorCredentials ?? credentials,
@@ -274,6 +321,13 @@ export const articles: Article[] = ([
     readingTime: article.readingTime ?? `${article.readMinutes} min read`,
     quickDecisionRows: article.quickDecisionRows ?? article.decisionRows ?? [],
   };
+
+  // Remove clinicalWarning if undefined (satisfies exactOptionalPropertyTypes)
+  if (clinicalWarning === undefined) {
+    delete result.clinicalWarning;
+  }
+
+  return result;
 });
 
 export const conditions = [

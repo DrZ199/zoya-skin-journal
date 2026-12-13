@@ -1,25 +1,18 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { ArticleCard, PageIntro } from "@/components/editorial";
-import { medicalNotice } from "@/data/editorial";
+import { medicalNotice, clinicalPillars } from "@/data/editorial";
 
 import { listArticles } from "@/features/journal.functions";
 
-const collections = ["Microneedling", "Laser Hair Removal", "Chemical Peels & Melasma", "Prescription Actives & Barrier", "Injectables, Skin Boosters & Biostimulation"] as const;
+const collections = clinicalPillars;
 const allTopics = "All topics";
 
 function displayTopic(topic: string) {
-  if (/injectables|bio-remodelling|polynucleotides|skin boosters|neuromodulators|complications & reversal|biostimulators|regenerative aesthetics/i.test(topic)) return collections[4];
-  if (/barrier|prescription actives|skin cycling/i.test(topic)) return collections[3];
-  switch (topic) {
-    case "Chemical Peels":
-    case "Chemical Peels & Resurfacing":
-      return collections[2];
-    case "Laser Hair Reduction":
-      return collections[1];
-    default:
-      return topic;
-  }
+  // The editorial .map() already overrides topic to one of the 8 clinical pillars.
+  // If the topic matches a pillar, return it directly; otherwise fall back to the first pillar.
+  const match = collections.find((c) => c === topic);
+  return match ?? topic;
 }
 
 export const Route = createFileRoute("/articles/")({
@@ -116,8 +109,8 @@ function ArticleLibrary() {
         </span>
       </section>
       {newest.length > 0 && (
-        <section className="journal-shelf" aria-labelledby="newly-published">
-          <h2 id="newly-published">Newly published</h2>
+        <section className="journal-shelf" aria-labelledby="recent-publications">
+          <h2 id="recent-publications">Recent Publications</h2>
           <div className="library-grid">{newest.map((article) => (
             <ArticleCard key={article.slug} article={article} showDate />
           ))}</div>
