@@ -24,7 +24,7 @@ const paths = new Set([
 function internalLinks(article: (typeof articles)[number]) {
   return article.sections.flatMap(({ paragraphs, subsections }) => [
     ...paragraphs, ...subsections?.flatMap((section) => section.paragraphs) ?? [],
-  ]).flatMap((paragraph) => [...paragraph.matchAll(/\]\((\/[^)\s]+)\)/g)].map((match) => match[1].split(/[?#]/)[0]));
+  ]).flatMap((paragraph) => [...paragraph.matchAll(/\]\((\/[^)\s]+)\)/g)]).map((match) => match[1]!.split(/[?#]/)[0]!);
 }
 
 describe("Melasma and pigment blockers cluster", () => {
@@ -62,7 +62,8 @@ describe("Melasma and pigment blockers cluster", () => {
   it("resolves content links and connects the hub, spokes and condition guides", () => {
     for (const article of cluster) {
       const links = internalLinks(article);
-      const destinations = article.slug === slugs[0] ? slugs.slice(1) : [slugs[0]];
+      const hubSlug = slugs[0]!;
+      const destinations = article.slug === hubSlug ? slugs.slice(1) : [hubSlug];
       for (const route of [...requiredRoutes, ...destinations.map((slug) => "/articles/" + slug)]) {
         expect(links, article.slug).toContain(route);
       }
@@ -70,7 +71,12 @@ describe("Melasma and pigment blockers cluster", () => {
     }
     for (const slug of ["melasma", "periorbital-hyperpigmentation"]) {
       const condition = skinConditions.find((entry) => entry.slug === slug);
-      expect(condition?.relatedArticleSlugs).toEqual(expect.arrayContaining([slugs[0], slugs[1], slugs[2], slugs[3], slugs[6]]));
+      const s0 = slugs[0]!;
+      const s1 = slugs[1]!;
+      const s2 = slugs[2]!;
+      const s3 = slugs[3]!;
+      const s6 = slugs[6]!;
+      expect(condition?.relatedArticleSlugs).toEqual(expect.arrayContaining([s0, s1, s2, s3, s6]));
     }
   });
 });
