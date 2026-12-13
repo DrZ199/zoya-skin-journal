@@ -8,8 +8,8 @@ const article: Article = {
   title: "Crepey Skin on Arms (2026) — Elastin Loss, Retinol Body Balms & Injectable Biostimulators",
   seoTitle: "Crepey Skin on Arms: Causes & Clinical Treatments (2026)",
   excerpt: "A clinical guide to reversing crepey skin on the arms and body. Understand dermal elastin fragmentation, high-strength ammonium lactate, encapsulated retinol, and biostimulator protocols.",
-  topic: "Skin health",
-  category: "Prescription Actives & Barrier",
+  topic: "Melasma, Pigmentation & Body Discolouration",
+  category: "Melasma, Pigmentation & Body Discolouration",
   image: "/images/journal/55-crepey-skin-on-arms.jpeg",
   imageAlt: "Amber pump bottle and blunt cannula on a white ceramic tray, with a translucent form behind them.",
   imageWidth: 1376,
@@ -23,24 +23,28 @@ const article: Article = {
     {
       concern: "Mild epidermal crepiness exacerbated by dehydration and dry winter climate",
       typicalPlan: "12% ammonium lactate lotion or 10% urea cream applied daily to damp skin; switch from foaming body soaps to ceramide body wash oils.",
+      clinicalNote: "Humectant keratolytics draw moisture into the stratum corneum while dissolving dead cell cement; safe across all Fitzpatrick phototypes with zero PIH risk.",
       recoveryEstimate: "Surface plumping and texture improvement within 14 to 21 days",
       suitablePhototypes: "All phototypes (I–VI)"
     },
     {
       concern: "Moderate dermal photo-aging, solar elastosis, and fine cross-hatching",
       typicalPlan: "Encapsulated retinol body serum (0.1%–0.3%) 3 nights weekly alternated with lipid barrier balms; broad-spectrum body SPF 50 daily.",
+      clinicalNote: "Retinoids upregulate fibroblast procollagen synthesis but must be introduced gradually in melanin-rich skin to avoid retinoid dermatitis and secondary PIH.",
       recoveryEstimate: "Epidermal thickness and elasticity improve over 12 to 16 weeks",
       suitablePhototypes: "All phototypes"
     },
     {
       concern: "Advanced dermal laxity and structural thinning on inner upper arms",
       typicalPlan: "In-clinic hyper-dilute Radiesse (1:2 to 1:4 dilution) or Sculptra (PLLA) subdermal cannula injection; 2 sessions spaced 8 weeks apart.",
+      clinicalNote: "Biostimulators trigger neocollagenesis without thermal heat, making them safe for Fitzpatrick IV–VI with minimal PIH or scarring risk.",
       recoveryEstimate: "Neocollagenesis and tissue redensification peak between months 3 and 6",
       suitablePhototypes: "All phototypes safely (non-melanogenic modality)"
     },
     {
       concern: "Post-weight-loss redundant skin folding with profound elastosis",
       typicalPlan: "Surgical brachioplasty evaluation for excess skin folds, combined with energy-based microfocused ultrasound (MFU-V) or radiofrequency microneedling.",
+      clinicalNote: "Non-surgical devices cannot retract large volumes of loose tissue; surgical excision is the only effective option for significant skin redundancy.",
       recoveryEstimate: "Surgical recovery 4 to 6 weeks; aesthetic tissue retraction over 6 months",
       suitablePhototypes: "All phototypes"
     }

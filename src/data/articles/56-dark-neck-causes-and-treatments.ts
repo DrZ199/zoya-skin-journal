@@ -8,8 +8,8 @@ const article: Article = {
   title: "Dark Neck (2026) — Friction Melanosis, Acanthosis Nigricans & Medical Solutions",
   seoTitle: "Dark Neck: Causes, Diagnosis & Medical Treatments (2026)",
   excerpt: "A comprehensive clinical guide to diagnosing and treating a dark neck. Compare friction melanosis, metabolic acanthosis nigricans, contact allergies, and evidence-based topical therapies.",
-  topic: "Pigmentation",
-  category: "Prescription Actives & Barrier",
+  topic: "Melasma, Pigmentation & Body Discolouration",
+  category: "Melasma, Pigmentation & Body Discolouration",
   image: "/images/journal/56-dark-neck-causes-and-treatments.jpeg",
   imageAlt: "Side profile showing the natural skin texture of a woman’s neck and jawline beside a frosted dropper bottle.",
   imageWidth: 1376,
@@ -23,24 +23,28 @@ const article: Article = {
     {
       concern: "Symmetric, velvety posterior and lateral neck thickening (acanthosis nigricans)",
       typicalPlan: "Metabolic screening (fasting glucose, insulin, lipid panel); lifestyle insulin sensitisation; nightly 10%–20% urea cream or 0.025% tretinoin cream.",
+      clinicalNote: "Acanthosis nigricans is driven by insulin binding to IGF-1 receptors on keratinocytes; topical treatment alone is insufficient without addressing systemic metabolic dysfunction.",
       recoveryEstimate: "Plaque softening in 4 to 8 weeks; gradual fading over 3 to 6 months",
       suitablePhototypes: "All phototypes (I–VI)"
     },
     {
       concern: "Reticulated brown-grey neck banding caused by heavy chains or stiff collars (friction melanosis)",
       typicalPlan: "Remove mechanical shearing triggers; apply soothing barrier emollients with 5% panthenol and ceramides; introduce 15% azelaic acid nightly.",
+      clinicalNote: "Friction melanosis deposits melanin into the papillary dermis; mechanical trigger elimination is essential before any topical therapy can succeed.",
       recoveryEstimate: "Erythema clears in 14 days; pigment fades over 8 to 12 weeks",
       suitablePhototypes: "Fitzpatrick phototypes III–VI"
     },
     {
       concern: "Spotted pigmentary patches following perfume, cologne, or hair dye use (pigmented contact dermatitis)",
       typicalPlan: "Patch testing to identify culprit allergen (e.g., fragrance mix, paraphenylenediamine); eliminate direct neck spritzing; topical 3% tranexamic acid.",
+      clinicalNote: "Pigmented contact dermatitis requires complete allergen elimination; continued exposure perpetuates chronic inflammation and pigment deposition indefinitely.",
       recoveryEstimate: "12 to 16 weeks following complete allergen elimination",
       suitablePhototypes: "All phototypes"
     },
     {
       concern: "Sudden brown dirt-like plaques in children or teens despite normal bathing",
       typicalPlan: "Clinical 70% isopropyl alcohol wipe test to confirm terra firma-forme dermatosis; in-office alcohol clearing; no ongoing prescriptions required.",
+      clinicalNote: "Terra firma-forme dermatosis is a benign keratinocyte retention disorder that is insoluble in soap and water but lifts instantly with isopropyl alcohol.",
       recoveryEstimate: "Instantaneous complete clearance during consultation",
       suitablePhototypes: "All phototypes"
     }
