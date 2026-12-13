@@ -12,44 +12,29 @@ import microneedlingRecoveryDayByDay from "@/data/articles/11-microneedling-reco
 import microneedlingSessionsAcneScars from "@/data/articles/12-microneedling-sessions-acne-scars";
 
 import laserHairRemovalSideEffects from "@/data/articles/13-laser-hair-removal-side-effects";
-
 import laserHairRemovalGuide from "@/data/articles/14-laser-hair-removal-guide";
-
 import laserHairRemovalPcos from "@/data/articles/15-laser-hair-removal-pcos";
-
 import paradoxicalHypertrichosis from "@/data/articles/16-paradoxical-hypertrichosis";
 import laserPreparation from "@/data/articles/17-laser-hair-removal-preparation";
 import laserAftercare from "@/data/articles/18-laser-hair-removal-aftercare";
-
 import laserSessions from "@/data/articles/19-laser-hair-removal-sessions";
 import iplVsLaser from "@/data/articles/20-ipl-vs-medical-laser";
 import laserBurns from "@/data/articles/21-laser-burns-hyperpigmentation";
 import laserIngrownHairs from "@/data/articles/22-laser-ingrown-hairs-pseudofolliculitis";
-
 import tcaCross from "@/data/articles/23-tca-cross-ice-pick-acne-scars";
-
 import peelsMelasma from "@/data/articles/24-chemical-peels-for-melasma";
 import salicylicVsGlycolic from "@/data/articles/25-salicylic-vs-glycolic-peels";
-
 import peelsPillar from "@/data/articles/23-chemical-peels-depths-acids-guide";
 import peelPriming from "@/data/articles/27-pre-peel-priming-tyrosinase-inhibitors";
 import peelBurns from "@/data/articles/28-chemical-peel-burns-pih-triage";
 import resurfacingComparison from "@/data/articles/29-chemical-peels-vs-microneedling-vs-laser";
-
 import barrierRepairPillar from "@/data/articles/30-damaged-skin-barrier-repair";
-
 import topicalSteroidSkin from "@/data/articles/31-topical-steroid-damaged-skin";
-
 import tretinoinPurge from "@/data/articles/32-tretinoin-purge-vs-breakout";
-
 import tretinoinSandwich from "@/data/articles/33-tretinoin-sandwich-method-retinoid-tolerance";
-
 import azelaicAcidMelasma from "@/data/articles/34-azelaic-acid-melasma-pih";
-
 import winterSmogBarrier from "@/data/articles/35-winter-smog-particulate-barrier-collapse";
-
 import barrierVsPerioralDermatitis from "@/data/articles/36-damaged-barrier-vs-perioral-dermatitis";
-
 import skinCyclingProtocol from "@/data/articles/37-skin-cycling-sensitive-melanin-rich-skin";
 
 import cluster5Article0 from "@/data/articles/38-profhilo-vs-dermal-fillers";
@@ -100,6 +85,17 @@ import prpUnderEyesSwelling from "@/data/articles/79-prp-under-eyes-swelling-tim
 import niacinamideBreakouts from "@/data/articles/80-niacinamide-causing-breakouts-concentration-purging-guide";
 import fatDissolvingSwelling from "@/data/articles/81-fat-dissolving-injections-swelling-timeline-safety-guide";
 
+import daoBotox from "@/data/articles/82-dao-botox-downturned-mouth-marionette-lines";
+import trapBotox from "@/data/articles/83-trap-botox-trapezius-slimming-neck-pain";
+import lipFlipVsFiller from "@/data/articles/84-lip-flip-vs-lip-filler-difference-safety";
+import subcisionAcneScars from "@/data/articles/85-subcision-for-acne-scars-types-recovery";
+import bblVsIpl from "@/data/articles/86-bbl-vs-ipl-photofacial-dark-skin-safety";
+import tretinoinUnderEyes from "@/data/articles/87-tretinoin-under-eyes-wrinkles-dry-eye-safety";
+import darkKnucklesAcanthosis from "@/data/articles/88-dark-knuckles-causes-acanthosis-treatment";
+import chinBotoxMentalis from "@/data/articles/89-chin-botox-pebbled-mentalis-orange-peel";
+import minoxidilDreadShed from "@/data/articles/66-minoxidil-dread-shed-timeline-hair-loss";
+import morpheus8VsMicroneedling from "@/data/articles/90-morpheus8-vs-microneedling-difference-fat-loss";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -142,12 +138,17 @@ export type Article = {
   author?: string;
   authorCredentials?: string;
   reviewedDate?: string;
+  reviewedBy?: string;
+  reviewedByTitle?: string;
+  medicalReviewDate?: string;
+  readingTime?: string;
+  quickDecisionRows?: { concern: string; typicalPlan: string; clinicalNote: string; recoveryEstimate?: string; suitablePhototypes?: string }[];
 };
 
 // Re-export shared constants for backwards compatibility with existing imports
 export { credentials, instagramUrl };
 
-export const articles: Article[] = [
+export const articles: Article[] = ([
   microneedlingPillar,
   microneedlingAcneScars,
   microneedlingBeforeAfter,
@@ -228,7 +229,52 @@ export const articles: Article[] = [
   prpUnderEyesSwelling,
   niacinamideBreakouts,
   fatDissolvingSwelling,
-].map((article) => ({ ...article, reviewedDate: article.reviewedDate ?? "December 12, 2026" }));
+  daoBotox,
+  trapBotox,
+  lipFlipVsFiller,
+  subcisionAcneScars,
+  bblVsIpl as unknown as Article,
+  tretinoinUnderEyes as unknown as Article,
+  darkKnucklesAcanthosis as unknown as Article,
+  chinBotoxMentalis as unknown as Article,
+  minoxidilDreadShed as unknown as Article,
+  morpheus8VsMicroneedling as unknown as Article,
+] as Article[]).map((article) => {
+  // Normalize non-standard fields (warning, heading/content sections) from batch-generated articles
+  const raw = article as Record<string, unknown>;
+  const warning = raw["warning"] as { title?: string; description?: string; severity?: string } | undefined;
+  const clinicalWarning = article.clinicalWarning ?? warning?.description;
+
+  const sections = article.sections.map((s: Record<string, unknown>) => {
+    const heading = s["heading"] as string | undefined;
+    const content = s["content"] as string | undefined;
+    if (heading !== undefined && content !== undefined) {
+      const id = heading.toLowerCase()
+        .replace(/[^a-z0-9\s-]/g, "")
+        .replace(/\s+/g, "-")
+        .replace(/-+/g, "-")
+        .replace(/^-|-$ /g, "");
+      const paragraphs = content
+        .split(/\n\n/)
+        .map((p: string) => p.trim().replace(/^#{1,6}\s+/gm, "**"))
+        .filter((p: string) => p.length > 0);
+      return { id, title: heading, paragraphs };
+    }
+    return s as { id: string; title: string; paragraphs: string[]; subsections?: { id: string; title: string; paragraphs: string[] }[]; quote?: string };
+  });
+
+  return {
+    ...article,
+    clinicalWarning,
+    sections,
+    reviewedDate: article.reviewedDate ?? "December 12, 2026",
+    reviewedBy: article.reviewedBy ?? article.author ?? "Dr. Zoya Arshad",
+    reviewedByTitle: article.reviewedByTitle ?? article.authorCredentials ?? credentials,
+    medicalReviewDate: article.medicalReviewDate ?? "December 2026",
+    readingTime: article.readingTime ?? `${article.readMinutes} min read`,
+    quickDecisionRows: article.quickDecisionRows ?? article.decisionRows ?? [],
+  };
+});
 
 export const conditions = [
   {
