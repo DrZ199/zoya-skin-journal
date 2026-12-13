@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useRef, type ReactElement } from "react";
+import { Fragment, useEffect, useRef, type ReactElement, type ReactNode } from "react";
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, ChevronDown, ShieldAlert, ShieldCheck } from "lucide-react";
 import { ArticleCard, AuthorLine, Eyebrow } from "@/components/editorial";
@@ -96,22 +96,42 @@ function EditorialFigure({ fig }: { fig: import("@/data/editorial").ArticleFigur
   </figure>;
 }
 
+function parseFormatting(value: string, baseIndex: number): ReactNode[] {
+  // Split on **bold** and *italic* and _italic_ tokens
+  const tokenRegex = /(\*\*[^*\n]+\*\*|\*[^*\n]+\*|_[^_\n]+_)/g;
+  return value.split(tokenRegex).map((part, index) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return <strong key={`b-${baseIndex}-${index}`}>{part.slice(2, -2)}</strong>;
+    }
+    if (part.startsWith("*") && part.endsWith("*") && part.length > 2) {
+      return <em key={`i-${baseIndex}-${index}`}>{part.slice(1, -1)}</em>;
+    }
+    if (part.startsWith("_") && part.endsWith("_") && part.length > 2) {
+      return <em key={`u-${baseIndex}-${index}`}>{part.slice(1, -1)}</em>;
+    }
+    return part;
+  });
+}
+
 function articleText(text: string, destinations: ReadonlyMap<string, string>) {
-  const emphasis = (value: string, base: number) => value.split(/(\*\*[^*\n]+\*\*)/g).map((part, index) => part.startsWith("**") && part.endsWith("**") ? <strong key={`bold-${base}-${index}`}>{part.slice(2, -2)}</strong> : part);
+  // Clean up any unclosed heading asterisks at the start of a block
+  const sanitized = text.replace(/^\*{1,3}(?=[A-Z0-9])/gm, "");
+
   const links = /\[([^\]\n]+)\]\((https:\/\/[^\s)]+|\/(?:articles|conditions|treatments)\/[a-z0-9-]+|\/about(?:\/(?:qualifications|medical-review))?|\/consultation(?:\/process)?)\)/g;
-  const parts = [];
+  const parts: ReactNode[] = [];
   let start = 0;
-  for (const match of text.matchAll(links)) {
+
+  for (const match of sanitized.matchAll(links)) {
     const offset = match.index;
     const fullMatch = match[0];
     const label = match[1];
     const href = match[2];
     if (offset === undefined || fullMatch === undefined || label === undefined || href === undefined) continue;
-    parts.push(...emphasis(text.slice(start, offset), start));
+    parts.push(...parseFormatting(sanitized.slice(start, offset), start));
     parts.push(<a key={offset} href={destinations.get(href) ?? href}>{label}</a>);
     start = offset + fullMatch.length;
   }
-  parts.push(...emphasis(text.slice(start), start));
+  parts.push(...parseFormatting(sanitized.slice(start), start));
   return parts;
 }
 
@@ -127,8 +147,8 @@ function articleParagraph(paragraph: string, destinations: ReadonlyMap<string, s
   function flushProse() {
     if (!prose.length) return;
     const key = blocks.length;
-    if (prose.every((line) => line.startsWith("- "))) {
-      blocks.push(<ul key={key}>{prose.map((line, i) => <li key={i}>{articleText(line.slice(2), destinations)}</li>)}</ul>);
+    if (prose.every((line) => line.startsWith("- ") || line.startsWith("* "))) {
+      blocks.push(<ul key={key}>{prose.map((line, i) => <li key={i}>{articleText(line.replace(/^[-*]\s+/, ""), destinations)}</li>)}</ul>);
     } else if (prose.every((line) => /^\d+\. /.test(line))) {
       blocks.push(<ol key={key}>{prose.map((line, i) => <li key={i}>{articleText(line.replace(/^\d+\. /, ""), destinations)}</li>)}</ol>);
     } else {
