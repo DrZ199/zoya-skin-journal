@@ -22,8 +22,8 @@ describe("Cluster 8 — High-Intent Clinical Comparisons & Recovery Guides", () 
     }
   });
 
-  it("brings the total article count to 80", () => {
-    expect(articles.length).toBe(80);
+  it("brings the total article count to 90", () => {
+    expect(articles.length).toBe(90);
   });
 
   it("every cluster 8 article has a directAnswer between 40 and 65 words", () => {
