@@ -96,6 +96,17 @@ import chinBotoxMentalis from "@/data/articles/89-chin-botox-pebbled-mentalis-or
 import minoxidilDreadShed from "@/data/articles/66-minoxidil-dread-shed-timeline-hair-loss";
 import morpheus8VsMicroneedling from "@/data/articles/90-morpheus8-vs-microneedling-difference-fat-loss";
 
+import lipFillerMigration from "@/data/articles/91-lip-filler-migration-causes-dissolving-guide";
+import prpVsPrfUnderEyes from "@/data/articles/92-prp-vs-prf-under-eyes-hair-loss-difference";
+import sebaceousFilamentsVsBlackheads from "@/data/articles/93-sebaceous-filaments-vs-blackheads-extraction";
+import salicylicVsBenzoylPeroxide from "@/data/articles/94-salicylic-acid-vs-benzoyl-peroxide-acne";
+import pdrnSalmonDna from "@/data/articles/95-pdrn-salmon-dna-injections-rejuran-healer";
+import tyndallEffectFiller from "@/data/articles/96-under-eye-tyndall-effect-filler-dissolving";
+import eyelidPtosisApraclonidine from "@/data/articles/97-eyelid-ptosis-after-botox-causes-apraclonidine-treatment";
+import peelFrostingBlanching from "@/data/articles/98-chemical-peel-frosting-levels-blanching-safety-guide";
+import copperPeptidesTretinoin from "@/data/articles/99-copper-peptides-with-tretinoin-layering-safety-guide";
+import azelaicWithTretinoin from "@/data/articles/100-azelaic-acid-with-tretinoin-combination-therapy-guide";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -160,31 +171,27 @@ export const clinicalPillars = [
   "Trichology & Scalp Health",
 ] as const;
 
-// Map article number → pillar index (0-based into clinicalPillars)
-const pillarMap: Record<number, number> = {
-  // 1: Microneedling & Collagen Induction
-  1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 10: 0, 11: 0, 12: 0,
-  // 2: Medical Laser & Energy Devices
-  9: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1, 20: 1, 21: 1, 22: 1, 86: 1, 90: 1,
-  // 3: Chemical Peels & Clinical Resurfacing
-  8: 2, 23: 2, 24: 2, 25: 2, 27: 2, 28: 2, 29: 2, 73: 2, 76: 2,
-  // 4: Prescription Actives & Barrier Science
-  30: 3, 31: 3, 32: 3, 33: 3, 34: 3, 35: 3, 36: 3, 37: 3, 72: 3, 80: 3, 87: 3,
-  // 5: Injectables, Neuromodulators & Bio-Remodelling
-  38: 4, 39: 4, 40: 4, 41: 4, 42: 4, 43: 4, 44: 4, 77: 4, 79: 4, 81: 4, 82: 4, 83: 4, 84: 4, 89: 4,
-  // 6: Melasma, Pigmentation & Body Discolouration
-  45: 5, 46: 5, 47: 5, 48: 5, 49: 5, 50: 5, 51: 5, 52: 5, 53: 5, 54: 5, 55: 5, 56: 5, 74: 5, 75: 5, 88: 5,
-  // 7: Hormonal Acne & Clinical Nutrition
-  57: 6, 58: 6, 59: 6, 60: 6, 61: 6, 62: 6, 63: 6, 64: 6, 65: 6, 68: 6, 71: 6, 85: 6,
-  // 8: Trichology & Scalp Health
-  66: 7, 67: 7, 69: 7, 70: 7, 78: 7,
+// Cluster 10 (articles 91-100): map slug → clinical pillar index (0-based into clinicalPillars).
+// Keyed by slug (not file-number) because the published slug has no numeric prefix.
+const cluster10Pillar: Record<string, number> = {
+  // Injectables, Neuromodulators & Bio-Remodelling
+  "lip-filler-migration-causes-dissolving-guide": 4,
+  "prp-vs-prf-under-eyes-hair-loss-difference": 4,
+  "pdrn-salmon-dna-injections-rejuran-healer": 4,
+  "under-eye-tyndall-effect-filler-dissolving": 4,
+  "eyelid-ptosis-after-botox-causes-apraclonidine-treatment": 4,
+  // Prescription Actives & Barrier Science
+  "sebaceous-filaments-vs-blackheads-extraction": 3,
+  "copper-peptides-with-tretinoin-layering-safety-guide": 3,
+  "azelaic-acid-with-tretinoin-combination-therapy-guide": 3,
+  // Hormonal Acne & Clinical Nutrition
+  "salicylic-acid-vs-benzoyl-peroxide-acne": 6,
+  // Chemical Peels & Clinical Resurfacing
+  "chemical-peel-frosting-levels-blanching-safety-guide": 2,
 };
 
 function pillarForSlug(slug: string): string | undefined {
-  const match = slug.match(/^(\d+)/);
-  if (!match) return undefined;
-  const num = parseInt(match[1], 10);
-  const idx = pillarMap[num];
+  const idx = cluster10Pillar[slug];
   return idx !== undefined ? clinicalPillars[idx] : undefined;
 }
 
@@ -279,12 +286,26 @@ export const articles: Article[] = ([
   chinBotoxMentalis as unknown as Article,
   minoxidilDreadShed as unknown as Article,
   morpheus8VsMicroneedling as unknown as Article,
+  lipFillerMigration as unknown as Article,
+  prpVsPrfUnderEyes as unknown as Article,
+  sebaceousFilamentsVsBlackheads as unknown as Article,
+  salicylicVsBenzoylPeroxide as unknown as Article,
+  pdrnSalmonDna as unknown as Article,
+  tyndallEffectFiller as unknown as Article,
+  eyelidPtosisApraclonidine as unknown as Article,
+  peelFrostingBlanching as unknown as Article,
+  copperPeptidesTretinoin as unknown as Article,
+  azelaicWithTretinoin as unknown as Article,
 ] as Article[]).map((article) => {
-  // Normalize non-standard fields (warning, heading/content sections) from batch-generated articles
+  // Normalize non-standard fields (warning, warningSigns, heading/content sections) from batch-generated articles
   const raw = article as Record<string, unknown>;
   const warning = raw["warning"] as { title?: string; description?: string; severity?: string } | undefined;
+  const warningSigns = raw["warningSigns"] as { generalGuidance?: string } | undefined;
   const warningDescription = warning?.description;
-  const clinicalWarning = article.clinicalWarning ?? (typeof warningDescription === "string" ? warningDescription : undefined);
+  const warningSignsGuidance = warningSigns?.generalGuidance;
+  const clinicalWarning = article.clinicalWarning
+    ?? (typeof warningDescription === "string" ? warningDescription : undefined)
+    ?? (typeof warningSignsGuidance === "string" ? warningSignsGuidance : undefined);
 
   const sections = article.sections.map((s: Record<string, unknown>) => {
     const heading = s["heading"] as string | undefined;
@@ -304,7 +325,7 @@ export const articles: Article[] = ([
     return s as { id: string; title: string; paragraphs: string[]; subsections?: { id: string; title: string; paragraphs: string[] }[]; quote?: string };
   });
 
-  // Override category and topic with standardized clinical pillar
+  // Override category and topic with the standardized clinical pillar
   const pillar = pillarForSlug(article.slug);
 
   // Build result object, only including clinicalWarning if non-empty (for exactOptionalPropertyTypes)
