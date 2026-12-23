@@ -1,9 +1,12 @@
-import type { Article } from "@/data/editorial";
+import type { ArticleInput as Article } from "@/data/editorial";
 import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
   authorCredentials: credentials,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: credentials,
+  status: "published",
   slug: "exogenous-ochronosis-hydroquinone-damage-stages-reversal",
   title: "Exogenous Ochronosis from Hydroquinone: Stages, Bleaching Cream Damage & Medical Reversal (2026)",
   seoTitle: "Exogenous Ochronosis: Signs, Hydroquinone Damage & Treatment",
@@ -139,7 +142,9 @@ The cornerstone of physical clearance is **selective photothermolysis** using ph
 ### Step 4: Medical Systemic & Topical Support
 * **Oral Tranexamic Acid (250 mg BID):** Down-regulates UV-induced plasmin activity and mast cell degranulation, dramatically reducing background dermal erythema and concurrent melasma activity.
 * **Topical Cysteamine (5%):** A physiological aminothiol that inhibits tyrosinase through copper chelation and increases intracellular glutathione without acting through the homogentisic acid pathway.
-* **Prescription Azelaic Acid (15%–20%):** Provides gentle, non-hydroquinone melanogenesis suppression while calming dermal inflammation.`
+* **Prescription Azelaic Acid (15%–20%):** Provides gentle, non-hydroquinone melanogenesis suppression while calming dermal inflammation.
+
+To understand safer pigment and rebound management, read our guides to [hydroquinone rebound and exogenous ochronosis](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide), [cysteamine cream vs hydroquinone for melasma](/articles/cysteamine-cream-vs-hydroquinone-melasma-guide), and [dermal vs epidermal melasma on dermoscopy](/articles/dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy). To discuss a supervised pigment plan, [book a consultation](/consultation).`
     }
   ],
   faqs: [

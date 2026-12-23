@@ -1,9 +1,12 @@
-import type { Article } from "@/data/editorial";
+import type { ArticleInput as Article } from "@/data/editorial";
 import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
   authorCredentials: credentials,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: credentials,
+  status: "published",
   slug: "glycolic-acid-vs-lactic-acid-molecular-size-pigment-safety",
   title: "Glycolic Acid vs Lactic Acid: Molecular Size, Penetration & Dark Skin Pigment Safety (2026)",
   seoTitle: "Glycolic vs Lactic Acid: Molecular Size & Dark Skin Safety",
@@ -165,7 +168,9 @@ Combining both acids in a single leave-on step is rarely indicated and substanti
 * Concurrent oral isotretinoin (Accutane) within the preceding 6 months.
 * Open barrier, active eczema flare, or active herpes simplex lesions.
 * Sunburn, windburn, or recent waxing/depilatory cream usage within 72 hours.
-* Inability to maintain strict daily SPF 50+ broad-spectrum sunscreen compliance.`
+* Inability to maintain strict daily SPF 50+ broad-spectrum sunscreen compliance.
+
+For complementary reading, see our guides to [chemical peels for brown skin](/articles/chemical-peels-pigmentation-brown-skin), [salicylic acid vs glycolic acid peels](/articles/salicylic-acid-vs-glycolic-acid-peels-comparison), and [skin cycling for melanin-rich skin](/articles/skin-cycling-sensitive-melanin-rich-skin-protocol). To plan a resurfacing routine safely, [book a clinical consultation](/consultation).`
     }
   ],
   faqs: [

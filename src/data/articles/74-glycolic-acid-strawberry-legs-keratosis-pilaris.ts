@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 12, 2026",
   reviewedDate: "December 12, 2026",
   primaryKeyword: "glycolic acid strawberry legs",
-  directAnswer: "Strawberry legs is the colloquial term for dark, dotted follicular openings across the lower extremities caused by follicular retention hyperkeratosis (keratosis pilaris), oxidized comedonal sebum, or post-shaving pseudofolliculitis. Glycolic acid (7% to 12%) is the gold-standard chemical intervention because its minuscule molecular size (76 Da) rapidly penetrates thick body skin, cleaves desmoglein-1 bonds, and dissolves the cohesive keratin plugs choking the follicular infundibulum without abrasive physical trauma.",
+  directAnswer: "Strawberry legs describes dark, dotted follicular openings on the legs caused by keratosis pilaris, oxidized sebum, or post-shaving pseudofolliculitis. Glycolic acid (7% to 12%) is a gold-standard chemical option: its tiny 76 Da molecule rapidly penetrates thick body skin, loosens desmoglein-1 bonds, and dissolves keratin plugs in the follicular infundibulum without abrasive trauma.",
   keyTakeaways: [
     "The dark 'strawberry' speckles on legs are rarely ordinary dirt; they represent oxidized keratin and sebum trapped within dilated hair follicles, often accompanied by micro-ingrown hair coils.",
     "Physical body scrubs, loofahs, and dry brushing exacerbate follicular hyperpigmentation by inducing chronic frictional melanogenesis, especially in Fitzpatrick phototypes III–VI.",

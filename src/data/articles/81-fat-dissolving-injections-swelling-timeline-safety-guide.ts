@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 12, 2026",
   reviewedDate: "December 12, 2026",
   primaryKeyword: "fat dissolving injections swelling",
-  directAnswer: "Severe, acute swelling following submental fat-dissolving injections (deoxycholic acid) is not an adverse side effect; it is the direct biological hallmark of adipocytolysis. Deoxycholic acid functions as an amphipathic bile-acid detergent that physically ruptures the phospholipid bilayer of fat cell membranes. The resulting cellular lysis triggers an intense macrophage-driven inflammatory response required to phagocytize and clear lipid debris. Swelling peaks at 24 to 48 hours (producing a dramatic 'bullfrog' appearance) and subsides progressively over 10 to 14 days.",
+  directAnswer: "Severe swelling after submental deoxycholic acid injections is not simply a side effect; it is the expected hallmark of adipocytolysis. Deoxycholic acid is a bile-acid detergent that disrupts phospholipid membranes of fat cells, triggering macrophage-driven clearance of lipid debris. Swelling peaks at 24–48 hours and resolves progressively over 10–14 days.",
   keyTakeaways: [
     "Deoxycholic acid is an FDA- and MHRA-approved bile acid that permanently destroys adipocyte cell membranes via targeted chemical adipocytolysis.",
     "The intense initial swelling ('bullfrog neck') is biologically mandatory: without acute inflammation, macrophages cannot be recruited to digest and clear the liberated free fatty acids and triglycerides.",

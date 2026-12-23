@@ -1,9 +1,12 @@
-import type { Article } from "@/data/editorial";
+import type { ArticleInput as Article } from "@/data/editorial";
 import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
   authorCredentials: credentials,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: credentials,
+  status: "published",
   slug: "carbon-laser-peel-vs-chemical-peel-pores-melasma",
   title: "Carbon Laser Peel vs Chemical Peel: Pores, Melasma & Dark Skin Safety (2026)",
   seoTitle: "Carbon Laser Peel vs Chemical Peel: Pores, Melasma & Safety Guide",
@@ -95,7 +98,9 @@ Melanocytes in melasma patients are hyper-reactive and hyper-innervated. While l
 * **Session 1 (Pore Decongestion):** Carbon laser peel to clear follicular impaction, sterilize surface bacteria, and normalize sebum secretion.
 * **Interval:** 3-week recovery with physiological lipid barrier support and daily SPF 50+.
 * **Session 2 (Biological Resurfacing):** 20% Salicylic Acid or Modified Jessner's peel to chemically dissolve cohesive microcomedones and lift epidermal post-acne erythema (PIE).
-* **Maintenance:** Alternating treatments every 4 to 6 weeks, paired with nightly prescription topical retinoids.`
+* **Maintenance:** Alternating treatments every 4 to 6 weeks, paired with nightly prescription topical retinoids.
+
+For related energy and resurfacing reading, see our guides to [laser hair removal for melanin-rich skin](/articles/laser-hair-removal-melanin-rich-skin-ndyag), [chemical peels vs microneedling vs laser](/articles/chemical-peels-vs-microneedling-vs-laser-comparison), and [BBL vs IPL for dark skin](/articles/bbl-vs-ipl-photofacial-dark-skin-safety). To choose the safest sequence for your skin, [book a clinical consultation](/consultation).`
     }
   ],
   faqs: [

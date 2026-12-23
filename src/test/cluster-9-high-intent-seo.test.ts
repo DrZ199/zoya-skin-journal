@@ -22,8 +22,8 @@ describe("Cluster 9 — High-Intent SEO Articles (82–89, 66, 90)", () => {
     }
   });
 
-  it("should have exactly 90 total articles", () => {
-    expect(articles.length).toBe(90);
+  it("should have at least 90 total articles", () => {
+    expect(articles.length).toBeGreaterThanOrEqual(90);
   });
 
   describe("Medical review attribution and SEO fields", () => {

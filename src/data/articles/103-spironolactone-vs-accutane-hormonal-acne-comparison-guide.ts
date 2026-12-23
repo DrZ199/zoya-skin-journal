@@ -1,9 +1,12 @@
-import type { Article } from "@/data/editorial";
+import type { ArticleInput as Article } from "@/data/editorial";
 import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
   authorCredentials: credentials,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: credentials,
+  status: "published",
   slug: "spironolactone-vs-accutane-hormonal-acne-comparison-guide",
   title: "Spironolactone vs Accutane for Hormonal Acne: Doctor's Comparison, Results & Side Effects (2026)",
   seoTitle: "Spironolactone vs Accutane for Acne: Results, Relapse & Safety",
@@ -134,7 +137,9 @@ For a 60 kg patient, this equates to 7,200 mg to 9,000 mg of total drug, typical
 1. **You Have Active Scarring:** If your acne leaves permanent indented atrophic pits (ice pick, boxcar, or rolling scars), you do not have the luxury of trial and error. Accutane is the only drug that halts scarring in its tracks.
 2. **Your Acne Involves the Chest, Back, and Shoulders (Truncal Acne):** Spironolactone is far less effective for extensive truncal acne; Accutane clears body acne with unmatched efficacy.
 3. **You Want a Permanent Cure:** You do not want to be reliant on a daily prescription tablet for the next five to ten years; you want a definitive, finite 6-month treatment that cures the underlying sebaceous pathology.
-4. **You Have Failed Multiple Previous Therapies:** You have tried topicals, retinoids, and multiple antibiotic regimens with immediate relapse upon cessation.`
+4. **You Have Failed Multiple Previous Therapies:** You have tried topicals, retinoids, and multiple antibiotic regimens with immediate relapse upon cessation.
+
+To explore related hormonal acne care, read our guides to the [PCOS hormonal acne protocol](/articles/pcos-acne-treatment-hormonal-jawline-guide), the [spironolactone purge timeline](/articles/spironolactone-purge-breakout-timeline-dosage), and the [tretinoin purge vs breakout diagnostic guide](/articles/tretinoin-purge-vs-breakout-diagnostic-guide). For personalised prescribing advice, [book a clinical consultation](/consultation).`
     }
   ],
   faqs: [

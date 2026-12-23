@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 12, 2026",
   reviewedDate: "December 12, 2026",
   primaryKeyword: "mandelic acid vs azelaic acid",
-  directAnswer: "Mandelic acid is an aromatic alpha-hydroxy acid with a large molecular weight (152.15 Da) that provides slow, non-irritating surface desquamation and follicular lipid dissolution. Azelaic acid is a dicarboxylic acid that works through intracellular biochemical pathways—specifically suppressing abnormal melanocyte DNA synthesis and downregulating neutrophil-driven reactive oxygen species. For vascular rosacea and stubborn melasma, azelaic acid is clinically superior; for closed comedones, rough epidermal texture, and mild breakouts in reactive skin, mandelic acid excels.",
+  directAnswer: "Mandelic acid is an aromatic alpha-hydroxy acid with a large molecular weight (152.15 Da) providing slow, non-irritating surface desquamation. Azelaic acid is a dicarboxylic acid that suppresses abnormal melanocyte hyperactivity and downregulates neutrophil-driven inflammation. For vascular rosacea and stubborn melasma, azelaic acid is clinically superior; for closed comedones and rough texture, mandelic acid excels.",
   keyTakeaways: [
     "Mandelic acid's massive molecular weight (twice the size of glycolic acid) ensures slow, uniform epidermal penetration, eliminating the stinging and post-inflammatory hyperpigmentation common to smaller AHAs in Fitzpatrick IV–VI.",
     "Azelaic acid specifically targets hyperactive, abnormal melanocytes while leaving baseline normal pigmentation untouched, making it the safest daily tyrosinase inhibitor for persistent melasma.",

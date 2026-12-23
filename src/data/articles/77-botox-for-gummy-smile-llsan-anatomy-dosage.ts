@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 12, 2026",
   reviewedDate: "December 12, 2026",
   primaryKeyword: "botox for gummy smile",
-  directAnswer: "A gummy smile (excessive gingival display greater than 3 to 4 mm upon full smiling) is most commonly caused by hyperactive upper lip elevator muscles—specifically the Levator Labii Superioris Alaeque Nasi (LLSAN). Injecting ultra-low micro-doses of botulinum toxin (typically 1 to 2 Allergan units per side) into the anatomical Yonsei point relaxes this muscular pull, allowing the upper lip to drape naturally over the maxillary gingiva without impairing speech, eating, or smile symmetry.",
+  directAnswer: "A gummy smile (more than 3–4 mm of gingival display on full smiling) commonly reflects hyperactive upper lip elevators, particularly the levator labii superioris alaeque nasi (LLSAN). Ultra-low botulinum toxin doses (1–2 units per side) at the Yonsei point relax this pull, letting the upper lip drape naturally without impairing speech, eating, or smile symmetry.",
   keyTakeaways: [
     "A youthful, harmonious smile typically displays less than 2 mm of maxillary gingiva; display exceeding 3 to 4 mm is clinically classified as a 'gummy smile'.",
     "The primary anatomical culprit in muscular excessive gingival display is the Levator Labii Superioris Alaeque Nasi (LLSAN) muscle.",

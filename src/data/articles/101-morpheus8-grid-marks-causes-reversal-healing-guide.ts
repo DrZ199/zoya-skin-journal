@@ -1,9 +1,12 @@
-import type { Article } from "@/data/editorial";
+import type { ArticleInput as Article } from "@/data/editorial";
 import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
   authorCredentials: credentials,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: credentials,
+  status: "published",
   slug: "morpheus8-grid-marks-causes-reversal-healing-guide",
   title: "Morpheus8 Grid Marks & Track Marks: Causes, Normal Healing vs Scarring & Reversal Protocol (2026)",
   seoTitle: "Morpheus8 Grid Marks: Why They Happen & Doctor's Healing Guide",
@@ -118,7 +121,9 @@ If grid marks remain plainly visible past 4 to 6 weeks, the treatment has crosse
 1. **Zero Picking or Friction:** Under no circumstances should you use washcloths, cleansing brushes, scrubs, or fingernails to dislodge the sandpaper-like grid dots. Allow them to separate naturally in their own time.
 2. **Occlusive Moisture Barrier:** Apply sterile medical barrier ointments (such as white petrolatum, Aquaphor, or medical cicaplast baume) for the first 72 hours. A moist wound-healing environment accelerates re-epithelialisation by up to 50% compared to dry exposure.
 3. **Absolute UV Shielding:** The freshly injured epidermis has lost its natural photo-protective barrier. Strict avoidance of direct sun exposure, wearing wide-brimmed hats, and applying broad-spectrum mineral sunscreen (**Zinc Oxide 15%+ / Titanium Dioxide**) after day 3 is non-negotiable.
-4. **Pause All Chemical Actives for 14 Days:** Immediately stop all retinoids (tretinoin, retinol), exfoliating acids (glycolic, lactic, salicylic), and pure L-ascorbic acid (Vitamin C). Introducing acidic or keratolytic compounds into open thermal channels provokes severe chemical dermatitis and induces severe PIH.`
+4. **Pause All Chemical Actives for 14 Days:** Immediately stop all retinoids (tretinoin, retinol), exfoliating acids (glycolic, lactic, salicylic), and pure L-ascorbic acid (Vitamin C). Introducing acidic or keratolytic compounds into open thermal channels provokes severe chemical dermatitis and induces severe PIH.
+
+If you are weighing resurfacing options or recovering from unwanted track marks, read our guides to [microneedling for acne scars](/articles/microneedling-for-acne-scars-how-many-sessions) and [Morpheus8 vs microneedling](/articles/morpheus8-vs-microneedling-difference-fat-loss). For individual advice on persistent grid marks, [request a clinical consultation](/consultation).`
     }
   ],
   faqs: [

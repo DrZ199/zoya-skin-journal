@@ -1,9 +1,12 @@
-import type { Article } from "@/data/editorial";
+import type { ArticleInput as Article } from "@/data/editorial";
 import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
   authorCredentials: credentials,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: credentials,
+  status: "published",
   slug: "heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis",
   title: "Heavy Eyelids After Botox: True Ptosis vs Frontalis Brow Drop & Physician Solutions (2026)",
   seoTitle: "Heavy Eyelids After Botox: True Ptosis vs Brow Drop Guide",
@@ -198,7 +201,9 @@ Botulinum neurotoxin type A operates by cleaving SNAP-25, a crucial intracellula
 ### Strategies That Do NOT Work (Dispelling Myths)
 * **Facial Massage or Rubbing:** In the first 48 hours post-injection, aggressive massage spreads toxin deeper into the orbit, worsening ptosis. After day 7, massage does not accelerate toxin elimination.
 * **Radiofrequency or Heat Therapies:** Once the botulinum heavy chain has internalized into the nerve terminal endosome (within 24 to 48 hours), external heat cannot denature the intracellular light-chain protease.
-* **Daily Zinc Supplements:** While zinc is a cofactor for botulinum toxin binding *before* injection, taking zinc after ptosis develops will not reverse paralysis.`
+* **Daily Zinc Supplements:** While zinc is a cofactor for botulinum toxin binding *before* injection, taking zinc after ptosis develops will not reverse paralysis.
+
+To explore related periorbital care, read our guides to the [eyelid ptosis apraclonidine protocol](/articles/eyelid-ptosis-after-botox-causes-apraclonidine-treatment), [Baby Botox preventive dosing](/articles/baby-botox-preventive-neuromodulation-dosing-guide), and [lip flip vs lip filler](/articles/lip-flip-vs-lip-filler-difference-safety). For an in-person assessment of eyelid heaviness, [book a clinical consultation](/consultation).`
     }
   ],
   faqs: [

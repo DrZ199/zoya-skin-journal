@@ -1,9 +1,12 @@
-import type { Article } from "@/data/editorial";
+import type { ArticleInput as Article } from "@/data/editorial";
 import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
   authorCredentials: credentials,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: credentials,
+  status: "published",
   slug: "steroid-rosacea-topical-corticosteroid-rebound-guide",
   title: "Steroid Rosacea & Topical Steroid Rebound: Symptoms, Tapering & Skin Recovery (2026)",
   seoTitle: "Steroid Rosacea & Rebound: Symptoms, Tapering & Doctor's Protocol",
@@ -95,7 +98,9 @@ Patients initially notice miraculous skin lightening and clearing within 72 hour
 ### Phase 3: Structural Barrier Rehabilitation (Months 2–6)
 * Apply physiological bio-identical lipid emulsions containing a 3:1:1 molar ratio of ceramides, cholesterol, and free fatty acids.
 * Strictly avoid all chemical exfoliants (AHAs, BHAs), retinoids, fragrance, and essential oils.
-* Defend against ultraviolet radiation using 100% non-nano zinc oxide mineral sunscreen.`
+* Defend against ultraviolet radiation using 100% non-nano zinc oxide mineral sunscreen.
+
+For related barrier and prescription-active guidance, read our guides to [topical steroid damaged skin recovery](/articles/topical-steroid-damaged-skin-recovery-protocol), [damaged skin barrier repair](/articles/damaged-skin-barrier-repair-protocol), and the [winter smog barrier protocol](/articles/winter-smog-particulate-matter-barrier-collapse-defense). To manage steroid rebound safely, [book a clinical consultation](/consultation).`
     }
   ],
   faqs: [
