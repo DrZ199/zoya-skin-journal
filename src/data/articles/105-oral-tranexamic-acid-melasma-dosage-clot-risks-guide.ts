@@ -1,9 +1,12 @@
-import type { Article } from "@/data/editorial";
+import type { ArticleInput as Article } from "@/data/editorial";
 import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
   authorCredentials: credentials,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: credentials,
+  status: "published",
   slug: "oral-tranexamic-acid-melasma-dosage-clot-risks-guide",
   title: "Oral Tranexamic Acid for Melasma: Clinical Dosage, Clotting Risks & Physician Protocol (2026)",
   seoTitle: "Oral Tranexamic Acid for Melasma: Dosage & Clotting Risks",
@@ -177,7 +180,9 @@ Aesthetic physicians never halt oral TXA abruptly at week 12. Instead, they exec
    * **Topical Cysteamine 5%** (potent non-hydroquinone antioxidant inhibitor).
    * **Topical Tranexamic Acid 3%–5%** paired with **15%–20% Azelaic Acid**.
    * **Niacinamide 4%–5%** (blocks melanosome transfer from melanocytes to keratinocytes).
-3. **Phase 3: High-Discipline Photoprotection:** Ultraviolet radiation is only half the battle; high-energy visible (HEV) blue light penetrates deeper into the dermis and directly stimulates opsin-3 receptors on melanocytes. Patients must apply **tinted mineral sunscreen containing at least 3.2% iron oxides (SPF 50+) daily**, reapplying every 2 to 3 hours during daylight.`
+3. **Phase 3: High-Discipline Photoprotection:** Ultraviolet radiation is only half the battle; high-energy visible (HEV) blue light penetrates deeper into the dermis and directly stimulates opsin-3 receptors on melanocytes. Patients must apply **tinted mineral sunscreen containing at least 3.2% iron oxides (SPF 50+) daily**, reapplying every 2 to 3 hours during daylight.
+
+For related pigment care, read our guides to [topical tranexamic acid for melasma](/articles/tranexamic-acid-melasma-dark-spots-protocol), [melasma mustache treatment](/articles/melasma-mustache-upper-lip-pigmentation-treatment), and [chemical peels for melasma](/articles/chemical-peels-for-melasma-pigment-protocol). To review whether oral tranexamic acid is safe for you, [book a clinical consultation](/consultation).`
     }
   ],
   faqs: [

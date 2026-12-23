@@ -12,13 +12,13 @@
 ## Clinical Content Clusters
 
 ### Cluster 1: Microneedling & Collagen Induction
-- URL: https://www.drzoyaskinaesthetics.com/articles/microneedling-the-complete-clinical-guide
+- URL: https://www.drzoyaskinaesthetics.com/articles/microneedling-benefits-sessions-recovery-results
 - Keyword: microneedling benefits
 - Direct answer: Microneedling (collagen induction therapy) uses fine needles to create controlled micro-injuries, triggering neocollagenesis. Most patients need 3–6 sessions spaced 4–6 weeks apart. Recovery takes 1–3 days of redness. Results appear gradually over 3–6 months as collagen remodels. It is one of the safest resurfacing options for Fitzpatrick III–VI skin because it uses mechanical injury without heat.
 - Clinical takeaway: Microneedling is safest for brown skin; pair with PRP for acne scars; SPF 50+ is non-negotiable.
 
 ### Cluster 2: Medical Laser Hair Removal
-- URL: https://www.drzoyaskinaesthetics.com/articles/laser-hair-removal-guide
+- URL: https://www.drzoyaskinaesthetics.com/articles/laser-hair-removal-guide-sessions-safety-results
 - Keyword: laser hair removal guide
 - Direct answer: Long-pulsed 1064nm Nd:YAG is the gold-standard laser for melanin-rich skin (Fitzpatrick III–VI) because its longer wavelength bypasses epidermal melanin. Most patients need 6–8 sessions spaced 4–8 weeks apart. Paradoxical hypertrichosis is a risk on the face and neck. Test spots are recommended before full-area treatment.
 - Clinical takeaway: 1064nm Nd:YAG only for Fitzpatrick IV–VI; watch for paradoxical hair growth on the face.
@@ -30,25 +30,25 @@
 - Clinical takeaway: Mandelic > glycolic for brown skin; always prime with tyrosinase inhibitors first.
 
 ### Cluster 4: Prescription Actives & Barrier Rehabilitation
-- URL: https://www.drzoyaskinaesthetics.com/articles/damaged-skin-barrier-repair
+- URL: https://www.drzoyaskinaesthetics.com/articles/damaged-skin-barrier-repair-protocol
 - Keyword: damaged skin barrier repair
 - Direct answer: A damaged skin barrier presents with stinging, tightness, and flaking from transepidermal water loss. Recovery requires stopping all actives (retinoids, acids, vitamin C) for 2–4 weeks and focusing on ceramide-rich barrier repair. Tretinoin purging vs breaking out must be distinguished. The sandwich method (moisturiser-retinoid-moisturiser) builds retinoid tolerance.
 - Clinical takeaway: Stop all actives; ceramide repair first; retinoid sandwich method for tolerance.
 
 ### Cluster 5: Injectables & Biostimulators
-- URL: https://www.drzoyaskinaesthetics.com/articles/profhilo-vs-dermal-fillers
+- URL: https://www.drzoyaskinaesthetics.com/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide
 - Keyword: profhilo vs dermal fillers
 - Direct answer: Profhilo is a hyaluronic acid bio-remodelling treatment that stimulates collagen and elastin without adding volume, unlike traditional dermal fillers. PDRN polynucleotides are used under the eyes for skin quality improvement. Masseter Botox treats jaw slimming and TMJ. Vascular occlusion is a medical emergency requiring immediate hyaluronidase injection.
 - Clinical takeaway: Profhilo remodels; fillers volumise; vascular occlusion needs immediate hyaluronidase.
 
 ### Cluster 6: Advanced Melasma & Modern Pigment Blockers
-- URL: https://www.drzoyaskinaesthetics.com/articles/tranexamic-acid-melasma-dark-spots
+- URL: https://www.drzoyaskinaesthetics.com/articles/tranexamic-acid-melasma-dark-spots-protocol
 - Keyword: tranexamic acid for dark spots
 - Direct answer: Tranexamic acid (oral 250mg twice daily or topical 3–5%) reduces melasma by inhibiting UV-induced plasmin activity. Cysteamine cream is a safer alternative to hydroquinone without rebound risk. Hydroquinone rebound and exogenous ochronosis occur with prolonged unmonitored use. Kojic acid, alpha arbutin, and glabridin are gentle tyrosinase inhibitors for maintenance.
 - Clinical takeaway: Tranexamic acid and cysteamine are safer long-term than hydroquinone; Wood's lamp distinguishes dermal from epidermal melasma.
 
 ### Cluster 7: Body Hyperpigmentation & Acanthosis Nigricans
-- URL: https://www.drzoyaskinaesthetics.com/articles/dark-inner-thighs-friction-acanthosis
+- URL: https://www.drzoyaskinaesthetics.com/articles/dark-inner-thighs-friction-acanthosis-treatment
 - Keyword: dark inner thighs
 - Direct answer: Dark inner thighs stem from mechanical friction (chafing), post-inflammatory hyperpigmentation, or metabolic acanthosis nigricans driven by hyperinsulinaemia. Effective management pairs anti-chafing barrier balms with low-irritation keratolytics (10% lactic acid or 15% azelaic acid), avoiding aggressive scrubs that worsen pigmentary incontinence.
 - Clinical takeaway: Friction is the #1 cause; lactic acid > glycolic for body folds; acanthosis nigricans needs metabolic workup.
@@ -58,6 +58,72 @@
 - Keyword: retinal vs retinol
 - Direct answer: Retinaldehyde (retinal) requires only one enzymatic step to become bioactive retinoic acid, while retinol requires two. Retinal works up to 11x faster, has direct antibacterial action against Cutibacterium acnes, and causes less irritation when encapsulated. Other cluster articles cover mandelic vs azelaic acid for sensitive skin, glycolic acid for strawberry legs/KP, buttock folliculitis vs butt acne, chemical peels and lasers for stretch marks, Botox for gummy smile (LLSAN/Yonsei point), exosomes vs PRP for skin and hair, PRP under-eye swelling timeline, niacinamide breakouts (concentration trap), and fat-dissolving injection recovery (deoxycholic acid/Kybella).
 - Clinical takeaway: Retinal > retinol for speed and antibacterial action; mandelic for follicular congestion, azelaic for rosacea/melasma; niacinamide 2-5% is the clinical sweet spot; fat-dissolving swelling is biologically mandatory for macrophage clearance.
+
+### Cluster 9: Neuromodulators, Scar Revision & Clinical Technology
+- URL: https://www.drzoyaskinaesthetics.com/articles/dao-botox-downturned-mouth-marionette-lines
+- Keyword: dao botox
+- Direct answer: DAO Botox targets the depressor anguli oris to soften a downturned mouth and marionette lines. The cluster also covers trap Botox for neck pain, lip flip vs filler, subcision for acne scars, BBL vs IPL safety, tretinoin under the eyes, dark knuckles, chin Botox, minoxidil dread shed, and Morpheus8 vs microneedling.
+- Clinical takeaway: Neuromodulator and device selection must be tailored to anatomy, skin phototype and the underlying concern.
+
+### Cluster 10: High-Intent Clinical Procedures & Active Synergies
+- URL: https://www.drzoyaskinaesthetics.com/articles/lip-filler-migration-causes-dissolving-guide
+- Keyword: lip filler migration
+- Direct answer: Lip filler migration is assessed by anatomy, product choice and injection technique, and hyaluronidase may be needed for dissolving. The cluster also covers PRP vs PRF, sebaceous filaments vs blackheads, salicylic acid vs benzoyl peroxide, PDRN salmon DNA, under-eye Tyndall effect, eyelid ptosis after Botox, chemical peel frosting, copper peptides with tretinoin, and azelaic acid with tretinoin.
+- Clinical takeaway: Procedure planning and active-ingredient layering should be sequenced by skin tolerance and safety.
+
+### Cluster 11: Complications, Reversal & Clinical Safety Guides
+
+#### Medical Laser & Energy Devices
+- URL: https://www.drzoyaskinaesthetics.com/articles/morpheus8-grid-marks-causes-reversal-healing-guide
+- Keyword: morpheus8 grid marks
+- Direct answer: Early Morpheus8 grid marks usually represent microscopic epidermal necrotic debris and typically shed within 7 to 14 days. Red or brown marks that persist beyond four weeks need clinician assessment, pigment-safe laser options and strict photoprotection.
+- Clinical takeaway: Do not pick or exfoliate early grid marks; persistent marks in melanin-rich skin require cautious management.
+- URL: https://www.drzoyaskinaesthetics.com/articles/carbon-laser-peel-vs-chemical-peel-pores-melasma
+- Keyword: carbon laser peel vs chemical peel
+- Direct answer: Carbon laser peels use photoacoustic carbon vaporisation for immediate pore clearing with no downtime, while chemical peels create controlled chemical desquamation and deeper dermal remodelling. Melasma-prone skin usually needs cautious, pigment-safe superficial peels rather than repeated laser heat.
+- Clinical takeaway: Match the modality to the concern and phototype; avoid thermal stacking in melasma.
+
+#### Melasma, Pigmentation & Body Discolouration
+- URL: https://www.drzoyaskinaesthetics.com/articles/exogenous-ochronosis-hydroquinone-damage-stages-reversal
+- Keyword: exogenous ochronosis
+- Direct answer: Long-term unsupervised hydroquinone use can produce blue-black dermal pigmentation. Management begins with immediate hydroquinone cessation, strict mineral UV and visible-light protection, and carefully staged 1064 nm laser therapy.
+- Clinical takeaway: Stop unregulated bleaching creams and seek dermoscopy if sooty or caviar-like macules appear.
+- URL: https://www.drzoyaskinaesthetics.com/articles/oral-tranexamic-acid-melasma-dosage-clot-risks-guide
+- Keyword: oral tranexamic acid for melasma
+- Direct answer: Low-dose oral tranexamic acid (250 mg twice daily) can improve severe melasma by reducing plasmin-driven melanocyte activity and vascular signalling. It is prescription-only and requires thromboembolic risk screening, monitoring and a supervised tapering plan.
+- Clinical takeaway: Oral tranexamic acid needs medical screening and tapering, alongside topical pigment blockers and iron-oxide sunscreen.
+
+#### Hormonal Acne & Clinical Nutrition
+- URL: https://www.drzoyaskinaesthetics.com/articles/spironolactone-vs-accutane-hormonal-acne-comparison-guide
+- Keyword: spironolactone vs accutane
+- Direct answer: Spironolactone blocks androgen receptors and suits persistent hormonal jawline acne, while isotretinoin shrinks sebaceous glands in a finite course and can induce long-term remission. The decision depends on severity, scarring, pregnancy plans, monitoring needs and preference for maintenance therapy.
+- Clinical takeaway: Spironolactone suppresses hormonal drivers and isotretinoin resets sebaceous activity; both need clinician oversight.
+
+#### Chemical Peels & Clinical Resurfacing
+- URL: https://www.drzoyaskinaesthetics.com/articles/glycolic-acid-vs-lactic-acid-molecular-size-pigment-safety
+- Keyword: glycolic acid vs lactic acid
+- Direct answer: Glycolic acid (76 Da) penetrates quickly and can trigger rebound hyperpigmentation in melanin-rich skin. Lactic acid (90 Da) delivers slower, more uniform exfoliation and adds humectant and tyrosinase-inhibiting benefits.
+- Clinical takeaway: For Fitzpatrick III–VI, buffered lactic acid is generally preferred; assess pH, free-acid value and SPF compliance.
+
+#### Injectables, Neuromodulators & Bio-Remodelling
+- URL: https://www.drzoyaskinaesthetics.com/articles/heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis
+- Keyword: heavy eyelids after botox
+- Direct answer: Post-Botox eyelid heaviness may be true levator ptosis or frontalis brow drop. Apraclonidine drops can temporarily lift true ptosis by stimulating Müller's muscle but do nothing for brow drop, which improves as frontalis function returns.
+- Clinical takeaway: Identify the anatomical cause before treating; botulinum toxin effects are temporary and resolve over 6 to 12 weeks.
+
+#### Prescription Actives & Barrier Science
+- URL: https://www.drzoyaskinaesthetics.com/articles/azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide
+- Keyword: azelaic acid vs benzoyl peroxide
+- Direct answer: Benzoyl peroxide rapidly kills C. acnes through oxidative stress, while azelaic acid offers bacteriostatic, anti-inflammatory and tyrosinase-inhibiting action. Low-strength micronised benzoyl peroxide or short-contact washes limit irritation, while azelaic acid suits sensitive or melanin-rich skin with post-acne marks.
+- Clinical takeaway: Choose benzoyl peroxide for acute inflammatory pustules and azelaic acid for sensitive skin, rosacea and dyschromia; avoid layering both leave-on products.
+- URL: https://www.drzoyaskinaesthetics.com/articles/skin-purging-vs-breakout-retinoid-acid-timeline
+- Keyword: skin purging vs breakout
+- Direct answer: True purging follows actives that accelerate turnover, appears in usual breakout areas and usually settles within 4 to 8 weeks. New-location breakouts, itching, diffuse bumps or reactions to non-exfoliating products point to irritation, allergy or comedogenicity.
+- Clinical takeaway: Moisturisers cannot cause purging; stop the offending product if irritation starts and protect melanin-rich skin from post-inflammatory hyperpigmentation.
+- URL: https://www.drzoyaskinaesthetics.com/articles/steroid-rosacea-topical-corticosteroid-rebound-guide
+- Keyword: steroid rosacea
+- Direct answer: Topical corticosteroid overuse, including hidden steroids in whitening creams, can cause rebound erythema, pustules and telangiectasia. Recovery requires supervised steroid cessation, non-steroidal options such as calcineurin inhibitors when appropriate, and barrier rebuilding.
+- Clinical takeaway: Do not stop high-potency facial steroids abruptly without medical advice; recovery takes months, and residual telangiectasias may need vascular laser treatment.
 
 ## Primary Condition Guides
 

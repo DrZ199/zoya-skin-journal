@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 12, 2026",
   reviewedDate: "December 12, 2026",
   primaryKeyword: "prp under eyes swelling",
-  directAnswer: "Swelling after under-eye PRP is an expected biological reaction driven by two factors: the physical volume of autologous fluid injected (1.0–2.0 ml per side) and the acute release of pro-inflammatory cytokines (PDGF, VEGF, TGF-b) that increase microvascular permeability to kickstart tissue regeneration. Peak edema occurs at 24 to 48 hours and typically resolves within 3 to 5 days. However, superficial injection above the orbicularis retaining ligament can trigger prolonged malar edema (festoons) lasting several weeks due to delicate periorbital lymphatic drainage.",
+  directAnswer: "Swelling after under-eye PRP is expected. It reflects injected volume (1–2 ml per side) and cytokines such as PDGF and VEGF that increase capillary permeability. Peak edema occurs at 24–48 hours and usually resolves within 3–5 days. Superficial placement above the orbicularis retaining ligament can prolong malar edema for several weeks because periorbital lymphatic drainage is delicate.",
   keyTakeaways: [
     "Under-eye skin is the thinnest on the human body (0.5 mm) and possesses a low-pressure lymphatic drainage system, making it extraordinarily susceptible to transient post-injection fluid accumulation.",
     "Swelling within the first 72 hours is biologically essential: platelet degranulation deliberately triggers localized inflammation to recruit fibroblasts and capillary endothelial cells.",

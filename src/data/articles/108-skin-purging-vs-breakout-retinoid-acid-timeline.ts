@@ -1,9 +1,12 @@
-import type { Article } from "@/data/editorial";
+import type { ArticleInput as Article } from "@/data/editorial";
 import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
   authorCredentials: credentials,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: credentials,
+  status: "published",
   slug: "skin-purging-vs-breakout-retinoid-acid-timeline",
   title: "Skin Purging vs Breakouts: Retinoid Timeline, Causes & Reversal Guide (2026)",
   seoTitle: "Skin Purging vs Breakouts: Retinoid Timeline, Differences & Fixes",
@@ -107,7 +110,9 @@ Because cutaneous inflammation stimulates basal melanocytes via prostaglandins a
 Apply a sheer layer of ceramide-rich lotion, allow it to dry for 10 minutes, apply a pea-sized amount of retinoid, and follow with a second layer of restorative moisturizer. This slows active permeation without blunting receptor binding.
 
 ### 3. Absolute Exfoliant Monotherapy
-While retinizing, suspend all physical scrubs, cleansing brushes, and concurrent AHA/BHA toners. Exogenous exfoliation layered over accelerated turnover strips stratum corneum lipids and converts a manageable purge into severe contact dermatitis.`
+While retinizing, suspend all physical scrubs, cleansing brushes, and concurrent AHA/BHA toners. Exogenous exfoliation layered over accelerated turnover strips stratum corneum lipids and converts a manageable purge into severe contact dermatitis.
+
+For related active and barrier guidance, read our guides to [retinal vs retinol](/articles/retinal-vs-retinol-difference-strength-guide), the [tretinoin sandwich method](/articles/tretinoin-sandwich-method-retinoid-tolerance), and [damaged skin barrier vs perioral dermatitis](/articles/damaged-skin-barrier-vs-perioral-dermatitis-triage). If you cannot tell a purge from a breakout, [book a clinical consultation](/consultation).`
     }
   ],
   faqs: [

@@ -1,4 +1,4 @@
-import type { Article } from "@/data/editorial";
+import type { ArticleInput as Article } from "@/data/editorial";
 import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {

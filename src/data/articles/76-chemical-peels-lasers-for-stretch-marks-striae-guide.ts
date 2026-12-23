@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 12, 2026",
   reviewedDate: "December 12, 2026",
   primaryKeyword: "chemical peels for stretch marks",
-  directAnswer: "Stretch marks (striae distensae) represent deep dermal dermal scarring characterized by ruptured elastin frameworks and fractured collagen bundles. Early, erythematous marks (striae rubrae) respond rapidly to vascular lasers (585/595 nm PDL or 1064 nm Nd:YAG) and medium-depth chemical peels (TCA 15% to 20%), which collapse dilated microvessels and trigger neocollagenesis. Mature, white, atrophic marks (striae albae) require energy-based dermal remodeling—specifically 1540/1550 nm non-ablative fractional lasers or insulated radiofrequency (RF) microneedling—to stimulate new dermal collagen architecture.",
+  directAnswer: "Stretch marks (striae distensae) are dermal scars with ruptured elastin and fractured collagen bundles. Early erythematous marks (striae rubrae) respond to vascular lasers (595 nm PDL or 1064 nm Nd:YAG) and medium-depth peels (TCA 15–20%). Mature pale marks (striae albae) require fractional lasers or radiofrequency microneedling to stimulate dermal collagen remodeling.",
   keyTakeaways: [
     "Stretch marks are histological scars rooted in the reticular dermis; cosmetic stretch-mark oils and cocoa butters cannot penetrate to this depth and show zero clinical efficacy in randomized trials.",
     "Striae rubrae (red/purple) represent an active inflammatory vascular phase that is highly responsive to non-invasive vascular lasers and medium-depth TCA peels.",

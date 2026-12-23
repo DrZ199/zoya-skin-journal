@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 12, 2026",
   reviewedDate: "December 12, 2026",
   primaryKeyword: "niacinamide causing breakouts",
-  directAnswer: "Niacinamide does not accelerate cellular turnover and therefore cannot biologically cause a 'skin purge'. When patients break out from niacinamide, they are suffering from irritant contact dermatitis or follicular micro-inflammation triggered by excessive, non-physiological concentrations (10% to 20%), residual nicotinic acid impurities that induce cutaneous prostaglandin-mediated flushing, or comedogenic thickening agents used in low-cost serums. Clinical dermatological literature proves that 2% to 5% is the optimal therapeutic window for sebum control, barrier repair, and pigmentation fading without inflammatory toxicity.",
+  directAnswer: "Niacinamide does not accelerate cellular turnover and cannot biologically cause a 'skin purge'. Breakouts after niacinamide usually reflect irritant contact dermatitis or follicular inflammation from excessive concentrations (10–20%), residual nicotinic acid impurities, or comedogenic thickening agents. Evidence supports 2–5% as the optimal window for sebum control, barrier repair, and pigmentation fading without inflammatory toxicity.",
   keyTakeaways: [
     "Niacinamide (nicotinamide) has zero keratolytic properties; it does not accelerate desquamation, meaning any breakout experienced from a pure niacinamide serum is irritation or contact dermatitis, never a true purge.",
     "The cosmetic skincare market is flooded with 10% to 20% 'mega-dose' niacinamide serums that overwhelm cellular NAD+ conversion pathways and disrupt the stratum corneum lipid membrane.",

@@ -107,6 +107,17 @@ import peelFrostingBlanching from "@/data/articles/98-chemical-peel-frosting-lev
 import copperPeptidesTretinoin from "@/data/articles/99-copper-peptides-with-tretinoin-layering-safety-guide";
 import azelaicWithTretinoin from "@/data/articles/100-azelaic-acid-with-tretinoin-combination-therapy-guide";
 
+import morpheus8GridMarks from "@/data/articles/101-morpheus8-grid-marks-causes-reversal-healing-guide";
+import exogenousOchronosis from "@/data/articles/102-exogenous-ochronosis-hydroquinone-damage-stages-reversal";
+import spironolactoneVsAccutane from "@/data/articles/103-spironolactone-vs-accutane-hormonal-acne-comparison-guide";
+import glycolicVsLactic from "@/data/articles/104-glycolic-acid-vs-lactic-acid-molecular-size-pigment-safety";
+import oralTranexamicAcid from "@/data/articles/105-oral-tranexamic-acid-melasma-dosage-clot-risks-guide";
+import heavyEyelidsBotox from "@/data/articles/106-heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis";
+import azelaicVsBenzoylPeroxide from "@/data/articles/107-azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide";
+import skinPurgingVsBreakout from "@/data/articles/108-skin-purging-vs-breakout-retinoid-acid-timeline";
+import carbonLaserVsChemicalPeel from "@/data/articles/109-carbon-laser-peel-vs-chemical-peel-pores-melasma";
+import steroidRosacea from "@/data/articles/110-steroid-rosacea-topical-corticosteroid-rebound-guide";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -116,6 +127,33 @@ export type ArticleFigure = {
   placementSectionId?: string;
   width?: number;
   height?: number;
+};
+
+export type ArticleDecisionRow = {
+  concern: string;
+  typicalPlan: string;
+  clinicalNote?: string;
+  recoveryEstimate?: string;
+  suitablePhototypes?: string;
+};
+
+export type ArticleSection = {
+  id: string;
+  title: string;
+  paragraphs: string[];
+  subsections?: { id: string; title: string; paragraphs: string[] }[];
+  quote?: string;
+};
+
+export type ArticleWarning = {
+  title?: string;
+  description?: string;
+  generalGuidance?: string;
+  warningSymptoms?: string[];
+  signs?: string[];
+  emergencySymptoms?: string[];
+  immediateAction?: string;
+  severity?: string;
 };
 
 export type Article = {
@@ -138,13 +176,13 @@ export type Article = {
   imageHeight?: number;
   keyTakeaways?: string[];
   directAnswer?: string;
-  decisionRows?: { concern: string; typicalPlan: string; clinicalNote: string; recoveryEstimate?: string; suitablePhototypes?: string }[];
+  decisionRows?: ArticleDecisionRow[];
   clinicalWarning?: string;
   faqs?: { question: string; answer: string }[];
   readMinutes: number;
   date: string;
   category: string;
-  sections: { id: string; title: string; paragraphs: string[]; subsections?: { id: string; title: string; paragraphs: string[] }[]; quote?: string }[];
+  sections: ArticleSection[];
   references: string[];
   author?: string;
   authorCredentials?: string;
@@ -153,7 +191,17 @@ export type Article = {
   reviewedByTitle?: string;
   medicalReviewDate?: string;
   readingTime?: string;
-  quickDecisionRows?: { concern: string; typicalPlan: string; clinicalNote: string; recoveryEstimate?: string; suitablePhototypes?: string }[];
+  quickDecisionRows?: ArticleDecisionRow[];
+};
+
+export type ArticleInput = Omit<Article, "sections" | "decisionRows" | "quickDecisionRows"> & {
+  sections: (ArticleSection | { heading: string; content: string })[];
+  decisionRows?: ArticleDecisionRow[];
+  quickDecisionRows?: ArticleDecisionRow[];
+  warning?: ArticleWarning;
+  warningSign?: ArticleWarning;
+  warningSigns?: ArticleWarning;
+  status?: "published" | "draft";
 };
 
 // Re-export shared constants for backwards compatibility with existing imports
@@ -171,27 +219,43 @@ export const clinicalPillars = [
   "Trichology & Scalp Health",
 ] as const;
 
-// Cluster 10 (articles 91-100): map slug → clinical pillar index (0-based into clinicalPillars).
+// Clusters 10–11 (articles 91-110): map slug → clinical pillar index (0-based into clinicalPillars).
 // Keyed by slug (not file-number) because the published slug has no numeric prefix.
-const cluster10Pillar: Record<string, number> = {
-  // Injectables, Neuromodulators & Bio-Remodelling
+const articlePillarBySlug: Record<string, number> = {
+  // Cluster 10 — Injectables, Neuromodulators & Bio-Remodelling
   "lip-filler-migration-causes-dissolving-guide": 4,
   "prp-vs-prf-under-eyes-hair-loss-difference": 4,
   "pdrn-salmon-dna-injections-rejuran-healer": 4,
   "under-eye-tyndall-effect-filler-dissolving": 4,
   "eyelid-ptosis-after-botox-causes-apraclonidine-treatment": 4,
-  // Prescription Actives & Barrier Science
+  // Cluster 10 — Prescription Actives & Barrier Science
   "sebaceous-filaments-vs-blackheads-extraction": 3,
   "copper-peptides-with-tretinoin-layering-safety-guide": 3,
   "azelaic-acid-with-tretinoin-combination-therapy-guide": 3,
-  // Hormonal Acne & Clinical Nutrition
+  // Cluster 10 — Hormonal Acne & Clinical Nutrition
   "salicylic-acid-vs-benzoyl-peroxide-acne": 6,
-  // Chemical Peels & Clinical Resurfacing
+  // Cluster 10 — Chemical Peels & Clinical Resurfacing
   "chemical-peel-frosting-levels-blanching-safety-guide": 2,
+  // Cluster 11 — Medical Laser & Energy Devices
+  "morpheus8-grid-marks-causes-reversal-healing-guide": 1,
+  "carbon-laser-peel-vs-chemical-peel-pores-melasma": 1,
+  // Cluster 11 — Melasma, Pigmentation & Body Discolouration
+  "exogenous-ochronosis-hydroquinone-damage-stages-reversal": 5,
+  "oral-tranexamic-acid-melasma-dosage-clot-risks-guide": 5,
+  // Cluster 11 — Hormonal Acne & Clinical Nutrition
+  "spironolactone-vs-accutane-hormonal-acne-comparison-guide": 6,
+  // Cluster 11 — Chemical Peels & Clinical Resurfacing
+  "glycolic-acid-vs-lactic-acid-molecular-size-pigment-safety": 2,
+  // Cluster 11 — Injectables, Neuromodulators & Bio-Remodelling
+  "heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis": 4,
+  // Cluster 11 — Prescription Actives & Barrier Science
+  "azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide": 3,
+  "skin-purging-vs-breakout-retinoid-acid-timeline": 3,
+  "steroid-rosacea-topical-corticosteroid-rebound-guide": 3,
 };
 
 function pillarForSlug(slug: string): string | undefined {
-  const idx = cluster10Pillar[slug];
+  const idx = articlePillarBySlug[slug];
   return idx !== undefined ? clinicalPillars[idx] : undefined;
 }
 
@@ -296,18 +360,41 @@ export const articles: Article[] = ([
   peelFrostingBlanching as unknown as Article,
   copperPeptidesTretinoin as unknown as Article,
   azelaicWithTretinoin as unknown as Article,
-] as Article[]).map((article) => {
-  // Normalize non-standard fields (warning, warningSigns, heading/content sections) from batch-generated articles
+  morpheus8GridMarks as unknown as Article,
+  exogenousOchronosis as unknown as Article,
+  spironolactoneVsAccutane as unknown as Article,
+  glycolicVsLactic as unknown as Article,
+  oralTranexamicAcid as unknown as Article,
+  heavyEyelidsBotox as unknown as Article,
+  azelaicVsBenzoylPeroxide as unknown as Article,
+  skinPurgingVsBreakout as unknown as Article,
+  carbonLaserVsChemicalPeel as unknown as Article,
+  steroidRosacea as unknown as Article,
+] as ArticleInput[]).map((article) => {
+  // Normalize non-standard fields (warning, warningSign, warningSigns, heading/content sections) from batch-generated articles
   const raw = article as Record<string, unknown>;
-  const warning = raw["warning"] as { title?: string; description?: string; severity?: string } | undefined;
-  const warningSigns = raw["warningSigns"] as { generalGuidance?: string } | undefined;
-  const warningDescription = warning?.description;
-  const warningSignsGuidance = warningSigns?.generalGuidance;
-  const clinicalWarning = article.clinicalWarning
-    ?? (typeof warningDescription === "string" ? warningDescription : undefined)
-    ?? (typeof warningSignsGuidance === "string" ? warningSignsGuidance : undefined);
+  const warning = raw["warning"] as ArticleWarning | undefined;
+  const warningSign = raw["warningSign"] as ArticleWarning | undefined;
+  const warningSigns = raw["warningSigns"] as ArticleWarning | undefined;
 
-  const sections = article.sections.map((s: Record<string, unknown>) => {
+  const warningText = (value: ArticleWarning | undefined) => {
+    if (!value) return undefined;
+    if (typeof value.description === "string" && value.description.length > 0) return value.description;
+    if (typeof value.generalGuidance === "string" && value.generalGuidance.length > 0) return value.generalGuidance;
+    const symptoms = Array.isArray(value.warningSymptoms) ? value.warningSymptoms : [];
+    if (value.title || symptoms.length || value.immediateAction) {
+      return [value.title, symptoms.join("; "), value.immediateAction].filter(Boolean).join(" — ");
+    }
+    return undefined;
+  };
+
+  const clinicalWarning = article.clinicalWarning
+    ?? warningText(warning)
+    ?? warningText(warningSign)
+    ?? warningText(warningSigns);
+
+  const sections: ArticleSection[] = article.sections.map((section) => {
+    const s = section as unknown as Record<string, unknown>;
     const heading = s["heading"] as string | undefined;
     const content = s["content"] as string | undefined;
     if (heading !== undefined && content !== undefined) {
@@ -322,16 +409,25 @@ export const articles: Article[] = ([
         .filter((p: string) => p.length > 0);
       return { id, title: heading, paragraphs };
     }
-    return s as { id: string; title: string; paragraphs: string[]; subsections?: { id: string; title: string; paragraphs: string[] }[]; quote?: string };
+    return section as ArticleSection;
   });
 
   // Override category and topic with the standardized clinical pillar
   const pillar = pillarForSlug(article.slug);
 
-  // Build result object, only including clinicalWarning if non-empty (for exactOptionalPropertyTypes)
+  const {
+    sections: _sourceSections,
+    clinicalWarning: _sourceClinicalWarning,
+    warning: _sourceWarning,
+    warningSign: _sourceWarningSign,
+    warningSigns: _sourceWarningSigns,
+    status: _status,
+    ...rest
+  } = article;
+
+  // Build result object, only including clinicalWarning if defined (for exactOptionalPropertyTypes)
   const result: Article = {
-    ...article,
-    clinicalWarning,
+    ...rest,
     sections,
     category: pillar ?? article.category,
     topic: pillar ?? article.topic,
@@ -343,9 +439,8 @@ export const articles: Article[] = ([
     quickDecisionRows: article.quickDecisionRows ?? article.decisionRows ?? [],
   };
 
-  // Remove clinicalWarning if undefined (satisfies exactOptionalPropertyTypes)
-  if (clinicalWarning === undefined) {
-    delete result.clinicalWarning;
+  if (clinicalWarning !== undefined) {
+    result.clinicalWarning = clinicalWarning;
   }
 
   return result;

@@ -18,7 +18,7 @@ const article: Article = {
   date: "December 12, 2026",
   reviewedDate: "December 12, 2026",
   primaryKeyword: "buttock folliculitis",
-  directAnswer: "Red, tender bumps on the buttocks are almost never acne vulgaris; true acne requires dense sebaceous glands, which are virtually absent on gluteal skin. Instead, over 90% of cases represent superficial bacterial folliculitis (Staphylococcus aureus), fungal folliculitis (Malassezia yeast), or mechanical occlusion folliculitis caused by synthetic athletic wear and prolonged sitting. Applying heavy acne spot treatments worsens the condition; clearance requires targeted antimicrobial washes (benzoyl peroxide 10% or hypochlorous acid) combined with chemical keratolysis.",
+  directAnswer: "Red, tender bumps on the buttocks are rarely acne vulgaris, which requires dense sebaceous glands largely absent on gluteal skin. Over 90% of cases are bacterial folliculitis, Malassezia folliculitis, or mechanical occlusion from synthetic clothing and prolonged sitting. Heavy acne spot treatments can worsen it; targeted antimicrobial washes plus chemical keratolysis support clearance.",
   keyTakeaways: [
     "Gluteal skin has minimal sebaceous gland density, meaning true hormonal acne vulgaris rarely occurs on the buttocks.",
     "Bacterial folliculitis presents as tender, pustular papules centered around hair follicles, whereas fungal (Malassezia) folliculitis presents as monomorphic, intensely itchy micro-papules.",

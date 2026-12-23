@@ -717,7 +717,7 @@ function getCompatibility(a: IngredientId, b: IngredientId): CompatibilityResult
       rationale: "A thick petrolatum ointment forms an occlusive layer. Covering a leave-on treatment may change how it behaves on your skin.",
       applicationTip: "Use the ointment on dry spots away from the active, or ask your clinician how to combine it with a prescribed treatment." };
   }
-  const moisturisingIngredients: readonly IngredientId[] = ["glycerin", "panthenol", "squalane", "dimethicone", "petrolatum", "oat"];
+  const moisturisingIngredients: readonly string[] = ["glycerin", "panthenol", "squalane", "dimethicone", "petrolatum", "oat"];
   if (pair.some((id) => moisturisingIngredients.includes(id))) {
     return { status: "safe", label: "Generally compatible in a moisturiser", icon: "check",
       rationale: "These ingredients can usually be included in the same routine when the moisturising product is otherwise bland. Other actives or fragrance in the formula may affect tolerance.",

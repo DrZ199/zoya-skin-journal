@@ -1,9 +1,12 @@
-import type { Article } from "@/data/editorial";
+import type { ArticleInput as Article } from "@/data/editorial";
 import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
   authorCredentials: credentials,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: credentials,
+  status: "published",
   slug: "azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide",
   title: "Azelaic Acid vs Benzoyl Peroxide for Acne: Purging, Redness & Skin Type Guide (2026)",
   seoTitle: "Azelaic Acid vs Benzoyl Peroxide: Acne, Purging & Results",
@@ -167,7 +170,9 @@ Aesthetic physicians strictly prescribe **2.5% micronized leave-on benzoyl perox
 ### Physician Synergy: Combining Both Actives
 In severe inflammatory acne with concurrent hyperpigmentation, aesthetic physicians frequently pair both actives chronologically:
 * **Morning Protocol:** Apply **15% Azelaic Acid gel** followed by a ceramide moisturizer and mineral SPF 50+. Azelaic acid controls sebum oxidation, shields against daily pollution, and blocks UV-induced tyrosinase activity.
-* **Evening Protocol:** Wash face with a **gentle 2.5% or 4% Benzoyl Peroxide cleanser** (short-contact therapy: leave on for 90 seconds, then rinse completely). Follow with a lipid barrier restorative cream. This sterilizes *C. acnes* overnight without leaving leave-on peroxide residues that bleach pillowcases or over-dry the face.`
+* **Evening Protocol:** Wash face with a **gentle 2.5% or 4% Benzoyl Peroxide cleanser** (short-contact therapy: leave on for 90 seconds, then rinse completely). Follow with a lipid barrier restorative cream. This sterilizes *C. acnes* overnight without leaving leave-on peroxide residues that bleach pillowcases or over-dry the face.
+
+To go deeper into post-acne care, read our guides to [PIE vs PIH post-acne marks](/articles/pie-vs-pih-difference-treatment-guide), [fungal acne vs closed comedones](/articles/fungal-acne-vs-closed-comedones-triage), and [azelaic acid with tretinoin](/articles/azelaic-acid-with-tretinoin-combination-therapy-guide). To build a prescription routine around your skin type, [book a clinical consultation](/consultation).`
     }
   ],
   faqs: [
