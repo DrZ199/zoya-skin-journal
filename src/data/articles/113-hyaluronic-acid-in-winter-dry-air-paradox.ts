@@ -101,7 +101,7 @@ Dispense the hyaluronic acid serum and immediately mix it in the palm of the han
 ### Step 3: The '60-Second Seal'
 Within **60 seconds** of applying the humectant—while the skin is still noticeably glistening—apply a rich emollient cream rich in **physiological ceramides (NP, AP, EOP), phytosterols, and squalane**. The emollient acts as a hydrophobic ceiling, physically trapping the water molecules against the stratum corneum and preventing flash evaporation into dry indoor air.
 
-For deeper insights on barrier protection, read our clinical guides to [damaged skin barrier repair](/articles/damaged-skin-barrier-repair), [skin cycling for sensitive skin](/articles/skin-cycling-sensitive-melanin-rich-skin), and [winter rash on the face](/articles/winter-rash-on-face-barrier-repair-guide). To tailor your winter active routine, [book an online clinical consultation](/consultation).`
+For deeper insights on barrier protection, read our clinical guides to [damaged skin barrier repair](/articles/damaged-skin-barrier-repair-protocol), [skin cycling for sensitive skin](/articles/skin-cycling-sensitive-melanin-rich-skin-protocol), and [winter rash on the face](/articles/winter-rash-on-face-barrier-repair-guide). To tailor your winter active routine, [book an online clinical consultation](/consultation).`
     }
   ],
   faqs: [

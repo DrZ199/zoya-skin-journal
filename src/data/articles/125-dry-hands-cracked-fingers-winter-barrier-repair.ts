@@ -15,7 +15,7 @@ export const article: Article = {
     "Physician protocol for dry hands and cracked fingers in winter: fissure sealing, 10% urea repair, syndet washing, and overnight cotton glove therapy.",
   topic: "Palmoplantar Barrier Science & Irritant Contact Dermatitis",
   category: "Prescription Actives & Barrier Science",
-  image: "/images/journal/125-dry-hands-cracked-fingers-winter-barrier-repair.jpeg",
+  image: "/images/journal/125-dry-hands-in-winter-cracked-knuckles-repair-protocol.jpeg",
   imageAlt:
     "Editorial luxury still life of 10% urea hand repair cream, white organic cotton occlusion gloves, and gentle syndet cleanser on pale stone",
   imageWidth: 1376,
@@ -151,37 +151,11 @@ For broader full-body lipid reconstruction strategies complementary to hand care
     },
   ],
   references: [
-    {
-      author: "Celleno L, Tamburi F, Falcone M, et al.",
-      year: "2022",
-      title:
-        "The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp",
-      journal: "Clinical, Cosmetic and Investigational Dermatology",
-      pmid: "PMID: 36387960 | DOI: 10.2147/CCID.S377718",
-    },
-    {
-      author: "Thyssen JP, Schuttelaar MLA, Alfonso JH, et al.",
-      year: "2022",
-      title:
-        "Guidelines for diagnosis, prevention, and treatment of hand eczema",
-      journal: "Contact Dermatitis",
-      pmid: "PMID: 35048406 | DOI: 10.1111/cod.14035",
-    },
-    {
-      author: "Grether-Beck S, Felsner I, Brenden H, et al.",
-      year: "2012",
-      title:
-        "Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression",
-      journal: "Journal of Investigative Dermatology",
-      pmid: "PMID: 22418868 | DOI: 10.1038/jid.2012.42",
-    },
-    {
-      author: "Engebretsen KA, Johansen JD, Kezic S, Linneberg A, Thyssen JP.",
-      year: "2016",
-      title:
-        "The effect of environmental humidity and temperature on skin barrier function and dermatitis",
-      journal: "Journal of the European Academy of Dermatology and Venereology",
-      pmid: "PMID: 26449379 | DOI: 10.1111/jdv.13301",
-    },
+    "Celleno L, Tamburi F, Falcone M, et al. (2022). The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp. Clinical, Cosmetic and Investigational Dermatology. PMID: 36387960 | DOI: 10.2147/CCID.S377718.",
+    "Thyssen JP, Schuttelaar MLA, Alfonso JH, et al. (2022). Guidelines for diagnosis, prevention, and treatment of hand eczema. Contact Dermatitis. PMID: 35048406 | DOI: 10.1111/cod.14035.",
+    "Grether-Beck S, Felsner I, Brenden H, et al. (2012). Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression. Journal of Investigative Dermatology. PMID: 22418868 | DOI: 10.1038/jid.2012.42.",
+    "Engebretsen KA, Johansen JD, Kezic S, Linneberg A, Thyssen JP. (2016). The effect of environmental humidity and temperature on skin barrier function and dermatitis. Journal of the European Academy of Dermatology and Venereology. PMID: 26449379 | DOI: 10.1111/jdv.13301."
   ],
 };
+
+export default article;

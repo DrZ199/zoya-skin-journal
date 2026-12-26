@@ -15,7 +15,7 @@ export const article: Article = {
     "Why cracked mouth corners worsen in winter: Candida and Staphylococcus superinfection, nutritional links, and antifungal-barrier treatment.",
   topic: "Oral Commissure Immunology & Intertriginous Superinfection",
   category: "Prescription Actives & Barrier Science",
-  image: "/images/journal/123-angular-cheilitis-winter-mouth-corner-cracks.jpeg",
+  image: "/images/journal/123-angular-cheilitis-winter-causes-antifungal-barrier-guide.jpeg",
   imageAlt:
     "Clinical editorial still life of white zinc oxide barrier tube, apothecary glass vessel, and clean sterile cotton gauze on soft stone",
   imageWidth: 1376,
@@ -165,33 +165,11 @@ For overlapping broad facial irritation during cold months, review our [winter r
     },
   ],
   references: [
-    {
-      author: "Federico JR, Basehore BM, Zito PM.",
-      year: "2025",
-      title: "Angular Cheilitis",
-      journal: "StatPearls [Internet], National Library of Medicine",
-      pmid: "NBK536929",
-    },
-    {
-      author: "Ohman SC, Dahlén G, Möller A, Ohman A.",
-      year: "1986",
-      title: "Angular cheilitis: A clinical and microbial study",
-      journal: "Journal of Oral Pathology",
-      pmid: "PMID: 3088236",
-    },
-    {
-      author: "Warnakulasuriya S, Samaranayake LP, Peiris JS.",
-      year: "1991",
-      title: "Angular cheilitis in a group of Sri Lankan adults: A clinical and microbiologic study",
-      journal: "Journal of Oral Pathology & Medicine",
-      pmid: "PMID: 1903445",
-    },
-    {
-      author: "Tosti A, Pazzaglia M, Corazza M, Virgili A.",
-      year: "2021",
-      title: "Art of prevention: Practical interventions in lip-licking dermatitis",
-      journal: "International Journal of Women's Dermatology",
-      pmid: "PMCID: PMC8060673 | DOI: 10.1016/j.ijwd.2020.09.007",
-    },
+    "Federico JR, Basehore BM, Zito PM. (2025). Angular Cheilitis. StatPearls [Internet], National Library of Medicine. NBK536929.",
+    "Ohman SC, Dahlén G, Möller A, Ohman A. (1986). Angular cheilitis: A clinical and microbial study. Journal of Oral Pathology. PMID: 3088236.",
+    "Warnakulasuriya S, Samaranayake LP, Peiris JS. (1991). Angular cheilitis in a group of Sri Lankan adults: A clinical and microbiologic study. Journal of Oral Pathology & Medicine. PMID: 1903445.",
+    "Tosti A, Pazzaglia M, Corazza M, Virgili A. (2021). Art of prevention: Practical interventions in lip-licking dermatitis. International Journal of Women's Dermatology. PMCID: PMC8060673 | DOI: 10.1016/j.ijwd.2020.09.007."
   ],
 };
+
+export default article;

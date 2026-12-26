@@ -104,7 +104,7 @@ Place an ultrasonic cool-mist humidifier in the bedroom, positioned 1 to 2 meter
 * **Denatured Alcohol & Essential Oils:** Alcohol denat, ethanol, witch hazel, eucalyptus oil, peppermint oil, and citrus extracts strip lipids and activate cutaneous sensory nerves (TRPV1 channels), triggering severe neurovascular burning.
 * **Fragrances and Masking Agents:** Synthetic perfumes and natural botanical fragrances (e.g., linalool, limonene) are the leading cause of secondary allergic contact dermatitis on an already compromised skin barrier.
 
-For comprehensive active management and barrier healing protocols, read our detailed guides to [damaged skin barrier repair](/articles/damaged-skin-barrier-repair), [damaged barrier vs perioral dermatitis](/articles/damaged-barrier-vs-perioral-dermatitis), and [winter smog skin barrier protection](/articles/winter-smog-skin-barrier-protection-pakistan). If your skin continues to sting or peel, [book an online clinical consultation](/consultation).`
+For comprehensive active management and barrier healing protocols, read our detailed guides to [damaged skin barrier repair](/articles/damaged-skin-barrier-repair-protocol), [damaged barrier vs perioral dermatitis](/articles/damaged-skin-barrier-vs-perioral-dermatitis-triage), and [winter smog skin barrier protection](/articles/winter-smog-particulate-matter-barrier-collapse-defense). If your skin continues to sting or peel, [book an online clinical consultation](/consultation).`
     }
   ],
   faqs: [

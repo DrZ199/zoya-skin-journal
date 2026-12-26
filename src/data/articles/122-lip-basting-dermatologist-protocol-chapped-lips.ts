@@ -15,7 +15,7 @@ export const article: Article = {
     "Learn the safe dermatologist lip basting protocol: replacing abrasive sugar scrubs with low-dose enzymatic softening plus dense zinc-petrolatum occlusion.",
   topic: "Enzymatic Desmolysis & Vermilion Occlusion",
   category: "Prescription Actives & Barrier Science",
-  image: "/images/journal/122-lip-basting-dermatologist-protocol-chapped-lips.jpeg",
+  image: "/images/journal/122-lip-basting-dermatologist-protocol-flaking-lips.jpeg",
   imageAlt:
     "Minimalist clinical flatlay of a low-percentage lactic acid glass dropper, zinc oxide barrier paste, and smooth white porcelain tray",
   imageWidth: 1376,
@@ -159,34 +159,11 @@ If stubborn, thick lip crusts persist past four weeks despite gentle weekly bast
     },
   ],
   references: [
-    {
-      author: "Greenberg SA, Schlosser BJ, Mirowski GW.",
-      year: "2017",
-      title: "Diseases of the lips",
-      journal: "Clinics in Dermatology",
-      pmid: "PMID: 29191367 | DOI: 10.1016/j.clindermatol.2017.08.006",
-    },
-    {
-      author: "Grether-Beck S, Felsner I, Brenden H, et al.",
-      year: "2012",
-      title:
-        "Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression",
-      journal: "Journal of Investigative Dermatology",
-      pmid: "PMID: 22418868 | DOI: 10.1038/jid.2012.42",
-    },
-    {
-      author: "Lugović-Mihić L, Pilipović K, Crnarić I, Šitum M, Duvančić T.",
-      year: "2018",
-      title: "Differential diagnosis of cheilitis – How to classify cheilitis?",
-      journal: "Acta Clinica Croatica",
-      pmid: "PMID: 30431730 | DOI: 10.20471/acc.2018.57.02.16",
-    },
-    {
-      author: "Kornhauser A, Coelho SG, Hearing VJ.",
-      year: "2010",
-      title: "Applications of hydroxy acids: Classification, mechanisms, and photoactivity",
-      journal: "Clinical, Cosmetic and Investigational Dermatology",
-      pmid: "PMID: 21437068 | DOI: 10.2147/CCID.S9042",
-    },
+    "Greenberg SA, Schlosser BJ, Mirowski GW. (2017). Diseases of the lips. Clinics in Dermatology. PMID: 29191367 | DOI: 10.1016/j.clindermatol.2017.08.006.",
+    "Grether-Beck S, Felsner I, Brenden H, et al. (2012). Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression. Journal of Investigative Dermatology. PMID: 22418868 | DOI: 10.1038/jid.2012.42.",
+    "Lugović-Mihić L, Pilipović K, Crnarić I, Šitum M, Duvančić T. (2018). Differential diagnosis of cheilitis – How to classify cheilitis?. Acta Clinica Croatica. PMID: 30431730 | DOI: 10.20471/acc.2018.57.02.16.",
+    "Kornhauser A, Coelho SG, Hearing VJ. (2010). Applications of hydroxy acids: Classification, mechanisms, and photoactivity. Clinical, Cosmetic and Investigational Dermatology. PMID: 21437068 | DOI: 10.2147/CCID.S9042."
   ],
 };
+
+export default article;

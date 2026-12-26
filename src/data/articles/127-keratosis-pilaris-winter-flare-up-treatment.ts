@@ -15,7 +15,7 @@ export const article: Article = {
     "Why keratosis pilaris worsens in winter: follicular keratin plugging, wool friction, PIH risks from scrubbing, and urea/ammonium lactate protocols.",
   topic: "Follicular Keratinisation & Biochemical Desmolysis",
   category: "Prescription Actives & Barrier Science",
-  image: "/images/journal/127-keratosis-pilaris-winter-flare-up-treatment.jpeg",
+  image: "/images/journal/127-keratosis-pilaris-winter-flare-ups-treatment-guide.jpeg",
   imageAlt:
     "Minimalist clinical still life of urea and lactic acid body emulsion bottles beside smooth travertine stone and soft organic cotton weave",
   imageWidth: 1376,
@@ -87,7 +87,7 @@ Understanding these triggers clarifies why KP cannot simply be "washed off" with
 
 A keratin plug sits *anchored inside* the funnel-shaped neck of the hair follicle—well below the surface plane reached by abrasive granules. Scrubbing briskly shears the surrounding healthy epidermis raw, ruptures fragile perifollicular capillaries (intensifying angry red dots), and provokes **rebound epidermal thickening** days later.
 
-Across **Fitzpatrick phototypes III–VI**, aggressive physical scrubbing carries a far more durable penalty: **macular post-inflammatory hyperpigmentation (PIH)**. Every micro-tear around a hair follicle triggers keratinocyte release of inflammatory cytokines that stimulate melanocytes to deposit dense brown-black pigment halos precisely over each bump. Even after the physical bump flattens, speckled dark dots remain visible across upper arms, calves, and thighs for months. For a targeted breakdown of pigment clearance across trunk and limbs, consult our guide on [body hyperpigmentation causes and treatments](/articles/body-hyperpigmentation-causes-treatments).`,
+Across **Fitzpatrick phototypes III–VI**, aggressive physical scrubbing carries a far more durable penalty: **macular post-inflammatory hyperpigmentation (PIH)**. Every micro-tear around a hair follicle triggers keratinocyte release of inflammatory cytokines that stimulate melanocytes to deposit dense brown-black pigment halos precisely over each bump. Even after the physical bump flattens, speckled dark dots remain visible across upper arms, calves, and thighs for months. For a targeted breakdown of pigment clearance across trunk and limbs, consult our guide on [body hyperpigmentation causes and treatments](/articles/dark-inner-thighs-friction-acanthosis-treatment).`,
     },
     {
       heading: "3. Evidence-Based Desmolytics Compared: Urea vs Ammonium Lactate vs Salicylic Acid",
@@ -157,36 +157,11 @@ In **Fitzpatrick phototypes IV–VI**, focus doubly on **texture first, pigment 
     },
   ],
   references: [
-    {
-      author: "Dampa E, et al.",
-      year: "2025",
-      title:
-        "The effectiveness of topical keratolytics (alpha hydroxy acids/beta hydroxy acids/urea) in treating keratosis pilaris: A review of the literature",
-      journal: "Cureus / PMC",
-      pmid: "PMCID: PMC12860576",
-    },
-    {
-      author: "Kootiratrakarn T, Kampirapap K, Chunhasewee C.",
-      year: "2015",
-      title:
-        "Epidermal permeability barrier in the treatment of keratosis pilaris",
-      journal: "Dermatology Research and Practice",
-      pmid: "PMID: 25838820 | PMCID: PMC4354723",
-    },
-    {
-      author: "Tian Y, Li XX, Zhang JJ, et al.",
-      year: "2021",
-      title:
-        "Clinical outcomes and 5-year follow-up results of keratosis pilaris treated by a high concentration of glycolic acid",
-      journal: "World Journal of Clinical Cases",
-      pmid: "PMID: 34222434 | DOI: 10.12998/wjcc.v9.i18.4681",
-    },
-    {
-      author: "Wang JF, Orlow SJ.",
-      year: "2018",
-      title: "Keratosis pilaris and its subtypes: Associations, new molecular and pharmacologic etiologies, and therapeutic options",
-      journal: "American Journal of Clinical Dermatology",
-      pmid: "PMID: 29971705 | DOI: 10.1007/s40257-018-0368-3",
-    },
+    "Dampa E, et al. (2025). The effectiveness of topical keratolytics (alpha hydroxy acids/beta hydroxy acids/urea) in treating keratosis pilaris: A review of the literature. Cureus / PMC. PMCID: PMC12860576.",
+    "Kootiratrakarn T, Kampirapap K, Chunhasewee C. (2015). Epidermal permeability barrier in the treatment of keratosis pilaris. Dermatology Research and Practice. PMID: 25838820 | PMCID: PMC4354723.",
+    "Tian Y, Li XX, Zhang JJ, et al. (2021). Clinical outcomes and 5-year follow-up results of keratosis pilaris treated by a high concentration of glycolic acid. World Journal of Clinical Cases. PMID: 34222434 | DOI: 10.12998/wjcc.v9.i18.4681.",
+    "Wang JF, Orlow SJ. (2018). Keratosis pilaris and its subtypes: Associations, new molecular and pharmacologic etiologies, and therapeutic options. American Journal of Clinical Dermatology. PMID: 29971705 | DOI: 10.1007/s40257-018-0368-3."
   ],
 };
+
+export default article;

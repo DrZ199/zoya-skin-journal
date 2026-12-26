@@ -15,7 +15,7 @@ export const article: Article = {
     "Physician guide to cold urticaria on the face: IgE mast cell mechanisms, 5-minute ice cube test, cryoglobulinemia exclusion, and safe winter prevention.",
   topic: "Physical Urticarias & Mast Cell Immunology",
   category: "Prescription Actives & Barrier Science",
-  image: "/images/journal/117-cold-urticaria-face-winter-allergy-treatment.jpeg",
+  image: "/images/journal/117-cold-urticaria-face-winter-hives-treatment.jpeg",
   imageAlt:
     "Editorial clinical still life of frosted glass slides, a stainless steel thermometer, and soothing anhydrous barrier balm on cool grey marble",
   imageWidth: 1376,
@@ -106,7 +106,7 @@ Importantly, a negative ice cube test does **not** automatically exclude cold al
 | **Itch vs Burn** | Predominantly intense itching (pruritus) | Tightness, stinging, raw soreness | Burning, warmth, prickling | Pain, burning, ischaemic tenderness |
 | **Response to H1-Antihistamine** | Strong preventive/therapeutic response | No meaningful benefit | Minimal effect on vascular flushing | Ineffective; requires systemic haematologic care |
 
-Physicians evaluate every newly diagnosed adult presenting with cold urticaria for **secondary causes**. While roughly 95% of cases are primary idiopathic, a targeted screening panel—including complete blood count (CBC), ESR/CRP, cryoglobulins, cold agglutinins, and infection screening where clinically indicated (such as hepatitis B/C, mononucleosis, or *Mycoplasma*)—excludes rare but serious cryoprotein-mediated vasculitides. If individual lesions persist longer than 24 hours, burn painfully rather than itch, or leave dusky bruising behind, biopsy and vascular evaluation are mandatory. For overlapping facial flushing syndromes, consult our clinical breakdown of [rosacea vs acne differential diagnosis](/articles/rosacea-vs-acne-differential-diagnosis).`,
+Physicians evaluate every newly diagnosed adult presenting with cold urticaria for **secondary causes**. While roughly 95% of cases are primary idiopathic, a targeted screening panel—including complete blood count (CBC), ESR/CRP, cryoglobulins, cold agglutinins, and infection screening where clinically indicated (such as hepatitis B/C, mononucleosis, or *Mycoplasma*)—excludes rare but serious cryoprotein-mediated vasculitides. If individual lesions persist longer than 24 hours, burn painfully rather than itch, or leave dusky bruising behind, biopsy and vascular evaluation are mandatory. For overlapping facial flushing syndromes, consult our clinical breakdown of [rosacea vs acne differential diagnosis](/articles/damaged-skin-barrier-vs-perioral-dermatitis-triage).`,
     },
     {
       heading: "4. Phototype-Inclusive Presentation: Recognising Wheals in Fitzpatrick IV–VI",
@@ -171,34 +171,11 @@ If winter flares interfere with outdoor work, exercise, or travel—or if you ha
     },
   ],
   references: [
-    {
-      author: "Zuberbier T, Abdul Latiff AH, Abuzakouk M, Aquilina S, Asero R, Baker D, et al.",
-      year: "2022",
-      title:
-        "The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis, and management of urticaria",
-      journal: "Allergy",
-      pmid: "PMID: 34536239 | DOI: 10.1111/all.15090",
-    },
-    {
-      author: "Maurer M, Fluhr JW, Khan DA.",
-      year: "2018",
-      title: "How to approach chronic inducible urticaria",
-      journal: "Journal of Allergy and Clinical Immunology: In Practice",
-      pmid: "PMID: 29705158 | DOI: 10.1016/j.jaip.2018.03.007",
-    },
-    {
-      author: "Abajian M, Schoepke N, Altrichter S, Zuberbier T, Maurer M.",
-      year: "2014",
-      title: "Physical urticarias and cholinergic urticaria",
-      journal: "Immunology and Allergy Clinics of North America",
-      pmid: "PMID: 24262680 | DOI: 10.1016/j.iac.2013.09.010",
-    },
-    {
-      author: "Singleton R, Halverstam CP.",
-      year: "2016",
-      title: "Diagnosis and management of cold urticaria",
-      journal: "Cutis",
-      pmid: "PMID: 26820471",
-    },
+    "Zuberbier T, Abdul Latiff AH, Abuzakouk M, Aquilina S, Asero R, Baker D, et al. (2022). The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis, and management of urticaria. Allergy. PMID: 34536239 | DOI: 10.1111/all.15090.",
+    "Maurer M, Fluhr JW, Khan DA. (2018). How to approach chronic inducible urticaria. Journal of Allergy and Clinical Immunology: In Practice. PMID: 29705158 | DOI: 10.1016/j.jaip.2018.03.007.",
+    "Abajian M, Schoepke N, Altrichter S, Zuberbier T, Maurer M. (2014). Physical urticarias and cholinergic urticaria. Immunology and Allergy Clinics of North America. PMID: 24262680 | DOI: 10.1016/j.iac.2013.09.010.",
+    "Singleton R, Halverstam CP. (2016). Diagnosis and management of cold urticaria. Cutis. PMID: 26820471."
   ],
 };
+
+export default article;

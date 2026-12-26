@@ -105,7 +105,7 @@ Colloidal oatmeal contains complex polysaccharides that form a protective hydrop
 ### 3. Menthol (0.5%–1%) and Polidocanol
 For acute, agonizing episodes of post-shower itching, topical formulations containing low-concentration menthol or polidocanol stimulate TRPM8 cold-sensing receptors on the skin. This triggers a localized cooling cascade that 'gates' the central nervous system, physically blocking transmission of the itch signal along spinal pathways without requiring steroid exposure.
 
-For related barrier and prescription-active guidance, explore our articles on [damaged skin barrier repair](/articles/damaged-skin-barrier-repair), [steroid rosacea and topical rebound](/articles/steroid-rosacea-topical-corticosteroid-rebound-guide), and [winter smog skin barrier protection](/articles/winter-smog-skin-barrier-protection-pakistan). If your winter itch is accompanied by widespread eczema or sleeplessness, [book a clinical consultation](/consultation).`
+For related barrier and prescription-active guidance, explore our articles on [damaged skin barrier repair](/articles/damaged-skin-barrier-repair-protocol), [steroid rosacea and topical rebound](/articles/steroid-rosacea-topical-corticosteroid-rebound-guide), and [winter smog skin barrier protection](/articles/winter-smog-particulate-matter-barrier-collapse-defense). If your winter itch is accompanied by widespread eczema or sleeplessness, [book a clinical consultation](/consultation).`
     }
   ],
   faqs: [

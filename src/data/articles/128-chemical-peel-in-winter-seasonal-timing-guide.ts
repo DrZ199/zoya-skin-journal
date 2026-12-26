@@ -15,7 +15,7 @@ export const article: Article = {
     "Clinical rationale behind winter peel season: lower UV index, reduced PIH risk for TCA/Jessner's, priming Fitzpatrick IV–VI, and preventing dry cracking.",
   topic: "Photobiology of Resurfacing & Controlled Desquamation",
   category: "Chemical Peels & Clinical Resurfacing",
-  image: "/images/journal/128-chemical-peel-in-winter-seasonal-timing-guide.jpeg",
+  image: "/images/journal/128-chemical-peels-in-winter-best-acids-pigment-safety.jpeg",
   imageAlt:
     "Luxury aesthetic clinic still life of amber glass chemical peel vials, sterile gauze, neutralising tray, and post-peel recovery balm on travertine",
   imageWidth: 1376,
@@ -158,34 +158,11 @@ Ready to map a safe, phototype-calibrated clinical peel series? Explore our phys
     },
   ],
   references: [
-    {
-      author: "Safoury OS, Zaki NM, El Nabarawy EA, Farag EA.",
-      year: "2009",
-      title:
-        "A study comparing chemical peeling using modified Jessner's solution and 15% trichloroacetic acid versus 15% trichloroacetic acid in the treatment of melasma",
-      journal: "Indian Journal of Dermatology",
-      pmid: "PMID: 20049266 | PMCID: PMC2800869",
-    },
-    {
-      author: "Bhardwaj V, et al.",
-      year: "2024",
-      title: "Treatment of post-inflammatory hyperpigmentation in skin of colour: A systematic review",
-      journal: "Journal of Clinical and Aesthetic Dermatology / PMC",
-      pmid: "PMCID: PMC11514325",
-    },
-    {
-      author: "Monheit GD.",
-      year: "1989",
-      title: "The Jessner's + TCA peel: A medium-depth chemical peel",
-      journal: "Journal of Dermatologic Surgery and Oncology",
-      pmid: "PMID: 2778177 | DOI: 10.1111/j.1524-4725.1989.tb03181.x",
-    },
-    {
-      author: "Sarkar R, Bansal S, Garg VK.",
-      year: "2012",
-      title: "Chemical peels for melasma in dark-skinned patients",
-      journal: "Journal of Cutaneous and Aesthetic Surgery",
-      pmid: "PMID: 23378706 | DOI: 10.4103/0974-2077.104912",
-    },
+    "Safoury OS, Zaki NM, El Nabarawy EA, Farag EA. (2009). A study comparing chemical peeling using modified Jessner's solution and 15% trichloroacetic acid versus 15% trichloroacetic acid in the treatment of melasma. Indian Journal of Dermatology. PMID: 20049266 | PMCID: PMC2800869.",
+    "Bhardwaj V, et al. (2024). Treatment of post-inflammatory hyperpigmentation in skin of colour: A systematic review. Journal of Clinical and Aesthetic Dermatology / PMC. PMCID: PMC11514325.",
+    "Monheit GD. (1989). The Jessner's + TCA peel: A medium-depth chemical peel. Journal of Dermatologic Surgery and Oncology. PMID: 2778177 | DOI: 10.1111/j.1524-4725.1989.tb03181.x.",
+    "Sarkar R, Bansal S, Garg VK. (2012). Chemical peels for melasma in dark-skinned patients. Journal of Cutaneous and Aesthetic Surgery. PMID: 23378706 | DOI: 10.4103/0974-2077.104912."
   ],
 };
+
+export default article;

@@ -15,7 +15,7 @@ export const article: Article = {
     "Compare windburn vs sunburn clinically: stratum corneum abrasion vs UV DNA damage, snow albedo reflection up to 85%, and safe emergency barrier repair.",
   topic: "Environmental Photobiology & Acute Barrier Injury",
   category: "Prescription Actives & Barrier Science",
-  image: "/images/journal/120-windburn-vs-sunburn-winter-skin-damage.jpeg",
+  image: "/images/journal/120-windburn-vs-sunburn-winter-face-skin-repair.jpeg",
   imageAlt:
     "Editorial clinical still life of zinc mineral sunscreen, colloidal oatmeal balm, and frosted glass prism reflecting cool alpine daylight",
   imageWidth: 1376,
@@ -87,7 +87,7 @@ Three compounding atmospheric mechanisms turn winter mountain and snowy urban la
 - **Altitude Attenuation:** Atmospheric ozone and suspended aerosols filter ultraviolet energy along its journey toward sea level. As elevation rises during skiing, snowboarding, or mountain hiking, thinner air absorbs progressively less UV—increasing effective UV intensity markedly (roughly 4%–10% per 300–1,000 metres of ascent depending on solar angle and cloud depth).
 - **Thin Cloud Penetration:** Overcast winter skies falsely reassure outdoor enthusiasts. While thick dark storm clouds attenuate some UV-B, diffuse translucent winter cloud decks routinely transmit **80% or more of UV-A radiation**, quietly oxidising collagen and driving melasma and post-inflammatory darkening even on grey afternoons.
 
-For melanin-rich patients concerned about invisible winter pigment triggers and mineral sunscreen casting, review our dedicated protocol on [sunscreen for melanin-rich skin and pigmentation defense](/articles/sunscreen-melanin-rich-skin-pigmentation-defense).`,
+For melanin-rich patients concerned about invisible winter pigment triggers and mineral sunscreen casting, review our dedicated protocol on [sunscreen for melanin-rich skin and pigmentation defense](/articles/winter-smog-particulate-matter-barrier-collapse-defense).`,
     },
     {
       heading: "3. Bedside Differential Diagnosis: Windburn vs Sunburn",
@@ -163,35 +163,11 @@ Twenty minutes before leaving shelter, apply a dense, fragrance-free ceramide-sq
     },
   ],
   references: [
-    {
-      author: "D'Orazio J, Jarrett S, Amaro-Ortiz A, Scott T.",
-      year: "2013",
-      title: "UV radiation and the skin",
-      journal: "International Journal of Molecular Sciences",
-      pmid: "PMID: 23749111 | DOI: 10.3390/ijms140612222",
-    },
-    {
-      author: "Matsui MS, Pelle E, Dong K, Pernodet N.",
-      year: "2016",
-      title: "Biological rhythms in the skin",
-      journal: "International Journal of Molecular Sciences",
-      pmid: "PMID: 27213358",
-    },
-    {
-      author: "Schiele-Töpfer N, et al.",
-      year: "2018",
-      title:
-        "The impact of ultraviolet radiation on barrier function in human skin: Molecular mechanisms and topical therapeutics",
-      journal: "Current Medicinal Chemistry",
-      pmid: "PMID: 29110595 | DOI: 10.2174/0929867324666171106164916",
-    },
-    {
-      author: "Engebretsen KA, Johansen JD, Kezic S, Linneberg A, Thyssen JP.",
-      year: "2016",
-      title:
-        "The effect of environmental humidity and temperature on skin barrier function and dermatitis",
-      journal: "Journal of the European Academy of Dermatology and Venereology",
-      pmid: "PMID: 26449379 | DOI: 10.1111/jdv.13301",
-    },
+    "D'Orazio J, Jarrett S, Amaro-Ortiz A, Scott T. (2013). UV radiation and the skin. International Journal of Molecular Sciences. PMID: 23749111 | DOI: 10.3390/ijms140612222.",
+    "Matsui MS, Pelle E, Dong K, Pernodet N. (2016). Biological rhythms in the skin. International Journal of Molecular Sciences. PMID: 27213358.",
+    "Schiele-Töpfer N, et al. (2018). The impact of ultraviolet radiation on barrier function in human skin: Molecular mechanisms and topical therapeutics. Current Medicinal Chemistry. PMID: 29110595 | DOI: 10.2174/0929867324666171106164916.",
+    "Engebretsen KA, Johansen JD, Kezic S, Linneberg A, Thyssen JP. (2016). The effect of environmental humidity and temperature on skin barrier function and dermatitis. Journal of the European Academy of Dermatology and Venereology. PMID: 26449379 | DOI: 10.1111/jdv.13301."
   ],
 };
+
+export default article;

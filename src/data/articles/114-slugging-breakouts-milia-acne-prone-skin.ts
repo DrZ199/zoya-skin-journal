@@ -101,7 +101,7 @@ Dimethicone and cyclomethicone are high-performance silicone polymers. They poss
 ### 3. Multi-Lamellar Physiological Ceramide Emulsions
 Instead of smothering the skin with inert hydrocarbons, apply creams containing **Ceramides NP, AP, and EOP, phytosphingosine, and cholesterol**. Phytosphingosine is particularly valuable for acne patients: it is a natural precursor to ceramides that exhibits intrinsic, broad-spectrum antimicrobial activity against *C. acnes* while simultaneously rebuilding the permeability barrier.
 
-For comprehensive clinical guidance on managing breakouts and barrier distress, read our guides to [fungal acne vs closed comedones](/articles/fungal-acne-vs-closed-comedones), [damaged skin barrier repair](/articles/damaged-skin-barrier-repair), and [skin purging vs breakouts](/articles/skin-purging-vs-breakout-retinoid-acid-timeline). If you are struggling with persistent milia or winter acne flares, [book a clinical consultation](/consultation).`
+For comprehensive clinical guidance on managing breakouts and barrier distress, read our guides to [fungal acne vs closed comedones](/articles/fungal-acne-vs-closed-comedones-triage), [damaged skin barrier repair](/articles/damaged-skin-barrier-repair-protocol), and [skin purging vs breakouts](/articles/skin-purging-vs-breakout-retinoid-acid-timeline). If you are struggling with persistent milia or winter acne flares, [book a clinical consultation](/consultation).`
     }
   ],
   faqs: [

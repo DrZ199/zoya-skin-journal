@@ -15,7 +15,7 @@ export const article: Article = {
     "Clinical guide to rosacea in cold weather: TRPV1 neurovascular flushing, wind triggers, brimonidine rebound warnings, and zinc oxide thermal shielding.",
   topic: "Neurovascular Rosacea & TRP Ion Channel Biology",
   category: "Prescription Actives & Barrier Science",
-  image: "/images/journal/119-rosacea-cold-weather-windburn-flushing-guide.jpeg",
+  image: "/images/journal/119-rosacea-cold-weather-winter-flushing-triggers-treatment.jpeg",
   imageAlt:
     "Clinical luxury still life of mineral non-nano zinc oxide barrier cream, cool ceramic mortar, and silk cashmere scarf in muted winter light",
   imageWidth: 1376,
@@ -107,7 +107,7 @@ Crucially, never confuse true prescription rosacea medications with **topical co
 
 Because persistent centrofacial darkening can mimic melasma, lupus, or acne, ask diagnostic questions centred on **sensory symptoms**: Does your face feel hot, tight, or sting after drinking hot tea, stepping into cold wind, or washing with lukewarm water? Do skin-tone-darkening flares accompany stinging when applying standard fragrance-free products? Affirmative answers warrant formal rosacea evaluation rather than aggressive hydroquinone or glycolic peel regimens that worsen neurogenic inflammation.
 
-Equally essential in winter clinical triage is ruling out non-rosacea causes of dramatic flushing. Fixed butterfly-shaped plaques sparing the nasolabial folds paired with joint pain, fatigue, or photosensitivity require autoimmune screening for systemic lupus erythematosus, while paroxysmal wet flushing accompanied by diarrhoea, wheezing, or tachycardia demands exclusion of neuroendocrine disorders. Review our diagnostic overview of [rosacea flushing vs carcinoid syndrome and lupus butterfly rash](/articles/rosacea-flushing-vs-carcinoid-syndrome-lupus-butterfly-rash) if systemic symptoms accompany your facial redness.`,
+Equally essential in winter clinical triage is ruling out non-rosacea causes of dramatic flushing. Fixed butterfly-shaped plaques sparing the nasolabial folds paired with joint pain, fatigue, or photosensitivity require autoimmune screening for systemic lupus erythematosus, while paroxysmal wet flushing accompanied by diarrhoea, wheezing, or tachycardia demands exclusion of neuroendocrine disorders. Review our diagnostic overview of [rosacea flushing vs carcinoid syndrome and lupus butterfly rash](/articles/steroid-rosacea-topical-corticosteroid-rebound-guide) if systemic symptoms accompany your facial redness.`,
     },
     {
       heading: "5. The Physician's Winter Thermal Shield Protocol",
@@ -163,36 +163,11 @@ When persistent burning or bumpy winter flares prove resistant to meticulous bar
     },
   ],
   references: [
-    {
-      author: "Gether L, Overgaard LK, Egeberg A, Thyssen JP.",
-      year: "2018",
-      title: "Incidence and prevalence of rosacea: A systematic review and meta-analysis",
-      journal: "British Journal of Dermatology",
-      pmid: "PMID: 29509270 | DOI: 10.1111/bjd.16481",
-    },
-    {
-      author: "Gouin O, L'Herondelle K, Lebonvallet N, et al.",
-      year: "2017",
-      title:
-        "TRPV1 and TRPA1 in cutaneous neurogenic and chronic inflammation: Pro-inflammatory response induced by their activation and their sensitization",
-      journal: "Protein & Cell",
-      pmid: "PMID: 28470505 | DOI: 10.1007/s13238-017-0395-5",
-    },
-    {
-      author: "Alia E, Feng H.",
-      year: "2022",
-      title:
-        "Rosacea pathogenesis, common triggers, and dietary role: The cause, the trigger, and the positive effects of different foods",
-      journal: "Clinics in Dermatology",
-      pmid: "PMID: 34793927 | DOI: 10.1016/j.clindermatol.2021.10.004",
-    },
-    {
-      author: "Wienholtz NK, Christensen CE, Coskun H, et al.",
-      year: "2021",
-      title:
-        "Infusion of pituitary adenylate cyclase-activating polypeptide-38 in patients with rosacea induces flushing and facial edema that can be attenuated by sumatriptan",
-      journal: "Journal of Investigative Dermatology",
-      pmid: "PMID: 33667518 | DOI: 10.1016/j.jid.2021.02.002",
-    },
+    "Gether L, Overgaard LK, Egeberg A, Thyssen JP. (2018). Incidence and prevalence of rosacea: A systematic review and meta-analysis. British Journal of Dermatology. PMID: 29509270 | DOI: 10.1111/bjd.16481.",
+    "Gouin O, L'Herondelle K, Lebonvallet N, et al. (2017). TRPV1 and TRPA1 in cutaneous neurogenic and chronic inflammation: Pro-inflammatory response induced by their activation and their sensitization. Protein & Cell. PMID: 28470505 | DOI: 10.1007/s13238-017-0395-5.",
+    "Alia E, Feng H. (2022). Rosacea pathogenesis, common triggers, and dietary role: The cause, the trigger, and the positive effects of different foods. Clinics in Dermatology. PMID: 34793927 | DOI: 10.1016/j.clindermatol.2021.10.004.",
+    "Wienholtz NK, Christensen CE, Coskun H, et al. (2021). Infusion of pituitary adenylate cyclase-activating polypeptide-38 in patients with rosacea induces flushing and facial edema that can be attenuated by sumatriptan. Journal of Investigative Dermatology. PMID: 33667518 | DOI: 10.1016/j.jid.2021.02.002."
   ],
 };
+
+export default article;

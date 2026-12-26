@@ -15,7 +15,7 @@ export const article: Article = {
     "Discover why low winter humidity and indoor heating trigger acne breakouts, squalene-depleted sebum, and how to clear congestion without barrier damage.",
   topic: "Follicular Hyperkeratinisation & Winter Sebum Biology",
   category: "Hormonal Acne & Clinical Nutrition",
-  image: "/images/journal/118-winter-acne-causes-barrier-breakout-protocol.jpeg",
+  image: "/images/journal/118-winter-acne-causes-dry-air-breakouts-treatment.jpeg",
   imageAlt:
     "Minimalist still life of translucent amber glass serum bottle, ceramic bowl with micro-emulsion barrier cream, and dry botanical twigs in soft winter light",
   imageWidth: 1376,
@@ -78,7 +78,7 @@ Biometric studies examining indoor winter environments (temperatures near 25°C 
 
 Inside the pilosebaceous unit, that environmental dehydration triggers a dual crisis. First, the outer stratum corneum loses the water-dependent enzymatic activity required for orderly corneodesmosomal cleavage. Instead of shedding microscopically at the surface, dry, brittle corneocytes accumulate inside the follicular infundibulum—creating a stiff, narrow bottleneck. Second, sebocytes respond to chronic surface barrier stress and low lipid fluidity by altering sebum output and composition. Rather than flowing freely to lubricate the epidermis, thicker, squalene-depleted, triglyceride-rich sebum becomes physically trapped beneath the dehydrated keratin cap.
 
-Once oxygen is excluded from that sealed follicular chamber, *Cutibacterium acnes* shifts into rapid proliferation, hydrolysing trapped triglycerides into irritating free fatty acids. These metabolites activate Toll-like receptor 2 (TLR2) on surrounding keratinocytes and macrophages, igniting the cascade of interleukin-1 beta (IL-1β), TNF-α, and neutrophil recruitment that manifests externally as tender red papules and deep winter pustules. Understanding how internal physiology overlaps with seasonal shifts is central to managing persistent [hormonal acne causes, patterns, and solutions](/articles/hormonal-acne-causes-patterns-solutions).`,
+Once oxygen is excluded from that sealed follicular chamber, *Cutibacterium acnes* shifts into rapid proliferation, hydrolysing trapped triglycerides into irritating free fatty acids. These metabolites activate Toll-like receptor 2 (TLR2) on surrounding keratinocytes and macrophages, igniting the cascade of interleukin-1 beta (IL-1β), TNF-α, and neutrophil recruitment that manifests externally as tender red papules and deep winter pustules. Understanding how internal physiology overlaps with seasonal shifts is central to managing persistent [hormonal acne causes, patterns, and solutions](/articles/spironolactone-vs-accutane-hormonal-acne-comparison-guide).`,
     },
     {
       heading: "2. The Occlusion Trap: Heavy Winter Creams, 'Slugging' & Textile Friction",
@@ -168,34 +168,11 @@ If deep, scarring winter breakouts persist despite eight weeks of disciplined ba
     },
   ],
   references: [
-    {
-      author: "Kim S, Kim J, Lee Y, et al.",
-      year: "2023",
-      title: "Effects of winter indoor environment on the skin",
-      journal: "Skin Research and Technology",
-      pmid: "PMID: 37357654 | PMCID: PMC10264749",
-    },
-    {
-      author: "Thiboutot D, Dréno B, Abanmi A, et al.",
-      year: "2018",
-      title:
-        "Practical management of acne for clinicians: An international consensus from the Global Alliance to Improve Outcomes in Acne",
-      journal: "Journal of the American Academy of Dermatology",
-      pmid: "PMID: 29127053 | DOI: 10.1016/j.jaad.2017.09.078",
-    },
-    {
-      author: "Del Rosso JQ, Zeichner J, Alexis A, Cohen D, Bhatia N.",
-      year: "2016",
-      title: "Understanding the epidermal barrier in healthy and compromised skin: Clinically relevant information for the dermatology practitioner",
-      journal: "Journal of Clinical and Aesthetic Dermatology",
-      pmid: "PMID: 27354886",
-    },
-    {
-      author: "Gether L, Overgaard LK, Egeberg A, Thyssen JP.",
-      year: "2018",
-      title: "Incidence and prevalence of rosacea: A systematic review and meta-analysis",
-      journal: "British Journal of Dermatology",
-      pmid: "PMID: 29509270 | DOI: 10.1111/bjd.16481",
-    },
+    "Kim S, Kim J, Lee Y, et al. (2023). Effects of winter indoor environment on the skin. Skin Research and Technology. PMID: 37357654 | PMCID: PMC10264749.",
+    "Thiboutot D, Dréno B, Abanmi A, et al. (2018). Practical management of acne for clinicians: An international consensus from the Global Alliance to Improve Outcomes in Acne. Journal of the American Academy of Dermatology. PMID: 29127053 | DOI: 10.1016/j.jaad.2017.09.078.",
+    "Del Rosso JQ, Zeichner J, Alexis A, Cohen D, Bhatia N. (2016). Understanding the epidermal barrier in healthy and compromised skin: Clinically relevant information for the dermatology practitioner. Journal of Clinical and Aesthetic Dermatology. PMID: 27354886.",
+    "Gether L, Overgaard LK, Egeberg A, Thyssen JP. (2018). Incidence and prevalence of rosacea: A systematic review and meta-analysis. British Journal of Dermatology. PMID: 29509270 | DOI: 10.1111/bjd.16481."
   ],
 };
+
+export default article;

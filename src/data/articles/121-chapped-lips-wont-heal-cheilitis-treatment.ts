@@ -15,7 +15,7 @@ export const article: Article = {
     "Guide to chronic chapped lips that won't heal: contact cheilitis, lip licker's dermatitis, exfoliative cheilitis, red flags, and medical treatment.",
   topic: "Vermilion Border Anatomy & Cheilitis Diagnostics",
   category: "Prescription Actives & Barrier Science",
-  image: "/images/journal/121-chapped-lips-wont-heal-cheilitis-treatment.jpeg",
+  image: "/images/journal/121-chapped-lips-wont-heal-angular-cheilitis-treatment.jpeg",
   imageAlt:
     "Luxury dermatological still life of pure medical white soft paraffin ointment in a ceramic pot beside a glass spatula and warm neutral linen",
   imageWidth: 1376,
@@ -112,7 +112,7 @@ Breaking lip licker's dermatitis requires both **chemical barrier isolation** an
 | **Exfoliative / Factitial Cheilitis** | Thick, yellowish/brown adherent peeling crusts, cyclical shedding | Subconscious biting/picking, anxiety, vitamin B/iron deficit | Patient feels compelled to peel dry sheets | Behavioural therapy, gentle chemical softening, nutrition audit |
 | **Actinic Cheilitis (Premalignant)** | Mottled scaly lower lip, **blurred vermilion border**, pallor/erythema | Cumulative lifelong UV exposure, outdoor work, smoking | Persistent >4 weeks, induration, non-healing ulcer | Urgent dermatology biopsy; field therapy / laser / PDT |
 
-Patients exploring aesthetic enhancements around chronically dry lips should postpone injectable procedures until inflammation fully settles; review safety timing in our guide to [lip flip vs lip filler results, technique, and safety](/articles/lip-flip-vs-lip-filler-results-technique-safety).`,
+Patients exploring aesthetic enhancements around chronically dry lips should postpone injectable procedures until inflammation fully settles; review safety timing in our guide to [lip flip vs lip filler results, technique, and safety](/articles/lip-flip-vs-lip-filler-difference-safety).`,
     },
     {
       heading: "5. Nutrition, Systemic Factors & Phototype-Inclusive Considerations",
@@ -163,33 +163,11 @@ If fissures bleed spontaneously, form yellow honey-coloured crusts, remain stubb
     },
   ],
   references: [
-    {
-      author: "Lugović-Mihić L, Pilipović K, Crnarić I, Šitum M, Duvančić T.",
-      year: "2018",
-      title: "Differential diagnosis of cheilitis – How to classify cheilitis?",
-      journal: "Acta Clinica Croatica",
-      pmid: "PMID: 30431730 | DOI: 10.20471/acc.2018.57.02.16",
-    },
-    {
-      author: "Greenberg SA, Schlosser BJ, Mirowski GW.",
-      year: "2017",
-      title: "Diseases of the lips",
-      journal: "Clinics in Dermatology",
-      pmid: "PMID: 29191367 | DOI: 10.1016/j.clindermatol.2017.08.006",
-    },
-    {
-      author: "Tosti A, Pazzaglia M, Corazza M, Virgili A.",
-      year: "2021",
-      title: "Art of prevention: Practical interventions in lip-licking dermatitis",
-      journal: "International Journal of Women's Dermatology",
-      pmid: "PMCID: PMC8060673 | DOI: 10.1016/j.ijwd.2020.09.007",
-    },
-    {
-      author: "Georgakopoulou E, Loumou P, Grigoraki A, Panagiotopoulos A.",
-      year: "2021",
-      title: "Isolated lip dermatitis (atopic cheilitis), successfully treated with topical tacrolimus 0.03%",
-      journal: "Medicina Oral, Patología Oral y Cirugía Bucal",
-      pmid: "PMID: 33037806 | DOI: 10.4317/medoral.24230",
-    },
+    "Lugović-Mihić L, Pilipović K, Crnarić I, Šitum M, Duvančić T. (2018). Differential diagnosis of cheilitis – How to classify cheilitis?. Acta Clinica Croatica. PMID: 30431730 | DOI: 10.20471/acc.2018.57.02.16.",
+    "Greenberg SA, Schlosser BJ, Mirowski GW. (2017). Diseases of the lips. Clinics in Dermatology. PMID: 29191367 | DOI: 10.1016/j.clindermatol.2017.08.006.",
+    "Tosti A, Pazzaglia M, Corazza M, Virgili A. (2021). Art of prevention: Practical interventions in lip-licking dermatitis. International Journal of Women's Dermatology. PMCID: PMC8060673 | DOI: 10.1016/j.ijwd.2020.09.007.",
+    "Georgakopoulou E, Loumou P, Grigoraki A, Panagiotopoulos A. (2021). Isolated lip dermatitis (atopic cheilitis), successfully treated with topical tacrolimus 0.03%. Medicina Oral, Patología Oral y Cirugía Bucal. PMID: 33037806 | DOI: 10.4317/medoral.24230."
   ],
 };
+
+export default article;

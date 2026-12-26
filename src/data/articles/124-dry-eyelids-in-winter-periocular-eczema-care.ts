@@ -15,7 +15,7 @@ export const article: Article = {
     "Safe clinical guide to dry eyelids in winter: periocular eczema vs blepharitis, why topical steroids risk glaucoma, pimecrolimus 1%, and hypochlorous care.",
   topic: "Periorbital Dermatology & Ophthalmic Safety",
   category: "Prescription Actives & Barrier Science",
-  image: "/images/journal/124-dry-eyelids-in-winter-periocular-eczema-care.jpeg",
+  image: "/images/journal/124-dry-eyelids-in-winter-causes-safe-treatments.jpeg",
   imageAlt:
     "Minimalist ophthalmic skincare still life of hypochlorous acid mist bottle, sterile cotton pads, and pure squalane eye barrier balm on cool marble",
   imageWidth: 1376,
@@ -167,34 +167,11 @@ For recurring non-urgent winter eyelid eczema, allergen identification, or safe 
     },
   ],
   references: [
-    {
-      author: "Prucha H, et al.",
-      year: "2013",
-      title:
-        "Pimecrolimus, a topical calcineurin inhibitor used in the treatment of atopic eczema",
-      journal: "Expert Opinion on Drug Metabolism & Toxicology",
-      pmid: "PMID: 23876065 | DOI: 10.1517/17425255.2013.819343",
-    },
-    {
-      author: "Jha S, et al.",
-      year: "2023",
-      title: "The treatment of refractory periorbital dermatitis",
-      journal: "Indian Journal of Ophthalmology / PMC",
-      pmid: "PMCID: PMC10683672",
-    },
-    {
-      author: "Nema N, et al.",
-      year: "2018",
-      title: "Eyelid dermatitis: A comprehensive clinical review of etiology and management",
-      journal: "Journal of Clinical Dermatology",
-      pmid: "DOI: 10.1016/j.clindermatol.2018.03.005",
-    },
-    {
-      author: "Wolff K, Johnson RA, Saavedra AP.",
-      year: "2022",
-      title: "Fitzpatrick's Color Atlas and Synopsis of Clinical Dermatology (Periorbital Eczema & Blepharitis)",
-      journal: "McGraw Hill Medical",
-      pmid: "ISBN: 978-1264278015",
-    },
+    "Prucha H, et al. (2013). Pimecrolimus, a topical calcineurin inhibitor used in the treatment of atopic eczema. Expert Opinion on Drug Metabolism & Toxicology. PMID: 23876065 | DOI: 10.1517/17425255.2013.819343.",
+    "Jha S, et al. (2023). The treatment of refractory periorbital dermatitis. Indian Journal of Ophthalmology / PMC. PMCID: PMC10683672.",
+    "Nema N, et al. (2018). Eyelid dermatitis: A comprehensive clinical review of etiology and management. Journal of Clinical Dermatology. DOI: 10.1016/j.clindermatol.2018.03.005.",
+    "Wolff K, Johnson RA, Saavedra AP. (2022). Fitzpatrick's Color Atlas and Synopsis of Clinical Dermatology (Periorbital Eczema & Blepharitis). McGraw Hill Medical. ISBN: 978-1264278015."
   ],
 };
+
+export default article;
