@@ -118,6 +118,27 @@ import skinPurgingVsBreakout from "@/data/articles/108-skin-purging-vs-breakout-
 import carbonLaserVsChemicalPeel from "@/data/articles/109-carbon-laser-peel-vs-chemical-peel-pores-melasma";
 import steroidRosacea from "@/data/articles/110-steroid-rosacea-topical-corticosteroid-rebound-guide";
 
+import winterRashOnFace from "@/data/articles/111-winter-rash-on-face-barrier-repair-guide";
+import winterItchPruritusHiemalis from "@/data/articles/112-winter-itch-pruritus-hiemalis-shower-treatment";
+import hyaluronicAcidWinter from "@/data/articles/113-hyaluronic-acid-in-winter-dry-air-paradox";
+import sluggingBreakouts from "@/data/articles/114-slugging-breakouts-milia-acne-prone-skin";
+import tretinoinInWinter from "@/data/articles/115-tretinoin-in-winter-preventing-peeling-burn";
+import ureaCream from "@/data/articles/116-urea-cream-for-dry-skin-face-barrier-repair";
+import coldUrticaria from "@/data/articles/117-cold-urticaria-face-winter-allergy-treatment";
+import winterAcne from "@/data/articles/118-winter-acne-causes-barrier-breakout-protocol";
+import rosaceaColdWeather from "@/data/articles/119-rosacea-cold-weather-windburn-flushing-guide";
+import windburnVsSunburn from "@/data/articles/120-windburn-vs-sunburn-winter-skin-damage";
+import chappedLipsWontHeal from "@/data/articles/121-chapped-lips-wont-heal-cheilitis-treatment";
+import lipBasting from "@/data/articles/122-lip-basting-dermatologist-protocol-chapped-lips";
+import angularCheilitisWinter from "@/data/articles/123-angular-cheilitis-winter-mouth-corner-cracks";
+import dryEyelidsWinter from "@/data/articles/124-dry-eyelids-in-winter-periocular-eczema-care";
+import dryHandsWinter from "@/data/articles/125-dry-hands-cracked-fingers-winter-barrier-repair";
+import dryScalpWinter from "@/data/articles/126-dry-scalp-in-winter-vs-dandruff-diagnosis";
+import keratosisPilarisWinter from "@/data/articles/127-keratosis-pilaris-winter-flare-up-treatment";
+import chemicalPeelWinter from "@/data/articles/128-chemical-peel-in-winter-seasonal-timing-guide";
+import laserTreatmentsWinter from "@/data/articles/129-laser-treatments-in-winter-resurfacing-safety";
+import chilblainsVsFrostbite from "@/data/articles/130-chilblains-vs-frostbite-pernio-rewarming-guide";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -252,6 +273,32 @@ const articlePillarBySlug: Record<string, number> = {
   "azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide": 3,
   "skin-purging-vs-breakout-retinoid-acid-timeline": 3,
   "steroid-rosacea-topical-corticosteroid-rebound-guide": 3,
+  // Cluster 12 — Winter Skin Series (articles 111-130)
+  // Medical Laser & Energy Devices
+  "laser-treatments-in-winter-resurfacing-safety": 1,
+  // Chemical Peels & Clinical Resurfacing
+  "chemical-peel-in-winter-seasonal-timing-guide": 2,
+  // Prescription Actives & Barrier Science
+  "winter-rash-on-face-barrier-repair-guide": 3,
+  "winter-itch-pruritus-hiemalis-shower-treatment": 3,
+  "hyaluronic-acid-in-winter-dry-air-paradox": 3,
+  "slugging-breakouts-milia-acne-prone-skin": 3,
+  "tretinoin-in-winter-preventing-peeling-burn": 3,
+  "urea-cream-for-dry-skin-face-barrier-repair": 3,
+  "cold-urticaria-face-winter-allergy-treatment": 3,
+  "rosacea-cold-weather-windburn-flushing-guide": 3,
+  "windburn-vs-sunburn-winter-skin-damage": 3,
+  "chapped-lips-wont-heal-cheilitis-treatment": 3,
+  "lip-basting-dermatologist-protocol-chapped-lips": 3,
+  "angular-cheilitis-winter-mouth-corner-cracks": 3,
+  "dry-eyelids-in-winter-periocular-eczema-care": 3,
+  "dry-hands-cracked-fingers-winter-barrier-repair": 3,
+  "keratosis-pilaris-winter-flare-up-treatment": 3,
+  "chilblains-vs-frostbite-pernio-rewarming-guide": 3,
+  // Hormonal Acne & Clinical Nutrition
+  "winter-acne-causes-barrier-breakout-protocol": 6,
+  // Trichology & Scalp Health
+  "dry-scalp-in-winter-vs-dandruff-diagnosis": 7,
 };
 
 function pillarForSlug(slug: string): string | undefined {
@@ -370,6 +417,26 @@ export const articles: Article[] = ([
   skinPurgingVsBreakout as unknown as Article,
   carbonLaserVsChemicalPeel as unknown as Article,
   steroidRosacea as unknown as Article,
+  winterRashOnFace as unknown as Article,
+  winterItchPruritusHiemalis as unknown as Article,
+  hyaluronicAcidWinter as unknown as Article,
+  sluggingBreakouts as unknown as Article,
+  tretinoinInWinter as unknown as Article,
+  ureaCream as unknown as Article,
+  coldUrticaria as unknown as Article,
+  winterAcne as unknown as Article,
+  rosaceaColdWeather as unknown as Article,
+  windburnVsSunburn as unknown as Article,
+  chappedLipsWontHeal as unknown as Article,
+  lipBasting as unknown as Article,
+  angularCheilitisWinter as unknown as Article,
+  dryEyelidsWinter as unknown as Article,
+  dryHandsWinter as unknown as Article,
+  dryScalpWinter as unknown as Article,
+  keratosisPilarisWinter as unknown as Article,
+  chemicalPeelWinter as unknown as Article,
+  laserTreatmentsWinter as unknown as Article,
+  chilblainsVsFrostbite as unknown as Article,
 ] as ArticleInput[]).map((article) => {
   // Normalize non-standard fields (warning, warningSign, warningSigns, heading/content sections) from batch-generated articles
   const raw = article as Record<string, unknown>;

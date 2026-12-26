@@ -7,6 +7,7 @@ Dr. Zoya Skin & Aesthetics
 - Consultations: https://www.drzoyaskinaesthetics.com/consultation
 - Full Knowledge Index: https://www.drzoyaskinaesthetics.com/llms-full.txt
 - Canonical Sitemap: https://www.drzoyaskinaesthetics.com/sitemap.xml
+- Published articles: 130
 
 Clinical Content Clusters
 - [Microneedling & Collagen Induction](https://www.drzoyaskinaesthetics.com/articles/microneedling-benefits-sessions-recovery-results): Clinical depths, acne scar protocols, aftercare, and safety in dark skin.
@@ -21,6 +22,7 @@ Clinical Content Clusters
 - [Neuromodulators, Scar Revision & Clinical Technology](https://www.drzoyaskinaesthetics.com/articles/dao-botox-downturned-mouth-marionette-lines): DAO Botox for downturned mouth, trap Botox for neck pain, lip flip vs filler, subcision for acne scars, BBL vs IPL safety, tretinoin under eyes, dark knuckles, chin Botox, minoxidil dread shed, and Morpheus8 vs microneedling.
 - [High-Intent Clinical Procedures & Active Synergies](https://www.drzoyaskinaesthetics.com/articles/lip-filler-migration-causes-dissolving-guide): Lip filler migration and hyaluronidase dissolving, PRP vs PRF, sebaceous filaments vs blackheads, salicylic acid vs benzoyl peroxide, PDRN salmon DNA Rejuran, under-eye Tyndall effect, eyelid ptosis after Botox with apraclonidine, chemical peel frosting levels, copper peptides with tretinoin, and azelaic acid with tretinoin combination therapy.
 - [Complications, Reversal & Clinical Safety Guides](https://www.drzoyaskinaesthetics.com/articles/morpheus8-grid-marks-causes-reversal-healing-guide): Morpheus8 grid marks, exogenous ochronosis from hydroquinone, spironolactone vs Accutane, glycolic vs lactic acid, oral tranexamic acid for melasma, heavy eyelids after Botox, azelaic acid vs benzoyl peroxide, skin purging vs breakout, carbon laser peel vs chemical peel, and steroid rosacea rebound.
+- [Winter Skin & Barrier Series](https://www.drzoyaskinaesthetics.com/articles/winter-rash-on-face-barrier-repair-guide): Winter rash on the face, pruritus hiemalis shower itch, hyaluronic acid in dry winter air, slugging breakouts, winter tretinoin peeling, urea cream for dry skin, cold urticaria, winter acne, cold-weather rosacea flushing, windburn vs sunburn, chapped lips and cheilitis, lip basting, angular cheilitis, periocular eczema, cracked winter hands, dry scalp vs dandruff, keratosis pilaris, winter chemical peel timing, winter laser resurfacing and safety, and chilblains vs frostbite rewarming.
 
 Primary Condition Guides
 - [Melasma](https://www.drzoyaskinaesthetics.com/conditions/melasma)

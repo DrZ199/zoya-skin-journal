@@ -15,7 +15,7 @@ export const article: Article = {
     "Clinical guide to urea cream for dry skin and facial repair: 5% vs 10% concentrations, aquaporin-3 signalling, phototype safety, and protocols.",
   topic: "Endogenous Osmolytes & Barrier Biophysics",
   category: "Prescription Actives & Barrier Science",
-  image: "/images/journal/116-urea-cream-for-dry-skin-face-barrier-repair.jpeg",
+  image: "/images/journal/116-urea-cream-for-dry-face-skin-barrier-guide.jpeg",
   imageAlt:
     "Minimalist clinical still life of a frosted white apothecary jar of 5% urea barrier cream beside a glass pipette and linen gauze on pale travertine stone",
   imageWidth: 1376,
@@ -97,7 +97,7 @@ At **high concentrations (30%–40%)**, urea behaves as a potent proteolytic and
 | **15%–20%** | Active keratolysis, hydrogen-bond disruption in keratin | Keratosis pilaris, elbows, knees, chronic foot dryness | Unsafe for routine facial use; induces barrier fatigue | High erythema & PIH risk if applied to face |
 | **30%–40%** | Proteolytic hydrotrope, dense plaque dissolution | Soles, calluses, psoriatic plaques, nail avulsion | Contraindicated; chemical irritation & micro-fissuring | Severe irritation, burning, dyschromia on face |
 
-To determine whether your facial tightness stems from pure epidermal water deficit or true lipid-matrix depletion before choosing a vehicle, review our diagnostic [dry skin vs dehydrated skin barrier test](/articles/dry-skin-vs-dehydrated-skin-barrier-test).`,
+To determine whether your facial tightness stems from pure epidermal water deficit or true lipid-matrix depletion before choosing a vehicle, review our diagnostic [dry skin vs dehydrated skin barrier test](/articles/damaged-skin-barrier-repair-protocol).`,
     },
     {
       heading: "3. Facial vs Body Application: Why Anatomical Thickness Governs Safety",
@@ -175,36 +175,11 @@ Finally, recognise when dryness represents a mimic rather than simple xerosis. P
     },
   ],
   references: [
-    {
-      author: "Grether-Beck S, Felsner I, Brenden H, Kohne Z, Majora M, Marini A, et al.",
-      year: "2012",
-      title:
-        "Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression",
-      journal: "Journal of Investigative Dermatology",
-      pmid: "PMID: 22418868 | DOI: 10.1038/jid.2012.42",
-    },
-    {
-      author: "Celleno L, Tamburi F, Falcone M, et al.",
-      year: "2022",
-      title:
-        "The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp",
-      journal: "Clinical, Cosmetic and Investigational Dermatology",
-      pmid: "PMID: 36387960 | DOI: 10.2147/CCID.S377718",
-    },
-    {
-      author: "Piquero-Casals J, Morgado-Carrasco D, Granger C, Trullàs C, Jesús-Silva A, Krutmann J.",
-      year: "2021",
-      title:
-        "Urea in dermatology: A review of its emollient, moisturizing, keratolytic, skin barrier enhancing and antimicrobial properties",
-      journal: "Dermatology and Therapy",
-      pmid: "DOI: 10.1007/s13555-021-00611-y",
-    },
-    {
-      author: "Pan M, Heinecke G, Bernardo S, Tsui C, Levitt J.",
-      year: "2013",
-      title: "Urea: A comprehensive review of the clinical literature",
-      journal: "Dermatology Online Journal",
-      pmid: "PMID: 24314769",
-    },
+    "Grether-Beck S, Felsner I, Brenden H, Kohne Z, Majora M, Marini A, et al. (2012). Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression. Journal of Investigative Dermatology. PMID: 22418868 | DOI: 10.1038/jid.2012.42.",
+    "Celleno L, Tamburi F, Falcone M, et al. (2022). The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp. Clinical, Cosmetic and Investigational Dermatology. PMID: 36387960 | DOI: 10.2147/CCID.S377718.",
+    "Piquero-Casals J, Morgado-Carrasco D, Granger C, Trullàs C, Jesús-Silva A, Krutmann J. (2021). Urea in dermatology: A review of its emollient, moisturizing, keratolytic, skin barrier enhancing and antimicrobial properties. Dermatology and Therapy. DOI: 10.1007/s13555-021-00611-y.",
+    "Pan M, Heinecke G, Bernardo S, Tsui C, Levitt J. (2013). Urea: A comprehensive review of the clinical literature. Dermatology Online Journal. PMID: 24314769."
   ],
 };
+
+export default article;

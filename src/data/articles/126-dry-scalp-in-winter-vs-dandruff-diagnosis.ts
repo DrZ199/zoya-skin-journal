@@ -15,7 +15,7 @@ export const article: Article = {
     "Distinguish dry scalp vs dandruff in winter: powdery TEWL flakes vs greasy Malassezia scales, why hot oils worsen flaking, and targeted care.",
   topic: "Scalp Barrier Biophysics & Malassezia Trichology",
   category: "Trichology & Scalp Health",
-  image: "/images/journal/126-dry-scalp-in-winter-vs-dandruff-diagnosis.jpeg",
+  image: "/images/journal/126-dry-scalp-vs-dandruff-winter-treatment-guide.jpeg",
   imageAlt:
     "Clinical trichology still life of frosted amber scalp barrier serum bottle, wooden wide-tooth comb, and minimal ceramic tray on stone",
   imageWidth: 1376,
@@ -162,34 +162,11 @@ If chronic winter scalp scaling is paired with severe diffuse shedding or patchy
     },
   ],
   references: [
-    {
-      author: "Borda LJ, Wikramanayake TC.",
-      year: "2015",
-      title: "Seborrheic dermatitis and dandruff: A comprehensive review",
-      journal: "Journal of Clinical and Investigative Dermatology",
-      pmid: "PMID: 27148560 | PMCID: PMC4852869",
-    },
-    {
-      author: "Celleno L, Tamburi F, Falcone M, et al.",
-      year: "2022",
-      title:
-        "The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp",
-      journal: "Clinical, Cosmetic and Investigational Dermatology",
-      pmid: "PMID: 36387960 | DOI: 10.2147/CCID.S377718",
-    },
-    {
-      author: "Schwartz JR, Messenger AG, Tosti A, et al.",
-      year: "2013",
-      title: "A comprehensive pathophysiology of dandruff and seborrheic dermatitis – Towards a more precise definition of scalp health",
-      journal: "Acta Dermato-Venereologica",
-      pmid: "PMID: 22990683 | DOI: 10.2340/00015555-1416",
-    },
-    {
-      author: "Dawson TL Jr.",
-      year: "2007",
-      title: "Malassezia globosa and restricta: Breakthrough understanding of the etiology and treatment of dandruff and seborrheic dermatitis through whole-genome analysis",
-      journal: "Journal of Investigative Dermatology Symposium Proceedings",
-      pmid: "PMID: 18004291 | DOI: 10.1038/sj.jidsymp.5650049",
-    },
+    "Borda LJ, Wikramanayake TC. (2015). Seborrheic dermatitis and dandruff: A comprehensive review. Journal of Clinical and Investigative Dermatology. PMID: 27148560 | PMCID: PMC4852869.",
+    "Celleno L, Tamburi F, Falcone M, et al. (2022). The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp. Clinical, Cosmetic and Investigational Dermatology. PMID: 36387960 | DOI: 10.2147/CCID.S377718.",
+    "Schwartz JR, Messenger AG, Tosti A, et al. (2013). A comprehensive pathophysiology of dandruff and seborrheic dermatitis – Towards a more precise definition of scalp health. Acta Dermato-Venereologica. PMID: 22990683 | DOI: 10.2340/00015555-1416.",
+    "Dawson TL Jr. (2007). Malassezia globosa and restricta: Breakthrough understanding of the etiology and treatment of dandruff and seborrheic dermatitis through whole-genome analysis. Journal of Investigative Dermatology Symposium Proceedings. PMID: 18004291 | DOI: 10.1038/sj.jidsymp.5650049."
   ],
 };
+
+export default article;

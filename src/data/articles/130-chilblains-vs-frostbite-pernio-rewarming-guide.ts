@@ -15,7 +15,7 @@ export const article: Article = {
     "Compare chilblains (pernio) vs frostbite: neurovascular spasm vs tissue freezing, critical rewarming mistakes, nifedipine evidence, and urgent red flags.",
   topic: "Cutaneous Cold Injury & Acral Neurovascular Pathology",
   category: "Prescription Actives & Barrier Science",
-  image: "/images/journal/130-chilblains-vs-frostbite-pernio-rewarming-guide.jpeg",
+  image: "/images/journal/130-chilblains-vs-frostbite-pernio-swollen-toes-fingers-care.jpeg",
   imageAlt:
     "Editorial clinical still life of merino wool insulated gloves, thermometer, bland barrier balm, and cool neutral marble reflecting soft winter light",
   imageWidth: 1376,
@@ -161,34 +161,11 @@ If painful winter nodules blister, ulcerate, turn dusky year-round, or recur agg
     },
   ],
   references: [
-    {
-      author: "Souwer IH, Bor JHJ, Smits P, Lagro-Janssen ALM.",
-      year: "2017",
-      title: "Nifedipine vs placebo for treatment of chronic chilblains: A randomized controlled trial",
-      journal: "Annals of Family Medicine",
-      pmid: "PMID: 28483889 | PMCID: PMC5394377",
-    },
-    {
-      author: "Dowd PM, Rustin MH, Lanigan S.",
-      year: "1986",
-      title: "Nifedipine in the treatment of chilblains",
-      journal: "British Medical Journal",
-      pmid: "PMID: 3094717 | PMCID: PMC1341713",
-    },
-    {
-      author: "McIntosh SE, Freer L, Grissom CK, et al.",
-      year: "2024",
-      title:
-        "Wilderness Medical Society clinical practice guidelines for the prevention and treatment of frostbite: 2024 update",
-      journal: "Wilderness & Environmental Medicine",
-      pmid: "PMID: 38577729 | DOI: 10.1177/10806032231222359",
-    },
-    {
-      author: "Nyssen A, Benhadou F, Magnée M, André J, Koopmansch C, Wautrecht JC.",
-      year: "2020",
-      title: "Chilblains",
-      journal: "Vasa",
-      pmid: "PMID: 31808732 | DOI: 10.1024/0301-1526/a000838",
-    },
+    "Souwer IH, Bor JHJ, Smits P, Lagro-Janssen ALM. (2017). Nifedipine vs placebo for treatment of chronic chilblains: A randomized controlled trial. Annals of Family Medicine. PMID: 28483889 | PMCID: PMC5394377.",
+    "Dowd PM, Rustin MH, Lanigan S. (1986). Nifedipine in the treatment of chilblains. British Medical Journal. PMID: 3094717 | PMCID: PMC1341713.",
+    "McIntosh SE, Freer L, Grissom CK, et al. (2024). Wilderness Medical Society clinical practice guidelines for the prevention and treatment of frostbite: 2024 update. Wilderness & Environmental Medicine. PMID: 38577729 | DOI: 10.1177/10806032231222359.",
+    "Nyssen A, Benhadou F, Magnée M, André J, Koopmansch C, Wautrecht JC. (2020). Chilblains. Vasa. PMID: 31808732 | DOI: 10.1024/0301-1526/a000838."
   ],
 };
+
+export default article;

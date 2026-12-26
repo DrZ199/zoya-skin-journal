@@ -15,7 +15,7 @@ export const article: Article = {
     "Why winter is safest for medical laser resurfacing: selective photothermolysis, avoiding tanned chromophores, Fitzpatrick IV–VI safety, and care.",
   topic: "Selective Photothermolysis & Energy-Device Timing",
   category: "Medical Laser & Energy Devices",
-  image: "/images/journal/129-laser-treatments-in-winter-resurfacing-safety.jpeg",
+  image: "/images/journal/129-laser-treatments-in-winter-photofacial-resurfacing-safety.jpeg",
   imageAlt:
     "High-luxury medical laser aesthetic clinic still life with protective safety goggles, sterile healing balm, and frosted glass prism in cool light",
   imageWidth: 1376,
@@ -93,7 +93,7 @@ During bright summer months, incidental sunlight triggers **facultative pigmenta
 | **IPL / BBL** | 500–1200 nm broadband | Melanin + oxyhaemoglobin | Solar lentigines, rosacea flushing, redness | **I–III** (avoid V–VI; high burn risk) |
 | **Pulsed Dye Laser (PDL)** | 595 nm | Oxyhaemoglobin | Telangiectasias, persistent erythema, port-wine stains | **I–III** (selected IV with heavy cooling) |
 
-Notice why melanin-rich patients (**Fitzpatrick IV–VI**) thrive during winter under **1064 nm Picosecond or Nd:YAG** platforms rather than broadband IPL. Longer 1064 nm photons glide straight past dense basal epidermal melanin with minimal surface scatter, shattering deeper dermal pigment clusters photomechanically (photoacoustic effect) rather than generating diffuse tissue heat that triggers rebound pigmentation. When evaluating energy-device alternatives alongside resurfacing, review our comparison of [carbon laser peel vs chemical peel for acne and pigment](/articles/carbon-laser-peel-vs-chemical-peel-acne-pigment).`,
+Notice why melanin-rich patients (**Fitzpatrick IV–VI**) thrive during winter under **1064 nm Picosecond or Nd:YAG** platforms rather than broadband IPL. Longer 1064 nm photons glide straight past dense basal epidermal melanin with minimal surface scatter, shattering deeper dermal pigment clusters photomechanically (photoacoustic effect) rather than generating diffuse tissue heat that triggers rebound pigmentation. When evaluating energy-device alternatives alongside resurfacing, review our comparison of [carbon laser peel vs chemical peel for acne and pigment](/articles/carbon-laser-peel-vs-chemical-peel-pores-melasma).`,
     },
     {
       heading: "3. Pre-Laser Winter Readiness: What to Pause Before Clinic Day",
@@ -154,34 +154,11 @@ To combine winter lasers harmoniously with gentle in-clinic priming, explore our
     },
   ],
   references: [
-    {
-      author: "Anderson RR, Parrish JA.",
-      year: "1983",
-      title:
-        "Selective photothermolysis: Precise microsurgery by selective absorption of pulsed radiation",
-      journal: "Science",
-      pmid: "PMID: 6836297 | DOI: 10.1126/science.6836297",
-    },
-    {
-      author: "Preissig J, Hamilton K, Markus R.",
-      year: "2012",
-      title: "Current laser resurfacing technologies: A review that delves beneath the surface",
-      journal: "Seminars in Plastic Surgery",
-      pmid: "PMCID: PMC2884835",
-    },
-    {
-      author: "Alexis AF.",
-      year: "2013",
-      title: "Lasers and light-based therapies in ethnic skin: Treatment options and recommendations for Fitzpatrick skin types V and VI",
-      journal: "British Journal of Dermatology",
-      pmid: "PMID: 24102344 | DOI: 10.1111/bjd.12526",
-    },
-    {
-      author: "Grimes PE, Callender VD.",
-      year: "2006",
-      title: "Tazarotene cream for postinflammatory hyperpigmentation and acne vulgaris in darker skin: A double-blind, randomized, vehicle-controlled study",
-      journal: "Cutis",
-      pmid: "PMID: 16566290",
-    },
+    "Anderson RR, Parrish JA. (1983). Selective photothermolysis: Precise microsurgery by selective absorption of pulsed radiation. Science. PMID: 6836297 | DOI: 10.1126/science.6836297.",
+    "Preissig J, Hamilton K, Markus R. (2012). Current laser resurfacing technologies: A review that delves beneath the surface. Seminars in Plastic Surgery. PMCID: PMC2884835.",
+    "Alexis AF. (2013). Lasers and light-based therapies in ethnic skin: Treatment options and recommendations for Fitzpatrick skin types V and VI. British Journal of Dermatology. PMID: 24102344 | DOI: 10.1111/bjd.12526.",
+    "Grimes PE, Callender VD. (2006). Tazarotene cream for postinflammatory hyperpigmentation and acne vulgaris in darker skin: A double-blind, randomized, vehicle-controlled study. Cutis. PMID: 16566290."
   ],
 };
+
+export default article;

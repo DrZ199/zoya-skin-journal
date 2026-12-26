@@ -114,7 +114,7 @@ Pharmacokinetic studies prove that retinoic acid rapidly traverses the stratum c
 * **Pause L-Ascorbic Acid (Vitamin C) if Stinging Occurs:** Low-pH pure L-ascorbic acid (pH <3.5) compounds retinoid-induced barrier micro-tears. Replace it with lipid-soluble, neutral-pH vitamin C derivatives like **Tetrahexyldecyl Ascorbate (THD)** or soothing **5% Niacinamide** with ectoin.
 * **Broad-Spectrum Mineral Sunscreen (SPF 30–50):** Tretinoin does not make skin photosensitive itself, but the compacted stratum corneum provides less natural UV filtering. Cold winter winds also amplify UV damage reflected from snow (+80% albedo). A mineral zinc oxide sunscreen provides both photoprotection and anti-inflammatory shielding against winter windburn.
 
-For related retinoid and barrier science, explore our guides on the [tretinoin sandwich method](/articles/tretinoin-sandwich-method-sensitive-skin), [tretinoin purge timeline](/articles/tretinoin-purge-timeline-management), and [azelaic acid with tretinoin combination therapy](/articles/azelaic-acid-with-tretinoin-combination-therapy-guide). To tailor your prescription active routine safely for winter, [book a clinical consultation](/consultation).`
+For related retinoid and barrier science, explore our guides on the [tretinoin sandwich method](/articles/tretinoin-sandwich-method-retinoid-tolerance), [tretinoin purge timeline](/articles/tretinoin-purge-vs-breakout-diagnostic-guide), and [azelaic acid with tretinoin combination therapy](/articles/azelaic-acid-with-tretinoin-combination-therapy-guide). To tailor your prescription active routine safely for winter, [book a clinical consultation](/consultation).`
     }
   ],
   faqs: [
