@@ -9,7 +9,7 @@ const article: Article = {
   slug: "fungal-acne-vs-closed-comedones-triage",
   title: "Fungal Acne vs Closed Comedones (2026) — A Physician's Guide to Diagnosing Stubborn Forehead & Jawline Bumps",
   seoTitle: "Fungal Acne vs Closed Comedones: Doctor Diagnosis Guide (2026)",
-  excerpt: "A definitive medical guide to differentiating Malassezia folliculitis from non-inflammatory closed comedones. Learn cellular lipid dependence, the Wood's lamp test, and targeted antifungal versus retinoid protocols.",
+  excerpt: "A definitive medical guide to differentiating Malassezia folliculitis from non-inflammatory closed comedones. Learn cellular lipid dependence, the Wood's…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/59-fungal-acne-vs-closed-comedones.jpeg",
@@ -112,6 +112,14 @@ const article: Article = {
         "Clinical Extractions & Peels: Stubborn, closed whiteheads that resist topical keratolytics can be evacuated by an experienced aesthetic physician using an 18-gauge lancet and a comedone extractor, followed by a superficial 30% salicylic acid or 40% mandelic acid peel. Never attempt manual extraction at home; crushing the follicular wall forces keratin and bacteria into the dermis, transforming a benign closed comedone into an inflammatory, scar-prone nodule."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [PCOS Acne Treatment (2026) — A Physician's Guide to Hormonal Flares, Androgen Receptors & Clinical Nutrition](/articles/pcos-acne-treatment-hormonal-jawline-guide)\n- [Slugging Causing Breakouts or Milia? Physician's Acne-Safe Winter Protocol (2026)](/articles/slugging-breakouts-milia-acne-prone-skin)\n- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)",
+      ],
+    },
   ],
   clinicalWarning: "Never treat suspected fungal acne with oral tetracycline antibiotics (doxycycline, minocycline) or oral steroids. Broad-spectrum antibiotics eradicate commensal Cutibacterium acnes and Staphylococcus epidermidis, removing the biological competition that keeps Malassezia yeast in check, which inevitably triggers an explosive, catastrophic fungal folliculitis outbreak.",
   keyTakeaways: [

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "morpheus8-vs-microneedling-difference-fat-loss",
   title: "Morpheus8 vs Traditional Microneedling: Results, Cost & Facial Fat Loss Risks (2026)",
   seoTitle: "Morpheus8 vs Microneedling: Results, Fat Loss & Safety",
-  excerpt: "An aesthetic physician's clinical comparison between mechanical collagen induction (SkinPen) and fractional radiofrequency microneedling (Morpheus8). Triage depth limits, adipose thermal injury risks, recovery timelines, and skin-of-colour safety.",
+  excerpt: "An aesthetic physician's clinical comparison between mechanical collagen induction (SkinPen) and fractional radiofrequency microneedling (Morpheus8).",
   topic: "Energy Devices & Collagen Stimulation",
   category: "Clinical Technology & Skin Remodelling",
   image: "/images/journal/90-morpheus8-vs-microneedling-difference-fat-loss.jpeg",
@@ -153,6 +153,13 @@ With Morpheus8, however, two technical vulnerabilities exist:
 * You have adequate or full facial fat volume and desire contouring alongside textural tightening.
 * You are treated by an experienced medical physician who can explain their exact depth and energy settings for each quadrant of your face.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [BB Glow vs Medical Microneedling: A Physician's Safety Comparison](/articles/bb-glow-vs-microneedling)
+- [Microneedling Benefits, Sessions and Downtime: 2026 Clinical Guide](/articles/microneedling-benefits-sessions-recovery-results)
+- [Microneedling Results Week-by-Week: Before and After Timeline](/articles/microneedling-before-and-after-week-by-week)`,
+    },
   ],
   faqs: [
     {

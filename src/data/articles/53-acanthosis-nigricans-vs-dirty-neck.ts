@@ -9,7 +9,7 @@ const article: Article = {
   slug: "acanthosis-nigricans-vs-dirty-neck-diagnosis",
   title: "Acanthosis Nigricans vs 'Dirty Neck' (2026) — Stigma, Insulin Resistance & Medical Triage",
   seoTitle: "Acanthosis Nigricans vs Dirty Neck: Medical Guide (2026)",
-  excerpt: "A compassionate physician's evaluation of acanthosis nigricans. Understand why neck darkening is not poor hygiene, the cellular role of insulin and IGF-1, and clinical treatment pathways.",
+  excerpt: "A compassionate physician's evaluation of acanthosis nigricans. Understand why neck darkening is not poor hygiene, the cellular role of insulin and IGF-1…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/53-acanthosis-nigricans-vs-dirty-neck.jpeg",
@@ -85,6 +85,14 @@ const article: Article = {
         "Topical Keratolytic Regimens: To manage the external hyperkeratotic plaque, physicians prescribe keratolytics that gently dissolve desmosomes without triggering inflammation. Urea creams at 10% to 20% concentration provide potent keratolytic action while hydrating rough plaques. Ammonium lactate (12%) and prescription topical retinoids (such as adapalene 0.1% or tretinoin 0.025% applied two to three nights weekly) normalise keratinisation and flatten velvety papillomatosis over 8 to 12 weeks."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Dark Inner Thighs (2026) — Friction, Insulin Resistance & Physician-Led Treatment Protocols](/articles/dark-inner-thighs-friction-acanthosis-treatment)\n- [Dark Knuckles: Medical Causes, Acanthosis Nigricans & Safe Lightening Guide (2026)](/articles/dark-knuckles-causes-acanthosis-treatment)\n- [Dark Neck (2026) — Friction Melanosis, Acanthosis Nigricans & Medical Solutions](/articles/dark-neck-causes-and-treatments-guide)",
+      ],
+    },
   ],
   clinicalWarning: "Sudden, rapid-onset, or widespread acanthosis nigricans—particularly when presenting on non-flexural areas such as the palms (tripe palms), soles, or lips in individuals without metabolic risk factors—warrants immediate medical evaluation to rule out paraneoplastic acanthosis nigricans associated with internal malignancies, most notably gastric adenocarcinoma.",
   keyTakeaways: [

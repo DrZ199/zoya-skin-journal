@@ -9,7 +9,7 @@ const article: Article = {
   slug: "salicylic-acid-vs-benzoyl-peroxide-acne",
   title: "Salicylic Acid vs Benzoyl Peroxide for Acne: Purging, Layering & Skin Type Guide (2026)",
   seoTitle: "Salicylic Acid vs Benzoyl Peroxide: Acne Guide & Layering",
-  excerpt: "A clinical comparison between lipophilic beta-hydroxy acid (Salicylic Acid) and bactericidal oxidizing agent (Benzoyl Peroxide). Master the biological mechanisms, purge timelines, contact therapy protocols, and dark skin safety.",
+  excerpt: "A clinical comparison between lipophilic beta-hydroxy acid (Salicylic Acid) and bactericidal oxidizing agent (Benzoyl Peroxide). Master the biological…",
   topic: "Active Ingredients & Acne Formulations",
   category: "Topical Therapeutics & Acne Management",
   image: "/images/journal/94-salicylic-acid-vs-benzoyl-peroxide-acne.jpeg",
@@ -179,6 +179,13 @@ Salicylic acid possesses intrinsic anti-inflammatory properties due to its close
 * By suppressing localized inflammatory prostaglandins during a breakout, BHA actually **protects melanocytes from over-firing**.
 * It safely exfoliates surface hyperpigmented corneocytes, speeding up the clearance of existing dark marks while simultaneously preventing new pore blockages.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Azelaic Acid vs Benzoyl Peroxide for Acne: Purging, Redness & Skin Type Guide (2026)](/articles/azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide)
+- [Can You Use Salicylic Acid with Tretinoin? (2026): Staggered BHA & Retinoid Protocol](/articles/salicylic-acid-with-tretinoin-layering-safety-guide)
+- [Clindamycin Resistance in Acne (2026): Macrolide Tolerance & Mandatory BPO Pairing](/articles/clindamycin-resistance-acne-benzoyl-peroxide-pairing)`,
+    },
   ],
   faqs: [
     {

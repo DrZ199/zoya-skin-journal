@@ -9,7 +9,7 @@ const article: Article = {
   slug: "lip-flip-vs-lip-filler-difference-safety",
   title: "Lip Flip vs Lip Filler: Which Is Right for Your Lips? (Pediatric & Aesthetic Physician Guide)",
   seoTitle: "Lip Flip vs Lip Filler: Key Differences & Doctor Safety Guide",
-  excerpt: "An aesthetic physician's objective guide comparing the Botox Lip Flip against Hyaluronic Acid Lip Fillers. Discover the differences in mechanism, cost, longevity, candidate suitability, 'filler mustache' migration risks, and functional drinking/speech trade-offs.",
+  excerpt: "An aesthetic physician's objective guide comparing the Botox Lip Flip against Hyaluronic Acid Lip Fillers. Discover the differences in mechanism, cost…",
   topic: "Injectables & Dermal Fillers",
   category: "Lip Enhancement & Perioral Aesthetics",
   image: "/images/journal/84-lip-flip-vs-lip-filler-difference-safety.jpeg",
@@ -119,6 +119,14 @@ const article: Article = {
         "• Choose Lip Filler if: Your lips are thin even when your face is completely relaxed; you desire structural symmetry or plumper volume; and you want results that last a full year."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Chapped Lips Won't Heal? Exfoliative Cheilitis, Lip Licker's Dermatitis & Medical Treatments (2026)](/articles/chapped-lips-wont-heal-cheilitis-treatment)\n- [Lip Basting Protocol: The Physician's Method for Chronic Peeling, Flaking & Severe Dryness (2026)](/articles/lip-basting-dermatologist-protocol-chapped-lips)\n- [Lip Filler Migration: Causes, 'Filler Moustache' & Physician Dissolving Protocol (2026)](/articles/lip-filler-migration-causes-dissolving-guide)",
+      ],
+    },
   ],
   faqs: [
     {

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "glycolic-acid-dark-underarms-deodorant-guide",
   title: "Glycolic Acid for Dark Underarms (2026) — The TikTok Deodorant Hack vs Clinical Reality",
   seoTitle: "Glycolic Acid for Dark Underarms: Doctor's Review (2026)",
-  excerpt: "A clinical review of using 7% glycolic acid on axillary skin. Understand pH-mediated odour control, keratinocyte exfoliation, shaving burns, and how to avoid post-inflammatory hyperpigmentation.",
+  excerpt: "A clinical review of using 7% glycolic acid on axillary skin. Understand pH-mediated odour control, keratinocyte exfoliation, shaving burns, and how to…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/54-glycolic-acid-dark-underarms.jpeg",
@@ -85,6 +85,14 @@ const article: Article = {
         "What does cause darkening is allergic contact dermatitis to masking fragrances, essential oils, drying alcohol, or synthetic preservatives found in both conventional antiperspirants and 'natural' baking soda deodorants. Baking soda (sodium bicarbonate) has an alkaline pH of approximately 8.0 to 9.0; applying it daily strips the acidic mantle, causing severe chafing burns that heal with heavy post-inflammatory staining. Switching to a fragrance-free, hypoallergenic antiperspirant or a gentle mineral roll-on often resolves chronic axillary darkness without requiring harsh depigmenting agents."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Glycolic Acid for Strawberry Legs (2026): Keratosis Pilaris & Follicular Plugging Protocol](/articles/glycolic-acid-strawberry-legs-keratosis-pilaris)\n- [Glycolic Acid vs Lactic Acid: Molecular Size, Penetration & Dark Skin Pigment Safety (2026)](/articles/glycolic-acid-vs-lactic-acid-molecular-size-pigment-safety)\n- [Salicylic vs Glycolic Acid Peels: Clinical Comparison (2026)](/articles/salicylic-acid-vs-glycolic-acid-peels-comparison)",
+      ],
+    },
   ],
   clinicalWarning: "Never apply glycolic acid, salicylic acid, or chemical exfoliants to broken, shaved, or waxing-irritated underarms. If you experience stinging, redness, or peeling, rinse the area immediately with cool water and apply pure petrolatum or zinc oxide. Continued acid use on inflamed skin will induce persistent, deep dermal hyperpigmentation.",
   keyTakeaways: [

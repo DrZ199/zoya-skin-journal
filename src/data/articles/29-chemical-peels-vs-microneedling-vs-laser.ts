@@ -10,7 +10,7 @@ const article: Article = {
   title: "Chemical Peels vs Microneedling vs Laser: Decision Guide (2026)",
   seoTitle: "Peels vs Microneedling vs Laser (2026) | Dr. Zoya",
   primaryKeyword: "chemical peel vs microneedling vs laser",
-  excerpt: "A physician comparative decision guide: chemical keratolysis vs mechanical collagen induction vs thermal photothermolysis. Efficacy, downtime, and Fitzpatrick safety profiles.",
+  excerpt: "A physician comparative decision guide: chemical keratolysis vs mechanical collagen induction vs thermal photothermolysis. Efficacy, downtime, and…",
   topic: "Chemical Peels & Resurfacing",
   category: "Treatments",
   image: "/images/journal/chemical-peels-vs-microneedling-vs-laser-comparison-hero.webp",

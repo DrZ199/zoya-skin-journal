@@ -9,7 +9,7 @@ const article: Article = {
   slug: "prp-vs-gfc-hair-loss-growth-factors-comparison",
   title: "PRP vs GFC for Hair Loss (2026): Growth Factor Concentrate vs Platelet-Rich Plasma Protocols",
   seoTitle: "PRP vs GFC Hair Loss: Doctor Triage Guide (2026)",
-  excerpt: "A definitive clinical comparison between traditional Platelet-Rich Plasma (PRP) and next-generation Growth Factor Concentrate (GFC). Understand platelet activation biology, leukocyte inflammation, injection pain, and real follicle density gains.",
+  excerpt: "A definitive clinical comparison between traditional Platelet-Rich Plasma (PRP) and next-generation Growth Factor Concentrate (GFC). Understand platelet…",
   topic: "Hair & Scalp",
   category: "Hair Restoration & Scalp Health",
   image: "/images/journal/70-prp-vs-gfc-hair-loss-therapy.jpeg",
@@ -108,6 +108,14 @@ const article: Article = {
         "Furthermore, because many Fitzpatrick IV–VI patients present with high ambient scalp sebum and vulnerability to secondary bacterial folliculitis, eliminating leukocyte-induced tissue inflammation significantly reduces the risk of post-procedural follicular pustules."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Exosomes vs PRP (2026): Regenerative Efficacy, Growth Factors & Safety Guide](/articles/exosomes-vs-prp-skin-rejuvenation-hair-loss)\n- [Nd:YAG vs Diode vs Alexandrite Laser (2026) — Physician Guide](/articles/laser-hair-removal-melanin-rich-skin-ndyag)\n- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)",
+      ],
+    },
   ],
   clinicalWarning: "Never perform PRP or GFC in patients with active systemic thrombocytopenia, acute bacterial scalp infections, active systemic malignancy, or untreated severe iron-deficiency anemia (ferritin <30 ng/mL). Autologous therapy requires healthy donor platelets to manufacture viable growth factors.",
   keyTakeaways: [

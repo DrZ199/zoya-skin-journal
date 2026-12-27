@@ -128,6 +128,12 @@ Seek in-person dermatological assessment if well-tolerated daily dual therapy pr
 | **Acne-Prone & Post-Acne PIH** | L-Ascorbic Acid 10% (oil-free) | Oil-free 15% gel or foam | AM Vit C + Azelaic or PM Azelaic | Avoid heavy silicone layers over clogged T-zone |
 | **Fitzpatrick IV–VI Maintenance** | Stabilised Vit C + Tocopherol | 15%–20% Azelaic (non-cytotoxic) | Continuous daily year-round | Add iron-oxide tint in SPF for visible-light shield |`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Laser Hair Removal Burns & Hyperpigmentation: Triage (2026)](/articles/laser-hair-removal-burns-hyperpigmentation-treatment)
+- [PIE vs PIH (2026) — How to Differentiate Post-Inflammatory Erythema from Hyperpigmentation](/articles/pie-vs-pih-difference-treatment-guide)`,
+    },
   ],
   faqs: [
     {

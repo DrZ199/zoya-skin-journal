@@ -9,7 +9,7 @@ const article: Article = {
   slug: "pie-vs-pih-difference-treatment-guide",
   title: "PIE vs PIH (2026) — How to Differentiate Post-Inflammatory Erythema from Hyperpigmentation",
   seoTitle: "PIE vs PIH: Red vs Brown Acne Marks Doctor Guide (2026)",
-  excerpt: "A clinical diagnostic guide to tell red post-acne marks (PIE) from brown pigmentary marks (PIH). Learn the at-home diascopy test, microvascular repair, and targeted melanin protocols.",
+  excerpt: "A clinical diagnostic guide to tell red post-acne marks (PIE) from brown pigmentary marks (PIH). Learn the at-home diascopy test, microvascular repair, and…",
   topic: "Pigmentation",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/58-pie-vs-pih-post-acne-marks.jpeg",
@@ -101,6 +101,14 @@ const article: Article = {
         "Iron-Oxide Photoprotection: Standard clear sunscreens block UV light, but high-energy visible (HEV) blue light from sunlight triggers potent, long-lasting hyperpigmentation in melanin-rich phototypes. Tinted mineral sunscreens containing at least 3% iron oxides are mandatory to shield against visible light-induced pigment synthesis."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Hydroquinone Rebound & Ochronosis (2026) — Safe Tapering & Repair Guide](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide)\n- [Laser Hair Removal Burns & Hyperpigmentation: Triage (2026)](/articles/laser-hair-removal-burns-hyperpigmentation-treatment)\n- [Layering Azelaic Acid with Vitamin C (2026): Dermatologist Stacking Protocol](/articles/azelaic-acid-with-vitamin-c-layering-hyperpigmentation)",
+      ],
+    },
   ],
   clinicalWarning: "Never attempt to bleach red acne marks (PIE) with unregulated over-the-counter hydroquinone or high-strength peeling acids. Applying harsh keratolytics to fragile, dilated microvessels risks inducing chemical burns, barrier breakdown, and irreversible dermal pigmentary incontinence.",
   keyTakeaways: [

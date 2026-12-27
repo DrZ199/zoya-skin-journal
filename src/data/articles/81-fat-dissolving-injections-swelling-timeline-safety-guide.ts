@@ -9,7 +9,7 @@ const article: Article = {
   slug: "fat-dissolving-injections-swelling-timeline-safety-guide",
   title: "Fat-Dissolving Injections Swelling (2026): Recovery Timeline, Kybella vs Lemon Bottle & Safety Guide",
   seoTitle: "Fat-Dissolving Injections Swelling: Doctor Recovery Guide",
-  excerpt: "An aesthetic physician's definitive clinical guide to managing swelling and recovery after submental fat-dissolving injections. Compare deoxycholic acid (Kybella/Belkyra) versus unregulated alternatives, understand the 'bullfrog' swelling phase, marginal mandibular nerve safety, and day-by-day healing.",
+  excerpt: "An aesthetic physician's definitive clinical guide to managing swelling and recovery after submental fat-dissolving injections. Compare deoxycholic acid…",
   topic: "Injectables & Neuromodulators",
   category: "Injectable Lipolysis & Facial Contouring",
   image: "/images/journal/81-fat-dissolving-injections-swelling-timeline-safety-guide.jpeg",
@@ -124,6 +124,14 @@ const article: Article = {
         "Phase 5 — Treatment Spacing: Never perform consecutive lipolysis sessions too close together. A minimum of **6 to 8 weeks** must elapse between sessions to permit complete macrophage clearance, tissue softening, and assessment of true residual fat thickness."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Chin Filler Migration (2026): Mentalis Muscle Displacement & Dissolving Guide](/articles/chin-filler-migration-mentalis-displacement-dissolving)\n- [Dermal Filler Complications (2026) — Vascular Occlusion Triage, High-Risk Danger Zones & Emergency Protocol](/articles/dermal-filler-complications-vascular-occlusion-triage)\n- [Jawline Filler vs Masseter Botox (2026): Structural Volume vs Masseter Reduction](/articles/jawline-filler-vs-masseter-botox-contouring-guide)",
+      ],
+    },
   ],
   faqs: [
     {

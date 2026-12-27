@@ -9,7 +9,7 @@ const article: Article = {
   slug: "dark-neck-causes-and-treatments-guide",
   title: "Dark Neck (2026) — Friction Melanosis, Acanthosis Nigricans & Medical Solutions",
   seoTitle: "Dark Neck: Causes, Diagnosis & Medical Treatments (2026)",
-  excerpt: "A comprehensive clinical guide to diagnosing and treating a dark neck. Compare friction melanosis, metabolic acanthosis nigricans, contact allergies, and evidence-based topical therapies.",
+  excerpt: "A comprehensive clinical guide to diagnosing and treating a dark neck. Compare friction melanosis, metabolic acanthosis nigricans, contact allergies, and…",
   topic: "Melasma, Pigmentation & Body Discolouration",
   category: "Melasma, Pigmentation & Body Discolouration",
   image: "/images/journal/56-dark-neck-causes-and-treatments.jpeg",
@@ -89,6 +89,14 @@ const article: Article = {
         "Remove heavy metallic necklaces during workouts and sleep to eliminate mechanical shearing. For individuals with sedentary desk jobs, ergonomics matters: continuous forward-head neck flexing creates deep anatomical skin folds where perspiration and friction accumulate, perpetuating pigmentary lines. Ensure computer monitors are at eye level to reduce compressive crease pressure."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Acanthosis Nigricans vs 'Dirty Neck' (2026) — Stigma, Insulin Resistance & Medical Triage](/articles/acanthosis-nigricans-vs-dirty-neck-diagnosis)\n- [Dark Inner Thighs (2026) — Friction, Insulin Resistance & Physician-Led Treatment Protocols](/articles/dark-inner-thighs-friction-acanthosis-treatment)\n- [Dark Knuckles: Medical Causes, Acanthosis Nigricans & Safe Lightening Guide (2026)](/articles/dark-knuckles-causes-acanthosis-treatment)",
+      ],
+    },
   ],
   clinicalWarning: "Do not attempt to scrub a dark neck with abrasive body mitts, pumice stones, or whitening bleaches. Aggressive friction accelerates keratinocyte hyperproliferation and ruptures basal membranes, transforming treatable surface pigmentation into permanent dermal friction melanosis.",
   keyTakeaways: [

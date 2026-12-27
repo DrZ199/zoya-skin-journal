@@ -9,7 +9,7 @@ const article: Article = {
   slug: "zinc-for-hormonal-acne-picolinate-gluconate-dosage",
   title: "Zinc for Hormonal Acne (2026): Elemental Dosages, Copper Depletion & Picolinate vs Gluconate Evidence",
   seoTitle: "Zinc for Hormonal Acne: Doctor Dosage Guide (2026)",
-  excerpt: "A clinical nutrition guide to treating inflammatory acne with oral zinc. Compare zinc picolinate, gluconate, and sulphate bioavailability, master elemental dosing calculations, prevent copper deficiency, and eliminate supplement-induced nausea.",
+  excerpt: "A clinical nutrition guide to treating inflammatory acne with oral zinc. Compare zinc picolinate, gluconate, and sulphate bioavailability, master elemental…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/71-zinc-for-hormonal-acne-dosage-forms.jpeg",
@@ -117,6 +117,14 @@ const article: Article = {
         "- When to Cease: If no clinical improvement is observed after 12 weeks of compliant supplementation, zinc deficiency is not the primary driver of the patient's acne; discontinue and evaluate for hyperandrogenism (PCOS), *Malassezia* folliculitis, or acne cosmetica."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)\n- [Spironolactone vs Accutane for Hormonal Acne: Doctor's Comparison, Results & Side Effects (2026)](/articles/spironolactone-vs-accutane-hormonal-acne-comparison-guide)\n- [Winlevi (Clascoterone) vs Spironolactone (2026): Topical vs Oral Androgen Blockers](/articles/winlevi-vs-spironolactone-hormonal-acne-comparison)",
+      ],
+    },
   ],
   clinicalWarning: "Never exceed 40 mg of elemental zinc daily on a long-term basis without specialist medical supervision and routine monitoring of serum copper, ceruloplasmin, and complete blood counts. Acute zinc overdoses cause corrosive gastrointestinal ulceration, severe vomiting, and profound immunosuppression.",
   keyTakeaways: [

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "chin-botox-pebbled-mentalis-orange-peel",
   title: "Chin Botox for Orange Peel Dimpling: Mentalis Dosage, Cost & Results (2026)",
   seoTitle: "Chin Botox: Mentalis Dosage, Orange Peel & Danger Zones",
-  excerpt: "An aesthetic physician's clinical guide to neuromodulator injections for mentalis muscle hyperactivity. Correcting pebbled chin dimpling ('peau d'orange'), deep labiomental creases, and lower face tension while avoiding lower lip paralysis.",
+  excerpt: "An aesthetic physician's clinical guide to neuromodulator injections for mentalis muscle hyperactivity. Correcting pebbled chin dimpling ('peau d'orange')…",
   topic: "Injectables & Neuromodulators",
   category: "Neuromodulators & Facial Aesthetics",
   image: "/images/journal/89-chin-botox-pebbled-mentalis-orange-peel.jpeg",
@@ -112,6 +112,14 @@ const article: Article = {
         "This two-step combination smooths surface orange-peel dimples, eliminates the deep shadow of the labiomental groove, elongates the visual profile of the jawline, and tightens lax submental skin under the neck."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Chemical Peel Frosting: Level I, II & III Explained by an Aesthetic Doctor (2026)](/articles/chemical-peel-frosting-levels-blanching-safety-guide)\n- [Chin Filler Migration (2026): Mentalis Muscle Displacement & Dissolving Guide](/articles/chin-filler-migration-mentalis-displacement-dissolving)\n- [Salicylic vs Glycolic Acid Peels: Clinical Comparison (2026)](/articles/salicylic-acid-vs-glycolic-acid-peels-comparison)",
+      ],
+    },
   ],
   warning: {
     title: "Clinical Warning: Verify Injector Credentials for Lower Face Neuromodulators",

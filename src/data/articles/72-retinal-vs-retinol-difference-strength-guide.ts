@@ -9,7 +9,7 @@ const article: Article = {
   slug: "retinal-vs-retinol-difference-strength-guide",
   title: "Retinal vs Retinol (2026): The Conversion Cascade, Speed of Action & Irritation Guide",
   seoTitle: "Retinal vs Retinol: Doctor Guide to Strengths & Efficacy",
-  excerpt: "An aesthetic physician's comparative breakdown of retinaldehyde (retinal) versus retinol. Discover the molecular conversion cascade, why retinal works 11 times faster with direct antibacterial activity, how to prevent retinoid dermatitis, and ideal strength progressions.",
+  excerpt: "An aesthetic physician's comparative breakdown of retinaldehyde (retinal) versus retinol. Discover the molecular conversion cascade, why retinal works 11…",
   topic: "Anti-Aging & Rejuvenation",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/72-retinal-vs-retinol-difference-strength-guide.jpeg",
@@ -122,6 +122,14 @@ const article: Article = {
         "Phase 4 — Maintenance: Continuous use 4 to 5 nights weekly, alternating with non-acid restorative barrier nights featuring ectoin, bifida ferment lysate, or copper peptides."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Crepey Skin on Arms (2026) — Elastin Loss, Retinol Body Balms & Injectable Biostimulators](/articles/crepey-skin-on-arms-treatment-guide)\n- [Retinol Burn Under Eyes (2026): Periocular Eczema, MGD Risks & 5-Step Rescue](/articles/retinol-burn-under-eyes-causes-rescue-treatment)",
+      ],
+    },
   ],
   faqs: [
     {

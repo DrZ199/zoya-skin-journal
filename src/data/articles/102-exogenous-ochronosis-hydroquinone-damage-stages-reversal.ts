@@ -10,7 +10,7 @@ const article: Article = {
   slug: "exogenous-ochronosis-hydroquinone-damage-stages-reversal",
   title: "Exogenous Ochronosis from Hydroquinone: Stages, Bleaching Cream Damage & Medical Reversal (2026)",
   seoTitle: "Exogenous Ochronosis: Signs, Hydroquinone Damage & Treatment",
-  excerpt: "A dermatologist's authoritative guide to exogenous ochronosis—the paradoxical, irreversible skin darkening caused by prolonged, unsupervised hydroquinone and bleaching cream use. Discover histopathology, clinical staging, dermoscopy signs, and physician laser protocols.",
+  excerpt: "A dermatologist's authoritative guide to exogenous ochronosis—the paradoxical, irreversible skin darkening caused by prolonged, unsupervised hydroquinone…",
   topic: "Pigmentary Disorders & Complication Management",
   category: "Melasma, Pigmentation & Body Discolouration",
   image: "/images/journal/102-exogenous-ochronosis-hydroquinone-damage-stages-reversal.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 18, 2026",
   reviewedDate: "December 18, 2026",
   primaryKeyword: "exogenous ochronosis",
-  directAnswer: "Exogenous ochronosis is a severe, paradoxical dermatological condition characterized by progressive blue-black or sooty hyperpigmentation of the skin, caused by long-term, unsupervised topical use of hydroquinone (or unregulated skin-lightening creams containing mercury or resorcinol). Topically absorbed hydroquinone locally inhibits the enzyme homogentisic acid oxidase in the dermis, causing polymerized homogentisic acid complexes to deposit inside dermal elastic fibres. Treatment requires immediate hydroquinone cessation, strict mineral UV shielding, Q-switched or picosecond 1064 nm Nd:YAG laser therapy, and barrier repair.",
+  directAnswer: "Exogenous ochronosis is a paradoxical blue-black or sooty darkening caused by long-term, unsupervised hydroquinone use or unregulated lightening creams. Hydroquinone inhibits homogentisic acid oxidase in the dermis, so polymerised pigment deposits in elastic fibres. Management requires immediate cessation, strict mineral sun protection, Q-switched or picosecond 1064 nm Nd:YAG laser, and barrier repair.",
   clinicalWarning: "If skin begins darkening, developing sooty grey speckles, or forming a rough, caviar-like texture while using hydroquinone or skin-whitening creams, STOP immediately. Continuing hydroquinone under the mistaken belief that the dark patches are 'stubborn melasma' accelerates dermal elastic fibre destruction and locks in irreversible pigmentation.",
   keyTakeaways: [
     "Exogenous ochronosis is the paradoxical darkening of skin caused by chronic topical hydroquinone use—converting treatable melasma into deep, slate-grey dermal pigment deposits.",

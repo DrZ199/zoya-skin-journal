@@ -9,7 +9,7 @@ const article: Article = {
   slug: "subcision-for-acne-scars-types-recovery",
   title: "Subcision for Acne Scars: Cannula vs Nokor Needle & Healing Timeline (2026)",
   seoTitle: "Subcision for Acne Scars: Cannula, Needle & Healing Guide",
-  excerpt: "An aesthetic physician's surgical guide to acne scar subcision. Learn how horizontal sub-dermal band division releases tethered rolling scars, the clinical differences between blunt cannula and Nokor needle techniques, and why pairing with PRP or biostimulators prevents re-tethering.",
+  excerpt: "An aesthetic physician's surgical guide to acne scar subcision. Learn how horizontal sub-dermal band division releases tethered rolling scars, the clinical…",
   topic: "Acne Scars & Clinical Dermatology",
   category: "Procedural Dermatology & Scar Revision",
   image: "/images/journal/85-subcision-for-acne-scars-types-recovery.jpeg",
@@ -116,6 +116,14 @@ const article: Article = {
         "The Complete Multimodal Protocol: Subcision does not operate in isolation. In comprehensive acne scar revision, subcision is step one (releasing horizontal tethers). Step two involves TCA CROSS for vertical ice-pick scars. Step three, performed 4 to 6 weeks later, utilizes insulated radiofrequency microneedling or fractional non-ablative laser to refine surface epidermal texture and tighten pore architecture."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Atrophic Acne Scar Treatment: Ice Pick vs Boxcar vs Rolling Scars](/articles/microneedling-sessions-acne-scars)\n- [Microneedling for Acne Scars: How Many Sessions Do You Need?](/articles/microneedling-for-acne-scars-how-many-sessions)\n- [TCA Cross for Ice Pick Acne Scars: Mechanism & Downtime (2026)](/articles/tca-cross-ice-pick-acne-scars)",
+      ],
+    },
   ],
   faqs: [
     {

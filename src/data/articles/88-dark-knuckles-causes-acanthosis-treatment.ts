@@ -9,7 +9,7 @@ const article: Article = {
   slug: "dark-knuckles-causes-acanthosis-treatment",
   title: "Dark Knuckles: Medical Causes, Acanthosis Nigricans & Safe Lightening Guide (2026)",
   seoTitle: "Dark Knuckles Treatment: Causes, Acanthosis & Doctor Protocol",
-  excerpt: "An aesthetic physician's diagnostic guide to hyperpigmentation over finger joints. Differentiating metabolic Acanthosis Nigricans, vitamin B12 deficiency, frictional trauma, and dangerous steroid bleaching creams, with evidence-based keratolytics and tyrosinase blockers.",
+  excerpt: "An aesthetic physician's diagnostic guide to hyperpigmentation over finger joints. Differentiating metabolic Acanthosis Nigricans, vitamin B12 deficiency…",
   topic: "Pigmentation & Melasma",
   category: "Body Dermatology & Hormonal Health",
   image: "/images/journal/88-dark-knuckles-causes-acanthosis-treatment.jpeg",
@@ -112,6 +112,14 @@ const article: Article = {
         "3. Mechanical Habit Modification: Patients must be counseled to wear padded gloves during gym workouts, avoid leaning on their knuckles while working at desks, and switch to gentle, syndet pH-neutral hand cleansers that preserve the acid mantle."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Acanthosis Nigricans vs 'Dirty Neck' (2026) — Stigma, Insulin Resistance & Medical Triage](/articles/acanthosis-nigricans-vs-dirty-neck-diagnosis)\n- [Dark Inner Thighs (2026) — Friction, Insulin Resistance & Physician-Led Treatment Protocols](/articles/dark-inner-thighs-friction-acanthosis-treatment)\n- [Dark Neck (2026) — Friction Melanosis, Acanthosis Nigricans & Medical Solutions](/articles/dark-neck-causes-and-treatments-guide)",
+      ],
+    },
   ],
   warning: {
     title: "Clinical Warning: Avoid Illicit 'Fast-Action' Bleaching Pastes",

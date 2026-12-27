@@ -9,7 +9,7 @@ const article: Article = {
   slug: "chemical-peel-frosting-levels-blanching-safety-guide",
   title: "Chemical Peel Frosting: Level I, II & III Explained by an Aesthetic Doctor (2026)",
   seoTitle: "Chemical Peel Frosting: Levels, Causes & Dark Skin Safety",
-  excerpt: "A clinical breakdown of chemical peel frosting versus pseudo-frosting and epidermal blanching. Learn the protein denaturation stages of TCA, Jessner, and glycolic peels, post-frosting recovery protocols, and how to prevent post-inflammatory hyperpigmentation.",
+  excerpt: "A clinical breakdown of chemical peel frosting versus pseudo-frosting and epidermal blanching. Learn the protein denaturation stages of TCA, Jessner, and…",
   topic: "Chemical Peels & Clinical Exfoliation",
   category: "Chemical Peels & Skin Resurfacing",
   image: "/images/journal/98-chemical-peel-frosting-levels-blanching-safety-guide.jpeg",
@@ -121,6 +121,13 @@ Blanching occurs when alpha-hydroxy acids (like 70% unbuffered glycolic acid) pe
 * **Rule 2: Physiological Occlusion Over Heavy Fragrance:** Cleanse gently twice daily with sterile thermal water or an ultra-gentle, non-foaming surfactant. Immediately seal the damp skin with a pure ceramide, cholesterol, and petrolatum-based ointment (such as Aquaphor, Cicalfate+, or sterile medical vaseline). Moist wound healing accelerates keratinocyte migration by up to 40%.
 * **Rule 3: Non-Negotiable Broad-Spectrum Mineral Photoprotection:** Immature re-epithelialized skin lacks an intact stratum corneum and has zero endogenous UV defence. Exposure to daylight will cause immediate melanin flooding. Apply pure, micronized zinc oxide (SPF 50+, PA++++) every 2 hours, combined with wide-brimmed physical sun hats.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Chemical Peel Burns & PIH: Clinical Triage Guide (2026)](/articles/chemical-peel-burns-pih-complications-triage)
+- [Chemical Peels vs Microneedling vs Laser: Decision Guide (2026)](/articles/chemical-peels-vs-microneedling-vs-laser-comparison)
+- [Chin Botox for Orange Peel Dimpling: Mentalis Dosage, Cost & Results (2026)](/articles/chin-botox-pebbled-mentalis-orange-peel)`,
+    },
   ],
   faqs: [
     {

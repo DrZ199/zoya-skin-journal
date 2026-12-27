@@ -9,7 +9,7 @@ const article: Article = {
   slug: "glycolic-acid-strawberry-legs-keratosis-pilaris",
   title: "Glycolic Acid for Strawberry Legs (2026): Keratosis Pilaris & Follicular Plugging Protocol",
   seoTitle: "Glycolic Acid for Strawberry Legs & Keratosis Pilaris Guide",
-  excerpt: "A clinical guide to resolving strawberry legs and keratosis pilaris with glycolic acid. Learn the difference between follicular plugging, open comedones, and razor-induced pseudofolliculitis, why physical scrubs worsen dark pores, and the optimal AHA-plus-urea body protocol.",
+  excerpt: "A clinical guide to resolving strawberry legs and keratosis pilaris with glycolic acid. Learn the difference between follicular plugging, open comedones…",
   topic: "Body Treatments & Resurfacing",
   category: "Body Hyperpigmentation & Keratosis Pilaris",
   image: "/images/journal/74-glycolic-acid-strawberry-legs-keratosis-pilaris.jpeg",
@@ -127,6 +127,14 @@ const article: Article = {
         "Fractional Non-Ablative Resurfacing: For patients left with severe, chronic post-inflammatory hyperpigmentation or pitted follicular scars from years of picking, in-clinic 1550 nm fractional erbium resurfacing or superficial Jessner peels can be combined with maintenance home glycolic protocols to restore complete textural and pigmentary uniformity."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Glycolic Acid vs Lactic Acid: Molecular Size, Penetration & Dark Skin Pigment Safety (2026)](/articles/glycolic-acid-vs-lactic-acid-molecular-size-pigment-safety)\n- [Keratosis Pilaris Winter Flare-Ups: Why 'Strawberry Skin' Worsens & Doctor's Keratolytic Protocol (2026)](/articles/keratosis-pilaris-winter-flare-up-treatment)\n- [Salicylic vs Glycolic Acid Peels: Clinical Comparison (2026)](/articles/salicylic-acid-vs-glycolic-acid-peels-comparison)",
+      ],
+    },
   ],
   faqs: [
     {

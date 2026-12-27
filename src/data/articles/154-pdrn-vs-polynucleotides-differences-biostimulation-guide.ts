@@ -105,6 +105,11 @@ Explore dedicated protocol details inside our [PDRN salmon DNA injections (Rejur
 
 Verify intact single-use sterile syringes opened right in front of you prior to every intradermal injection.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Salmon DNA Microneedling (2026): Topical PDRN Infusion vs Deep Injections](/articles/salmon-dna-microneedling-pdrn-skin-rejuvenation)`,
+    },
   ],
   faqs: [
     {

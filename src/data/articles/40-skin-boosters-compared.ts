@@ -9,7 +9,7 @@ const article: Article = {
   slug: "skin-boosters-compared-restylane-volite-profhilo",
   title: "Skin Boosters Compared (2026) — Restylane Skinboosters vs Juvéderm Volite vs Profhilo",
   seoTitle: "Skin Boosters Compared: Restylane vs Volite vs Profhilo (2026)",
-  excerpt: "A clinical comparative audit of micro-crosslinked hyaluronic acid skin boosters versus hybrid bio-remodellers. Compare NASHA, VYCROSS, and NAHYCO technologies for hydration, elasticity, and dermal density.",
+  excerpt: "A clinical comparative audit of micro-crosslinked hyaluronic acid skin boosters versus hybrid bio-remodellers. Compare NASHA, VYCROSS, and NAHYCO…",
   topic: "Skin Boosters & Dermal Hydration",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6307.jpeg",

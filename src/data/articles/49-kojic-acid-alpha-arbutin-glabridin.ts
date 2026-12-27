@@ -9,7 +9,7 @@ const article: Article = {
   slug: "kojic-acid-alpha-arbutin-glabridin-tyrosinase-inhibitors",
   title: "Kojic Acid vs Alpha Arbutin vs Glabridin (2026) — Tyrosinase Inhibitors Compared",
   seoTitle: "Kojic Acid vs Alpha Arbutin vs Glabridin: Clinical Guide (2026)",
-  excerpt: "A clinical comparison of botanical and bio-fermented tyrosinase inhibitors: kojic acid, alpha arbutin, and glabridin. Understand copper chelation, hydrolysis, and allergic contact dermatitis.",
+  excerpt: "A clinical comparison of botanical and bio-fermented tyrosinase inhibitors: kojic acid, alpha arbutin, and glabridin. Understand copper chelation…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/Code_Generated_Image (4).webp",

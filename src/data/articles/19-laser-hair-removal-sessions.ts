@@ -3,6 +3,7 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  seoTitle: "How Many Laser Hair Removal Sessions? (2026)",
   reviewedBy: "Dr. Zoya Arshad",
   reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,

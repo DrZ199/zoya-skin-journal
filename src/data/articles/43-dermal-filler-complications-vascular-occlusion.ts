@@ -8,8 +8,8 @@ const article: Article = {
   authorCredentials: credentials,
   slug: "dermal-filler-complications-vascular-occlusion-triage",
   title: "Dermal Filler Complications (2026) — Vascular Occlusion Triage, High-Risk Danger Zones & Emergency Protocol",
-  seoTitle: "Vascular Occlusion Filler Guide: Symptoms, Danger Zones & Triage (2026)",
-  excerpt: "An essential patient and clinical safety guide on dermal filler vascular compromise. Identify early signs of ischemia, high-risk arterial zones, capillary refill testing, and the DeLorenzi high-dose hyaluronidase reversal protocol.",
+  seoTitle: "Vascular Occlusion After Filler: Triage Guide (2026)",
+  excerpt: "An essential patient and clinical safety guide on dermal filler vascular compromise. Identify early signs of ischemia, high-risk arterial zones, capillary…",
   topic: "Safety, Complications & Reversal",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6304.jpeg",
@@ -20,7 +20,7 @@ const article: Article = {
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
   primaryKeyword: "vascular occlusion filler triage",
-  directAnswer: "A vascular occlusion (VO) occurs when dermal filler is accidentally injected into an artery (intra-arterial embolization) or compresses it externally, halting blood supply to downstream cutaneous tissue. Classic symptoms include immediate or delayed pale blanching, disproportionate severe throbbing pain, delayed capillary refill time (>2 to 3 seconds), and a purplish reticulated pattern (livedo reticularis). Immediate intervention with high-dose pulsed hyaluronidase (1,500+ IU) is critical to prevent permanent skin necrosis or vision loss.",
+  directAnswer: "Vascular occlusion happens when filler enters an artery or compresses it, cutting blood supply to downstream skin. Signs include immediate or delayed blanching, severe disproportionate pain, capillary refill over 2–3 seconds, and a purple net-like (livedo reticularis) pattern. High-dose pulsed hyaluronidase, 1,500+ IU, is an emergency to prevent necrosis or vision loss.",
   decisionRows: [
     {
       concern: "Immediate blanching of skin during injection accompanied by severe, out-of-proportion sharp pain",
@@ -100,6 +100,14 @@ const article: Article = {
     ]
   },
 {"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Profhilo vs dermal fillers](/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide) · [Radiesse vs Sculptra](/articles/radiesse-vs-sculptra-biostimulator-collagen-guide)"]}
+,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Chin Filler Migration (2026): Mentalis Muscle Displacement & Dissolving Guide](/articles/chin-filler-migration-mentalis-displacement-dissolving)\n- [Lip Filler Migration: Causes, 'Filler Moustache' & Physician Dissolving Protocol (2026)](/articles/lip-filler-migration-causes-dissolving-guide)",
+      ],
+    },
 ],
   faqs: [
     {

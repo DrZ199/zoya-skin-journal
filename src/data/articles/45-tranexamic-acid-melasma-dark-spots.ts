@@ -9,7 +9,7 @@ const article: Article = {
   slug: "tranexamic-acid-melasma-dark-spots-protocol",
   title: "Tranexamic Acid for Melasma (2026) — Topical Formulations vs Oral Dosing Protocols",
   seoTitle: "Tranexamic Acid for Melasma & Dark Spots: Clinical Guide (2026)",
-  excerpt: "A clinical analysis of tranexamic acid (TXA) for resistant melasma and post-inflammatory hyperpigmentation. Explore plasminogen inhibition, oral vs topical efficacy, and safety screening.",
+  excerpt: "A clinical analysis of tranexamic acid (TXA) for resistant melasma and post-inflammatory hyperpigmentation. Explore plasminogen inhibition, oral vs topical…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/Code_Generated_Image.webp",

@@ -103,6 +103,12 @@ Interestingly, many patients never notice bunny lines until *after* their first 
 
 Always review neutral and maximal-smile baseline photographs at day 14 before considering any micro-adjustment.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [DAO Botox for Downturned Mouth Corners: Aesthetic Physician’s Dosage & Safety Guide (2026)](/articles/dao-botox-downturned-mouth-marionette-lines)
+- [Eyelid Ptosis After Botox: True Ptosis vs Brow Drop & Apraclonidine Protocol (2026)](/articles/eyelid-ptosis-after-botox-causes-apraclonidine-treatment)`,
+    },
   ],
   faqs: [
     {

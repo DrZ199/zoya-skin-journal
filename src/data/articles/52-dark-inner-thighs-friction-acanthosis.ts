@@ -9,7 +9,7 @@ const article: Article = {
   slug: "dark-inner-thighs-friction-acanthosis-treatment",
   title: "Dark Inner Thighs (2026) — Friction, Insulin Resistance & Physician-Led Treatment Protocols",
   seoTitle: "Dark Inner Thighs: Causes & Medical Treatment Guide (2026)",
-  excerpt: "A clinical guide to clearing dark inner thighs. Understand mechanical chafing, post-inflammatory hyperpigmentation, acanthosis nigricans, and evidence-based topical and barrier protocols.",
+  excerpt: "A clinical guide to clearing dark inner thighs. Understand mechanical chafing, post-inflammatory hyperpigmentation, acanthosis nigricans, and evidence-based…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/52-dark-inner-thighs-causes-and-treatments.jpeg",
@@ -95,6 +95,14 @@ const article: Article = {
         "Switch to single-blade guarded razors, trimming clippers, or long-pulsed Nd:YAG laser hair removal. If shaving is unavoidable, always shave in the direction of hair growth using a lipid-rich, fragrance-free emollient rather than foaming cleansers that strip natural ceramides. After hair removal, soothe the area with 1% colloidal oatmeal or centella asiatica rather than immediate acid application."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Acanthosis Nigricans vs 'Dirty Neck' (2026) — Stigma, Insulin Resistance & Medical Triage](/articles/acanthosis-nigricans-vs-dirty-neck-diagnosis)\n- [Dark Knuckles: Medical Causes, Acanthosis Nigricans & Safe Lightening Guide (2026)](/articles/dark-knuckles-causes-acanthosis-treatment)\n- [Dark Neck (2026) — Friction Melanosis, Acanthosis Nigricans & Medical Solutions](/articles/dark-neck-causes-and-treatments-guide)",
+      ],
+    },
   ],
   clinicalWarning: "Never apply high-concentration body bleaches, hydroquinone without clinical monitoring, or rough exfoliating gloves to the inner thighs. The occlusive, high-friction environment of the groin dramatically accelerates drug absorption, predisposing patients to chemical burns, contact dermatitis, steroid-induced skin atrophy, and permanent exogenous ochronosis.",
   keyTakeaways: [

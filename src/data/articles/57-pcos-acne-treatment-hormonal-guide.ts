@@ -9,7 +9,7 @@ const article: Article = {
   slug: "pcos-acne-treatment-hormonal-jawline-guide",
   title: "PCOS Acne Treatment (2026) — A Physician's Guide to Hormonal Flares, Androgen Receptors & Clinical Nutrition",
   seoTitle: "PCOS Acne Treatment: Hormonal & Nutrition Guide (2026)",
-  excerpt: "A comprehensive clinical guide to polycystic ovary syndrome (PCOS) acne. Understand the androgen-sebocyte axis, insulin-driven sebum squalene oxidation, medical pharmacotherapy, and evidence-based nutrition.",
+  excerpt: "A comprehensive clinical guide to polycystic ovary syndrome (PCOS) acne. Understand the androgen-sebocyte axis, insulin-driven sebum squalene oxidation…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/57-pcos-acne-treatment-hormonal-guide.jpeg",
@@ -99,6 +99,14 @@ const article: Article = {
         "Evening Routine: Double cleanse if wearing long-wear makeup or water-resistant photoprotection using a gentle squalane oil followed by a hydrating surfactant. Apply prescription retinoid (adapalene, trifarotene, or tretinoin) utilizing the sandwich method if prone to barrier erythema. Once weekly, incorporate an in-clinic or medical-grade 20% to 30% mandelic acid peel to dislodge stubborn keratin plugs without photothermal trauma."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Fungal Acne vs Closed Comedones (2026) — A Physician's Guide to Diagnosing Stubborn Forehead & Jawline Bumps](/articles/fungal-acne-vs-closed-comedones-triage)\n- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)\n- [Winlevi (Clascoterone) vs Spironolactone (2026): Topical vs Oral Androgen Blockers](/articles/winlevi-vs-spironolactone-hormonal-acne-comparison)",
+      ],
+    },
   ],
   clinicalWarning: "Never initiate oral spironolactone, anti-androgenic birth control, or oral isotretinoin without comprehensive clinical evaluation, baseline hormone panels, and strict teratogenicity safeguards. Spironolactone causes feminisation of a male foetus and is strictly contraindicated during pregnancy.",
   keyTakeaways: [

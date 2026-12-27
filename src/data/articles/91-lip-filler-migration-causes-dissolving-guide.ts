@@ -9,7 +9,7 @@ const article: Article = {
   slug: "lip-filler-migration-causes-dissolving-guide",
   title: "Lip Filler Migration: Causes, 'Filler Moustache' & Physician Dissolving Protocol (2026)",
   seoTitle: "Lip Filler Migration: Signs, Causes & How to Dissolve Safely",
-  excerpt: "An aesthetic physician's guide to lip filler migration, the dreaded 'filler moustache', and vermilion border displacement. Learn why hyaluronic acid migrates, how to distinguish swelling from displacement, and the exact hyaluronidase ultrasound-guided dissolving protocol.",
+  excerpt: "An aesthetic physician's guide to lip filler migration, the dreaded 'filler moustache', and vermilion border displacement. Learn why hyaluronic acid…",
   topic: "Injectable Safety & Complication Management",
   category: "Injectables & Dermal Fillers",
   image: "/images/journal/91-lip-filler-migration-causes-dissolving-guide.jpeg",
@@ -121,6 +121,13 @@ Patients must be strictly counselled **never to refill lips within 14 days of di
 3. **Select Dynamic, High-Cohesivity Fillers:** Demand resilient, highly cohesive hyaluronic acid gels (such as Teoxane RHA 2/3, Restylane Kysse, or Belotero Lips) that stretch and flex seamlessly with the orbicularis oris muscle rather than migrating under pressure.
 4. **Choose Cannula Techniques for Vermilion Support:** Experienced physicians use a blunt 25G or 27G micro-cannula from a single lateral oral commissure entry point. This deposits a smooth, unbroken ribbon of gel deep in the submucosa without perforating the delicate white border.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Chin Filler Migration (2026): Mentalis Muscle Displacement & Dissolving Guide](/articles/chin-filler-migration-mentalis-displacement-dissolving)
+- [Lip Flip vs Lip Filler: Which Is Right for Your Lips? (Pediatric & Aesthetic Physician Guide)](/articles/lip-flip-vs-lip-filler-difference-safety)
+- [Under-Eye Tyndall Effect from Filler: Symptoms, Dissolving & Ultrasound Reversal (2026)](/articles/under-eye-tyndall-effect-filler-dissolving)`,
+    },
   ],
   faqs: [
     {

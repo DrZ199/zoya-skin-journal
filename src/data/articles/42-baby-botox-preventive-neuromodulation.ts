@@ -9,7 +9,7 @@ const article: Article = {
   slug: "baby-botox-preventive-neuromodulation-dosing-guide",
   title: "Baby Botox (2026) — Preventive Dosing, Micro-Droplet Technique & Natural Expression Guide",
   seoTitle: "Baby Botox: Preventive Dosing & Natural Movement Guide (2026)",
-  excerpt: "A clinical guide to preventive neuromodulation. Discover micro-dosing protocols (10–25U), dynamic versus static rhytid biology, frontalis balance, and how to avoid frozen brows.",
+  excerpt: "A clinical guide to preventive neuromodulation. Discover micro-dosing protocols (10–25U), dynamic versus static rhytid biology, frontalis balance, and how…",
   topic: "Neuromodulators & Facial Contouring",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6305.jpeg",
@@ -20,7 +20,7 @@ const article: Article = {
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
   primaryKeyword: "baby botox preventive dosing",
-  directAnswer: "Baby Botox uses micro-droplet doses of botulinum toxin type A (typically 10 to 25 units across the entire upper face, compared to traditional 40 to 64 units) to soften muscle contractions without freezing facial movement. By reducing repetitive mechanical skin folding during peak emotional expression, it prevents dynamic expression lines from etching into permanent dermal fractures (static rhytids) while preserving full eyebrow mobility and personal expressiveness.",
+  directAnswer: "Baby Botox uses micro-droplet doses of botulinum toxin type A, typically 10–25 units across the upper face versus 40–64 units traditionally, to soften muscle contraction without freezing expression. Reducing repetitive folding prevents dynamic lines from etching into static creases while preserving brow movement and natural expression.",
   decisionRows: [
     {
       concern: "First signs of faint forehead or glabella lines visible only during active frowning or surprise (mid-20s to early 30s)",
@@ -106,6 +106,14 @@ const article: Article = {
     ]
   },
 {"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Masseter Botox](/articles/masseter-botox-jawline-slimming-bruxism-protocol) · [Skin boosters compared](/articles/skin-boosters-compared-restylane-volite-profhilo)"]}
+,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Botox for Bunny Lines (2026): Nasalis Anatomy, Compensatory Wrinkling & Dosage](/articles/botox-for-bunny-lines-nasalis-anatomy-dosage-guide)\n- [Botox for Gummy Smile (2026): LLSAN Anatomy, Injection Points & Dosage Guide](/articles/botox-for-gummy-smile-llsan-anatomy-dosage)",
+      ],
+    },
 ],
   faqs: [
     {

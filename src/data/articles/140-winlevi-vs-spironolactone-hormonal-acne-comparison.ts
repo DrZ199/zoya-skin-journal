@@ -111,6 +111,12 @@ Compare oral spironolactone against systemic isotretinoin inside our [spironolac
 
 Document baseline jawline photographs every 4 weeks under identical lighting to objectively track slow endocrine clearing across the essential 12-week evaluation window.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)
+- [Spironolactone Breast Tenderness (2026): Estrogen Receptor Modulation & Management](/articles/spironolactone-breast-tenderness-hormonal-acne-causes)`,
+    },
   ],
   faqs: [
     {

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "botox-for-gummy-smile-llsan-anatomy-dosage",
   title: "Botox for Gummy Smile (2026): LLSAN Anatomy, Injection Points & Dosage Guide",
   seoTitle: "Botox for Gummy Smile: LLSAN Anatomy & Doctor Dose Guide",
-  excerpt: "An aesthetic physician's anatomical guide to treating excessive gingival display with botulinum toxin. Master the facial musculature (LLSAN, LLS, Zygomaticus minor), the Yonsei landmark injection point, micro-dosing safety rules, and how to avoid smile asymmetry or lip ptosis.",
+  excerpt: "An aesthetic physician's anatomical guide to treating excessive gingival display with botulinum toxin. Master the facial musculature (LLSAN, LLS…",
   topic: "Injectables & Neuromodulators",
   category: "Neuromodulators & Facial Aesthetics",
   image: "/images/journal/77-botox-for-gummy-smile-llsan-anatomy-dosage.jpeg",
@@ -129,6 +129,14 @@ const article: Article = {
         "Surgical and Periodontal Referrals: Aesthetic physicians must maintain the clinical discipline to say 'no' when toxin is contraindicated. If a patient presents with Altered Passive Eruption (short, square teeth covered by excess fibrous gum tissue), they require referral to a periodontist for surgical crown lengthening or gingivectomy. If the etiology is severe Vertical Maxillary Excess, orthognathic surgery (maxillary impaction) is the definitive anatomical solution."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Botox for Bunny Lines (2026): Nasalis Anatomy, Compensatory Wrinkling & Dosage](/articles/botox-for-bunny-lines-nasalis-anatomy-dosage-guide)\n- [Masseter Botox (2026) — Jawline Slimming, Dosing & Preventing Smile Asymmetry](/articles/masseter-botox-jawline-slimming-bruxism-protocol)\n- [Masseter Botox Smile Change (2026): Risorius Diffusion, Asymmetry & Recovery Timeline](/articles/masseter-botox-smile-change-risorius-diffusion-recovery)",
+      ],
+    },
   ],
   faqs: [
     {

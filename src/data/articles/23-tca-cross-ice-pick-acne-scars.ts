@@ -9,7 +9,7 @@ const article: Article = {
   slug: "tca-cross-ice-pick-acne-scars",
   title: "TCA Cross for Ice Pick Acne Scars: Mechanism & Downtime (2026)",
   seoTitle: "TCA Cross for Ice Pick Scars Guide (2026) | Dr. Zoya",
-  excerpt: "A physician's clinical guide to the TCA CROSS technique for ice pick acne scars. Learn why focal 70%–100% trichloroacetic acid triggers dermal remodelling, expected frosting, and post-procedure recovery.",
+  excerpt: "A physician's clinical guide to the TCA CROSS technique for ice pick acne scars. Learn why focal 70%–100% trichloroacetic acid triggers dermal remodelling…",
   topic: "Chemical Peels",
   category: "Chemical Peels",
   image: "/images/journal/tca-cross-ice-pick-acne-scars-hero.webp",

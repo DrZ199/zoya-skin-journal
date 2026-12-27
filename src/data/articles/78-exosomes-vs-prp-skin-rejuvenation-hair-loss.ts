@@ -9,7 +9,7 @@ const article: Article = {
   slug: "exosomes-vs-prp-skin-rejuvenation-hair-loss",
   title: "Exosomes vs PRP (2026): Regenerative Efficacy, Growth Factors & Safety Guide",
   seoTitle: "Exosomes vs PRP: Doctor Comparison for Skin & Hair",
-  excerpt: "An aesthetic physician's comparative breakdown of stem-cell-derived exosomes versus autologous Platelet-Rich Plasma (PRP). Explore nanovesicle cellular signaling, microRNA payloads, biological consistency, regulatory frameworks, and clinical protocols for skin rejuvenation and androgenetic alopecia.",
+  excerpt: "An aesthetic physician's comparative breakdown of stem-cell-derived exosomes versus autologous Platelet-Rich Plasma (PRP). Explore nanovesicle cellular…",
   topic: "Injectables & Biostimulators",
   category: "Regenerative Aesthetics & Hair Restoration",
   image: "/images/journal/78-exosomes-vs-prp-skin-rejuvenation-hair-loss.jpeg",
@@ -125,6 +125,14 @@ const article: Article = {
         "4. Advanced androgenetic alopecia cases where previous rounds of standard PRP failed to produce meaningful hair density improvements."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Minoxidil Dread Shed: How Long It Lasts & Week-by-Week Survival Guide (2026)](/articles/minoxidil-dread-shed-timeline-hair-loss)\n- [PRP vs GFC for Hair Loss (2026): Growth Factor Concentrate vs Platelet-Rich Plasma Protocols](/articles/prp-vs-gfc-hair-loss-growth-factors-comparison)\n- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)",
+      ],
+    },
   ],
   faqs: [
     {

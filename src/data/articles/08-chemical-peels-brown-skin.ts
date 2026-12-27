@@ -26,6 +26,7 @@ const article: Article = {
   date: publishDate,
   category: "Chemical Peels",
   author: authorName,
+  seoTitle: "Chemical Peels for Melanin-Rich Skin (III–VI)",
   reviewedBy: "Dr. Zoya Arshad",
   reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,

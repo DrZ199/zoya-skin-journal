@@ -9,7 +9,7 @@ const article: Article = {
   slug: "stress-cortisol-acne-crh-gut-skin-axis",
   title: "Stress & Cortisol Acne (2026): The CRH-Sebocyte Pathway, Gut Permeability & Clinical Recovery",
   seoTitle: "Stress & Cortisol Acne: CRH Pathway & Gut Axis (2026)",
-  excerpt: "The neuro-endocrinology of stress breakouts explained. Discover how Corticotropin-Releasing Hormone (CRH) binds directly to facial sebocytes, how chronic psychological stress induces intestinal dysbiosis, and targeted clinical interventions to halt cortisol-driven acne flares.",
+  excerpt: "The neuro-endocrinology of stress breakouts explained. Discover how Corticotropin-Releasing Hormone (CRH) binds directly to facial sebocytes, how chronic…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/64-stress-cortisol-acne-gut-skin-axis.jpeg",
@@ -116,6 +116,14 @@ const article: Article = {
         "Barrier Fortification with Multi-Ceramides and Ectoin: Incorporate barrier-restorative serums containing physiological 3:1:1:1 ratios of ceramides, cholesterol, and free fatty acids paired with Ectoin—a natural extremolyte that protects cellular membranes and Langerhans immune cells from stress-induced dehydration and inflammatory cytokine damage."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Dairy & Whey Protein Acne (2026): The IGF-1, Leucine & mTORC1 Molecular Axis Explained](/articles/dairy-whey-protein-acne-igf1-mtorc1-leucine-mechanism)\n- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)\n- [Subcision for Acne Scars: Cannula vs Nokor Needle & Healing Timeline (2026)](/articles/subcision-for-acne-scars-types-recovery)",
+      ],
+    },
   ],
   clinicalWarning: "Never prescribe high-dose oral corticosteroids (such as prednisone) for stress-related acne flares unless managing acute, ulcerating acne fulminans in a hospital setting. Corticosteroids induce a violent, monomorphic follicular eruption known as 'steroid acne' and will profoundly worsen underlying adrenal and gut dysbiosis upon withdrawal.",
   keyTakeaways: [

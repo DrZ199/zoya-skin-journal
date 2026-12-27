@@ -106,6 +106,13 @@ Patients with active melasma or deeper melanin-rich tones weighing lower-energy,
 
 Always avoid elective beach vacations, high-altitude skiing, and unbuffered active acids until complete epithelial recovery is confirmed by your physician.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Fraxel Dual Laser Recovery Day-by-Day (2026): Micro-Crusting, Peeling & PIH Defense](/articles/fraxel-dual-laser-recovery-timeline-day-by-day)
+- [Hypopigmentation After Chemical Peels (2026): Melanocyte Toxicity vs Reversible Loss](/articles/hypopigmentation-after-chemical-peel-causes-reversal)
+- [Winter Laser Resurfacing & Pigment Treatments: The Clinical Safety Advantage for Clear Skin (2026)](/articles/laser-treatments-in-winter-resurfacing-safety)`,
+    },
   ],
   faqs: [
     {

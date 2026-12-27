@@ -9,7 +9,7 @@ const article: Article = {
   slug: "post-pill-acne-rebound-timeline-treatment",
   title: "Post-Pill Acne (2026) — Why Rebound Breakouts Peak at 3 to 6 Months & How to Clear Them Safely",
   seoTitle: "Post-Pill Acne: Causes, Timeline & Treatment Guide (2026)",
-  excerpt: "A comprehensive medical roadmap to managing post-birth control acne. Understand the androgen rebound storm, sex hormone-binding globulin kinetics, nutritional buffering, and prescription triage.",
+  excerpt: "A comprehensive medical roadmap to managing post-birth control acne. Understand the androgen rebound storm, sex hormone-binding globulin kinetics…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/60-post-pill-acne-rebound-causes.jpeg",
@@ -115,6 +115,14 @@ const article: Article = {
         "6. Fasting Insulin & Fasting Glucose: Allows calculation of the HOMA-IR (Homeostatic Model Assessment of Insulin Resistance) to identify hidden metabolic dysfunction."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Slugging Causing Breakouts or Milia? Physician's Acne-Safe Winter Protocol (2026)](/articles/slugging-breakouts-milia-acne-prone-skin)\n- [Subcision for Acne Scars: Cannula vs Nokor Needle & Healing Timeline (2026)](/articles/subcision-for-acne-scars-types-recovery)\n- [Winter Acne: Why Cold Air & Dry Indoor Heat Trigger Breakouts & Doctor's Barrier Protocol (2026)](/articles/winter-acne-causes-barrier-breakout-protocol)",
+      ],
+    },
   ],
   clinicalWarning: "Never start oral isotretinoin (Accutane) during the initial 3 months post-pill without a complete endocrine workup. If post-pill breakouts are driven by underlying unmasked PCOS or an acute transient androgen rebound, isotretinoin will clear the skin temporarily, but relapse rates exceed 40% once the medication is stopped unless the root endocrine and metabolic axis is corrected.",
   keyTakeaways: [

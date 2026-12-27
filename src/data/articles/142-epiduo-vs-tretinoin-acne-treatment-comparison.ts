@@ -108,6 +108,12 @@ For patients weighing peroxide versus non-bleaching anti-inflammatory alternativ
 2. Introduce **tretinoin 0.025%** strictly **2–3 nights weekly** buffered via the ceramide sandwich method.
 3. Retain a gentle **morning 2.5%–4% BPO wash** (rinsed off after 60 seconds) during the first 6 weeks if residual pustules still appear, keeping antibiotic-free bacterial control active safely.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Azelaic Acid with Tretinoin: Clinical Synergy for Melasma & Resistant Acne (2026)](/articles/azelaic-acid-with-tretinoin-combination-therapy-guide)
+- [Clindamycin Resistance in Acne (2026): Macrolide Tolerance & Mandatory BPO Pairing](/articles/clindamycin-resistance-acne-benzoyl-peroxide-pairing)`,
+    },
   ],
   faqs: [
     {

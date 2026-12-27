@@ -9,7 +9,7 @@ const article: Article = {
   slug: "masseter-botox-jawline-slimming-bruxism-protocol",
   title: "Masseter Botox (2026) — Jawline Slimming, Dosing & Preventing Smile Asymmetry",
   seoTitle: "Masseter Botox: Jaw Slimming, Dosing & Safety Guide (2026)",
-  excerpt: "A clinical guide to masseter neuromodulation for jawline narrowing, clenching, and TMJ relief. Understand dosing, anatomical boundaries, risorius protection, and paradoxical bulging management.",
+  excerpt: "A clinical guide to masseter neuromodulation for jawline narrowing, clenching, and TMJ relief. Understand dosing, anatomical boundaries, risorius…",
   topic: "Neuromodulators & Facial Contouring",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6306.jpeg",

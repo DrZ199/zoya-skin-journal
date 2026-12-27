@@ -9,7 +9,7 @@ const article: Article = {
   slug: "copper-peptides-with-tretinoin-layering-safety-guide",
   title: "Can You Use Copper Peptides with Tretinoin? Layering Rules & pH Science (2026)",
   seoTitle: "Copper Peptides with Tretinoin: Layering & Routine Guide",
-  excerpt: "An aesthetic physician's molecular analysis on pairing copper tripeptide-1 (GHK-Cu) with prescription tretinoin. Understand chelation risks, optimal skin pH environments, retinoid oxidation, and how to structure morning versus evening routines for barrier repair and collagen induction.",
+  excerpt: "An aesthetic physician's molecular analysis on pairing copper tripeptide-1 (GHK-Cu) with prescription tretinoin. Understand chelation risks, optimal skin pH…",
   topic: "Medical Topicals & Barrier Science",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/99-copper-peptides-with-tretinoin-layering-safety-guide.jpeg",
@@ -122,6 +122,13 @@ If you prefer using copper peptides at night, apply your products in order of mo
 * **Alpha & Beta Hydroxy Acids (AHA/BHA):** High-strength glycolic, lactic, and salicylic acid solutions disrupt peptide stability. Use AHAs/BHAs on alternate days or in entirely separate routines.
 * **Benzoyl Peroxide:** A potent, unstable organic peroxide that causes severe oxidation of copper peptides and instantly inactivates all-trans retinoic acid.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Can You Use Salicylic Acid with Tretinoin? (2026): Staggered BHA & Retinoid Protocol](/articles/salicylic-acid-with-tretinoin-layering-safety-guide)
+- [How to Use Tretinoin in Winter Without Peeling: Physician's Tolerance Protocol (2026)](/articles/tretinoin-in-winter-preventing-peeling-burn)
+- [Tretinoin Under Eyes: Can You Use It Safely? (Doctor Review on Dry Eyes & Wrinkles)](/articles/tretinoin-under-eyes-wrinkles-dry-eye-safety)`,
+    },
   ],
   faqs: [
     {

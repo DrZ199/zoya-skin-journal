@@ -111,6 +111,12 @@ That explains why paradoxically thicker hairs frequently sprout **just *outside*
 
 Request exact fluency parameters, pulse duration, and contact cooling temperature logs at each visit—transparency signals a medically rigorous laser practice.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [How Many Sessions for Laser Hair Removal? (2026 Guide)](/articles/how-many-sessions-laser-hair-removal)
+- [Paradoxical Hypertrichosis After Laser: Causes & Treatment (2026)](/articles/paradoxical-hypertrichosis-laser-facial-hair)`,
+    },
   ],
   faqs: [
     {

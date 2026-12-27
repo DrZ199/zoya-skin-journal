@@ -109,6 +109,12 @@ Seek **immediate urgent medical evaluation** if one-sided smile droop arrives *a
 
 Bringing smiling comparison photographs from your previous recovery helps your physician map your unique risorius overlap with millimetre confidence.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Botox for Gummy Smile (2026): LLSAN Anatomy, Injection Points & Dosage Guide](/articles/botox-for-gummy-smile-llsan-anatomy-dosage)
+- [Jawline Filler vs Masseter Botox (2026): Structural Volume vs Masseter Reduction](/articles/jawline-filler-vs-masseter-botox-contouring-guide)`,
+    },
   ],
   faqs: [
     {

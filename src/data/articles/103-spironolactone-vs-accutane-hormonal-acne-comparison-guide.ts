@@ -10,7 +10,7 @@ const article: Article = {
   slug: "spironolactone-vs-accutane-hormonal-acne-comparison-guide",
   title: "Spironolactone vs Accutane for Hormonal Acne: Doctor's Comparison, Results & Side Effects (2026)",
   seoTitle: "Spironolactone vs Accutane for Acne: Results, Relapse & Safety",
-  excerpt: "An aesthetic physician's definitive clinical comparison of spironolactone versus Accutane (isotretinoin) for adult female hormonal acne. Compare mechanisms of action, bloodwork requirements, relapse rates, fertility safety, and how to choose the right medical prescription.",
+  excerpt: "An aesthetic physician's definitive clinical comparison of spironolactone versus Accutane (isotretinoin) for adult female hormonal acne. Compare mechanisms…",
   topic: "Hormonal Dermatology & Systemic Prescriptions",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/103-spironolactone-vs-accutane-hormonal-acne-comparison-guide.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 18, 2026",
   reviewedDate: "December 18, 2026",
   primaryKeyword: "spironolactone vs accutane",
-  directAnswer: "Spironolactone and Accutane (isotretinoin) are both highly effective prescription medications for stubborn adult acne, but their biological mechanisms are fundamentally different. Spironolactone is an oral androgen receptor blocker (50–200 mg/day) that suppresses sebum production by neutralizing dihydrotestosterone (DHT) at the sebaceous follicle—making it ideal for women with cyclical jawline breakouts, though it requires ongoing maintenance. Accutane is a systemic retinoid (13-cis-retinoic acid) taken as a finite 5- to 8-month cumulative course that permanently shrinks sebaceous glands, offering permanent remission in 70% to 80% of patients, but requires strict contraception, lipid monitoring, and carries mucosal side effects.",
+  directAnswer: "Spironolactone and isotretinoin (Accutane) both treat stubborn adult acne through different mechanisms. Spironolactone is an oral androgen-receptor blocker that reduces sebum and suits hormonal jawline acne in women, but requires ongoing use. Isotretinoin is a finite 5–8 month course that shrinks sebaceous glands, with strict contraception and lipid monitoring.",
   clinicalWarning: "Both spironolactone and Accutane are strictly contraindicated during pregnancy. Accutane carries severe teratogenic risks (fetal retinoid syndrome), requiring mandatory dual-contraception protocols (such as iPLEDGE). Spironolactone causes feminization of male fetuses (hypospadias) due to anti-androgenic endocrine disruption.",
   keyTakeaways: [
     "Spironolactone targets the hormonal endocrine trigger by competitively blocking androgen receptors in sebaceous glands and reducing 5-alpha reductase activity.",

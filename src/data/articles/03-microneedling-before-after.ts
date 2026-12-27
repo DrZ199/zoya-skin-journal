@@ -10,7 +10,7 @@ import {
 const article: Article = {
     slug: "microneedling-before-and-after-week-by-week",
     title: "Microneedling Results Week-by-Week: Before and After Timeline",
-    excerpt: "Wondering when microneedling results appear? This week-by-week timeline explains what to expect from healing to final results, with realistic before and after expectations.",
+    excerpt: "Wondering when microneedling results appear? This week-by-week timeline explains what to expect from healing to final results, with realistic before and…",
     relatedGuideLinks: [{
       slug: "microneedling-recovery-day-by-day",
       terms: ["microneedling-recovery-day-by-day"],
@@ -24,6 +24,7 @@ const article: Article = {
     date: publishDate,
     category: microneedlingTopic,
     author: authorName,
+  seoTitle: "Microneedling Results Week by Week: 2026 Timeline",
     reviewedBy: "Dr. Zoya Arshad",
     reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
     authorCredentials: credentials,

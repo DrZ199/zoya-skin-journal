@@ -9,7 +9,7 @@ const article: Article = {
   slug: "dairy-whey-protein-acne-igf1-mtorc1-leucine-mechanism",
   title: "Dairy & Whey Protein Acne (2026): The IGF-1, Leucine & mTORC1 Molecular Axis Explained",
   seoTitle: "Dairy & Whey Protein Acne: IGF-1 & mTORC1 Axis (2026)",
-  excerpt: "The nutritional biochemistry of milk-induced breakouts. Discover how bovine growth factors survive pasteurisation, why skimmed milk triggers worse cystic acne than full-fat dairy, and how whey protein's concentrated branched-chain amino acids over-activate follicular mTORC1.",
+  excerpt: "The nutritional biochemistry of milk-induced breakouts. Discover how bovine growth factors survive pasteurisation, why skimmed milk triggers worse cystic…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/68-dairy-whey-protein-acne-igf1-mTORC1.jpeg",
@@ -118,6 +118,14 @@ const article: Article = {
         "The Fermented Aged Cheese Exception: In patients reluctant to eliminate all dairy, small culinary quantities of traditional, long-aged hard cheeses (such as authentic Parmigiano-Reggiano, Pecorino Romano, or aged vintage cheddar) are often tolerated. The prolonged microbial fermentation process partially degrades bovine peptide growth factors, and the high-fat, low-carbohydrate nature blunts the insulinemic spike."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)\n- [Stress & Cortisol Acne (2026): The CRH-Sebocyte Pathway, Gut Permeability & Clinical Recovery](/articles/stress-cortisol-acne-crh-gut-skin-axis)\n- [TCA Cross for Ice Pick Acne Scars: Mechanism & Downtime (2026)](/articles/tca-cross-ice-pick-acne-scars)",
+      ],
+    },
   ],
   clinicalWarning: "Never assume that switching to organic or raw milk prevents dairy-induced acne. While organic milk is free of synthetic recombinant bovine somatotropin (rBST), all cow's milk naturally contains bovine IGF-1, estrogen precursors, and high-leucine whey proteins produced by the lactating mother cow. The comedogenic driver is the milk itself, not the farming certification.",
   keyTakeaways: [

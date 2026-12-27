@@ -9,7 +9,7 @@ const article: Article = {
   slug: "spironolactone-purge-breakout-timeline-dosage",
   title: "Spironolactone Purge vs Breakout: Dosage, Timeline & Potassium Rules (2026 Physician Guide)",
   seoTitle: "Spironolactone Purge vs Breakout: Timeline & Dosage (2026)",
-  excerpt: "Does spironolactone cause a true skin purge? A clinical endocrinology guide examining androgen receptor blockade, initial flare mechanisms, titration protocols (25mg to 100mg), potassium testing guidelines, and what to expect during months 1 to 6.",
+  excerpt: "Does spironolactone cause a true skin purge? A clinical endocrinology guide examining androgen receptor blockade, initial flare mechanisms, titration…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/61-spironolactone-purge-breakout-timeline.jpeg",
@@ -122,6 +122,14 @@ const article: Article = {
         "Teratogenicity Warning: Spironolactone is strictly contraindicated during pregnancy (Pregnancy Category C/D risk). Because it acts as an anti-androgen, in utero exposure during the critical window of male foetal development (particularly the first trimester) can cause feminisation of the male foetus, leading to hypospadias and ambiguous genitalia. Reliable, medically verified non-hormonal or progestin-compatible contraception is strictly mandatory for all patients of childbearing potential taking this medication."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Spironolactone Breast Tenderness (2026): Estrogen Receptor Modulation & Management](/articles/spironolactone-breast-tenderness-hormonal-acne-causes)\n- [Spironolactone vs Accutane for Hormonal Acne: Doctor's Comparison, Results & Side Effects (2026)](/articles/spironolactone-vs-accutane-hormonal-acne-comparison-guide)\n- [Winlevi (Clascoterone) vs Spironolactone (2026): Topical vs Oral Androgen Blockers](/articles/winlevi-vs-spironolactone-hormonal-acne-comparison)",
+      ],
+    },
   ],
   clinicalWarning: "Spironolactone is strictly contraindicated during pregnancy due to the documented risk of anti-androgenic feminisation of the male foetus. Patients of childbearing potential must utilise reliable contraception throughout therapy and discontinue the medication for at least 30 days prior to attempting planned conception.",
   keyTakeaways: [

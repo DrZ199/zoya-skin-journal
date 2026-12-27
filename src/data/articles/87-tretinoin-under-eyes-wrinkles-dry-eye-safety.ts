@@ -9,7 +9,7 @@ const article: Article = {
   slug: "tretinoin-under-eyes-wrinkles-dry-eye-safety",
   title: "Tretinoin Under Eyes: Can You Use It Safely? (Doctor Review on Dry Eyes & Wrinkles)",
   seoTitle: "Tretinoin Under Eyes: Safe Use, Dry Eyes & Wrinkle Guide",
-  excerpt: "A clinical guide to lower eyelid retinoid application. Aesthetic physician review of periorbital collagen induction, Meibomian Gland Dysfunction (MGD), lacrimal tear-film migration, safe anatomical buffering, and retinal alternatives.",
+  excerpt: "A clinical guide to lower eyelid retinoid application. Aesthetic physician review of periorbital collagen induction, Meibomian Gland Dysfunction (MGD)…",
   topic: "Prescription Actives & Retinoids",
   category: "Prescription Topicals & Barrier Science",
   image: "/images/journal/87-tretinoin-under-eyes-wrinkles-dry-eye-safety.jpeg",
@@ -112,6 +112,14 @@ const article: Article = {
         "3. Copper Tripeptide-1 and Acetyl Hexapeptide-8: High-grade peptide formulations stimulate glycosaminoglycan synthesis and subtly attenuate micro-contractions of the superficial orbicularis fibers, smoothing fine static lines without disrupting tear-film stability."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Polynucleotides Under the Eyes (2026) — PDRN for Tear Troughs, Crepiness & Dark Circles](/articles/polynucleotides-under-eyes-pdrn-dark-circles-guide)\n- [PRP Under Eyes Swelling (2026): Malar Edema, Recovery Timeline & Safety Guide](/articles/prp-under-eyes-swelling-timeline-malar-edema)\n- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)",
+      ],
+    },
   ],
   warning: {
     title: "Clinical Warning: Stop Retinoids Immediately If These Symptoms Appear",

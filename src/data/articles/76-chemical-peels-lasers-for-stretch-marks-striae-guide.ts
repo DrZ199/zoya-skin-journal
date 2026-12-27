@@ -9,7 +9,7 @@ const article: Article = {
   slug: "chemical-peels-lasers-for-stretch-marks-striae-guide",
   title: "Chemical Peels & Lasers for Stretch Marks (2026): Striae Rubrae vs Albae Clinical Guide",
   seoTitle: "Chemical Peels & Lasers for Stretch Marks: Doctor Guide",
-  excerpt: "An aesthetic physician's definitive clinical guide to treating stretch marks. Compare the histological reality of striae rubrae versus striae albae, understand why cosmetic oils fail, and explore evidence-based chemical peels, non-ablative fractional lasers, and RF microneedling.",
+  excerpt: "An aesthetic physician's definitive clinical guide to treating stretch marks. Compare the histological reality of striae rubrae versus striae albae…",
   topic: "Body Treatments & Resurfacing",
   category: "Body Scarring & Stretch Marks",
   image: "/images/journal/76-chemical-peels-lasers-for-stretch-marks-striae-guide.jpeg",
@@ -119,6 +119,14 @@ const article: Article = {
         "Phase 4 — Long-Term Maintenance: Ongoing nocturnal application of gentle retinaldehyde or prescription retinoids combined with consistent, daily broad-spectrum SPF on sun-exposed body zones to protect newly formed procollagen bundles from ultraviolet degradation."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Chemical Peels for Melasma: Protocol, Depth & Safety (2026)](/articles/chemical-peels-for-melasma-pigment-protocol)\n- [Chemical Peels vs Microneedling vs Laser: Decision Guide (2026)](/articles/chemical-peels-vs-microneedling-vs-laser-comparison)\n- [Chemical Peels: Depths, Acids, and Phototype Safety (2026)](/articles/chemical-peels-depths-acids-guide)",
+      ],
+    },
   ],
   faqs: [
     {

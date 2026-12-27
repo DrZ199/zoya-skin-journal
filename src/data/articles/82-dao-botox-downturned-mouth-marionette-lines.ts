@@ -9,7 +9,7 @@ const article: Article = {
   slug: "dao-botox-downturned-mouth-marionette-lines",
   title: "DAO Botox for Downturned Mouth Corners: Aesthetic Physician’s Dosage & Safety Guide (2026)",
   seoTitle: "DAO Botox for Downturned Mouth Corners: Dose & Safety Guide",
-  excerpt: "An aesthetic physician's anatomical guide to treating downturned oral commissures and early marionette shadows with botulinum toxin. Learn the Depressor Anguli Oris (DAO) injection technique, micro-dosing safety rules, and how to avoid Depressor Labii Inferioris mistargeting.",
+  excerpt: "An aesthetic physician's anatomical guide to treating downturned oral commissures and early marionette shadows with botulinum toxin. Learn the Depressor…",
   topic: "Injectables & Neuromodulators",
   category: "Neuromodulators & Facial Aesthetics",
   image: "/images/journal/82-dao-botox-downturned-mouth-marionette-lines.jpeg",
@@ -114,6 +114,14 @@ const article: Article = {
         "Managing Accidental DLI Paresis: If an injector inadvertently breaches the DLI boundary, the patient will present with an asymmetric smile at day 7. Because botulinum neurotoxin cannot be enzymatically dissolved (unlike hyaluronic acid, which responds to hyaluronidase), the patient must be managed with reassurance, clinical photography, and speech-pathology mouth exercises. In select cases, injecting an ultra-micro dose (0.5 to 1.0 unit) into the contralateral normal DLI can temporarily restore smile symmetry until both sides metabolise over 8 to 10 weeks."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Botox for Bunny Lines (2026): Nasalis Anatomy, Compensatory Wrinkling & Dosage](/articles/botox-for-bunny-lines-nasalis-anatomy-dosage-guide)\n- [Botox for Gummy Smile (2026): LLSAN Anatomy, Injection Points & Dosage Guide](/articles/botox-for-gummy-smile-llsan-anatomy-dosage)\n- [Heavy Eyelids After Botox: True Ptosis vs Frontalis Brow Drop & Physician Solutions (2026)](/articles/heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis)",
+      ],
+    },
   ],
   faqs: [
     {

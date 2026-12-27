@@ -10,7 +10,7 @@ import {
 const article: Article = {
     slug: "bb-glow-vs-microneedling",
     title: "BB Glow vs Medical Microneedling: A Physician's Safety Comparison",
-    excerpt: "BB glow and medical microneedling are often confused, but they differ in mechanism, depth, risks, and results. A physician's safety comparison to help you choose wisely.",
+    excerpt: "BB glow and medical microneedling are often confused, but they differ in mechanism, depth, risks, and results. A physician's safety comparison to help you…",
     topic: microneedlingTopic,
     image: "/images/journal/bb-glow-vs-microneedling-clinical.webp",
     imageAlt: "Side-by-side dishes containing a tinted emulsion and a clear gel beside a microneedling cartridge",
@@ -19,6 +19,7 @@ const article: Article = {
     date: publishDate,
     category: microneedlingTopic,
     author: authorName,
+  seoTitle: "BB Glow vs Microneedling: Safety Comparison",
     reviewedBy: "Dr. Zoya Arshad",
     reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
     authorCredentials: credentials,

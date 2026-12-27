@@ -121,6 +121,14 @@ Second, delayed inflammatory granulomas on deeply pigmented cheeks present as **
 - **Weeks 4–12:** Gradual, natural dermal firming with zero discrete lumps on light circular palpation.
 - **Persistent Firm Pearl (>4 Weeks) or Tender Multi-Site Swelling:** Schedule prompt physician palpation and ultrasound triage rather than attempting aggressive home compression or unverified oral supplements.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Dermal Filler Complications (2026) — Vascular Occlusion Triage, High-Risk Danger Zones & Emergency Protocol](/articles/dermal-filler-complications-vascular-occlusion-triage)
+- [PDRN vs Polynucleotides (2026): Monomer Length, Biostimulation & Clinical Differences](/articles/pdrn-vs-polynucleotides-differences-biostimulation-guide)
+- [Profhilo vs Dermal Fillers (2026) — A Physician's Guide to Bio-Remodelling vs Volume](/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide)
+- [Radiesse vs Sculptra (2026) — Calcium Hydroxylapatite vs PLLA: Cellular Collagen Neogenesis & Safety Guide](/articles/radiesse-vs-sculptra-biostimulator-collagen-guide)`,
+    },
   ],
   faqs: [
     {

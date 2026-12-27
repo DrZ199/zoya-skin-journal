@@ -9,7 +9,7 @@ const article: Article = {
   slug: "radiesse-vs-sculptra-biostimulator-collagen-guide",
   title: "Radiesse vs Sculptra (2026) — Calcium Hydroxylapatite vs PLLA: Cellular Collagen Neogenesis & Safety Guide",
   seoTitle: "Radiesse vs Sculptra: Biostimulators, Collagen & Safety (2026)",
-  excerpt: "A comprehensive clinical comparison of Radiesse (CaHA) and Sculptra (PLLA). Understand cellular neo-collagenesis mechanisms, hyper-dilution protocols, longevity, and nodule prevention.",
+  excerpt: "A comprehensive clinical comparison of Radiesse (CaHA) and Sculptra (PLLA). Understand cellular neo-collagenesis mechanisms, hyper-dilution protocols…",
   topic: "Biostimulators & Regenerative Aesthetics",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6303.jpeg",
@@ -20,7 +20,7 @@ const article: Article = {
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
   primaryKeyword: "radiesse vs sculptra biostimulators",
-  directAnswer: "Radiesse (Calcium Hydroxylapatite / CaHA) and Sculptra (Poly-L-Lactic Acid / PLLA) are both injectable biostimulators that trigger native collagen synthesis. Radiesse provides immediate structural volume via a carboxymethylcellulose (CMC) carrier gel alongside long-term collagen and elastin stimulation. Sculptra provides zero immediate volumization, acting as a subclinical inflammatory micro-particle that gradually stimulates robust Type I collagen banking across 2 to 3 sessions over 3 to 6 months, with results lasting over 2 years.",
+  directAnswer: "Radiesse (calcium hydroxylapatite) and Sculptra (poly-L-lactic acid) are injectable biostimulators that trigger native collagen. Radiesse adds immediate structure through a carrier gel plus collagen and elastin stimulation. Sculptra adds no immediate volume, building Type I collagen across two to three sessions over three to six months, with results lasting beyond two years.",
   decisionRows: [
     {
       concern: "Immediate cheek or jawline bony contouring with long-term structural tissue tightening",
@@ -99,6 +99,14 @@ const article: Article = {
     ]
   },
 {"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Profhilo vs dermal fillers](/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide) · [Filler vascular occlusion](/articles/dermal-filler-complications-vascular-occlusion-triage)"]}
+,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Sculptra Nodules & Granulomas (2026): Prevention, Reconstitution & Reversal Protocol](/articles/sculptra-nodules-granulomas-causes-reversal-protocol)",
+      ],
+    },
 ],
   faqs: [
     {

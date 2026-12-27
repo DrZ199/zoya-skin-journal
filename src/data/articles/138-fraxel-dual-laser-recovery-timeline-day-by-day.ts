@@ -123,6 +123,12 @@ Three clinical safeguards keep recovery bright and even:
 
 Patients planning a multi-session Fraxel Dual series should space visits **4 to 6 weeks apart** strictly during low-UV autumn/winter months, monitoring fading tone cleanly between sessions with standardised clinical photography.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Chemical Peel Burns & PIH: Clinical Triage Guide (2026)](/articles/chemical-peel-burns-pih-complications-triage)
+- [Chemical Peels vs Microneedling vs Laser: Decision Guide (2026)](/articles/chemical-peels-vs-microneedling-vs-laser-comparison)`,
+    },
   ],
   faqs: [
     {

@@ -111,6 +111,12 @@ Once **MASI / pigment clarity** reaches target improvement around **week 16**, t
 
 Remember that heat itself (saunas, steaming kitchens, hot yoga) independently drives melasma relapse—cooling habits multiply cysteamine's clearing speed significantly.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Chemical Peels for Melasma: Protocol, Depth & Safety (2026)](/articles/chemical-peels-for-melasma-pigment-protocol)
+- [The 'Melasma Mustache' (2026) — Upper Lip Pigmentation Causes & Treatment](/articles/melasma-mustache-upper-lip-pigmentation-treatment)`,
+    },
   ],
   faqs: [
     {

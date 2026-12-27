@@ -9,7 +9,7 @@ const article: Article = {
   slug: "female-pattern-hair-loss-fphl-vs-deficiencies-ferritin-thyroid",
   title: "Female Pattern Hair Loss (FPHL) vs Deficiencies (2026): The Ludwig Scale, Ferritin & Thyroid Triage",
   seoTitle: "Female Pattern Hair Loss vs Deficiencies: Guide (2026)",
-  excerpt: "A comprehensive clinical trichology guide to diagnosing diffuse hair thinning in women. Differentiate androgenetic alopecia from latent iron deficiency and thyroiditis using dermoscopy, the Ludwig grading scale, and optimal trichology laboratory ranges.",
+  excerpt: "A comprehensive clinical trichology guide to diagnosing diffuse hair thinning in women. Differentiate androgenetic alopecia from latent iron deficiency and…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/67-female-pattern-hair-loss-fphl-vs-deficiencies.jpeg",
@@ -118,6 +118,14 @@ const article: Article = {
         "4. In-Clinic Autologous Regenerative Therapy (PRP & Polynucleotides): For accelerated density restoration, in-clinic platelet-rich plasma (PRP) or salmon-derived polymerized polynucleotides (PDRN) deliver concentrated vascular endothelial growth factors (VEGF) and basic fibroblast growth factors (bFGF) directly into the peribulbar follicular vascular plexus."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Exosomes vs PRP (2026): Regenerative Efficacy, Growth Factors & Safety Guide](/articles/exosomes-vs-prp-skin-rejuvenation-hair-loss)\n- [Laser Hair Removal Burns & Hyperpigmentation: Triage (2026)](/articles/laser-hair-removal-burns-hyperpigmentation-treatment)\n- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)",
+      ],
+    },
   ],
   clinicalWarning: "Never rely on over-the-counter 'hair, skin, and nails' gummy supplements containing random low-dose vitamins to treat widening scalp parts. FPHL is a progressive, irreversible genetic miniaturisation disorder. Delaying evidence-based medical therapy (minoxidil and anti-androgens) while waiting for cosmetic vitamins to work leads to permanent loss of follicular stem cells and irreversible dermal fibrosis.",
   keyTakeaways: [

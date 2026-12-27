@@ -107,6 +107,13 @@ Explore peroxide alternatives cleanly inside our [salicylic acid vs benzoyl pero
 
 If stubborn pustules recur repeatedly after finishing a well-paired 12-week antibiotic bridge, pivot upstream—evaluating endocrine acne drivers (PCOS/hormones), fungal *Malassezia* mimics, or systemic retinoid suitability rather than cycling endless antibiotic refills.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Epiduo (Adapalene + BPO) vs Tretinoin (2026): Inflammatory Acne vs Retinisation](/articles/epiduo-vs-tretinoin-acne-treatment-comparison)
+- [Azelaic Acid vs Benzoyl Peroxide for Acne: Purging, Redness & Skin Type Guide (2026)](/articles/azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide)
+- [Salicylic Acid vs Benzoyl Peroxide for Acne: Purging, Layering & Skin Type Guide (2026)](/articles/salicylic-acid-vs-benzoyl-peroxide-acne)`,
+    },
   ],
   faqs: [
     {

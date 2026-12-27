@@ -10,7 +10,7 @@ const article: Article = {
   slug: "oral-tranexamic-acid-melasma-dosage-clot-risks-guide",
   title: "Oral Tranexamic Acid for Melasma: Clinical Dosage, Clotting Risks & Physician Protocol (2026)",
   seoTitle: "Oral Tranexamic Acid for Melasma: Dosage & Clotting Risks",
-  excerpt: "An aesthetic physician's clinical guide to systemic low-dose tranexamic acid (TXA) for recalcitrant melasma. Discover the plasminogen-melanocyte pathway, off-label 250 mg BID dosing protocols, mandatory thromboembolic screening, and relapse-prevention maintenance.",
+  excerpt: "An aesthetic physician's clinical guide to systemic low-dose tranexamic acid (TXA) for recalcitrant melasma. Discover the plasminogen-melanocyte pathway…",
   topic: "Melasma, Pigmentation & Body Discolouration",
   category: "Melasma & Pigment Inhibition",
   image: "/images/journal/105-oral-tranexamic-acid-melasma-dosage-clot-risks-guide.jpeg",

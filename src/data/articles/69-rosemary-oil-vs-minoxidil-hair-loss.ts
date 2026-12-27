@@ -9,7 +9,7 @@ const article: Article = {
   slug: "rosemary-oil-vs-minoxidil-hair-loss-clinical-evidence",
   title: "Rosemary Oil vs 5% Minoxidil (2026): What the 2015 Comparative Trial Actually Proved",
   seoTitle: "Rosemary Oil vs Minoxidil: Doctor's Clinical Review (2026)",
-  excerpt: "A rigorous dermatological deconstruction of the viral Panahi clinical trial. Understand the botanical pharmacology of 1,8-cineole and carnosic acid, compare real follicle counts against 5% minoxidil, and avoid severe contact dermatitis.",
+  excerpt: "A rigorous dermatological deconstruction of the viral Panahi clinical trial. Understand the botanical pharmacology of 1,8-cineole and carnosic acid, compare…",
   topic: "Hair & Scalp",
   category: "Hair Restoration & Scalp Health",
   image: "/images/journal/69-rosemary-oil-vs-minoxidil-hair-loss.jpeg",
@@ -110,6 +110,14 @@ const article: Article = {
         "3. Consider Sublingual Low-Dose Oral Minoxidil (LDOM): For patients who find all topical products tedious, oily, or irritating to their scalp skin, physician-prescribed oral minoxidil (0.625 mg to 1.25 mg daily for women; 2.5 mg to 5 mg for men) bypasses the scalp barrier completely, delivering unmatched compliance, systemic sulfotransferase activation in the liver, and superior hair density without any contact dermatitis."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Exosomes vs PRP (2026): Regenerative Efficacy, Growth Factors & Safety Guide](/articles/exosomes-vs-prp-skin-rejuvenation-hair-loss)\n- [Minoxidil Dread Shed: How Long It Lasts & Week-by-Week Survival Guide (2026)](/articles/minoxidil-dread-shed-timeline-hair-loss)\n- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)",
+      ],
+    },
   ],
   clinicalWarning: "Never apply undiluted 100% pure rosemary essential oil directly to the scalp or hairline. Doing so carries an exceptionally high risk of severe chemical burns, allergic contact dermatitis, and inflammatory telogen effluvium. Always perform a 48-hour patch test on the inner forearm before introducing any botanical hair product.",
   keyTakeaways: [

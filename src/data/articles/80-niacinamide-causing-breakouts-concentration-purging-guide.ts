@@ -9,7 +9,7 @@ const article: Article = {
   slug: "niacinamide-causing-breakouts-concentration-purging-guide",
   title: "Niacinamide Causing Breakouts (2026): The Concentration Trap, Flushing & Allergic Triage",
   seoTitle: "Niacinamide Causing Breakouts: Doctor Dose & Allergy Guide",
-  excerpt: "An aesthetic physician's clinical investigation into why high-dose niacinamide serums trigger breakouts, contact dermatitis, and vasomotor flushing. Understand why niacinamide cannot biologically cause purging, the danger of 10% to 20% formulations, residual nicotinic acid impurities, and the optimal 2% to 5% clinical sweet spot.",
+  excerpt: "An aesthetic physician's clinical investigation into why high-dose niacinamide serums trigger breakouts, contact dermatitis, and vasomotor flushing.",
   topic: "Acne & Scars",
   category: "Active Ingredients & Clinical Pharmacology",
   image: "/images/journal/80-niacinamide-causing-breakouts-concentration-purging-guide.jpeg",
@@ -131,6 +131,14 @@ const article: Article = {
         "However, the active must be strictly formulated within the **2% to 5% therapeutic window**. Ensure that niacinamide is present in *one single product* within the entire routine—ideally within a balanced, professionally engineered moisturiser or barrier serum—rather than repeated across multiple layers."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Salicylic Acid vs Benzoyl Peroxide for Acne: Purging, Layering & Skin Type Guide (2026)](/articles/salicylic-acid-vs-benzoyl-peroxide-acne)\n- [Skin Purging vs Breakouts: Retinoid Timeline, Causes & Reversal Guide (2026)](/articles/skin-purging-vs-breakout-retinoid-acid-timeline)\n- [The Tretinoin Sandwich Method (2026) — Does Buffering Reduce Retinoid Efficacy?](/articles/tretinoin-sandwich-method-retinoid-tolerance)\n- [Why Azelaic Acid Stings (2026): TRPV1 Activation, Stinging vs Purge & Buffering Guide](/articles/azelaic-acid-stinging-causes-buffering-guide)",
+      ],
+    },
   ],
   faqs: [
     {

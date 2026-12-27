@@ -9,7 +9,7 @@ const article: Article = {
   slug: "crepey-skin-on-arms-treatment-guide",
   title: "Crepey Skin on Arms (2026) — Elastin Loss, Retinol Body Balms & Injectable Biostimulators",
   seoTitle: "Crepey Skin on Arms: Causes & Clinical Treatments (2026)",
-  excerpt: "A clinical guide to reversing crepey skin on the arms and body. Understand dermal elastin fragmentation, high-strength ammonium lactate, encapsulated retinol, and biostimulator protocols.",
+  excerpt: "A clinical guide to reversing crepey skin on the arms and body. Understand dermal elastin fragmentation, high-strength ammonium lactate, encapsulated…",
   topic: "Melasma, Pigmentation & Body Discolouration",
   category: "Melasma, Pigmentation & Body Discolouration",
   image: "/images/journal/55-crepey-skin-on-arms.jpeg",
@@ -88,6 +88,14 @@ const article: Article = {
         "However, it is crucial to establish realistic clinical boundaries. When a patient presents with significant redundant skin aprons following massive weight loss (e.g., 30+ kg), non-surgical energy devices and biostimulators cannot retract large volumes of loose tissue. In such cases, an honest physician must refer the patient for surgical brachioplasty (arm lift) to excise excess tissue, using biostimulators post-operatively to optimize skin quality across remaining areas."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Dark Inner Thighs (2026) — Friction, Insulin Resistance & Physician-Led Treatment Protocols](/articles/dark-inner-thighs-friction-acanthosis-treatment)\n- [Glycolic Acid for Dark Underarms (2026) — The TikTok Deodorant Hack vs Clinical Reality](/articles/glycolic-acid-dark-underarms-deodorant-guide)\n- [Chemical Peels & Lasers for Stretch Marks (2026): Striae Rubrae vs Albae Clinical Guide](/articles/chemical-peels-lasers-for-stretch-marks-striae-guide)",
+      ],
+    },
   ],
   clinicalWarning: "Avoid applying aggressive 70% unbuffered glycolic acid peels or deep chemical resurfacing to the inner arms. The inner arm possesses a thin dermal layer with minimal pilosebaceous density; deep chemical injuries heal poorly and carry a severe risk of hypertrophic scarring and intractable dyschromia.",
   keyTakeaways: [

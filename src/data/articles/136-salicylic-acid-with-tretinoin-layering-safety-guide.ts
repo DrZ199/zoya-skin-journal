@@ -125,6 +125,12 @@ Seek in-person dermatological review if eight to twelve weeks of staggered BHA p
 - On every **recovery night**, apply zero acids and zero retinoids—layer a balanced 3:1:1 ceramide-cholesterol-fatty-acid moisturiser over faint damp skin to rebuild intercellular lipid mortar depleted by accelerated keratinocyte turnover.
 - Drop back cleanly by one tier whenever cold winter wind, low indoor humidity (<30% RH), or acute travel triggers faint stinging from plain moisturiser.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Can You Use Copper Peptides with Tretinoin? Layering Rules & pH Science (2026)](/articles/copper-peptides-with-tretinoin-layering-safety-guide)
+- [The Tretinoin Sandwich Method (2026) — Does Buffering Reduce Retinoid Efficacy?](/articles/tretinoin-sandwich-method-retinoid-tolerance)`,
+    },
   ],
   faqs: [
     {

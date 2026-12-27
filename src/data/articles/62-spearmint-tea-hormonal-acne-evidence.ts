@@ -9,7 +9,7 @@ const article: Article = {
   slug: "spearmint-tea-hormonal-acne-evidence-protocol",
   title: "Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)",
   seoTitle: "Spearmint Tea for Hormonal Acne: Clinical Guide (2026)",
-  excerpt: "Does spearmint tea genuinely clear hormonal jawline acne? A physician-led review of phytotherapy clinical trials, anti-androgen mechanisms, exact brewing protocols, spearmint vs peppermint differences, and hepatic safety guidelines.",
+  excerpt: "Does spearmint tea genuinely clear hormonal jawline acne? A physician-led review of phytotherapy clinical trials, anti-androgen mechanisms, exact brewing…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/62-spearmint-tea-hormonal-acne-evidence.jpeg",
@@ -114,6 +114,14 @@ const article: Article = {
         "Drug Interactions: Because spearmint lowers blood glucose modestly and may exhibit mild sedative synergy, patients taking oral hypoglycaemic agents (like metformin) or sedatives should monitor their parameters when incorporating daily therapeutic infusions."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [PCOS Acne Treatment (2026) — A Physician's Guide to Hormonal Flares, Androgen Receptors & Clinical Nutrition](/articles/pcos-acne-treatment-hormonal-jawline-guide)\n- [Spironolactone vs Accutane for Hormonal Acne: Doctor's Comparison, Results & Side Effects (2026)](/articles/spironolactone-vs-accutane-hormonal-acne-comparison-guide)\n- [Winlevi (Clascoterone) vs Spironolactone (2026): Topical vs Oral Androgen Blockers](/articles/winlevi-vs-spironolactone-hormonal-acne-comparison)",
+      ],
+    },
   ],
   clinicalWarning: "Never consume undiluted spearmint essential oil orally; essential oils are highly toxic and can cause acute hepatic necrosis and renal failure. Therapeutic benefits are restricted exclusively to aqueous herbal tea infusions or clinically standardized dry leaf capsules taken under appropriate medical guidance.",
   keyTakeaways: [

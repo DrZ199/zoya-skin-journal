@@ -106,6 +106,12 @@ For broader context on stopping hydroquinone safely without darkening crashes, e
 
 Always photograph dark patches beneath uniform daylight before starting and every 4 weeks thereafter—subtle perilesional lightening shows up clearly on side-by-side comparisons long before contrast becomes glaring in harsh bathroom mirrors.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Exogenous Ochronosis from Hydroquinone: Stages, Bleaching Cream Damage & Medical Reversal (2026)](/articles/exogenous-ochronosis-hydroquinone-damage-stages-reversal)
+- [Hypopigmentation After Chemical Peels (2026): Melanocyte Toxicity vs Reversible Loss](/articles/hypopigmentation-after-chemical-peel-causes-reversal)`,
+    },
   ],
   faqs: [
     {

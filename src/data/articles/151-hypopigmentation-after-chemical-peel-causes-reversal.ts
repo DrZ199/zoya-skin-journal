@@ -106,6 +106,12 @@ For broader acute chemical burn triage right after a peel goes wrong, see our [c
 
 Never rush healing crusts with manual peeling—early traumatic exposure multiplies both dark hyperpigmentation and pale scarring risks simultaneously.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Chemical Peels for Melanin-Rich Skin (Fitzpatrick III–VI)](/articles/chemical-peels-pigmentation-brown-skin)
+- [Chemical Peels vs Microneedling vs Laser: Decision Guide (2026)](/articles/chemical-peels-vs-microneedling-vs-laser-comparison)`,
+    },
   ],
   faqs: [
     {

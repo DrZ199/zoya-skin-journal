@@ -9,7 +9,7 @@ const article: Article = {
   slug: "prp-under-eyes-swelling-timeline-malar-edema",
   title: "PRP Under Eyes Swelling (2026): Malar Edema, Recovery Timeline & Safety Guide",
   seoTitle: "PRP Under Eyes Swelling: Doctor Recovery & Safety Guide",
-  excerpt: "An aesthetic physician's guide to managing swelling, bruising, and malar edema after under-eye Platelet-Rich Plasma (PRP) injections. Understand periorbital lymphatic anatomy, the normal 72-hour inflammatory cascade, injection depth techniques, and how to prevent persistent festoons.",
+  excerpt: "An aesthetic physician's guide to managing swelling, bruising, and malar edema after under-eye Platelet-Rich Plasma (PRP) injections. Understand periorbital…",
   topic: "Injectables & Neuromodulators",
   category: "Regenerative Aesthetics & Periorbital Treatments",
   image: "/images/journal/79-prp-under-eyes-swelling-timeline-malar-edema.jpeg",
@@ -124,6 +124,14 @@ const article: Article = {
         "4. Sodium and Alcohol Restriction: Eliminate alcohol and high-sodium foods (processed meals, soy sauce, fast foods) for 3 days post-procedure to prevent generalized osmotic water retention."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Polynucleotides Under the Eyes (2026) — PDRN for Tear Troughs, Crepiness & Dark Circles](/articles/polynucleotides-under-eyes-pdrn-dark-circles-guide)\n- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)\n- [Retinol Burn Under Eyes (2026): Periocular Eczema, MGD Risks & 5-Step Rescue](/articles/retinol-burn-under-eyes-causes-rescue-treatment)",
+      ],
+    },
   ],
   faqs: [
     {

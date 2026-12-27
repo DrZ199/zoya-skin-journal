@@ -112,6 +112,12 @@ If linear darkening emerges around **week 2–3**, ask your physician about gent
 
 Keeping tracks strictly protected with silicone gel and broad-spectrum mineral SPF 50+ across weeks 1–6 remains your single most reliable insurance against permanent linear marks.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Atrophic Acne Scar Treatment: Ice Pick vs Boxcar vs Rolling Scars](/articles/microneedling-sessions-acne-scars)
+- [Microneedling Healing Stages: Day-by-Day Visual Recovery Guide](/articles/microneedling-recovery-day-by-day)`,
+    },
   ],
   faqs: [
     {

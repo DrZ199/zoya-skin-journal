@@ -9,7 +9,7 @@ const article: Article = {
   slug: "tretinoin-sandwich-method-retinoid-tolerance",
   title: "The Tretinoin Sandwich Method (2026) — Does Buffering Reduce Retinoid Efficacy?",
   seoTitle: "Tretinoin Sandwich Method: Does Buffering Reduce Efficacy? (2026)",
-  excerpt: "A pharmacokinetic analysis of the retinoid buffering technique. Understand how sandwiching tretinoin between lipid layers alters transdermal flux, reduces TEWL, and maintains retinoic acid receptor activation without compromising results.",
+  excerpt: "A pharmacokinetic analysis of the retinoid buffering technique. Understand how sandwiching tretinoin between lipid layers alters transdermal flux, reduces…",
   topic: "Prescription Actives & Retinoids",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/IMG_6295.jpeg",

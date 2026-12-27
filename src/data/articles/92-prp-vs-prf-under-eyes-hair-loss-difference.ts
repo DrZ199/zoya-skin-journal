@@ -9,7 +9,7 @@ const article: Article = {
   slug: "prp-vs-prf-under-eyes-hair-loss-difference",
   title: "PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)",
   seoTitle: "PRP vs PRF: Which Is Better for Under Eyes & Hair?",
-  excerpt: "An aesthetic physician's evidence-based comparison between Platelet-Rich Plasma (PRP) and Platelet-Rich Fibrin (PRF). Discover centrifugation physics, anticoagulant differences, growth factor release timelines, and clinical outcomes for tear troughs and hair thinning.",
+  excerpt: "An aesthetic physician's evidence-based comparison between Platelet-Rich Plasma (PRP) and Platelet-Rich Fibrin (PRF). Discover centrifugation physics…",
   topic: "Regenerative Medicine & Autologous Biologics",
   category: "Injectables & Dermal Fillers",
   image: "/images/journal/92-prp-vs-prf-under-eyes-hair-loss-difference.jpeg",
@@ -130,6 +130,13 @@ Blood is drawn and spun; the rich liquid PRF layer is immediately aspirated into
 * **Large Surface Area Wound Healing:** When treating broad areas of acute dermal injury, such as post-fractional CO2 or Erbium laser resurfacing, PRP provides immediate anti-inflammatory cytokines across large surface square-centimetres without forming localized fibrin clots.
 * **Budget-Conscious Maintenance:** PRP kits are widely produced and often 20% to 30% less expensive per treatment cycle than specialized PRF protocols requiring advanced centrifugation systems.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Exosomes vs PRP (2026): Regenerative Efficacy, Growth Factors & Safety Guide](/articles/exosomes-vs-prp-skin-rejuvenation-hair-loss)
+- [PRP Under Eyes Swelling (2026): Malar Edema, Recovery Timeline & Safety Guide](/articles/prp-under-eyes-swelling-timeline-malar-edema)
+- [PRP vs GFC for Hair Loss (2026): Growth Factor Concentrate vs Platelet-Rich Plasma Protocols](/articles/prp-vs-gfc-hair-loss-growth-factors-comparison)`,
+    },
   ],
   faqs: [
     {

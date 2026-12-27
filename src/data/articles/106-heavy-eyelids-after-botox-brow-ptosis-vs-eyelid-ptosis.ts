@@ -10,7 +10,7 @@ const article: Article = {
   slug: "heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis",
   title: "Heavy Eyelids After Botox: True Ptosis vs Frontalis Brow Drop & Physician Solutions (2026)",
   seoTitle: "Heavy Eyelids After Botox: True Ptosis vs Brow Drop Guide",
-  excerpt: "An aesthetic physician's anatomical diagnostic guide to heavy eyelids after upper face Botox. Learn how to distinguish true levator blepharoptosis from frontalis pseudoptosis (brow drop), why apraclonidine only works for one condition, and exact recovery timelines.",
+  excerpt: "An aesthetic physician's anatomical diagnostic guide to heavy eyelids after upper face Botox. Learn how to distinguish true levator blepharoptosis from…",
   topic: "Injectables, Neuromodulators & Bio-Remodelling",
   category: "Injectables & Dermal Fillers",
   image: "/images/journal/106-heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis.jpeg",

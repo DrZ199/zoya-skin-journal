@@ -10,7 +10,7 @@ const article: Article = {
   slug: "slugging-breakouts-milia-acne-prone-skin",
   title: "Slugging Causing Breakouts or Milia? Physician's Acne-Safe Winter Protocol (2026)",
   seoTitle: "Slugging Breakouts & Milia: Causes & Physician's Safe Protocol",
-  excerpt: "An aesthetic physician's clinical guide to the complications of facial slugging with petroleum jelly. Learn why 98% occlusion triggers acne flare-ups, perioral dermatitis, and keratin milia cysts, with non-comedogenic winter barrier alternatives.",
+  excerpt: "An aesthetic physician's clinical guide to the complications of facial slugging with petroleum jelly. Learn why 98% occlusion triggers acne flare-ups…",
   topic: "Acne Complications & Occlusive Skincare",
   category: "Prescription Actives & Barrier Science",
   image: "/images/journal/114-slugging-breakouts-milia-acne-prone-skin.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 26, 2026",
   reviewedDate: "December 26, 2026",
   primaryKeyword: "slugging breakout",
-  directAnswer: "Slugging—the viral trend of coating the entire face in a thick layer of petroleum jelly (Vaseline or Aquaphor) overnight—frequently causes acute pustular breakouts, fungal folliculitis, and periocular milia in acne-prone, oily, or combination skin types. While pure pharmaceutical petrolatum is chemically non-comedogenic because its high molecular weight prevents it from physically entering the sebaceous follicle, it creates a near-impenetrable 98% occlusive barrier. This semi-airtight seal traps endogenous sebum waxes, shed keratinocytes, sweat, and anaerobic Cutibacterium acnes bacteria directly against the follicular infundibulum. Furthermore, trapping natural heat and sweat under petroleum jelly provides an ideal incubator for Malassezia yeast and can mechanically plug tiny epidermal sweat glands around the thin periocular area, precipitating stubborn keratin-filled milia cysts.",
+  directAnswer: "Slugging means sealing the whole face in petroleum jelly overnight, which frequently causes pustular breakouts, fungal folliculitis and periocular milia in acne-prone or combination skin. Petrolatum is chemically non-comedogenic, but its 98% occlusion traps sebum, sweat and Cutibacterium acnes against the follicle and can plug periocular sweat ducts.",
   clinicalWarning: "Never 'slug' with petroleum jelly on top of active prescription retinoids (tretinoin, tazarotene), alpha-hydroxy acids, or benzoyl peroxide. Occlusion dramatically drives these chemical actives deeper into the viable epidermis through pressurized saturation, exponentially multiplying chemical irritation and frequently inducing severe contact dermatitis or chemical burns.",
   keyTakeaways: [
     "Pure petroleum jelly is biochemically non-comedogenic, but its 98% occlusive rating makes it functionally comedogenic by trapping endogenous sebum, debris, and anaerobic bacteria.",

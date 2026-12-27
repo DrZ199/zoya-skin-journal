@@ -103,6 +103,12 @@ Reassuringly, decades of large epidemiological cohort studies—including recent
 
 Record exact tenderness dates relative to your menstrual cycle for two consecutive months—cyclical luteal flares rarely require abandoning spironolactone, whereas continuous severe aching responds swiftly to conservative down-titration.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Spironolactone vs Accutane for Hormonal Acne: Doctor's Comparison, Results & Side Effects (2026)](/articles/spironolactone-vs-accutane-hormonal-acne-comparison-guide)
+- [Winlevi (Clascoterone) vs Spironolactone (2026): Topical vs Oral Androgen Blockers](/articles/winlevi-vs-spironolactone-hormonal-acne-comparison)`,
+    },
   ],
   faqs: [
     {

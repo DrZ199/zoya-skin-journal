@@ -114,6 +114,12 @@ For complete pigment-clearing strategies alongside buffering, review our [azelai
 - **Cool Fan Trick:** Directing gentle cool room air across cheeks for 60 seconds right after application calms superficial TRPV1 firing without rubbing or adding cold-shock ice.
 - **Keep Away From Damp Creases:** Apply a thin fingertip barrier of plain white soft paraffin neatly around lateral nostril grooves and mouth corners before pressing on azelaic acid.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Azelaic Acid with Tretinoin: Clinical Synergy for Melasma & Resistant Acne (2026)](/articles/azelaic-acid-with-tretinoin-combination-therapy-guide)
+- [Mandelic Acid vs Azelaic Acid (2026): Which Is Better for Sensitive, Melanin-Rich Skin?](/articles/mandelic-acid-vs-azelaic-acid-sensitive-skin)`,
+    },
   ],
   faqs: [
     {

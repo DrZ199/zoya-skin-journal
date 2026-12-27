@@ -9,7 +9,7 @@ const article: Article = {
   slug: "inositol-pcos-acne-dosage-ratio-insulin",
   title: "Myo-Inositol for PCOS Acne (2026): The 40:1 Ratio, Insulin Resistance & Ovarian Clearance",
   seoTitle: "Myo-Inositol for PCOS Acne: 40:1 Ratio & Dosage (2026)",
-  excerpt: "A clinical nutritional endocrinology guide to inositol therapy for polycystic ovary syndrome. Discover why the physiological 40:1 Myo- to D-Chiro-inositol ratio clears hormonal acne, how inositol acts as an insulin second messenger, and why excessive D-chiro-inositol is toxic to ovarian theca cells.",
+  excerpt: "A clinical nutritional endocrinology guide to inositol therapy for polycystic ovary syndrome. Discover why the physiological 40:1 Myo- to D-Chiro-inositol…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/65-inositol-for-pcos-acne-dosage-ratio.jpeg",
@@ -116,6 +116,14 @@ const article: Article = {
         "3. Spearmint Tea Synergy: Pairing morning and evening inositol with twice-daily brewed spearmint tea provides a dual-action natural anti-androgen protocol: inositol lowers insulin-driven androgen synthesis and raises SHBG, while spearmint's volatile terpenes provide gentle competitive 5-alpha reductase and androgen receptor inhibition."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Clindamycin Resistance in Acne (2026): Macrolide Tolerance & Mandatory BPO Pairing](/articles/clindamycin-resistance-acne-benzoyl-peroxide-pairing)\n- [PCOS Acne Treatment (2026) — A Physician's Guide to Hormonal Flares, Androgen Receptors & Clinical Nutrition](/articles/pcos-acne-treatment-hormonal-jawline-guide)\n- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)",
+      ],
+    },
   ],
   clinicalWarning: "Never consume single-ingredient high-dose D-chiro-inositol (DCI) supplements without Myo-inositol. Excess DCI accumulates inside the ovary, disrupting FSH signalling, impairing oocyte maturation, and paradoxically exacerbating ovarian androgen production. Stick strictly to the validated 40:1 ratio or pure Myo-inositol.",
   keyTakeaways: [

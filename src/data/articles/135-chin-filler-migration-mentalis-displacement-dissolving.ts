@@ -120,6 +120,12 @@ For patients comparing lower-face migration mechanics across nearby dynamic zone
 
 Patients planning future chin restoration after dissolving benefit tremendously from documenting clean baseline profile photographs at week 3 post-dissolving before re-injecting conservatively.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Jawline Filler vs Masseter Botox (2026): Structural Volume vs Masseter Reduction](/articles/jawline-filler-vs-masseter-botox-contouring-guide)
+- [Under-Eye Tyndall Effect from Filler: Symptoms, Dissolving & Ultrasound Reversal (2026)](/articles/under-eye-tyndall-effect-filler-dissolving)`,
+    },
   ],
   faqs: [
     {

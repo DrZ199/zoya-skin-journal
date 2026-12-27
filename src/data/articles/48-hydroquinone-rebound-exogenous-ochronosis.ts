@@ -9,7 +9,7 @@ const article: Article = {
   slug: "hydroquinone-rebound-exogenous-ochronosis-tapering-guide",
   title: "Hydroquinone Rebound & Ochronosis (2026) — Safe Tapering & Repair Guide",
   seoTitle: "Hydroquinone Rebound & Ochronosis: How to Taper Safely (2026)",
-  excerpt: "A clinical guide to managing hydroquinone rebound hyperpigmentation and exogenous ochronosis. Discover cellular tapering schedules, dermoscopic signs, and non-toxic maintenance.",
+  excerpt: "A clinical guide to managing hydroquinone rebound hyperpigmentation and exogenous ochronosis. Discover cellular tapering schedules, dermoscopic signs, and…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/Code_Generated_Image (3).webp",

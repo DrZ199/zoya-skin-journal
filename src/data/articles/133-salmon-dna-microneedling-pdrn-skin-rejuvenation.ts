@@ -124,6 +124,12 @@ Across **Fitzpatrick phototypes IV–VI**, suppressing post-treatment TNF-α and
 
 Patients preparing for regenerative courses across deeper skin tones should maintain gentle ceramide-only preparation for 7 days beforehand and commit to strict mineral SPF 50+ during the entire healing week.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [BB Glow vs Medical Microneedling: A Physician's Safety Comparison](/articles/bb-glow-vs-microneedling)
+- [Microneedling Results Week-by-Week: Before and After Timeline](/articles/microneedling-before-and-after-week-by-week)`,
+    },
   ],
   faqs: [
     {

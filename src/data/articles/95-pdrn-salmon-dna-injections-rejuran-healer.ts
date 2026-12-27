@@ -9,7 +9,7 @@ const article: Article = {
   slug: "pdrn-salmon-dna-injections-rejuran-healer",
   title: "PDRN Salmon DNA Injections (Rejuran Healer): Protocol, Downtime & Clinical Results (2026)",
   seoTitle: "PDRN Salmon DNA Injections: Rejuran Healer Guide",
-  excerpt: "An aesthetic physician's clinical deep dive into Polydeoxyribonucleotide (PDRN) and Polynucleotide (PN) biostimulators. Triage the Adenosine A2A cellular repair pathway, micro-papular downtime, periorbital safety, and long-term dermal remodelling.",
+  excerpt: "An aesthetic physician's clinical deep dive into Polydeoxyribonucleotide (PDRN) and Polynucleotide (PN) biostimulators. Triage the Adenosine A2A cellular…",
   topic: "Regenerative Aesthetics & Biostimulators",
   category: "Polynucleotides & Cellular Repair",
   image: "/images/journal/95-pdrn-salmon-dna-injections-rejuran-healer.jpeg",
@@ -172,6 +172,13 @@ In patients of Fitzpatrick phototypes IV, V, and VI, any aesthetic needle interv
 * Because polynucleotides actively suppress NF-κB and downstream inflammatory prostaglandins, they exert an **anti-melanogenic, calming influence** on the dermis.
 * In Fitzpatrick IV–VI skin, Rejuran Healer is widely used to treat refractory post-acne erythema (PAE), steroid-induced barrier thinning, and melasma without triggering hyperactive melanocyte firing.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [PDRN vs Polynucleotides (2026): Monomer Length, Biostimulation & Clinical Differences](/articles/pdrn-vs-polynucleotides-differences-biostimulation-guide)
+- [Polynucleotides Under the Eyes (2026) — PDRN for Tear Troughs, Crepiness & Dark Circles](/articles/polynucleotides-under-eyes-pdrn-dark-circles-guide)
+- [Salmon DNA Microneedling (2026): Topical PDRN Infusion vs Deep Injections](/articles/salmon-dna-microneedling-pdrn-skin-rejuvenation)`,
+    },
   ],
   faqs: [
     {

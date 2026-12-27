@@ -14,7 +14,7 @@ const article: Article = {
   referencesHeading: "Clinical & Diagnostic Dermatology References",
   primaryKeyword: "damaged skin barrier vs perioral dermatitis",
   excerpt:
-    "A physician's differential diagnosis guide distinguishing simple skin barrier disruption from perioral dermatitis, irritant contact dermatitis, and steroid-induced rosacea: clinical signs, contraindications, and zero-therapy protocols.",
+    "A physician's differential diagnosis guide distinguishing simple skin barrier disruption from perioral dermatitis, irritant contact dermatitis, and…",
   topic: "Prescription Actives & Barrier Rehabilitation",
   image: "/images/journal/36-damaged-barrier-vs-perioral-dermatitis.jpeg",
   imageAlt:

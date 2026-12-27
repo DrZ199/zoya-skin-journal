@@ -10,7 +10,7 @@ const article: Article = {
   slug: "glycolic-acid-vs-lactic-acid-molecular-size-pigment-safety",
   title: "Glycolic Acid vs Lactic Acid: Molecular Size, Penetration & Dark Skin Pigment Safety (2026)",
   seoTitle: "Glycolic vs Lactic Acid: Molecular Size & Dark Skin Safety",
-  excerpt: "An aesthetic physician's biophysical comparison of glycolic and lactic acids. Learn how molecular weight (76 Da vs 90 Da), pKa values, and trans-epidermal flux dictate desquamation depth, humectant moisture retention, and post-inflammatory hyperpigmentation (PIH) risks in Fitzpatrick phototypes IV–VI.",
+  excerpt: "An aesthetic physician's biophysical comparison of glycolic and lactic acids. Learn how molecular weight (76 Da vs 90 Da), pKa values, and trans-epidermal…",
   topic: "Chemical Peels & Clinical Resurfacing",
   category: "Chemical Peels & Melasma",
   image: "/images/journal/104-glycolic-acid-vs-lactic-acid-molecular-size-pigment-safety.jpeg",

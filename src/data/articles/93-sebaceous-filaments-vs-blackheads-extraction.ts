@@ -9,7 +9,7 @@ const article: Article = {
   slug: "sebaceous-filaments-vs-blackheads-extraction",
   title: "Sebaceous Filaments vs Blackheads: Extraction Damage & Pore Refining Protocol (2026)",
   seoTitle: "Sebaceous Filaments vs Blackheads: Differences & Pore Care",
-  excerpt: "An aesthetic physician's guide to differentiating physiological sebaceous filaments from pathological open comedones. Learn why pore strips and metal extractors cause permanent follicular scarring, and discover the evidence-based protocol to dissolve sebum plugs safely.",
+  excerpt: "An aesthetic physician's guide to differentiating physiological sebaceous filaments from pathological open comedones. Learn why pore strips and metal…",
   topic: "Acne, Pores & Follicular Health",
   category: "Clinical Dermatology & Sebum Regulation",
   image: "/images/journal/93-sebaceous-filaments-vs-blackheads-extraction.jpeg",
@@ -172,6 +172,14 @@ The nasal bridge and alar margins are high-friction zones. When metal comedone e
 2. **Buffering Retinoids:** When introducing adapalene or tretinoin, apply a barrier-repair moisturizer containing ceramides and 3% to 5% niacinamide first to prevent retinoid dermatitis and subsequent PIH.
 3. **Daily Sun Protection:** Oxidized sebum appears significantly darker when exposed to ultraviolet radiation. Applying an oil-free, non-comedogenic SPF 50+ mineral or broad-spectrum fluid daily prevents UV-induced squalene peroxidation.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Acne Cosmetica (2026): Pore-Clogging Ingredients, Rabbit Ear Assay Flaws & The Real Comedogenic Scale](/articles/acne-cosmetica-pore-clogging-ingredients-comedogenic-scale)
+- [Fungal Acne vs Closed Comedones (2026) — A Physician's Guide to Diagnosing Stubborn Forehead & Jawline Bumps](/articles/fungal-acne-vs-closed-comedones-triage)
+- [Niacinamide Causing Breakouts (2026): The Concentration Trap, Flushing & Allergic Triage](/articles/niacinamide-causing-breakouts-concentration-purging-guide)
+- [Salicylic Acid vs Benzoyl Peroxide for Acne: Purging, Layering & Skin Type Guide (2026)](/articles/salicylic-acid-vs-benzoyl-peroxide-acne)`,
+    },
   ],
   faqs: [
     {

@@ -115,6 +115,12 @@ If four weeks of disciplined fragrance-free 3:1:1 lipid care fails to stop raw c
 
 Always verify that fragrance, denatured alcohol, and volatile essential oils stay completely absent throughout active winter or post-procedure recovery.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Winter Rash on Face: Causes, Barrier Repair & Doctor's Healing Protocol (2026)](/articles/winter-rash-on-face-barrier-repair-guide)
+- [Winter Smog & Skin Barrier Collapse (2026) — PM2.5 Defense & Repair Protocol](/articles/winter-smog-particulate-matter-barrier-collapse-defense)`,
+    },
   ],
   faqs: [
     {

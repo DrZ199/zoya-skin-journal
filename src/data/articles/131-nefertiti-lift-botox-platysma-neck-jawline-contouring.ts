@@ -121,6 +121,12 @@ Standard isotonic saline dilution using a **30G or 32G needle** angled nearly pa
 - **Spreading warmth, purulent swelling, or fever** suggesting rare secondary infection.
 - **Noticeable unilateral smile asymmetry** at day 14, which can be gently assessed and balanced with micro-dosing once full toxin onset completes.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Jawline Filler vs Masseter Botox (2026): Structural Volume vs Masseter Reduction](/articles/jawline-filler-vs-masseter-botox-contouring-guide)
+- [Trap Botox Explained: Trapezius Slimming, Dosage & Neck Pain Relief (2026)](/articles/trap-botox-trapezius-slimming-neck-pain)`,
+    },
   ],
   faqs: [
     {

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "buttock-folliculitis-vs-butt-acne-treatment-guide",
   title: "Buttock Folliculitis vs 'Butt Acne' (2026): The Diagnostic Difference & Clearing Protocol",
   seoTitle: "Buttock Folliculitis vs Butt Acne: Doctor Treatment Guide",
-  excerpt: "An aesthetic physician's guide to diagnosing and clearing bumpy lesions on the buttocks. Understand why 'butt acne' is almost never acne vulgaris, how to differentiate bacterial vs fungal folliculitis and friction keratosis, and execute an evidence-based clearing protocol.",
+  excerpt: "An aesthetic physician's guide to diagnosing and clearing bumpy lesions on the buttocks. Understand why 'butt acne' is almost never acne vulgaris, how to…",
   topic: "Body Treatments & Resurfacing",
   category: "Body Hyperpigmentation & Folliculitis",
   image: "/images/journal/75-buttock-folliculitis-vs-butt-acne-treatment-guide.jpeg",
@@ -118,6 +118,14 @@ const article: Article = {
         "Addressing the Pigmentary Aftermath: Once the active inflammation has resolved, patients with melanin-rich skin are often left with pronounced macular hyperpigmentation. We manage this through targeted clinical depigmenting regimens: alternating nocturnal applications of 15% azelaic acid gel with 10% glycolic acid body pads, supplemented by in-clinic superficial mandelic or salicylic acid chemical peels spaced 4 weeks apart to restore smooth, uniform pigment."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Epiduo (Adapalene + BPO) vs Tretinoin (2026): Inflammatory Acne vs Retinisation](/articles/epiduo-vs-tretinoin-acne-treatment-comparison)\n- [Microneedling for Acne Scars: How Many Sessions Do You Need?](/articles/microneedling-for-acne-scars-how-many-sessions)\n- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)",
+      ],
+    },
   ],
   faqs: [
     {

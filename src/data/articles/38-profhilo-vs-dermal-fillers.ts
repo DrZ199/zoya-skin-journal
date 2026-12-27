@@ -9,7 +9,7 @@ const article: Article = {
   slug: "profhilo-vs-dermal-fillers-bio-remodelling-guide",
   title: "Profhilo vs Dermal Fillers (2026) — A Physician's Guide to Bio-Remodelling vs Volume",
   seoTitle: "Profhilo vs Dermal Fillers: Bio-Remodelling vs Volume (2026)",
-  excerpt: "A clinical comparison of thermally stabilized hybrid hyaluronic acid complexes (Profhilo) versus BDDE-crosslinked dermal fillers. Understand rheology, cellular bio-remodelling, and tissue integration.",
+  excerpt: "A clinical comparison of thermally stabilized hybrid hyaluronic acid complexes (Profhilo) versus BDDE-crosslinked dermal fillers. Understand rheology…",
   topic: "Injectables & Bio-Remodelling",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6309.jpeg",

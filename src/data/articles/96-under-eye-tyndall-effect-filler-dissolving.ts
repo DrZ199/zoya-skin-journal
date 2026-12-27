@@ -9,7 +9,7 @@ const article: Article = {
   slug: "under-eye-tyndall-effect-filler-dissolving",
   title: "Under-Eye Tyndall Effect from Filler: Symptoms, Dissolving & Ultrasound Reversal (2026)",
   seoTitle: "Under-Eye Tyndall Effect: Tear Trough Filler Dissolving",
-  excerpt: "An aesthetic physician's clinical protocol for identifying and reversing the Tyndall effect from tear trough hyaluronic acid filler. Master Rayleigh-Tyndall optical physics, ultrasound-guided hyaluronidase micro-titration, and safe revision timelines.",
+  excerpt: "An aesthetic physician's clinical protocol for identifying and reversing the Tyndall effect from tear trough hyaluronic acid filler. Master Rayleigh-Tyndall…",
   topic: "Injectable Complications & Ultrasound Reversal",
   category: "Hyaluronic Acid Reversal & Tear Trough Safety",
   image: "/images/journal/96-under-eye-tyndall-effect-filler-dissolving.jpeg",
@@ -176,6 +176,13 @@ Once a patient has experienced the Tyndall effect, re-injecting hyaluronic acid 
 * **Platelet-Rich Fibrin (PRF):** 100% autologous biostimulator delivering sustained growth factors that promote neocollagenesis and tissue elasticity.
 * **Surgical Lower Blepharoplasty:** If the underlying issue was prominent orbital fat prolapse (true genetic eye bags) rather than volume loss, surgical transconjunctival fat transposition is the definitive, permanent medical solution.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Chin Filler Migration (2026): Mentalis Muscle Displacement & Dissolving Guide](/articles/chin-filler-migration-mentalis-displacement-dissolving)
+- [Lip Filler Migration: Causes, 'Filler Moustache' & Physician Dissolving Protocol (2026)](/articles/lip-filler-migration-causes-dissolving-guide)
+- [Tretinoin Under Eyes: Can You Use It Safely? (Doctor Review on Dry Eyes & Wrinkles)](/articles/tretinoin-under-eyes-wrinkles-dry-eye-safety)`,
+    },
   ],
   faqs: [
     {

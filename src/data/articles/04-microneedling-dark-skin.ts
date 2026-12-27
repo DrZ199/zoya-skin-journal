@@ -10,7 +10,7 @@ import {
 const article: Article = {
     slug: "is-microneedling-safe-for-dark-skin",
     title: "Is Microneedling Safe for Melanin-Rich Skin? Fitzpatrick III to VI Explained",
-    excerpt: "Is microneedling safe for melanin-rich skin? Learn how Fitzpatrick types III to VI affect risk, why pigment changes happen, and how to reduce them with the right provider and aftercare.",
+    excerpt: "Is microneedling safe for melanin-rich skin? Learn how Fitzpatrick types III to VI affect risk, why pigment changes happen, and how to reduce them with the…",
     topic: microneedlingTopic,
     image: "/images/journal/is-microneedling-safe-for-dark-skin-hero.webp",
     imageAlt: "Clinical editorial image for microneedling safety in melanin-rich skin",
@@ -19,6 +19,7 @@ const article: Article = {
     date: publishDate,
     category: microneedlingTopic,
     author: authorName,
+  seoTitle: "Is Microneedling Safe for Melanin-Rich Skin?",
     reviewedBy: "Dr. Zoya Arshad",
     reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
     authorCredentials: credentials,

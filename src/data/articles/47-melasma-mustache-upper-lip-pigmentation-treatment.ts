@@ -9,7 +9,7 @@ const article: Article = {
   slug: "melasma-mustache-upper-lip-pigmentation-treatment",
   title: "The 'Melasma Mustache' (2026) — Upper Lip Pigmentation Causes & Treatment",
   seoTitle: "Melasma Mustache Treatment: Clear Upper Lip Pigmentation (2026)",
-  excerpt: "A clinical guide to clearing upper lip melasma and shadowing. Understand estrogen receptor density, hair removal trauma, targeted topical actives, and iron oxide photoprotection.",
+  excerpt: "A clinical guide to clearing upper lip melasma and shadowing. Understand estrogen receptor density, hair removal trauma, targeted topical actives, and iron…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/Code_Generated_Image (2).webp",

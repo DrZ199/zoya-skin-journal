@@ -6,7 +6,7 @@ export const article: Article = {
   title: "Pulsed Dye Laser Bruising & Purpura (2026): Healing Timeline, Phototype Safety & Red Flags",
   seoTitle: "PDL Bruising & Purpura Healing Guide | Dr. Zoya Arshad",
   excerpt:
-    "Why 595 nm pulsed dye laser bruises: purpuric vs non-purpuric settings, a day-by-day purpura timeline, vitamin K and arnica evidence, and PIH risk in Fitzpatrick IV–VI.",
+    "Why 595 nm pulsed dye laser bruises: purpuric vs non-purpuric settings, a day-by-day purpura timeline, vitamin K and arnica evidence, and PIH risk in…",
   author: authorName,
   credentials: credentials,
   reviewedBy: "Dr. Zoya Arshad",

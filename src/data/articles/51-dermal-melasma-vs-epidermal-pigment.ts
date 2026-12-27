@@ -9,7 +9,7 @@ const article: Article = {
   slug: "dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy",
   title: "Dermal Melasma vs Epidermal Pigment (2026) — Wood's Lamp & Dermoscopic Triage",
   seoTitle: "Dermal vs Epidermal Melasma: Wood's Lamp & Dermoscopy (2026)",
-  excerpt: "A clinical guide to diagnosing the anatomical depth of facial hyperpigmentation. Master Wood's lamp examination, polarized dermoscopy, and depth-targeted treatment protocols.",
+  excerpt: "A clinical guide to diagnosing the anatomical depth of facial hyperpigmentation. Master Wood's lamp examination, polarized dermoscopy, and depth-targeted…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/Code_Generated_Image (6).webp",

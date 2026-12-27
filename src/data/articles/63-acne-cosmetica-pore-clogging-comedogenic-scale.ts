@@ -9,7 +9,7 @@ const article: Article = {
   slug: "acne-cosmetica-pore-clogging-ingredients-comedogenic-scale",
   title: "Acne Cosmetica (2026): Pore-Clogging Ingredients, Rabbit Ear Assay Flaws & The Real Comedogenic Scale",
   seoTitle: "Acne Cosmetica: Comedogenic Scale Flaws & Ingredients (2026)",
-  excerpt: "A critical dermatological review of acne cosmetica. Understand why the 1970s rabbit ear comedogenic scale misleads consumers, the chemistry of follicular retention hyperkeratosis, and which cosmetic esters, emulsifiers, and silicones truly block pores in acne-prone skin.",
+  excerpt: "A critical dermatological review of acne cosmetica. Understand why the 1970s rabbit ear comedogenic scale misleads consumers, the chemistry of follicular…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/63-acne-cosmetica-pore-clogging-comedogenic-scale.jpeg",
@@ -116,6 +116,14 @@ const article: Article = {
         "Phase 3: Morning Micro-Exfoliation: Apply 2% lipophilic salicylic acid or 15% azelaic acid on alternate mornings. Salicylic acid is uniquely capable of penetrating through lipid sebum into the pore canal to dissolve cellular debris, while azelaic acid prevents secondary microbial inflammation and stops resolving comedones from leaving dark post-inflammatory hyperpigmentation marks."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Buttock Folliculitis vs 'Butt Acne' (2026): The Diagnostic Difference & Clearing Protocol](/articles/buttock-folliculitis-vs-butt-acne-treatment-guide)\n- [Microneedling for Acne Scars: How Many Sessions Do You Need?](/articles/microneedling-for-acne-scars-how-many-sessions)\n- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)",
+      ],
+    },
   ],
   clinicalWarning: "Never attempt to physically squeeze, pick, or extract uniform closed microcomedones at home with metal comedone extractors. Acne cosmetica lesions lack an open follicular orifice; aggressive manual manipulation ruptures the follicular infundibulum below the surface, converting a minor non-inflammatory keratin plug into a deep, scarring inflammatory foreign-body granuloma.",
   keyTakeaways: [

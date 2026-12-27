@@ -9,7 +9,7 @@ const article: Article = {
   slug: "azelaic-acid-with-tretinoin-combination-therapy-guide",
   title: "Azelaic Acid with Tretinoin: Clinical Synergy for Melasma & Resistant Acne (2026)",
   seoTitle: "Azelaic Acid with Tretinoin: Results, Synergy & How to Use",
-  excerpt: "A physician's protocol for combining 15%–20% azelaic acid with topical tretinoin. Discover how dual follicular keratolysis and competitive tyrosinase inhibition clear stubborn post-inflammatory erythema (PIE), melasma, and adult hormonal acne without destroying the epidermal barrier.",
+  excerpt: "A physician's protocol for combining 15%–20% azelaic acid with topical tretinoin. Discover how dual follicular keratolysis and competitive tyrosinase…",
   topic: "Medical Topicals & Barrier Science",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/100-azelaic-acid-with-tretinoin-combination-therapy-guide.jpeg",
@@ -125,6 +125,13 @@ Once your skin exhibits zero flaking, erythema, or stinging, transition to activ
 1. **The Azelaic Acid 'Tingle' or Pruritus:** Within 2 to 5 minutes of applying azelaic acid, up to 70% of patients experience an intense, prickling, crawling sensation across the cheeks. This is a neuro-sensory reaction, not an allergic response. It is caused by the sudden acidic shift inside the stratum corneum and resolves spontaneously within 15 to 20 minutes. After 10 to 14 days of consistent use, the skin adapts and the sensation vanishes.
 2. **The Tretinoin Acceleration Phase (Purging):** Between weeks 2 and 6, tretinoin speeds up the life cycle of micro-comedones lurking beneath the surface, pushing them into active whiteheads. Adding azelaic acid actually **attenuates the severity of the purge** due to its potent anti-inflammatory and antibacterial properties, preventing non-inflamed comedones from converting into painful cystic nodules.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Azelaic Acid for Melasma & PIH (2026) — 15%–20% Prescription vs 10% OTC](/articles/azelaic-acid-for-melasma-pih-clinical-protocol)
+- [Azelaic Acid vs Benzoyl Peroxide for Acne: Purging, Redness & Skin Type Guide (2026)](/articles/azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide)
+- [Epiduo (Adapalene + BPO) vs Tretinoin (2026): Inflammatory Acne vs Retinisation](/articles/epiduo-vs-tretinoin-acne-treatment-comparison)`,
+    },
   ],
   faqs: [
     {

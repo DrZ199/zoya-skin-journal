@@ -31,6 +31,7 @@ const article: Article = {
   date: publishDate,
   category: "Laser Hair Reduction",
   author: authorName,
+  seoTitle: "Nd:YAG vs Diode vs Alexandrite for Dark Skin",
   reviewedBy: "Dr. Zoya Arshad",
   reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,

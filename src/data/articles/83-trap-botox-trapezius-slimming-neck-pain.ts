@@ -9,7 +9,7 @@ const article: Article = {
   slug: "trap-botox-trapezius-slimming-neck-pain",
   title: "Trap Botox Explained: Trapezius Slimming, Dosage & Neck Pain Relief (2026)",
   seoTitle: "Trap Botox: Trapezius Slimming, Dosage & Neck Pain Guide",
-  excerpt: "A clinical guide to trapezius neuromodulation ('Barbie Botox'). Explore the neuro-muscular anatomy of the descending trapezius, dosage algorithms (40–80 units), postural 'tech-neck' pain relief, cosmetic shoulder elongation, and vital safety boundaries.",
+  excerpt: "A clinical guide to trapezius neuromodulation ('Barbie Botox'). Explore the neuro-muscular anatomy of the descending trapezius, dosage algorithms (40–80…",
   topic: "Injectables & Neuromodulators",
   category: "Neuromodulators & Facial Aesthetics",
   image: "/images/journal/83-trap-botox-trapezius-slimming-neck-pain.jpeg",
@@ -118,6 +118,14 @@ const article: Article = {
         "Comprehensive Lifestyle Integration: Aesthetic neuromodulation should never serve as a standalone band-aid for poor ergonomic habits. In our clinical practice, we pair trapezius Botox with ergonomic screen elevation, chest-opening pectoral stretches, and lower trapezius strengthening to achieve lasting postural harmony."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Botox for Bunny Lines (2026): Nasalis Anatomy, Compensatory Wrinkling & Dosage](/articles/botox-for-bunny-lines-nasalis-anatomy-dosage-guide)\n- [Masseter Botox (2026) — Jawline Slimming, Dosing & Preventing Smile Asymmetry](/articles/masseter-botox-jawline-slimming-bruxism-protocol)\n- [Nefertiti Neck Lift Botox (2026): Platysmal Band Relaxation & Jawline Contouring](/articles/nefertiti-lift-botox-platysma-neck-jawline-contouring)",
+      ],
+    },
   ],
   faqs: [
     {

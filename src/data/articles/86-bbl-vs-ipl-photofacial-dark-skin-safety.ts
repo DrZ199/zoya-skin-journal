@@ -9,7 +9,7 @@ const article: Article = {
   slug: "bbl-vs-ipl-photofacial-dark-skin-safety",
   title: "BBL vs IPL Photofacials: Key Differences, Rosacea & Brown Skin Safety (2026)",
   seoTitle: "BBL vs IPL Photofacials: Results, Rosacea & Skin Safety",
-  excerpt: "An aesthetic physician's clinical comparison between Sciton Broadband Light (BBL HERO) and traditional Intense Pulsed Light (IPL). Explore square-wave pulse physics, sapphire contact cooling, dyschromia clearance, vascular rosacea control, and crucial Fitzpatrick safety rules.",
+  excerpt: "An aesthetic physician's clinical comparison between Sciton Broadband Light (BBL HERO) and traditional Intense Pulsed Light (IPL). Explore square-wave pulse…",
   topic: "Energy-Based Devices & Lasers",
   category: "Laser Dermatology & Medical Devices",
   image: "/images/journal/86-bbl-vs-ipl-photofacial-dark-skin-safety.jpeg",
@@ -111,6 +111,14 @@ const article: Article = {
         "For this reason, our clinical protocol strictly limits standard BBL/IPL to phototypes I through III, with heavily modified, ultra-conservative test spots permissible on selected stable phototype IV candidates. For phototypes V and VI, flashlamps are fundamentally contraindicated for facial rejuvenation. Instead, we rely upon the 1064 nm Nd:YAG laser—whose long wavelength penetrates deeply past the melanin-rich epidermis with minimal absorption—alongside medical-grade mandelic acid and cysteamine chemical peels."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [IPL vs Medical Laser for Hair Removal: Physician Comparison (2026)](/articles/ipl-vs-medical-laser-hair-removal)\n- [Rosacea in Cold Weather: Neurovascular Flushing, Wind Triggers & Doctor's Winter Shield (2026)](/articles/rosacea-cold-weather-windburn-flushing-guide)\n- [Steroid Rosacea & Topical Steroid Rebound: Symptoms, Tapering & Skin Recovery (2026)](/articles/steroid-rosacea-topical-corticosteroid-rebound-guide)",
+      ],
+    },
   ],
   warning: {
     title: "Clinical Warning: The Threat of Unregulated Flashlamp Operation",

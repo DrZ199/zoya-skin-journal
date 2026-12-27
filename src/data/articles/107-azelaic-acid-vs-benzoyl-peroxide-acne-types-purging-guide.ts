@@ -10,7 +10,7 @@ const article: Article = {
   slug: "azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide",
   title: "Azelaic Acid vs Benzoyl Peroxide for Acne: Purging, Redness & Skin Type Guide (2026)",
   seoTitle: "Azelaic Acid vs Benzoyl Peroxide: Acne, Purging & Results",
-  excerpt: "A clinical dermatology comparison of prescription 15%–20% azelaic acid and 2.5%–10% benzoyl peroxide. Discover bactericidal ROS generation vs competitive tyrosinase inhibition, post-inflammatory erythema (PIE) clearance, and barrier tolerability.",
+  excerpt: "A clinical dermatology comparison of prescription 15%–20% azelaic acid and 2.5%–10% benzoyl peroxide. Discover bactericidal ROS generation vs competitive…",
   topic: "Medical Topicals & Barrier Science",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/107-azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide.jpeg",

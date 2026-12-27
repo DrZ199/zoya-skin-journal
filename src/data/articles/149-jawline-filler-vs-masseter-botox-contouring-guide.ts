@@ -108,6 +108,12 @@ When high-dose toxin (e.g., 30–40 units/side) shrinks that muscular pole rapid
 
 Document calm frontal, 45-degree oblique, and lateral profile photographs before treatment and again at week 12 once muscle slimming reaches full equilibrium.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Masseter Botox Smile Change (2026): Risorius Diffusion, Asymmetry & Recovery Timeline](/articles/masseter-botox-smile-change-risorius-diffusion-recovery)
+- [Nefertiti Neck Lift Botox (2026): Platysmal Band Relaxation & Jawline Contouring](/articles/nefertiti-lift-botox-platysma-neck-jawline-contouring)`,
+    },
   ],
   faqs: [
     {

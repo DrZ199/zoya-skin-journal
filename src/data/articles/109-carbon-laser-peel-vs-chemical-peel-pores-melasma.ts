@@ -10,7 +10,7 @@ const article: Article = {
   slug: "carbon-laser-peel-vs-chemical-peel-pores-melasma",
   title: "Carbon Laser Peel vs Chemical Peel: Pores, Melasma & Dark Skin Safety (2026)",
   seoTitle: "Carbon Laser Peel vs Chemical Peel: Pores, Melasma & Safety Guide",
-  excerpt: "An aesthetic physician's clinical comparison of carbon laser peels (Hollywood Peel) versus medical chemical peels for enlarged pores, active acne, and melasma. Compare photoacoustic laser mechanics, chemical keratolysis, downtime, and Fitzpatrick IV–VI PIH safety.",
+  excerpt: "An aesthetic physician's clinical comparison of carbon laser peels (Hollywood Peel) versus medical chemical peels for enlarged pores, active acne, and…",
   topic: "Medical Resurfacing & Energy Devices",
   category: "Medical Laser & Energy Devices",
   image: "/images/journal/109-carbon-laser-peel-vs-chemical-peel-pores-melasma.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 20, 2026",
   reviewedDate: "December 20, 2026",
   primaryKeyword: "carbon laser peel vs chemical peel",
-  directAnswer: "A carbon laser peel (also known as the Hollywood Laser Peel) utilizes a topical liquid carbon lotion that penetrates follicular infundibula, followed by a Q-switched Nd:YAG 1064 nm laser that photoacoustically shatters the carbon particles, vaporizing sebum, dead keratin, and superficial pigmentation with zero downtime. A chemical peel, by contrast, relies on chemical keratolysis and protein coagulation (via AHAs, BHAs, Jessner, or TCA) to dissolve cellular desmosomes and induce controlled trans-epidermal shedding over 3 to 7 days. For instantaneous event-ready pore refining and oily skin, carbon laser peels excel; for persistent dermal melasma, deep post-acne pigmentation, and structural texture, tailored chemical peels provide far superior long-term clinical remodeling.",
+  directAnswer: "A carbon laser peel uses liquid carbon followed by Q-switched 1064 nm Nd:YAG to photoacoustically clear sebum, keratin and surface pigment with no downtime. Chemical peels use acids such as mandelic, Jessner or TCA to create controlled shedding over 3–7 days. Carbon peels suit event-ready pore refining; peels suit melasma, deeper pigment and texture.",
   clinicalWarning: "In unstable, vascular melasma, excessive heat accumulation from repeated Q-switched laser passes can stimulate heat-shock proteins and trigger severe rebound hyperpigmentation. Conversely, medium-depth chemical peels (such as high-concentration unbuffered TCA) carry high frosting and post-inflammatory hyperpigmentation risks in Fitzpatrick IV–VI skin. Treatment selection must be strictly customized to pigment depth and phototype.",
   keyTakeaways: [
     "Carbon laser peels utilize 1064 nm photoacoustic shockwaves to instantly pulverize carbon-bound sebum and surface debris without thermal coagulative injury.",

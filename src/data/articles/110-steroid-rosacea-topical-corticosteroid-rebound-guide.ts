@@ -10,7 +10,7 @@ const article: Article = {
   slug: "steroid-rosacea-topical-corticosteroid-rebound-guide",
   title: "Steroid Rosacea & Topical Steroid Rebound: Symptoms, Tapering & Skin Recovery (2026)",
   seoTitle: "Steroid Rosacea & Rebound: Symptoms, Tapering & Doctor's Protocol",
-  excerpt: "An aesthetic physician's clinical protocol for diagnosing and reversing steroid-induced rosacea, perioral steroid dermatitis, and topical steroid withdrawal. Learn the vasoconstriction rebound cycle, non-steroidal tapering protocols, calcineurin inhibitors, and long-term barrier repair.",
+  excerpt: "An aesthetic physician's clinical protocol for diagnosing and reversing steroid-induced rosacea, perioral steroid dermatitis, and topical steroid withdrawal.",
   topic: "Clinical Dermatology & Corticosteroid Rebound",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/110-steroid-rosacea-topical-corticosteroid-rebound-guide.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 20, 2026",
   reviewedDate: "December 20, 2026",
   primaryKeyword: "steroid rosacea",
-  directAnswer: "Steroid rosacea (corticosteroid-induced rosacea) is a severe, iatrogenic facial dermatosis caused by prolonged or inappropriate application of topical corticosteroids—including over-the-counter hydrocortisone or unregulated whitening and fairness creams containing potent steroids like clobetasol or betamethasone. While steroids initially suppress inflammation via intense vasoconstriction, they induce severe dermal atrophy, suppress local cutaneous immunity, encourage Demodex mite proliferation, and paralyze endothelial vascular tone. Discontinuing the steroid triggers a vicious 'rebound flare' of burning erythema, follicular pustules, and telangiectasias that requires medically supervised non-steroidal tapering using topical calcineurin inhibitors (tacrolimus/pimecrolimus), oral anti-inflammatory tetracyclines, and intensive physiological lipid barrier rehabilitation.",
+  directAnswer: "Steroid rosacea is an iatrogenic facial eruption caused by prolonged or inappropriate topical corticosteroid use, including over-the-counter hydrocortisone and unregulated fairness creams. Steroids thin the dermis, suppress local immunity and impair vascular tone, so stopping them triggers rebound redness, pustules and telangiectasia. Recovery needs supervised non-steroidal tapering and barrier rehabilitation.",
   clinicalWarning: "Never stop high-potency facial corticosteroids abruptly ('cold turkey') without medical supervision if used for several consecutive months; doing so can precipitate an acute, incapacitating rebound flare with secondary bacterial infection. Furthermore, applying fluorinated topical steroids around the eyes poses grave risks of ocular hypertension, open-angle glaucoma, and posterior subcapsular cataracts.",
   keyTakeaways: [
     "Steroid rosacea develops when facial skin becomes biologically addicted to the vasoconstrictive properties of topical corticosteroids.",

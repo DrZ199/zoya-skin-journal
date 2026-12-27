@@ -9,7 +9,7 @@ const article: Article = {
   slug: "minoxidil-dread-shed-timeline-hair-loss",
   title: "Minoxidil Dread Shed: How Long It Lasts & Week-by-Week Survival Guide (2026)",
   seoTitle: "Minoxidil Dread Shed: Timeline, Causes & Survival Guide",
-  excerpt: "An aesthetic physician's clinical triage of the initial minoxidil shedding phase. Understanding follicular synchronisation, sulfotransferase SULT1A1 conversion, normal hair shedding timelines, and evidence-based ways to protect hair density.",
+  excerpt: "An aesthetic physician's clinical triage of the initial minoxidil shedding phase. Understanding follicular synchronisation, sulfotransferase SULT1A1…",
   topic: "Hair Restoration & Scalp Health",
   category: "Hormonal Health, Hair & Clinical Nutrition",
   image: "/images/journal/66-minoxidil-dread-shed-timeline-hair-loss.jpeg",
@@ -139,6 +139,13 @@ When inflammatory dermatitis takes hold, it triggers an inflammatory telogen eff
 3. **Gentle Mechanical Handling:** During weeks 3 to 6, avoid vigorous towel-drying, tight traction hairstyles (sleek ponytails, extensions), and scalding hot water. Detangle exclusively with wide-tooth combs on damp hair primed with leave-in silicone or squalane conditioners.
 4. **Do Not Layer High-Concentration Retinoids Concurrently Without Guidance:** While low-dose topical tretinoin (0.01%) can upregulate SULT1A1 expression, aggressive 0.05% or 0.1% retinoic acid destroys the scalp stratum corneum, creating massive erythema that halts hair growth.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [How to Prepare for Laser Hair Removal: 4-Week Checklist (2026)](/articles/how-to-prepare-for-laser-hair-removal-shaving-guide)
+- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)
+- [Rosemary Oil vs 5% Minoxidil (2026): What the 2015 Comparative Trial Actually Proved](/articles/rosemary-oil-vs-minoxidil-hair-loss-clinical-evidence)`,
+    },
   ],
   faqs: [
     {

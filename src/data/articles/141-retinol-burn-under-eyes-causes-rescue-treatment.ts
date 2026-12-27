@@ -107,6 +107,13 @@ Once completely healed (minimum 14 days sting-free), protect your eyes permanent
 
 If persistent burning, itching, or eyelash-line crusting continues despite halting retinoids completely, evaluate alternative mimics such as allergic nail-polish transfer dermatitis or *Demodex*/seborrhoeic blepharitis with your physician or ophthalmologist.`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Tretinoin Under Eyes: Can You Use It Safely? (Doctor Review on Dry Eyes & Wrinkles)](/articles/tretinoin-under-eyes-wrinkles-dry-eye-safety)
+- [The Tretinoin Sandwich Method (2026) — Does Buffering Reduce Retinoid Efficacy?](/articles/tretinoin-sandwich-method-retinoid-tolerance)
+- [How to Use Tretinoin in Winter Without Peeling: Physician's Tolerance Protocol (2026)](/articles/tretinoin-in-winter-preventing-peeling-burn)`,
+    },
   ],
   faqs: [
     {

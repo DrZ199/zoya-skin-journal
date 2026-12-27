@@ -10,7 +10,7 @@ const article: Article = {
   slug: "winter-rash-on-face-barrier-repair-guide",
   title: "Winter Rash on Face: Causes, Barrier Repair & Doctor's Healing Protocol (2026)",
   seoTitle: "Winter Rash on Face: Causes, Barrier Repair & Treatment Protocol",
-  excerpt: "An aesthetic physician's clinical protocol for diagnosing and healing acute winter facial rashes. Learn how low humidity, indoor heat, and lipid depletion trigger acute xerotic eczema, perioral dermatitis, and stinging, with step-by-step physiologic lipid repair.",
+  excerpt: "An aesthetic physician's clinical protocol for diagnosing and healing acute winter facial rashes. Learn how low humidity, indoor heat, and lipid depletion…",
   topic: "Clinical Dermatology & Acute Barrier Recovery",
   category: "Prescription Actives & Barrier Science",
   image: "/images/journal/111-winter-rash-on-face-barrier-repair-guide.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 26, 2026",
   reviewedDate: "December 26, 2026",
   primaryKeyword: "winter rash on face",
-  directAnswer: "A winter rash on the face is an acute inflammatory dermatosis triggered by plummeted ambient humidity, cold sub-zero winds, and central indoor heating that depletes essential stratum corneum lipids. As natural ceramides, cholesterol, and free fatty acids decline, micro-fissures develop, accelerating transepidermal water loss (TEWL) and allowing external irritants to trigger burning erythema, rough scaling, and neurosensory stinging. Resolution requires ceasing all chemical exfoliants, hot water cleansing, and fragrances, followed by immediate application of bio-identical physiological lipids in a 3:1:1 molar ratio, soothing colloidal oat extracts, and mineral zinc barrier protection.",
+  directAnswer: "A winter rash on the face is an acute inflammatory reaction to low humidity, cold wind and indoor heating, which deplete stratum corneum lipids. Micro-fissures raise transepidermal water loss and trigger burning redness, scaling and stinging. Management means stopping exfoliants, hot water and fragrance, then rebuilding with 3:1:1 physiological lipids, colloidal oat and mineral protection.",
   clinicalWarning: "Never apply over-the-counter hydrocortisone or fluorinated steroid creams to an undiagnosed winter facial rash. While topical steroids offer temporary blanching, they paralyze vascular tone, thin delicate facial skin, and frequently trigger severe steroid rosacea or perioral dermatitis rebound upon discontinuation.",
   keyTakeaways: [
     "Winter facial rashes represent a mechanical and biochemical breakdown of the stratum corneum barrier induced by low relative humidity and indoor convection heating.",
