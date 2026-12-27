@@ -250,6 +250,10 @@
   padding-inline: clamp(1.25rem, 4vw, 3rem);
 }
 
+.v3-journal .page-intro {
+  padding-bottom: clamp(1.25rem, 2.4vw, 2.25rem);
+}
+
 .v3-journal .discovery-tags {
   display: flex;
   flex-wrap: wrap;
@@ -1141,5 +1145,558 @@
 
   .about-editorial-figure figcaption {
     display: none;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   PREMIUM LAYER
+   Quiet-luxury clinical journal: deep forest chrome, champagne hairlines,
+   wide-tracked micro labels, large Playfair display, squared buttons.
+   ══════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --ed-ink: #1e211f;
+  --ed-stone: #efeae0;
+  --ed-gold-ink: #9a7b42;
+  --ed-shadow-soft: 0 2px 4px rgb(30 33 31 / 3%), 0 18px 40px -24px rgb(36 63 52 / 28%);
+  --ed-shadow-lift: 0 6px 12px rgb(30 33 31 / 5%), 0 34px 64px -28px rgb(36 63 52 / 34%);
+}
+
+::selection {
+  background: rgb(201 169 106 / 35%);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ed-gold);
+  outline-offset: 3px;
+}
+
+body {
+  background-color: var(--ed-ivory);
+  background-image:
+    radial-gradient(1100px 520px at 88% -8%, rgb(201 169 106 / 12%), transparent 62%),
+    radial-gradient(820px 420px at -12% 6%, rgb(36 63 52 / 6%), transparent 66%);
+  background-repeat: no-repeat;
+}
+
+/* ── Chrome: announcement bar and header ────────────────────────────── */
+
+.announcement {
+  min-height: 36px;
+  background: var(--ed-forest);
+  color: rgb(253 252 247 / 82%);
+  font-size: 0.62rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.announcement span {
+  opacity: 0.45;
+}
+
+.site-header {
+  min-height: 94px;
+  border-bottom: 1px solid rgb(201 169 106 / 34%);
+  background: rgb(253 252 247 / 96%);
+}
+
+.site-header.is-scrolled {
+  background: rgb(253 252 247 / 86%);
+  border-bottom-color: rgb(201 169 106 / 55%);
+  box-shadow: 0 22px 44px -34px rgb(36 63 52 / 55%);
+}
+
+.site-header .brand-mark {
+  width: 46px;
+  height: 46px;
+  border-color: var(--ed-gold);
+  box-shadow: 0 0 0 1px rgb(201 169 106 / 22%), 0 10px 24px -16px rgb(36 63 52 / 45%);
+}
+
+.site-header .brand-text strong {
+  letter-spacing: 0.2em;
+}
+
+.site-header .brand-text small {
+  letter-spacing: 0.26em;
+  color: var(--ed-gold-ink);
+}
+
+.site-header .desktop-nav {
+  gap: clamp(16px, 2.2vw, 34px);
+}
+
+.site-header .desktop-nav a {
+  position: relative;
+  padding-bottom: 6px;
+  font-size: 0.64rem;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--ed-ink-soft);
+}
+
+.site-header .desktop-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--ed-gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 340ms var(--ed-ease);
+}
+
+.site-header .desktop-nav a:hover {
+  color: var(--ed-forest);
+}
+
+.site-header .desktop-nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.site-header .header-cta {
+  border-radius: 0;
+  padding: 0.9rem 1.4rem;
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* ── Micro labels and display type ──────────────────────────────────── */
+
+.eyebrow {
+  font-size: 0.64rem;
+  letter-spacing: 0.26em;
+  color: var(--ed-gold-ink);
+}
+
+.page-wrap .page-intro h1 {
+  font-size: clamp(2.9rem, 6.4vw, 5.2rem);
+  line-height: 1.02;
+  letter-spacing: -0.026em;
+}
+
+.ph-heading h2,
+.section-heading h2 {
+  font-size: clamp(2.05rem, 4.1vw, 3.35rem);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+.article-header h1 {
+  font-size: clamp(2.4rem, 5.6vw, 4.1rem);
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+}
+
+.article-header .review-date {
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ed-ink-muted);
+}
+
+.article-header {
+  border-bottom: 1px solid var(--ed-hairline);
+  padding-bottom: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+/* ── Homepage hero ──────────────────────────────────────────────────── */
+
+.premium-home .ph-hero-shade {
+  background: linear-gradient(
+    96deg,
+    rgb(16 26 21 / 88%) 0%,
+    rgb(16 26 21 / 64%) 34%,
+    rgb(16 26 21 / 18%) 74%,
+    rgb(16 26 21 / 4%) 100%
+  );
+}
+
+.premium-home .ph-hero-copy h1 {
+  font-size: clamp(3.1rem, 7.2vw, 6.4rem);
+  line-height: 1.01;
+  letter-spacing: -0.032em;
+}
+
+.premium-home .ph-hero-copy .ph-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-size: 0.64rem;
+  letter-spacing: 0.3em;
+}
+
+.premium-home .ph-hero-copy .ph-kicker::before {
+  content: "";
+  width: 36px;
+  height: 1px;
+  background: rgb(240 217 165 / 85%);
+}
+
+.premium-home .ph-hero-caption {
+  font-family: var(--ed-display);
+  font-style: italic;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: rgb(253 252 247 / 72%);
+}
+
+/* ── Buttons: squared, tracked, quietly luminous ────────────────────── */
+
+.button,
+.ph-button,
+.ph-outline,
+.quiz-button--primary,
+.quiz-button--ghost {
+  border-radius: 0;
+  padding: 1.05rem 1.7rem;
+  min-height: 50px;
+  font-family: var(--ed-sans);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.button svg,
+.ph-button svg,
+.ph-outline svg {
+  transition: transform 280ms var(--ed-ease);
+}
+
+.button:hover svg,
+.ph-button:hover svg,
+.ph-outline:hover svg {
+  transform: translateX(4px);
+}
+
+.button-dark {
+  box-shadow: 0 14px 30px -22px rgb(36 63 52 / 95%);
+}
+
+.button-dark:hover {
+  border-color: var(--ed-gold);
+  box-shadow: 0 22px 42px -24px rgb(36 63 52 / 95%);
+}
+
+.button-ivory {
+  border-color: rgb(201 169 106 / 55%);
+}
+
+/* ── Editorial cards ────────────────────────────────────────────────── */
+
+.article-card {
+  background: #fffefb;
+  border: 1px solid rgb(36 63 52 / 9%);
+  border-radius: 2px;
+  overflow: hidden;
+  transition: transform 340ms var(--ed-ease), box-shadow 340ms var(--ed-ease),
+    border-color 340ms var(--ed-ease);
+}
+
+.article-card .article-card-copy {
+  padding: 1.35rem 1.4rem 1.5rem;
+}
+
+.article-card img {
+  transition: transform 900ms var(--ed-ease);
+}
+
+.article-card:hover {
+  transform: translateY(-6px);
+  border-color: rgb(201 169 106 / 55%);
+  box-shadow: var(--ed-shadow-lift);
+}
+
+.article-card:hover img {
+  transform: scale(1.045);
+}
+
+.article-card-copy h3 a {
+  transition: color 240ms var(--ed-ease);
+}
+
+.article-card:hover .article-card-copy h3 a {
+  color: var(--ed-forest);
+}
+
+.treatment-card,
+.ph-treatment-card {
+  border-color: rgb(36 63 52 / 10%);
+  border-radius: 2px;
+  transition: transform 340ms var(--ed-ease), box-shadow 340ms var(--ed-ease),
+    border-color 340ms var(--ed-ease);
+}
+
+.treatment-card:hover,
+.ph-treatment-card:hover {
+  transform: translateY(-6px);
+  border-color: rgb(201 169 106 / 55%);
+  box-shadow: var(--ed-shadow-lift);
+}
+
+.ph-treatment-card img,
+.treatment-card .treatment-media img {
+  transition: transform 900ms var(--ed-ease);
+}
+
+.ph-treatment-card:hover img,
+.treatment-card:hover .treatment-media img {
+  transform: scale(1.045);
+}
+
+/* ── Section rhythm: centred champagne hairline between blocks ──────── */
+
+.page-wrap > section + section {
+  position: relative;
+}
+
+.page-wrap > section + section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 56px;
+  height: 1px;
+  background: var(--ed-gold);
+  transform: translateX(-50%);
+  opacity: 0.75;
+}
+
+.premium-home .ph-trust {
+  border-top: 1px solid rgb(201 169 106 / 30%);
+  border-bottom: 1px solid rgb(201 169 106 / 30%);
+}
+
+/* ── Footer: deep forest with champagne accents ─────────────────────── */
+
+.site-footer {
+  background: linear-gradient(180deg, #20382e 0%, #172a21 100%);
+  border-top: 1px solid rgb(201 169 106 / 45%);
+  color: rgb(253 252 247 / 72%);
+}
+
+.site-footer .brand-mark {
+  color: #fdfcf7;
+  border-color: rgb(201 169 106 / 80%);
+  box-shadow: none;
+}
+
+.site-footer .brand-text strong {
+  color: #fdfcf7;
+}
+
+.site-footer .brand-text small {
+  color: rgb(201 169 106 / 92%);
+}
+
+.site-footer .footer-brand > p {
+  color: rgb(253 252 247 / 64%);
+  line-height: 1.75;
+}
+
+.site-footer .footer-links h2 {
+  font-family: var(--ed-display);
+  font-weight: 400;
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+  color: #fdfcf7;
+}
+
+.site-footer .footer-links a,
+.site-footer .instagram-link {
+  color: rgb(253 252 247 / 74%);
+  transition: color 220ms var(--ed-ease);
+}
+
+.site-footer .footer-links a:hover,
+.site-footer .instagram-link:hover {
+  color: var(--ed-gold);
+}
+
+.site-footer .footer-links p {
+  color: rgb(253 252 247 / 58%);
+}
+
+.site-footer .footer-disclaimer {
+  border-top: 1px solid rgb(253 252 247 / 14%);
+  color: rgb(253 252 247 / 62%);
+}
+
+.site-footer .footer-disclaimer strong {
+  color: rgb(201 169 106 / 95%);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.64rem;
+}
+
+.site-footer .footer-disclaimer p {
+  color: rgb(253 252 247 / 58%);
+}
+
+.site-footer .footer-bottom {
+  border-top: 1px solid rgb(253 252 247 / 10%);
+  color: rgb(253 252 247 / 48%);
+}
+
+/* ── Journal filters and tools ──────────────────────────────────────── */
+
+.v3-journal .discovery-tags a {
+  font-size: 0.66rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  padding: 0.66rem 1.05rem;
+}
+
+.v3-journal .library-sort {
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* ── Note panels: one quiet card language for disclaimers and summaries ── */
+
+.v3-library-note,
+.medical-note,
+.clinical-warning,
+.key-takeaways,
+.v3-clinical-summary,
+.consultation-callout {
+  background: #fbf8f0;
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-left: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  padding: clamp(1.25rem, 2.4vw, 1.85rem) clamp(1.35rem, 2.6vw, 2rem);
+  box-shadow: 0 20px 44px -38px rgb(36 63 52 / 50%);
+}
+
+.v3-library-note strong,
+.medical-note strong,
+.clinical-warning strong,
+.key-takeaways strong,
+.v3-clinical-summary strong {
+  display: block;
+  font-family: var(--ed-sans);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ed-gold-ink);
+  margin-bottom: 0.6rem;
+}
+
+.v3-library-note p,
+.medical-note p,
+.clinical-warning p,
+.key-takeaways li {
+  color: var(--ed-ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.72;
+}
+
+.v3-clinical-summary h2 {
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  letter-spacing: -0.01em;
+  margin-bottom: 0.75rem;
+}
+
+.article-direct-answer {
+  font-size: clamp(1rem, 1.25vw, 1.1rem);
+  line-height: 1.75;
+  color: var(--ed-ink);
+}
+
+/* Values columns: hairline-led, no decorative numbering */
+
+.premium-home .ph-values article {
+  border-top: 1px solid var(--ed-gold);
+  padding-top: 1.5rem;
+}
+
+.premium-home .ph-values article > span {
+  display: none;
+}
+
+.premium-home .ph-values h3 {
+  margin: 0 0 0.65rem;
+  font-size: clamp(1.4rem, 2vw, 1.72rem);
+  letter-spacing: -0.01em;
+}
+
+/* ── Responsive tuning ──────────────────────────────────────────────── */
+
+.announcement-short {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .announcement {
+    font-size: 0.56rem;
+    letter-spacing: 0.12em;
+    line-height: 1.5;
+    padding: 8px 14px;
+    text-align: center;
+  }
+
+  .announcement-long {
+    display: none;
+  }
+
+  .announcement-short {
+    display: inline;
+  }
+}
+
+/* Condition hero panel: warm ivory card with a champagne cap */
+
+.page-wrap.condition-detail.v3-clinical-detail .condition-header {
+  background: #fbf8f0;
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-top: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  padding: clamp(1.6rem, 3vw, 2.6rem);
+  box-shadow: 0 24px 52px -44px rgb(36 63 52 / 55%);
+}
+
+.condition-detail .condition-badges span {
+  border-color: rgb(201 169 106 / 45%);
+  background: #fffdf7;
+  letter-spacing: 0.08em;
+}
+
+@media (max-width: 1180px) {
+  .site-header .desktop-nav a {
+    letter-spacing: 0.13em;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    min-height: 76px;
+  }
+
+  .premium-home .ph-hero {
+    align-items: flex-start;
+    min-height: 0;
+  }
+
+  .premium-home .ph-hero-copy {
+    padding-block: 2.25rem 3rem;
+  }
+
+  .premium-home .ph-hero-copy h1 {
+    font-size: clamp(2.5rem, 10.5vw, 3.4rem);
+  }
+
+  .article-card .article-card-copy {
+    padding: 1.15rem 1.15rem 1.3rem;
+  }
+
+  .page-wrap > section + section::before {
+    width: 40px;
   }
 }

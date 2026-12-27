@@ -50,8 +50,11 @@ export function SiteHeader() {
   return (
     <>
       <div className="announcement">
-        A thoughtful journal for skin, science & self-care <span aria-hidden="true">—</span> by Dr.
-        Zoya Arshad
+        <span className="announcement-long">
+          A thoughtful journal for skin, science &amp; self-care <span aria-hidden="true">—</span> by
+          Dr. Zoya Arshad
+        </span>
+        <span className="announcement-short">Physician-led skin journal · Dr. Zoya Arshad</span>
       </div>
       <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
         <Link to="/" className="brand-lockup" aria-label="Dr. Zoya Skin & Aesthetics home">
