@@ -123,6 +123,43 @@ Patients must be strictly counselled **never to refill lips within 14 days of di
     }
   ,
     {
+      heading: "7. Hyaluronidase in Practice: Sensation, Limits and Incomplete Reversal",
+      content: `Dissolving is straightforward in principle and nuanced in practice. Patients do better when they know what the process involves.
+
+**What the appointment feels like.** A test dose is usual where allergy risk is a concern, followed by small injections of hyaluronidase into and around the migrated product. The enzyme is reconstituted immediately before use. It stings for a few minutes and the area swells; local anaesthetic cream and cold packs help. Most protocols use repeated small aliquots rather than a single large dose, reassessed every few days to a week.
+
+**What hyaluronidase can and cannot do.** It cleaves hyaluronic acid, including your own endogenous HA in the treated area. It cannot remove a non-HA product, and it will not dissolve fibrous encapsulation or scar tissue that formed around old filler. Where filler has been present for years, dissolving often removes volume but leaves an uneven contour that needs time — sometimes months — before re-treatment is sensible.
+
+**Allergic reaction and its management.** True allergy is rare, mostly to animal-derived enzyme preparations, and ranges from local redness to urticaria and, exceptionally, systemic reaction. This is why test dosing and an emergency plan matter. Patients with known hyaluronidase hypersensitivity, or with significant atopy, should discuss alternatives.
+
+**Loss of your own HA and "empty lips".** After dissolving, lips can look deflated, softer and older overnight, which is often distressing. This is temporary: endogenous hyaluronan re-accumulates over two to four weeks. Booking a refill immediately is usually a mistake — the tissue needs to settle, and rushing to re-volumise is one of the ways migration recurs.
+
+**When reversal is incomplete.** Nodules that remain after adequate dissolving usually represent non-HA material, fibrosis or encapsulated old product; they need examination, sometimes ultrasound, and occasionally intralesional steroid rather than more enzyme. Persistent asymmetry after complete dissolving usually reflects the underlying anatomy rather than retained filler.
+
+**Aftercare for a week.** Avoid strenuous exercise, heat and alcohol for 48 hours, avoid dental treatment for a week, and watch for spreading redness, fever or persistent swelling — rare but warranting prompt review.`,
+    },
+    {
+      heading: "8. Choosing a Practitioner, Cost and What 'Permanent' Really Means",
+      content: `Aesthetic medicine is not a commodity, and lips are the least forgiving area in which to shop on price.
+
+**Questions worth asking before a first lip appointment:**
+
+1. What product, and is it licensed in this jurisdiction for lips?
+2. What total volume do you propose for me, and why?
+3. Will you use a cannula or a needle, and at what depth?
+4. What is your protocol if filler enters a vessel, and do you stock hyaluronidase on site?
+5. How will you handle a complication at 48 hours, at two weeks, at six months?
+6. What is your revision and dissolving policy, and what does it cost?
+
+**Cost realities.** In Pakistan and internationally, lip filler prices vary widely and rarely reflect product alone — consultation, cannula technique, aftercare, revision policy and complication cover all sit inside the fee. Any clinic offering a heavily discounted "lips only" package is likely to be compensating with volume or a cheaper product. A useful rule is to budget for the total of filling, any revision, and possible dissolving, rather than for the first appointment.
+
+**Why "permanent" is a red flag.** Hyaluronic acid fillers are reversible precisely because permanence carries unacceptable risk: permanent nodules, migration that cannot be undone, and disfigurement. Products marketed as "permanent lip filler" or "semi-permanent" are frequently non-HA, unapproved or of unclear provenance.
+
+**Maintenance and the long view.** Modern practice favours **small, infrequent top-ups** — often 0.5 mL or less, spaced a year or more apart — over repeated full-syringe treatments. Lips stretched repeatedly with large volumes, especially at the vermilion border, lose definition over time and become the most frequent candidates for migration and for dissolving. The marketing phrase "less is more" is a clinical principle rather than an aesthetic taste.
+
+**Documentation.** Keep the batch sticker and the brand, and photograph your lips before and after each appointment. If migration is ever suspected, those records tell the next clinician what was placed, where and when — which is most of the diagnostic work, done in advance.`,
+    },
+    {
       heading: "Further clinical reading",
       content: `- [Chin Filler Migration (2026): Mentalis Muscle Displacement & Dissolving Guide](/articles/chin-filler-migration-mentalis-displacement-dissolving)
 - [Lip Flip vs Lip Filler: Which Is Right for Your Lips? (Pediatric & Aesthetic Physician Guide)](/articles/lip-flip-vs-lip-filler-difference-safety)

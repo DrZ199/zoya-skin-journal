@@ -101,7 +101,47 @@ Melanocytes in melasma patients are hyper-reactive and hyper-innervated. While l
 * **Maintenance:** Alternating treatments every 4 to 6 weeks, paired with nightly prescription topical retinoids.
 
 For related energy and resurfacing reading, see our guides to [laser hair removal for melanin-rich skin](/articles/laser-hair-removal-melanin-rich-skin-ndyag), [chemical peels vs microneedling vs laser](/articles/chemical-peels-vs-microneedling-vs-laser-comparison), and [BBL vs IPL for dark skin](/articles/bbl-vs-ipl-photofacial-dark-skin-safety). To choose the safest sequence for your skin, [book a clinical consultation](/consultation).`
-    }
+    },
+    {
+      heading: "5. Six Months of Each: Realistic Expectations, Frequency and Cost",
+      content: `Patients often compare a single carbon laser session against a single chemical peel. The fair comparison is six months of care, because the two modalities are dosed very differently.
+
+**Carbon laser peel: frequent, gentle, cumulative.** Sessions are typically spaced two to four weeks, and six sessions over three months is a common course. Each session is comfortable — a warm, prickling sensation — and there is no peeling phase. Costs accumulate per session, but downtime is essentially nil. What six sessions deliver is **visible reduction in oiliness, smaller-looking pores and brighter surface tone**, with modest improvement in post-inflammatory erythema. What they do not deliver is meaningful collagen remodelling, scar revision or durable melasma clearance.
+
+**Chemical peel: less frequent, staged, deeper.** A superficial series is typically three to six sessions spaced two to four weeks; a medium-depth peel is one treatment with a week of visible peeling. Cost per session is often lower than laser, but the planning, priming and aftercare requirements are higher. Six months of properly staged peel care produces **greater pigment clearance and smoother texture** than the same period of carbon laser work, at the cost of more downtime and a real risk of post-inflammatory hyperpigmentation if priming and phototype assessment are neglected.
+
+| Over six months | Carbon laser peel | Chemical peel series |
+| :--- | :--- | :--- |
+| Typical sessions | 4–8 | 3–6 superficial, or 1–2 medium |
+| Downtime per session | None | 1–3 days superficial; 7+ days medium |
+| Oiliness and pores | Clear improvement | Moderate improvement |
+| Post-acne erythema | Good, via vascular effect | Modest |
+| Pigmentation and melasma | Temporary brightening only | Meaningful, if primed and staged |
+| Risk in Fitzpatrick IV–VI | Low pigment risk, but melasma can flare | Real PIH risk; priming essential |
+| Cost pattern | Per session, frequent | Per session or per course, fewer visits |
+
+**Combination rather than contest.** A frequent pattern in practice is a short series of superficial peels — mandelic, lactic or low-strength glycolic — for pigment and texture, with occasional carbon laser sessions before events for oil control and glow. What should be avoided is repeated carbon laser sessions used as a substitute for treating melasma, which needs a pigment-directed plan rather than more photoacoustic passes.
+
+**What to ask when you are quoted a "carbon peel" package.** How many sessions, at what interval; whether the device is a true Q-switched 1064 nm Nd:YAG; who performs it; what the cost includes (mask, aftercare); and what happens after the package ends.`,
+    },
+    {
+      heading: "6. Choosing Safely in Fitzpatrick IV–VI: A Practical Decision Path",
+      content: `Both treatments can be performed safely on melanin-rich skin, but the margin for error is narrower than in lighter phototypes and the decision path should be explicit.
+
+**Step 1: Is pigment the primary problem?** If melasma, post-inflammatory hyperpigmentation or uneven tone dominates, the answer is a pigment-directed plan — iron-oxide photoprotection, tyrosinase inhibition, a staged peel series in experienced hands, and medical review — rather than photoacoustic laser sessions. Carbon laser may brighten temporarily but will not hold melasma.
+
+**Step 2: Is oiliness or pore appearance the main complaint?** Then a short carbon laser series is reasonable, low risk and quick. Pore size is anatomically fixed, but oiliness and the visual appearance of pores respond well enough for most patients to notice.
+
+**Step 3: Is texture or scarring central?** Chemical resurfacing, microneedling or fractional lasers are the appropriate tools; neither a carbon laser nor a superficial peel remodels scar collagen meaningfully.
+
+**Step 4: Is the barrier intact and the skin primed?** No elective peel should proceed on a stinging, flaking barrier. Two weeks of tyrosinase inhibition and daily SPF 50+ before a peel series is standard practice.
+
+**Step 5: Is there a written aftercare plan?** Gentle cleansing, bland emollient, strict photoprotection, no actives until intact, and a named person to contact if something goes wrong.
+
+**Red flags to take seriously after either treatment:** blistering, honey-coloured crusting, spreading redness, increasing pain, or a pale patch rather than darkening. Any of these warrants prompt review — the complications described in our [post-peel hypopigmentation guidance](/articles/hypopigmentation-after-chemical-peel-causes-reversal) are the ones most easily made worse by waiting.
+
+**A final word on unregulated products.** In many markets a "carbon peel" is offered in beauty salons using non-medical devices, and "chemical peels" are sold as take-home kits. Neither is a reasonable substitute for clinician-led care: the device, the agent and the operator's judgement are all part of the treatment, and the cheapest option is rarely the safest.`,
+    },
   ],
   faqs: [
     {

@@ -132,6 +132,41 @@ Blood is drawn and spun; the rich liquid PRF layer is immediately aspirated into
     }
   ,
     {
+      heading: "7. Cost, Access and Realistic Expectations in Pakistan and Internationally",
+      content: `Autologous biologics are marketed as natural and therefore benign, but cost and access shape what is actually achievable.
+
+**Why PRF is more expensive.** Preparing fibrin requires a specific centrifugation protocol and often a dedicated kit; the gel is used fresh, usually within a short window, and cannot be banked or shipped. PRP is simpler to prepare, uses widely available kits, and is cheaper per session. That difference matters in a market where patients often pay out of pocket.
+
+**What a realistic course looks like.** For under-eye skin quality, three sessions spaced four weeks apart is the usual structure, with a review at three months. For androgenetic alopecia, an induction course of four to six sessions at four-week intervals is standard, followed by maintenance every three to six months. Cost should always be quoted for the **course**, not the single session, because judging a one-off session against a multi-session standard sets patients up for disappointment.
+
+**Availability and provenance in Pakistan.** PRP/PRF preparation requires a centrifuge, single-use kits and trained staff; some clinics prepare it correctly, others use non-sterile tubes or generic protocols. Two questions cut through this: ask to see the kit being opened and the tube being labelled with your name and time; and ask what anticoagulant is used, because PRP prepared with anticoagulant and PRF prepared without it are not interchangeable.
+
+**Combining with other treatments.** For hair, PRP is often paired with topical minoxidil — the evidence for the combination is better than for either alone in some trials — and with oral finasteride in men where appropriate. For under-eyes, PRF is frequently combined with microneedling or a cautious laser session for pigment, but not on the same day. Anything that increases inflammation on the same visit should wait.
+
+**What honest expectations look like.** Improvement is measured in **degrees**, not transformations: finer texture and better hydration under the eyes, less visible hollowing in some patients, and reduced hair shedding with modest regrowth in others. Failure to respond is common enough that a fair consent names it explicitly, along with the point at which continuing is no longer reasonable.`,
+    },
+    {
+      heading: "8. Safety, Contraindications and Questions to Ask Before Your First Session",
+      content: `Because the product is your own blood, adverse events are uncommon — but they are not absent, and the list is worth knowing.
+
+**Contraindications and cautions.** Active or recent skin infection in the treatment area, significant inflammation or eczema, active acne in the field, a personal history of keloid or scarring in phototype IV–VI requiring caution, known haematological or platelet disorders, anticoagulant therapy (a relative rather than absolute issue), pregnancy and lactation (insufficient data), and malignancy or immunosuppression requiring specialist advice. Recent isotretinoin use warrants a conversation about wound healing.
+
+**Realistic adverse events.** Bruising, swelling and tenderness for one to three days; temporary lumpiness under the eye for a week or two; rarely, reactive oedema or persistent malar bags after tear-trough PRF; infection if aseptic technique fails; and very rarely, vascular or thrombotic events in the hands of an inexperienced practitioner.
+
+**Phototype-specific notes (Fitzpatrick IV–VI).** The injection itself carries the same risks as anywhere, but **pigment change following needle trauma** is the practical concern. Fine needles, minimal passes, and early photoprotection reduce it. Under-eye skin is thin and prone to visible darkening after bruising, so patients should expect a week or two of perceived worsening before improvement.
+
+**Questions to ask the clinic:**
+
+1. How is the blood prepared, what anticoagulant or none, and how long between draw and injection?
+2. Is the kit single-use, and can I see it opened?
+3. Who performs the procedure, and what is their experience with under-eye or scalp anatomy?
+4. What is the written aftercare, and what should prompt me to call?
+5. How many sessions before we conclude this has or hasn't worked?
+6. What is the total cost of the course, including review?
+
+**What to avoid.** Home DIY PRP kits, salons offering "vampire facials" with topical application only, or any provider who cannot explain the difference between PRP and PRF. The evidence base is promising but modest; the technique and the indication matter more than the label.`,
+    },
+    {
       heading: "Further clinical reading",
       content: `- [Exosomes vs PRP (2026): Regenerative Efficacy, Growth Factors & Safety Guide](/articles/exosomes-vs-prp-skin-rejuvenation-hair-loss)
 - [PRP Under Eyes Swelling (2026): Malar Edema, Recovery Timeline & Safety Guide](/articles/prp-under-eyes-swelling-timeline-malar-edema)
