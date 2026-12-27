@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "eyelid-ptosis-after-botox-causes-apraclonidine-treatment",
   title: "Eyelid Ptosis After Botox: True Ptosis vs Brow Drop & Apraclonidine Protocol (2026)",
@@ -49,7 +51,7 @@ const article: Article = {
       suitablePhototypes: "All phototypes (Fitzpatrick I–VI)"
     }
   ],
-  warningSign: {
+  warningSigns: {
     title: "Urgent Ophthalmic Triage Flags",
     warningSymptoms: [
       "Diplopia (double vision) or inability to move the eyeball upward or inward (indicates diffusion into extraocular rectus muscles)",

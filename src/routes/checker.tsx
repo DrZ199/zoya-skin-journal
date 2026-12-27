@@ -4,6 +4,7 @@ import { useMemo, useState, type ReactNode } from "react";
 import { PageIntro } from "@/components/editorial";
 import { medicalNotice } from "@/data/editorial";
 import checkerCss from "../checker.css?url";
+import editorialSystemCss from "../editorial-system.css?url";
 
 export const Route = createFileRoute("/checker")({
   head: () => ({
@@ -15,6 +16,7 @@ export const Route = createFileRoute("/checker")({
           "Compare two skincare ingredients and search common label names, from glycerol and panthenol to retinoids and exfoliating acids.",
       },
       { property: "og:title", content: "Ingredient Compatibility Checker | Dr. Zoya Skin" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content:
@@ -22,7 +24,10 @@ export const Route = createFileRoute("/checker")({
       },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "stylesheet", href: checkerCss }],
+    links: [
+      { rel: "stylesheet", href: checkerCss },
+      { rel: "stylesheet", href: editorialSystemCss },
+    ],
   }),
   component: CheckerPage,
 });

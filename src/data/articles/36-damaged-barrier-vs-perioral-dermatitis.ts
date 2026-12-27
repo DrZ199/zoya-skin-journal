@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "damaged-skin-barrier-vs-perioral-dermatitis-triage",
   title: "Damaged Skin Barrier vs Perioral Dermatitis (2026) — How to Tell the Difference",
@@ -14,10 +16,11 @@ const article: Article = {
   excerpt:
     "A physician's differential diagnosis guide distinguishing simple skin barrier disruption from perioral dermatitis, irritant contact dermatitis, and steroid-induced rosacea: clinical signs, contraindications, and zero-therapy protocols.",
   topic: "Prescription Actives & Barrier Rehabilitation",
-  image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=85",
-  imageAlt: "Dermatologist conducting clinical skin diagnosis with dermatoscope for facial dermatitis",
-  imageWidth: 1200,
-  imageHeight: 630,
+  image: "/images/journal/36-damaged-barrier-vs-perioral-dermatitis.jpeg",
+  imageAlt:
+    "Editorial clinical still life of two serum dropper bottles in amber and rose glass beside a glass slab on linen over travertine, illustrating barrier-repair product layering",
+  imageWidth: 1344,
+  imageHeight: 756,
   readMinutes: 10,
   date: "December 7, 2026",
   reviewedDate: "December 2026",

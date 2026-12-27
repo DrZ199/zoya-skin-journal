@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "hydroquinone-rebound-exogenous-ochronosis-tapering-guide",
   title: "Hydroquinone Rebound & Ochronosis (2026) — Safe Tapering & Repair Guide",

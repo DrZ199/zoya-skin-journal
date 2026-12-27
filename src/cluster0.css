@@ -235,7 +235,17 @@
 
 /* ── Supporting pages shared styles ── */
 .cluster0-page {
-  max-width: 820px;
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+.cluster0-page .cluster0-breadcrumb,
+.cluster0-page .cluster0-header,
+.cluster0-page > section {
+  max-width: 960px;
+  margin-inline: auto;
 }
 
 .cluster0-breadcrumb {
@@ -620,7 +630,13 @@
 
 
 /* About page: scoped editorial physician profile. */
-.about-editorial { max-width: 1040px; color: #2C2C2C; }
+.about-editorial {
+  width: 100%;
+  max-width: 1040px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+  color: #2C2C2C;
+}
 .about-editorial-hero { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(2rem, 6vw, 4.5rem); align-items: center; padding: clamp(2rem, 6vw, 4.5rem) 0; }
 .about-editorial-hero .dr-zoya-portrait { box-sizing: border-box; width: 100%; max-width: 390px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 18%; padding: 6px; background: #FAF9F5; border: 1px solid #C9A96A; border-radius: 2px; box-shadow: 0 0 0 5px #FAF9F5, 0 0 0 6px rgba(201, 169, 106, 0.42), 0 18px 42px rgba(44, 44, 44, 0.12); justify-self: center; }
 .about-editorial h1, .about-editorial h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 500; color: #2C2C2C; letter-spacing: -0.02em; }

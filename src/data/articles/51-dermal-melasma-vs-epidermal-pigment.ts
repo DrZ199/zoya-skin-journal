@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy",
   title: "Dermal Melasma vs Epidermal Pigment (2026) — Wood's Lamp & Dermoscopic Triage",

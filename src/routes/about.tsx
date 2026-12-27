@@ -93,7 +93,12 @@ function AboutPage() {
     <div className="page-wrap about-editorial v3-physician">
       {/* ── A. Hero & Personal Clinical Perspective ── */}
       <header className="about-editorial-hero">
-        <DrZoyaPortrait size="hero" alt="Portrait of Dr. Zoya Arshad" />
+        <figure className="about-editorial-figure">
+          <DrZoyaPortrait size="hero" alt="Portrait of Dr. Zoya Arshad" />
+          <figcaption>
+            Dr. Zoya Arshad · MBBS, RMP · UK-certified Aesthetic Physician &amp; Laser Specialist
+          </figcaption>
+        </figure>
         <div className="about-editorial-intro">
           <h1>Dr. Zoya Arshad</h1>
           <p className="about-editorial-role">{credentialsShort}</p>

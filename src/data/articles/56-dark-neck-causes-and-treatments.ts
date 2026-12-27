@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "dark-neck-causes-and-treatments-guide",
   title: "Dark Neck (2026) — Friction Melanosis, Acanthosis Nigricans & Medical Solutions",

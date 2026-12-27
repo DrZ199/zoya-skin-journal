@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   "slug": "laser-hair-removal-side-effects-risks",
   "title": "Laser Hair Removal Side Effects: Normal Reactions vs Complications (2026)",

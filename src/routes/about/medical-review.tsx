@@ -13,6 +13,7 @@ export const Route = createFileRoute("/about/medical-review")({
           "How to read the journal’s medical review labels, check article sources and report a correction.",
       },
       { property: "og:title", content: "Medical Review Process | Dr. Zoya Skin" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content:
@@ -76,7 +77,7 @@ function MedicalReviewPage() {
         <h2>Report a correction</h2>
         <p>
           If a guide appears inaccurate or out of date, contact the practice through the{" "}
-          <Link to="/consultation">contact page</Link>. Include the article link, the passage
+          <Link to="/consultation">consultation enquiry page</Link>. Include the article link, the passage
           in question and a supporting source if you have one.
         </p>
       </div>

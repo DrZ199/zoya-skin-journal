@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "dao-botox-downturned-mouth-marionette-lines",
   title: "DAO Botox for Downturned Mouth Corners: Aesthetic Physician’s Dosage & Safety Guide (2026)",

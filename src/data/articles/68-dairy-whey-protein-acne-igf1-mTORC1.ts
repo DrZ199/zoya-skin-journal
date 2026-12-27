@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "dairy-whey-protein-acne-igf1-mtorc1-leucine-mechanism",
   title: "Dairy & Whey Protein Acne (2026): The IGF-1, Leucine & mTORC1 Molecular Axis Explained",

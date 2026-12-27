@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "chemical-peels-lasers-for-stretch-marks-striae-guide",
   title: "Chemical Peels & Lasers for Stretch Marks (2026): Striae Rubrae vs Albae Clinical Guide",

@@ -9,6 +9,18 @@ export const Route = createFileRoute("/consultation/process")({
     meta: [
       { title: "Online Consultation Process | Dr. Zoya Skin & Aesthetics" },
       { name: "description", content: "Learn how to request an online skin consultation and what to ask before confirming an appointment." },
+      { property: "og:title", content: "Online Consultation Process | Dr. Zoya Skin & Aesthetics" },
+      {
+        property: "og:description",
+        content: "Learn how to request an online skin consultation and what to ask before confirming an appointment.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Online Consultation Process | Dr. Zoya Skin & Aesthetics" },
+      {
+        name: "twitter:description",
+        content: "Learn how to request an online skin consultation and what to ask before confirming an appointment.",
+      },
     ],
     links: [
       { rel: "stylesheet", href: cluster0Css },

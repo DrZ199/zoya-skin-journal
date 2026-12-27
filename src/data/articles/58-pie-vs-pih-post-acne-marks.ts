@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "pie-vs-pih-difference-treatment-guide",
   title: "PIE vs PIH (2026) — How to Differentiate Post-Inflammatory Erythema from Hyperpigmentation",

@@ -20,6 +20,8 @@ const article: Article = {
   date: publishDate,
   category: "Microneedling",
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   reviewedDate: "December 3, 2026",
       primaryKeyword: "microneedling recovery stages day by day",

@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   "slug": "laser-hair-removal-guide-sessions-safety-results",
   "title": "Laser Hair Removal: Sessions, Safety & Results (2026) — Physician Guide",

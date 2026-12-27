@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "post-pill-acne-rebound-timeline-treatment",
   title: "Post-Pill Acne (2026) — Why Rebound Breakouts Peak at 3 to 6 Months & How to Clear Them Safely",

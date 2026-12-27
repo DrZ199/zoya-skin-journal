@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "acne-cosmetica-pore-clogging-ingredients-comedogenic-scale",
   title: "Acne Cosmetica (2026): Pore-Clogging Ingredients, Rabbit Ear Assay Flaws & The Real Comedogenic Scale",

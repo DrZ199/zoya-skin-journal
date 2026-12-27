@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "rosemary-oil-vs-minoxidil-hair-loss-clinical-evidence",
   title: "Rosemary Oil vs 5% Minoxidil (2026): What the 2015 Comparative Trial Actually Proved",

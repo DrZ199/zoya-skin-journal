@@ -13,6 +13,8 @@ export interface Treatment {
   name: string;
   category: string;
   shortDescription: string;
+  image: string;
+  imageAlt: string;
   clinicalOverview: string;
   downtime: string;
   sensation: string;
@@ -43,6 +45,9 @@ export const treatmentsData: Treatment[] = [
     slug: "chemical-peels",
     name: "Chemical Peels (BioRePeel, Modified Jessner, Mandelic, Cosmelan)",
     category: "Chemical Resurfacing",
+    image: "/images/journal/128-chemical-peels-in-winter-best-acids-pigment-safety.jpeg",
+    imageAlt:
+      "Clinical still life of peel solutions and barrier repair cream on warm stone, illustrating clinician-selected resurfacing",
     shortDescription:
       "Clinician-selected acid-based resurfacing tailored to pigmentation, acne, and texture concerns — with depth, acid, and protocol chosen for melanin-rich skin.",
     clinicalOverview:
@@ -101,8 +106,11 @@ export const treatmentsData: Treatment[] = [
   // ───────────────────────── 2. MICRONEEDLING / CIT ─────────────────────────
   {
     slug: "microneedling-cit",
-    name: "Collagen Induction Therapy / Microneedling & Exosomes",
+    name: "Collagen Induction Therapy (Microneedling, RF, PRP, Exosomes)",
     category: "Collagen Induction",
+    image: "/images/journal/133-salmon-dna-microneedling-pdrn-skin-rejuvenation.jpeg",
+    imageAlt:
+      "Clinical still life of sterile serum vials and fine needles on linen, illustrating collagen induction therapy",
     shortDescription:
       "Controlled micro-injury with fine needles — optionally paired with exosome or PRP infusion — to remodel acne scars, refine texture, and rebuild collagen safely in melanin-rich skin.",
     clinicalOverview:
@@ -156,8 +164,11 @@ export const treatmentsData: Treatment[] = [
   // ───────────────────────── 3. Nd:YAG LASER ─────────────────────────
   {
     slug: "ndyag-laser",
-    name: "Long-Pulsed 1064nm Nd:YAG Laser Hair Removal & Pigment Toning",
+    name: "Long-Pulsed 1064nm Nd:YAG Laser (Hair Removal & Pigment Toning)",
     category: "Laser & Energy",
+    image: "/images/journal/153-laser-hair-removal-paradoxical-hypertrichosis-causes-fix.jpeg",
+    imageAlt:
+      "Editorial clinical still life of laser safety eyewear, cooling gel and mineral sun protection on pale stone",
     shortDescription:
       "For hair reduction in melanin-rich skin, long-pulsed 1064 nm Nd:YAG can lower the risk of pigment changes compared with shorter wavelengths. Pigment changes remain possible, and risk depends on your skin and how treatment is performed.",
     clinicalOverview:
@@ -208,6 +219,9 @@ export const treatmentsData: Treatment[] = [
     slug: "hydrafacial-barrier-infusion",
     name: "Medical-Grade Hydrafacial & Barrier Infusions",
     category: "Hydration & Barrier",
+    image: "/images/journal/146-skin-barrier-repair-ingredients-lipid-ratio-guide.jpeg",
+    imageAlt:
+      "Clinical still life of ceramide moisturiser, glycerin dropper and linen cloth on travertine, illustrating barrier infusion care",
     shortDescription:
       "A multi-step medical-grade facial that cleanses, exfoliates, extracts, and infuses bespoke serums — ideal for barrier repair, dehydration, and gentle maintenance on all Fitzpatrick types.",
     clinicalOverview:

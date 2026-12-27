@@ -12,24 +12,27 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import evolution2Css from "../evolution2.css?url";
+import editorialSystemCss from "../editorial-system.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteFooter, SiteHeader } from "@/components/editorial";
 
 function NotFoundComponent() {
   return (
-    <div className="flex min-h-[55vh] items-center justify-center bg-[#FAF9F5] px-4 py-12">
-      <div className="max-w-md text-center">
-        <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
-        <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
+    <div className="editorial-state">
+      <div className="editorial-state-inner">
+        <p className="eyebrow">PAGE NOT FOUND</p>
+        <h1>404</h1>
+        <h2>This page has moved on</h2>
+        <p>
+          The page you&apos;re looking for doesn&apos;t exist or has been moved. You can return to
+          the journal, explore the skin library, or get in touch with the practice.
         </p>
-        <div className="mt-6">
-          <Link
-            to="/"
-            className="inline-flex items-center justify-center rounded-md border border-[#C9A96A] bg-[#2D4A3E] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#20392f]"
-          >
-            Go home
+        <div className="editorial-state-actions">
+          <Link to="/" className="button button-dark">
+            Return home
+          </Link>
+          <Link to="/articles" className="button button-ivory">
+            Read the journal
           </Link>
         </div>
       </div>
@@ -45,29 +48,26 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   }, [error]);
 
   return (
-    <div className="flex min-h-[55vh] items-center justify-center bg-[#FAF9F5] px-4 py-12">
-      <div className="max-w-md text-center">
-        <h1 className="text-xl font-semibold tracking-tight text-foreground">
-          This page didn't load
-        </h1>
-        <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back home.
+    <div className="editorial-state">
+      <div className="editorial-state-inner">
+        <p className="eyebrow">SOMETHING WENT WRONG</p>
+        <h2>This page didn&apos;t load</h2>
+        <p>
+          Something went wrong on our end. You can try refreshing, or head back to the journal and
+          try again.
         </p>
-        <div className="mt-6 flex flex-wrap justify-center gap-2">
+        <div className="editorial-state-actions">
           <button
             onClick={() => {
               router.invalidate();
               reset();
             }}
-            className="inline-flex items-center justify-center rounded-md border border-[#C9A96A] bg-[#2D4A3E] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#20392f]"
+            className="button button-dark"
           >
             Try again
           </button>
-          <a
-            href="/"
-            className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
-          >
-            Go home
+          <a href="/" className="button button-ivory">
+            Return home
           </a>
         </div>
       </div>
@@ -112,6 +112,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         rel: "stylesheet",
         href: evolution2Css,
+      },
+      {
+        rel: "stylesheet",
+        href: editorialSystemCss,
       },
       { rel: "manifest", href: "/manifest.webmanifest" },
       { rel: "icon", href: "/icons/icon-192.png", type: "image/png", sizes: "192x192" },

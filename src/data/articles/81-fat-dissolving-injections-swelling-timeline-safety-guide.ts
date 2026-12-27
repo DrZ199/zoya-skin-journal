@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "fat-dissolving-injections-swelling-timeline-safety-guide",
   title: "Fat-Dissolving Injections Swelling (2026): Recovery Timeline, Kybella vs Lemon Bottle & Safety Guide",

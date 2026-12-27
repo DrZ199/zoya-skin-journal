@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "under-eye-tyndall-effect-filler-dissolving",
   title: "Under-Eye Tyndall Effect from Filler: Symptoms, Dissolving & Ultrasound Reversal (2026)",

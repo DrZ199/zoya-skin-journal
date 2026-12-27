@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "dark-inner-thighs-friction-acanthosis-treatment",
   title: "Dark Inner Thighs (2026) — Friction, Insulin Resistance & Physician-Led Treatment Protocols",

@@ -52,7 +52,7 @@ const article: Article = {
       suitablePhototypes: "All phototypes (Fitzpatrick I–VI)"
     }
   ],
-  warningSign: {
+  warningSigns: {
     title: "Acute Neurological / Ophthalmic Alert Signs",
     warningSymptoms: [
       "Diplopia (double vision) or inability to move the affected eyeball upward/inward (Involvement of Inferior Oblique or Superior Rectus muscles)",

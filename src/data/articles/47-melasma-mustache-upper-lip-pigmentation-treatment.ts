@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "melasma-mustache-upper-lip-pigmentation-treatment",
   title: "The 'Melasma Mustache' (2026) — Upper Lip Pigmentation Causes & Treatment",

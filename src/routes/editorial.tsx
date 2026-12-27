@@ -13,6 +13,7 @@ export const Route = createFileRoute("/editorial")({
         content: "Restricted editorial workspace for authorised reviewers and administrators.",
       },
       { property: "og:title", content: "Editorial Workspace | Dr. Zoya" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content: "Restricted workspace for authorised editorial staff.",

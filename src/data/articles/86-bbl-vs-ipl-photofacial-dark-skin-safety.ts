@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "bbl-vs-ipl-photofacial-dark-skin-safety",
   title: "BBL vs IPL Photofacials: Key Differences, Rosacea & Brown Skin Safety (2026)",

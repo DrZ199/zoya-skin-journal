@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "buttock-folliculitis-vs-butt-acne-treatment-guide",
   title: "Buttock Folliculitis vs 'Butt Acne' (2026): The Diagnostic Difference & Clearing Protocol",

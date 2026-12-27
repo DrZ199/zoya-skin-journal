@@ -13,6 +13,7 @@ export const Route = createFileRoute("/about/qualifications")({
           "Verified medical credentials of Dr. Zoya Arshad — MBBS, RMP, UK-Certified Aesthetic Physician & Laser Specialist, and LUMS-certified Holistic Nutrition.",
       },
       { property: "og:title", content: "Dr. Zoya Qualifications & Registration" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content:
@@ -77,7 +78,7 @@ function QualificationsPage() {
         <h1>Qualifications & Board Registration</h1>
         <p className="lede">
           Dr. Zoya Arshad's verified medical credentials, international aesthetic certifications,
-          and clinical scope of practice — established for patient safety and Google E-E-A-T authority.
+          and clinical scope of practice — published for clinical transparency and patient safety.
         </p>
       </header>
       <nav className="v3-guide-nav" aria-label="Qualifications sections"><a href="#creds-heading">Credentials</a><a href="#scope-heading">Scope of practice</a><a href="#seals-heading">Registration and training</a></nav>

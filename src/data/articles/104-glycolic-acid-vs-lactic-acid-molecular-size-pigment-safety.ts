@@ -52,7 +52,7 @@ const article: Article = {
       suitablePhototypes: "All phototypes (Fitzpatrick I–VI)"
     }
   ],
-  warningSign: {
+  warningSigns: {
     title: "AHA Acid Over-Penetration & Epidermal Frosting Signs",
     warningSymptoms: [
       "Immediate localized blanching or true white frosting (keratocoagulation) during acid application",

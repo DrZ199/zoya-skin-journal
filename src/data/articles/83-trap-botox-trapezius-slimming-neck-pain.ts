@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "trap-botox-trapezius-slimming-neck-pain",
   title: "Trap Botox Explained: Trapezius Slimming, Dosage & Neck Pain Relief (2026)",

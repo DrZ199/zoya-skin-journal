@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "kojic-acid-alpha-arbutin-glabridin-tyrosinase-inhibitors",
   title: "Kojic Acid vs Alpha Arbutin vs Glabridin (2026) — Tyrosinase Inhibitors Compared",

@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "prp-vs-gfc-hair-loss-growth-factors-comparison",
   title: "PRP vs GFC for Hair Loss (2026): Growth Factor Concentrate vs Platelet-Rich Plasma Protocols",
@@ -103,7 +105,7 @@ const article: Article = {
         "Pre-Procedure Optimization: Patients must be well-hydrated prior to venipuncture to maximize plasma volume. Advise patients to avoid systemic non-steroidal anti-inflammatory drugs (NSAIDs like ibuprofen or mefenamic acid) for 48 hours prior, as cyclooxygenase inhibition impairs platelet membrane physiology.",
         "Injection Technique: GFC is delivered utilizing 32G or 34G ultra-fine mesotherapy needles directly into the superficial reticular dermis at a depth of 1.5 mm to 2.0 mm, spaced in a 1 cm grid pattern across thinning scalp zones. Napping or mesotherapy droplet injection ensures direct saturation of the follicular stem cell niche located in the hair follicle bulge.",
         "Clinical Context in Pakistan and South Asia: In our practice across Lahore, Islamabad, and international clinics, we observe that patient compliance with traditional PRP is notoriously poor due to fear of severe injection pain and the dread of post-procedure scalp swelling in hot, humid weather. GFC has revolutionized treatment retention because the procedure is virtually painless, leaves zero lingering headache, and allows patients to return to professional commitments immediately.",
-        "Furthermore, because South Asian hair types frequently present with high ambient scalp sebum and vulnerability to secondary bacterial folliculitis, eliminating leukocyte-induced tissue inflammation significantly reduces the risk of post-procedural follicular pustules."
+        "Furthermore, because many Fitzpatrick IV–VI patients present with high ambient scalp sebum and vulnerability to secondary bacterial folliculitis, eliminating leukocyte-induced tissue inflammation significantly reduces the risk of post-procedural follicular pustules."
       ]
     }
   ],

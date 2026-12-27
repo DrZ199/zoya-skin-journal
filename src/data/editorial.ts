@@ -139,6 +139,33 @@ import chemicalPeelWinter from "@/data/articles/128-chemical-peel-in-winter-seas
 import laserTreatmentsWinter from "@/data/articles/129-laser-treatments-in-winter-resurfacing-safety";
 import chilblainsVsFrostbite from "@/data/articles/130-chilblains-vs-frostbite-pernio-rewarming-guide";
 
+// ── Cluster 13 — Advanced Injectables, Laser & Clinical Comparison Series (131–155) ──
+import nefertitiLift from "@/data/articles/131-nefertiti-lift-botox-platysma-neck-jawline-contouring";
+import azelaicVitaminC from "@/data/articles/132-azelaic-acid-with-vitamin-c-layering-hyperpigmentation";
+import salmonDnaMicroneedling from "@/data/articles/133-salmon-dna-microneedling-pdrn-skin-rejuvenation";
+import sculptraNodules from "@/data/articles/134-sculptra-nodules-granulomas-causes-reversal-protocol";
+import chinFillerMigration from "@/data/articles/135-chin-filler-migration-mentalis-displacement-dissolving";
+import salicylicTretinoin from "@/data/articles/136-salicylic-acid-with-tretinoin-layering-safety-guide";
+import azelaicStinging from "@/data/articles/137-azelaic-acid-stinging-causes-buffering-guide";
+import fraxelDualRecovery from "@/data/articles/138-fraxel-dual-laser-recovery-timeline-day-by-day";
+import pdlBruisingPurpura from "@/data/articles/139-pulsed-dye-laser-bruising-purpura-healing-guide";
+import winleviVsSpironolactone from "@/data/articles/140-winlevi-vs-spironolactone-hormonal-acne-comparison";
+import retinolBurnUnderEyes from "@/data/articles/141-retinol-burn-under-eyes-causes-rescue-treatment";
+import epiduoVsTretinoin from "@/data/articles/142-epiduo-vs-tretinoin-acne-treatment-comparison";
+import hydroquinoneHalo from "@/data/articles/143-hydroquinone-halo-effect-spot-treatment-hypopigmentation";
+import bunnyLinesBotox from "@/data/articles/144-botox-for-bunny-lines-nasalis-anatomy-dosage-guide";
+import microneedlingTrackMarks from "@/data/articles/145-microneedling-track-marks-causes-treatment-healing";
+import barrierLipidRatio from "@/data/articles/146-skin-barrier-repair-ingredients-lipid-ratio-guide";
+import spironolactoneBreastTenderness from "@/data/articles/147-spironolactone-breast-tenderness-hormonal-acne-causes";
+import cysteamineMelasmaProtocol from "@/data/articles/148-cysteamine-for-melasma-thiol-protocol-evidence";
+import jawlineFillerVsMasseter from "@/data/articles/149-jawline-filler-vs-masseter-botox-contouring-guide";
+import masseterBotoxSmileChange from "@/data/articles/150-masseter-botox-smile-change-risorius-diffusion-recovery";
+import hypopigmentationPeel from "@/data/articles/151-hypopigmentation-after-chemical-peel-causes-reversal";
+import co2VsErbium from "@/data/articles/152-co2-laser-vs-erbium-laser-resurfacing-comparison";
+import paradoxicalHypertrichosisFix from "@/data/articles/153-laser-hair-removal-paradoxical-hypertrichosis-causes-fix";
+import pdrnVsPolynucleotides from "@/data/articles/154-pdrn-vs-polynucleotides-differences-biostimulation-guide";
+import clindamycinResistance from "@/data/articles/155-clindamycin-resistance-acne-benzoyl-peroxide-pairing";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -157,6 +184,31 @@ export type ArticleDecisionRow = {
   recoveryEstimate?: string;
   suitablePhototypes?: string;
 };
+
+// Two-option comparison rows used by the injectable and device comparison guides.
+export type ArticleComparisonRow = {
+  label: string;
+  valueA: string;
+  valueB: string;
+};
+
+export type ArticleDecisionRowEntry = ArticleDecisionRow | ArticleComparisonRow;
+
+export function isComparisonRow(row: ArticleDecisionRowEntry): row is ArticleComparisonRow {
+  return "label" in row && typeof row.label === "string";
+}
+
+// References may be authored as plain citation strings or as structured objects;
+// both are normalised to a single readable citation string at build time.
+export type ArticleReferenceStructured = {
+  title: string;
+  journal?: string;
+  year?: string | number;
+  doi?: string;
+  url?: string;
+};
+
+export type ArticleReferenceEntry = string | ArticleReferenceStructured;
 
 export type ArticleSection = {
   id: string;
@@ -197,12 +249,13 @@ export type Article = {
   imageHeight?: number;
   keyTakeaways?: string[];
   directAnswer?: string;
-  decisionRows?: ArticleDecisionRow[];
+  decisionRows?: ArticleDecisionRowEntry[];
   clinicalWarning?: string;
   faqs?: { question: string; answer: string }[];
   readMinutes: number;
   date: string;
   category: string;
+  pillar?: string;
   sections: ArticleSection[];
   references: string[];
   author?: string;
@@ -212,13 +265,18 @@ export type Article = {
   reviewedByTitle?: string;
   medicalReviewDate?: string;
   readingTime?: string;
-  quickDecisionRows?: ArticleDecisionRow[];
+  quickDecisionRows?: ArticleDecisionRowEntry[];
 };
 
-export type ArticleInput = Omit<Article, "sections" | "decisionRows" | "quickDecisionRows"> & {
+export type ArticleInput = Omit<
+  Article,
+  "sections" | "decisionRows" | "quickDecisionRows" | "references"
+> & {
   sections: (ArticleSection | { heading: string; content: string })[];
-  decisionRows?: ArticleDecisionRow[];
-  quickDecisionRows?: ArticleDecisionRow[];
+  decisionRows?: ArticleDecisionRowEntry[];
+  quickDecisionRows?: ArticleDecisionRowEntry[];
+  references?: ArticleReferenceEntry[];
+  credentials?: string;
   warning?: ArticleWarning;
   warningSign?: ArticleWarning;
   warningSigns?: ArticleWarning;
@@ -299,11 +357,131 @@ const articlePillarBySlug: Record<string, number> = {
   "winter-acne-causes-barrier-breakout-protocol": 6,
   // Trichology & Scalp Health
   "dry-scalp-in-winter-vs-dandruff-diagnosis": 7,
+
+  // Cluster 13 — Advanced Injectables, Laser & Clinical Comparison Series (articles 131–155)
+  // Microneedling & Collagen Induction
+  "salmon-dna-microneedling-pdrn-skin-rejuvenation": 0,
+  "microneedling-track-marks-causes-treatment-healing": 0,
+  // Medical Laser & Energy Devices
+  "fraxel-dual-laser-recovery-timeline-day-by-day": 1,
+  "pulsed-dye-laser-bruising-purpura-healing-guide": 1,
+  "co2-laser-vs-erbium-laser-resurfacing-comparison": 1,
+  "laser-hair-removal-paradoxical-hypertrichosis-causes-fix": 1,
+  // Chemical Peels & Clinical Resurfacing
+  "hypopigmentation-after-chemical-peel-causes-reversal": 2,
+  // Prescription Actives & Barrier Science
+  "azelaic-acid-with-vitamin-c-layering-hyperpigmentation": 3,
+  "salicylic-acid-with-tretinoin-layering-safety-guide": 3,
+  "azelaic-acid-stinging-causes-buffering-guide": 3,
+  "retinol-burn-under-eyes-causes-rescue-treatment": 3,
+  "epiduo-vs-tretinoin-acne-treatment-comparison": 3,
+  "skin-barrier-repair-ingredients-lipid-ratio-guide": 3,
+  // Injectables, Neuromodulators & Bio-Remodelling
+  "nefertiti-lift-botox-platysma-neck-jawline-contouring": 4,
+  "sculptra-nodules-granulomas-causes-reversal-protocol": 4,
+  "chin-filler-migration-mentalis-displacement-dissolving": 4,
+  "botox-for-bunny-lines-nasalis-anatomy-dosage-guide": 4,
+  "jawline-filler-vs-masseter-botox-contouring-guide": 4,
+  "masseter-botox-smile-change-risorius-diffusion-recovery": 4,
+  "pdrn-vs-polynucleotides-differences-biostimulation-guide": 4,
+  // Melasma, Pigmentation & Body Discolouration
+  "hydroquinone-halo-effect-spot-treatment-hypopigmentation": 5,
+  "cysteamine-for-melasma-thiol-protocol-evidence": 5,
+  // Hormonal Acne & Clinical Nutrition
+  "winlevi-vs-spironolactone-hormonal-acne-comparison": 6,
+  "spironolactone-breast-tenderness-hormonal-acne-causes": 6,
+  "clindamycin-resistance-acne-benzoyl-peroxide-pairing": 6,
 };
 
 function pillarForSlug(slug: string): string | undefined {
   const idx = articlePillarBySlug[slug];
   return idx !== undefined ? clinicalPillars[idx] : undefined;
+}
+
+// Older clusters carry their own descriptive category labels. These aliases map
+// every label onto one of the eight clinical pillars so filters, indexes and
+// navigation always agree on a single taxonomy.
+const pillarByCategory: Record<string, number> = {
+  "Microneedling": 0,
+  "Microneedling & Collagen Induction": 0,
+  "Bridal Skincare": 0,
+  "Medical Laser & Energy Devices": 1,
+  "Laser Hair Reduction": 1,
+  "Laser Dermatology & Medical Devices": 1,
+  "Chemical Peels": 2,
+  "Treatments": 2,
+  "Chemical Peels & Clinical Resurfacing": 2,
+  "Prescription Actives & Barrier": 3,
+  "Prescription Actives": 3,
+  "Prescription Actives & Barrier Science": 3,
+  "Prescription Actives & Retinoids": 3,
+  "Prescription Topicals & Barrier Science": 3,
+  "Active Ingredients & Exfoliation": 3,
+  "Active Ingredients & Clinical Pharmacology": 3,
+  "Environmental Dermatology": 3,
+  "Clinical Dermatology": 3,
+  "Injectables & Skin Boosters": 4,
+  "Injectables, Neuromodulators & Bio-Remodelling": 4,
+  "Neuromodulators & Facial Aesthetics": 4,
+  "Regenerative Aesthetics & Periorbital Treatments": 4,
+  "Injectable Lipolysis & Facial Contouring": 4,
+  "Lip Enhancement & Perioral Aesthetics": 4,
+  "Regenerative Aesthetics & Hair Restoration": 0,
+  "Clinical Technology & Skin Remodelling": 1,
+  "Melasma, Pigmentation & Body Discolouration": 5,
+  "Body Hyperpigmentation & Acanthosis Nigricans": 5,
+  "Body Hyperpigmentation & Keratosis Pilaris": 5,
+  "Body Hyperpigmentation & Folliculitis": 5,
+  "Body Scarring & Stretch Marks": 1,
+  "Body Dermatology & Hormonal Health": 5,
+  "Hormonal Acne & Clinical Nutrition": 6,
+  "Hormonal Health, Hair & Clinical Nutrition": 6,
+  "Hair Restoration & Scalp Health": 7,
+  "Trichology & Scalp Health": 7,
+};
+
+const pillarBySlugOverride: Record<string, number> = {
+  "minoxidil-dread-shed-timeline-hair-loss": 7,
+  "buttock-folliculitis-vs-butt-acne-treatment-guide": 6,
+  "subcision-for-acne-scars-types-recovery": 0,
+  "exosomes-vs-prp-skin-rejuvenation-hair-loss": 0,
+  "chemical-peels-lasers-for-stretch-marks-striae-guide": 1,
+};
+
+export function resolvePillar(slug: string, category: string, topic = ""): string {
+  const direct = articlePillarBySlug[slug] ?? pillarBySlugOverride[slug];
+  if (direct !== undefined) return clinicalPillars[direct] ?? "Prescription Actives & Barrier Science";
+  const aliased = pillarByCategory[category] ?? pillarByCategory[topic];
+  if (aliased !== undefined) return clinicalPillars[aliased] ?? "Prescription Actives & Barrier Science";
+
+  const probe = `${category} ${topic}`.toLowerCase();
+  if (/microneedling/.test(probe)) return "Microneedling & Collagen Induction";
+  if (/chemical peel|resurfacing/.test(probe)) return "Chemical Peels & Clinical Resurfacing";
+  if (/laser|energy device|medical device/.test(probe)) return "Medical Laser & Energy Devices";
+  if (/injectable|neuromodulator|aesthetic|bio-remodelling|lip|contouring|periorbital/.test(probe))
+    return "Injectables, Neuromodulators & Bio-Remodelling";
+  if (/melasma|pigment/.test(probe)) return "Melasma, Pigmentation & Body Discolouration";
+  if (/hormonal|acne|nutrition/.test(probe)) return "Hormonal Acne & Clinical Nutrition";
+  if (/hair|scalp|trichology/.test(probe)) return "Trichology & Scalp Health";
+  return "Prescription Actives & Barrier Science";
+}
+
+function formatReference(entry: ArticleReferenceEntry): string {
+  if (typeof entry === "string") return entry;
+  const title = `${entry.title.trim().replace(/[.\s]+$/, "")}.`;
+  const journal = entry.journal?.trim().replace(/[.\s]+$/, "");
+  const year = entry.year !== undefined && entry.year !== "" ? `(${entry.year})` : undefined;
+  const source = [journal, year].filter(Boolean).join(" ");
+  const link = (entry.doi ?? entry.url)?.trim();
+  return [title, source ? `${source}.` : undefined, link].filter(Boolean).join(" ");
+}
+
+// Raw Markdown heading lines inside `content` strings are converted into their
+// own fully-closed bold heading paragraph so no unmatched asterisks are rendered.
+function normalizeHeadingLines(content: string): string {
+  return content
+    .replace(/\r\n/g, "\n")
+    .replace(/^[ \t]*#{1,6}[ \t]+(.+?)[ \t]*#*[ \t]*$/gm, (_match, heading: string) => `\n\n**${heading.trim()}**\n\n`);
 }
 
 export const articles: Article[] = ([
@@ -437,6 +615,31 @@ export const articles: Article[] = ([
   chemicalPeelWinter as unknown as Article,
   laserTreatmentsWinter as unknown as Article,
   chilblainsVsFrostbite as unknown as Article,
+  nefertitiLift,
+  azelaicVitaminC,
+  salmonDnaMicroneedling,
+  sculptraNodules,
+  chinFillerMigration,
+  salicylicTretinoin,
+  azelaicStinging,
+  fraxelDualRecovery,
+  pdlBruisingPurpura,
+  winleviVsSpironolactone,
+  retinolBurnUnderEyes,
+  epiduoVsTretinoin,
+  hydroquinoneHalo,
+  bunnyLinesBotox,
+  microneedlingTrackMarks,
+  barrierLipidRatio,
+  spironolactoneBreastTenderness,
+  cysteamineMelasmaProtocol,
+  jawlineFillerVsMasseter,
+  masseterBotoxSmileChange,
+  hypopigmentationPeel,
+  co2VsErbium,
+  paradoxicalHypertrichosisFix,
+  pdrnVsPolynucleotides,
+  clindamycinResistance,
 ] as ArticleInput[]).map((article) => {
   // Normalize non-standard fields (warning, warningSign, warningSigns, heading/content sections) from batch-generated articles
   const raw = article as Record<string, unknown>;
@@ -470,9 +673,9 @@ export const articles: Article[] = ([
         .replace(/\s+/g, "-")
         .replace(/-+/g, "-")
         .replace(/^-|-$/g, "");
-      const paragraphs = content
-        .split(/\n\n/)
-        .map((p: string) => p.trim().replace(/^#{1,6}\s+/gm, "**"))
+      const paragraphs = normalizeHeadingLines(content)
+        .split(/\n\s*\n/)
+        .map((p: string) => p.trim())
         .filter((p: string) => p.length > 0);
       return { id, title: heading, paragraphs };
     }
@@ -488,6 +691,8 @@ export const articles: Article[] = ([
     warning: _sourceWarning,
     warningSign: _sourceWarningSign,
     warningSigns: _sourceWarningSigns,
+    references: sourceReferences,
+    credentials: sourceCredentials,
     status: _status,
     ...rest
   } = article;
@@ -496,11 +701,16 @@ export const articles: Article[] = ([
   const result: Article = {
     ...rest,
     sections,
+    pillar: resolvePillar(article.slug, article.category, article.topic),
+    references: (sourceReferences ?? []).map(formatReference),
     category: pillar ?? article.category,
     topic: pillar ?? article.topic,
     reviewedDate: article.reviewedDate ?? "December 12, 2026",
     reviewedBy: article.reviewedBy ?? article.author ?? "Dr. Zoya Arshad",
-    reviewedByTitle: article.reviewedByTitle ?? article.authorCredentials ?? credentials,
+    reviewedByTitle: article.reviewedByTitle ?? article.authorCredentials ?? sourceCredentials ?? credentials,
+    ...(article.authorCredentials ?? sourceCredentials
+      ? { authorCredentials: article.authorCredentials ?? sourceCredentials }
+      : {}),
     medicalReviewDate: article.medicalReviewDate ?? "December 2026",
     readingTime: article.readingTime ?? `${article.readMinutes} min read`,
     quickDecisionRows: article.quickDecisionRows ?? article.decisionRows ?? [],

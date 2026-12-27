@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "pdrn-salmon-dna-injections-rejuran-healer",
   title: "PDRN Salmon DNA Injections (Rejuran Healer): Protocol, Downtime & Clinical Results (2026)",
@@ -168,7 +170,7 @@ The under-eye zone is the most unforgiving area in aesthetic medicine. The skin 
 ### 2. Exceptional Safety in Melanin-Rich Skin
 In patients of Fitzpatrick phototypes IV, V, and VI, any aesthetic needle intervention carries the dread of Post-Inflammatory Hyperpigmentation (PIH).
 * Because polynucleotides actively suppress NF-κB and downstream inflammatory prostaglandins, they exert an **anti-melanogenic, calming influence** on the dermis.
-* In South Asian, Middle Eastern, and African skin, Rejuran Healer is widely used to treat refractory post-acne erythema (PAE), steroid-induced barrier thinning, and melasma without triggering hyperactive melanocyte firing.`
+* In Fitzpatrick IV–VI skin, Rejuran Healer is widely used to treat refractory post-acne erythema (PAE), steroid-induced barrier thinning, and melasma without triggering hyperactive melanocyte firing.`
     }
   ],
   faqs: [

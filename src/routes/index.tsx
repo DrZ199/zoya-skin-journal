@@ -7,6 +7,7 @@ import { DrZoyaPortrait } from "@/components/dr-zoya-portrait";
 import { ArticleCard } from "@/components/editorial";
 
 import homeCss from "../home-v3.css?url";
+import editorialSystemCss from "../editorial-system.css?url";
 
 import { listArticles } from "@/features/journal.functions";
 import { treatmentsData } from "@/data/treatments";
@@ -22,6 +23,7 @@ export const Route = createFileRoute("/")({
         fetchPriority: "high",
       },
       { rel: "stylesheet", href: homeCss },
+      { rel: "stylesheet", href: editorialSystemCss },
     ],
     meta: [
       { title: "Dr. Zoya Skin & Aesthetics | Thoughtful, Physician-Led Care" },
@@ -31,6 +33,7 @@ export const Route = createFileRoute("/")({
           "Discover physician-led skin care, evidence-informed aesthetic treatments and personalised online consultations with Dr. Zoya Arshad.",
       },
       { property: "og:title", content: "Dr. Zoya Skin & Aesthetics" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content:
@@ -288,6 +291,14 @@ function HomePage() {
                 params={{ slug: treatment.slug }}
                 className="ph-treatment-card"
               >
+                <figure>
+                  <img
+                    src={treatment.image}
+                    alt={treatment.imageAlt}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
                 <span className="ph-treatment-category">{treatment.category}</span>
                 <h3>
                   {treatment.slug === "chemical-peels"

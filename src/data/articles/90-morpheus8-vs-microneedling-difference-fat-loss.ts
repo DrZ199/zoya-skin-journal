@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "morpheus8-vs-microneedling-difference-fat-loss",
   title: "Morpheus8 vs Traditional Microneedling: Results, Cost & Facial Fat Loss Risks (2026)",
@@ -122,7 +124,7 @@ However, catastrophe strikes when the operator fails to respect patient-specific
     },
     {
       heading: "Skin of Colour Safety: Grid Marks and Post-Inflammatory Hyperpigmentation",
-      content: `In patients of Fitzpatrick skin types IV, V, and VI (including South Asian, Mediterranean, Middle Eastern, and Afro-Caribbean skin), energy delivery presents distinct optical and thermal challenges.
+      content: `In patients of Fitzpatrick skin types IV, V, and VI (melanin-rich phototypes), energy delivery presents distinct optical and thermal challenges.
 
 Melanocytes reside at the basal layer of the epidermis (0.1 mm depth). They are exquisitely sensitive to heat shock. When non-thermal mechanical microneedling is performed, the epidermis is pierced without thermal conduction, leaving melanocytes stable and virtually eliminating post-inflammatory hyperpigmentation (PIH).
 

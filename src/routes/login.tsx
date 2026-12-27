@@ -10,6 +10,7 @@ export const Route = createFileRoute("/login")({
       { title: "Editorial Access | Dr. Zoya Skin & Aesthetics" },
       { name: "description", content: "Secure sign-in for the Dr. Zoya editorial team." },
       { property: "og:title", content: "Editorial Access | Dr. Zoya" },
+      { property: "og:type", content: "website" },
       { property: "og:description", content: "Secure editorial workspace access." },
       { name: "robots", content: "noindex, nofollow" },
       { name: "twitter:card", content: "summary" },

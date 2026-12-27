@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "tretinoin-sandwich-method-retinoid-tolerance",
   title: "The Tretinoin Sandwich Method (2026) — Does Buffering Reduce Retinoid Efficacy?",
@@ -115,7 +117,7 @@ const article: Article = {
       title: "Climate Adaptations: Extreme Humidity vs Arid Smog Winters",
       paragraphs: [
         "Topical active tolerance is intimately tied to regional climate and atmospheric exposome dynamics.",
-        "**Subtropical Summer / High Humidity (e.g., South Asian monsoons, Gulf summers)**: High ambient humidity naturally softens the stratum corneum. In these environments, a double-layer sandwich often feels excessively occlusive and can provoke sweat retention (miliaria) or follicular congestion. A 'half-sandwich'—applying an oil-free hyaluronic or panthenol fluid, followed by tretinoin, with no secondary cream—is frequently optimal.",
+        "**Subtropical Summer / High Humidity (e.g., monsoon summers and Gulf humidity)**: High ambient humidity naturally softens the stratum corneum. In these environments, a double-layer sandwich often feels excessively occlusive and can provoke sweat retention (miliaria) or follicular congestion. A 'half-sandwich'—applying an oil-free hyaluronic or panthenol fluid, followed by tretinoin, with no secondary cream—is frequently optimal.",
         "**Arid Winter / High Particulate Smog (Lahore, Karachi, Delhi, or Northern Europe winter)**: Severe winter conditions present a dual threat: low relative humidity (often below 30%) combined with high levels of atmospheric particulate matter (PM2.5). Under these conditions, the lipid matrix is severely compromised before tretinoin is even introduced. A robust, lipid-dense sandwich utilizing squalane and ceramide complexes is non-negotiable to prevent acute barrier collapse."
       ]
     },

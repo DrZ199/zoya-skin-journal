@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "chemical-peel-frosting-levels-blanching-safety-guide",
   title: "Chemical Peel Frosting: Level I, II & III Explained by an Aesthetic Doctor (2026)",
@@ -49,7 +51,7 @@ const article: Article = {
       suitablePhototypes: "Strictly contraindicated for full-face in Fitzpatrick IV–VI (reserved only for micro-focal TCA CROSS scars)"
     }
   ],
-  warningSign: {
+  warningSigns: {
     title: "Post-Frosting Complication Warning Signals",
     warningSymptoms: [
       "Clusters of painful, umbilicated vesicles or golden crusted weeping lesions (indicates secondary Herpes Simplex virus reactivation or impetiginization)",

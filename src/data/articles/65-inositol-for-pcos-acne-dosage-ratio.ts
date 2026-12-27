@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "inositol-pcos-acne-dosage-ratio-insulin",
   title: "Myo-Inositol for PCOS Acne (2026): The 40:1 Ratio, Insulin Resistance & Ovarian Clearance",

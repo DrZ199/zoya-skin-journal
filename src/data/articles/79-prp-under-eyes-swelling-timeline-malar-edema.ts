@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "prp-under-eyes-swelling-timeline-malar-edema",
   title: "PRP Under Eyes Swelling (2026): Malar Edema, Recovery Timeline & Safety Guide",

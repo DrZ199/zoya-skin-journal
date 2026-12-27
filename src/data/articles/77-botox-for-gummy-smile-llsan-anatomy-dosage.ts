@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "botox-for-gummy-smile-llsan-anatomy-dosage",
   title: "Botox for Gummy Smile (2026): LLSAN Anatomy, Injection Points & Dosage Guide",

@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "azelaic-acid-with-tretinoin-combination-therapy-guide",
   title: "Azelaic Acid with Tretinoin: Clinical Synergy for Melasma & Resistant Acne (2026)",
@@ -49,7 +51,7 @@ const article: Article = {
       suitablePhototypes: "Fitzpatrick I–IV with careful barrier buffering"
     }
   ],
-  warningSign: {
+  warningSigns: {
     title: "Acute Cutaneous Irritation Warning Signs",
     warningSymptoms: [
       "Severe transient itching, stinging, or pinprick paresthesia that persists for more than 30 minutes after application",
