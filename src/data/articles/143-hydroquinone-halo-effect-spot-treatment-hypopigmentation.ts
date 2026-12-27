@@ -108,6 +108,53 @@ Always photograph dark patches beneath uniform daylight before starting and ever
     },
   
     {
+      heading: "7. Differential Diagnosis: Halo, Confetti Hypopigmentation and Exogenous Ochronosis",
+      content: `A pale ring around a treated spot is not always the same process, and the three main mimics call for different handling.
+
+**Hydroquinone halo (perilesional leukoderma).** The classical picture is a light, well-defined rim of pallor surrounding a treated macule, largest where the cream was applied widest. It develops gradually over weeks, is most obvious in Fitzpatrick III–V, and the surrounding skin looks *normal but paler* rather than chalk-white. Dermoscopy shows a bland, structureless hypopigmented zone without scale. It is caused by tyrosinase inhibition extending into melanocytes that were never the target.
+
+**Confetti hypopigmentation.** Numerous tiny, 1–2 mm pale macules scattered across a field that has been bleached with hydroquinone, often in a speckled pattern between pigmented patches. It reflects uneven application or uneven follicular melanocyte suppression, and it is characteristic of long-term, widespread field use. Confetti change is the pattern that most often precedes or accompanies early exogenous ochronosis, so any speckled pallor on long-term hydroquinone is a reason to stop and reassess.
+
+**Exogenous ochronosis.** The most serious alternative: a blue-black, grey-brown or "ashy" darkening rather than pallor, with a gritty or "sandpaper" texture on palpation, often on the malar cheeks of darker phototypes with years of hydroquinone use. Dermoscopy characteristically shows fine blue-grey dots or globules and "worm-like" structures. If this is suspected, hydroquinone must stop immediately and a clinician should take over — the treatment is slow and uses Q-switched or picosecond 1064 nm Nd:YAG, sometimes with topical retinoids or dapsone under supervision.
+
+**Vitiligo and post-inflammatory hypopigmentation.** Vitiligo produces chalk-white, sharply demarcated macules that fluoresce brightly under Wood's lamp and often appear on periorificial or acral sites; post-inflammatory hypopigmentation follows a recognisable injury or dermatosis and tends to improve as the inflammation resolves.
+
+**A practical checklist before reusing any bleach:**
+
+| Question | Why it matters |
+| :--- | :--- |
+| Is the light area *paler* or *darker* than my untouched skin? | Pallor suggests pigment suppression; grey-brown suggests ochronosis |
+| Is it smooth or gritty? | Grittiness raises the possibility of ochronosis |
+| Is it a ring, or scattered dots? | Rings point to halo; dots suggest confetti change |
+| Have I used hydroquinone for more than 3 months at a time? | Prolonged use raises both halo and ochronosis risk |
+| Is the product pharmacy-dispensed and labelled? | Unlabelled creams may contain mercury, steroids or high-dose hydroquinone |
+
+Any answer that raises concern is a reason to stop application and seek assessment rather than to add another lightener on top.`,
+    },
+    {
+      heading: "8. Rebuilding Pigment Safely: Light Therapy, Camouflage and Realistic Timelines",
+      content: `Once a halo is present, the priority shifts from removing pigment to restoring it — slowly, and without provoking hyperpigmentation elsewhere. Involved areas have usually lost melanin rather than melanocytes, so colour can return; the process is measured in months, not weeks.
+
+**Time as the first treatment.** Spontaneous repigmentation is the norm in hydroquinone halo once the bleaching agent stops and sun protection is consistent. Expect the rim to fill in from the edges and from hair follicles over roughly three to twelve months. Photographs taken in the same light every four weeks are the only reliable way to see progress.
+
+**Phototherapy, used selectively.** Narrowband UVB and 308 nm excimer laser can stimulate melanocyte migration and have trial support in vitiligo and some post-inflammatory hypopigmentation. In melanin-rich skin they carry a real risk of the opposite problem — perilesional darkening that recreates the original patch — so they are reserved for refractory, well-demarcated areas and delivered by a clinician experienced with darker phototypes. Excimer laser has the advantage of treating only the pale spot.
+
+**Sun protection that makes a difference to light-induced contrast.** Sun exposure darkens normal skin and leaves pale zones unchanged, which exaggerates the halo. Daily broad-spectrum SPF 50+ with iron oxides, reapplied on the cheeks every two to three hours, does more for the appearance than any cream marketed for "melanocyte stimulation". In high-AQI urban climates, the same barrier routine that supports winter skin also matters: particulate exposure drives subclinical inflammation that can rebound as pigment.
+
+**Cosmetic camouflage.** Mineral-based cream or stick camouflage matched to the surrounding skin tone can restore a tidy appearance during the year of recovery. Apply after sunscreen, blend at the borders, and test every shade on the jawline first. In darker phototypes, choose pigment-rich formulations with several shades and a finishing powder; neutral-beige "universal" products look grey on Fitzpatrick V–VI.
+
+**Products with modest evidence and a caution flag.** Claims for topical "repigmenters" — piperine, phenylalanine, caffeine, various peptides — rest largely on small, short studies and in-vitro work. Some contain capsicum-like sensitisers, which is a poor idea on already-irritated skin. Niacinamide and ceramides are reasonable for barrier support but are not repigmenting agents.
+
+**What to avoid while recovering:**
+
+- Restarting hydroquinone on the same patch — it deepens the halo.
+- Exfoliating acids over the pale rim, which adds inflammation without adding colour.
+- Self-prescribed tacrolimus or steroid creams; both need a diagnosis and monitoring.
+- Strong chemical peels on the affected area, which can bleach again.
+
+**When to seek in-person review:** if pale areas are spreading rather than filling, if the texture becomes gritty, if colour changes to grey-brown, or if pigmentation is absent after a year of careful photoprotection. Those findings are the difference between a self-limiting cosmetic niggle and a condition that needs dermatological light therapy or a formal pigment clinic pathway.`,
+    },
+    {
       heading: "Further clinical reading",
       content: `- [Exogenous Ochronosis from Hydroquinone: Stages, Bleaching Cream Damage & Medical Reversal (2026)](/articles/exogenous-ochronosis-hydroquinone-damage-stages-reversal)
 - [Hypopigmentation After Chemical Peels (2026): Melanocyte Toxicity vs Reversible Loss](/articles/hypopigmentation-after-chemical-peel-causes-reversal)`,

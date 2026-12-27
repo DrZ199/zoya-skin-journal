@@ -105,6 +105,67 @@ Record exact tenderness dates relative to your menstrual cycle for two consecuti
     },
   
     {
+      heading: "6. Spironolactone Mastalgia vs Other Breast Symptoms: A Clinical Distinction",
+      content: `Breast tenderness on spironolactone has a recognisable shape, and knowing that shape helps separate an expected hormonal effect from something that deserves imaging.
+
+**What spironolactone-related tenderness usually feels like:**
+
+- **Bilateral and diffuse.** Both breasts ache, often heaviest laterally and in the upper outer quadrants, without a discrete lump.
+- **Symmetric.** One side may feel slightly fuller, but there is no fixed, focal point the patient can put a fingertip on.
+- **Cyclical or gradually easing.** It often tracks the luteal phase and tends to soften after the first two or three cycles, or after a dose change.
+- **Unaccompanied by skin change.** No dimpling, no nipple retraction, no peau d'orange, no discharge.
+
+A useful caution for patients: an anti-androgen changes the hormonal conversation inside breast tissue, but it does not exclude the common breast conditions that occur at the same age. **Fibrocystic change** produces lumpy, tender tissue that fluctuates with the cycle and is usually bilateral; **fibroadenoma** is a discrete, smooth, mobile lump; **mastitis** is unilateral, warm, red and tender, often with fever; an **abscess** adds a fluctuant collection and systemic upset. Any of those warrants assessment on its own merits rather than being attributed to the tablet.
+
+**When to arrange imaging rather than reassurance:**
+
+1. A **new, persistent, unilateral lump** that does not resolve after a cycle.
+2. **Nipple discharge**, particularly if spontaneous, single-duct or blood-stained.
+3. **Skin dimpling, tethering, nipple inversion or a persistent focal rash** on the nipple-areolar complex.
+4. **Fever, spreading redness or a painful fluctuant swelling** — urgent review for infection.
+5. Tenderness that is **worsening rather than settling** after three months on a stable dose.
+
+In younger patients ultrasound is usually the first imaging step because dense breast tissue limits mammography; your clinician will apply the local breast-assessment pathway. In Pakistan, as in the UK, a referral for triple assessment (examination, imaging and, where indicated, sampling) is the appropriate route when any of these features appear. Self-awareness — knowing what your own tissue normally feels like across the cycle — remains the single most useful tool, which is why examining at the same point each month is still recommended rather than daily palpation.`,
+    },
+    {
+      heading: "7. Week-by-Week Expectations, Supportive Care and Safe Alternatives",
+      content: `Most patients want to know two things: how long will this last, and what can be done without losing acne control.
+
+**A realistic timeline**
+
+| Phase | What commonly happens | Reasonable action |
+| :--- | :--- | :--- |
+| Weeks 1–2 | Mild fullness, occasional tingling, usually tolerable | Supportive bra, monitor symptoms in a simple diary |
+| Weeks 2–8 | Peak tenderness for many patients; often premenstrual | Discuss dose timing or reduction with your prescriber |
+| Weeks 8–12 | Tenderness commonly softens as cycles adjust | Reassess acne response at the same review |
+| Beyond 3 months | Persistent or worsening pain needs examination | Clinical breast review and imaging if focal |
+
+**Supportive measures with reasonable rationale.** A well-fitted, supportive bra — including a soft sleep bra if night-time aching disturbs sleep — reduces ligamentous strain and is the measure most patients notice first. Warm compresses before a period and cool compresses when tissue feels hot offer symptomatic relief. Reducing salt loading and heavy alcohol intake may help fluid retention in some patients, although the evidence for either is modest and should not be presented as a cure. Evening primrose oil and vitamin E are widely marketed for mastalgia; trial results are inconsistent, and any supplement should be discussed with your clinician because of interaction and product-quality concerns.
+
+**What the prescribing clinician may consider** — never something to change independently:
+
+- **Lowering the daily dose** or revisiting the dose after two full cycles of acne response.
+- **Splitting the dose** across the day to soften peaks.
+- **Switching to a topical androgen-receptor blocker** such as clascoterone where available, which acts locally with much lower systemic exposure.
+- **Stabilising the cycle** with a combined hormonal contraceptive in selected patients, which can reduce cyclical mastalgia but must be prescribed and depends on contraindications such as migraine with aura, smoking status and thrombotic risk.
+
+**Stopping safely.** Unlike oral isotretinoin, spironolactone does not require a tapering schedule for safety, but stopping at a high dose can be followed by a flare of androgen-driven acne within four to eight weeks. If you are stopping to plan a pregnancy, your prescriber will advise on timing, because spironolactone is not suitable in pregnancy and a reliable contraceptive plan is essential while it is being taken.
+
+**Red flags that should never wait for the next routine review:** a new unilateral lump, blood-stained or spontaneous nipple discharge, skin tethering, fever with a red painful breast, or pain that escalates rather than settles. These sit outside the expected course of spironolactone-related tenderness and need prompt in-person assessment.`,
+    },
+    {
+      heading: "8. Preparing for Your Review: Notes That Make the Conversation Useful",
+      content: `A ten-minute review goes better with structured information. Patients who bring a short diary usually leave with a clearer plan than those who arrive and say "it hurts".
+
+**What to record for two cycles.** Note the date each month when tenderness begins and ends; the highest and lowest daily dose you took; whether pain is bilateral or focal; whether it changes with the week of your cycle; and any other symptoms — mood, headache, breast fullness, spotting, reduced libido or dizziness on standing. A single line per day on a phone note is enough.
+
+**What to bring.** A list of everything you take, including supplements and any fairness or acne creams bought over the counter, plus the product names and strengths. Topical steroid or hydroquinone use is particularly important because it changes the skin diagnosis entirely. If you have had blood tests, bring the results with the reference ranges from that laboratory.
+
+**What the review will cover.** Expect your clinician to ask about pregnancy plans and contraception, to check blood pressure and weight, and to review your potassium and kidney function if you take an ACE inhibitor, an angiotensin receptor blocker, a potassium-sparing diuretic or regular NSAIDs. They will also assess your acne response so that the cost and benefit of the dose can be weighed together.
+
+**A shared-decision framing.** Spironolactone is not a failure because it causes tenderness; it is a dose-response effect that can usually be managed. The honest conversation is about the trade-off: how much acne improvement you are getting for how much discomfort, and whether a lower dose, a topical androgen blocker or a combined hormonal method would suit you better. Deciding that together, with your own records on the table, is better care than either persisting through pain or stopping abruptly on your own.`,
+    },
+    {
       heading: "Further clinical reading",
       content: `- [Spironolactone vs Accutane for Hormonal Acne: Doctor's Comparison, Results & Side Effects (2026)](/articles/spironolactone-vs-accutane-hormonal-acne-comparison-guide)
 - [Winlevi (Clascoterone) vs Spironolactone (2026): Topical vs Oral Androgen Blockers](/articles/winlevi-vs-spironolactone-hormonal-acne-comparison)`,
