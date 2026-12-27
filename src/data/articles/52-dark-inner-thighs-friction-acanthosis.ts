@@ -130,10 +130,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Brady, M. F., & Rawla, P. (2022). 'Acanthosis Nigricans.' StatPearls Publishing. PubMed PMID: 28613711.",
-    "2. Vashi, N. A., & Kundu, R. V. (2013). 'Facial and body hyperpigmentation in skin of color: clinical features and treatment algorithms.' Journal of the American Academy of Dermatology, 69(3), e135-e144.",
-    "3. Kutlubay, Z., Göksügür, N., & Engin, B. (2017). 'Chemical peeling for body and flexural hyperpigmentation: A review.' Journal of Cosmetic Dermatology, 16(4), 481-487.",
-    "4. Phiske, M. M. (2014). 'An approach to acanthosis nigricans.' Indian Dermatology Online Journal, 5(3), 239-249."
+    "1. Brady, M. F., & Rawla, P. (2022). 'Acanthosis Nigricans.' StatPearls Publishing. PubMed PMID: 28613711 — https://pubmed.ncbi.nlm.nih.gov/28613711/",
+    "2. Vashi, N. A., & Kundu, R. V. (2013). 'Facial and body hyperpigmentation in skin of color: clinical features and treatment algorithms.' Journal of the American Academy of Dermatology, 69(3), e135-e144 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Vashi%2C%20N.%20A.%2C%20%26%20Kundu%2C%20R.%20V.%20(2013).%20Facial%20and%20body%20hyperpigmentation%20in%20skin%20of%20color%3A%20clinical%20features%20and%20treatment%20algorithms.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2069(3)%2C%20e135-e144",
+    "3. Kutlubay, Z., Göksügür, N., & Engin, B. (2017). 'Chemical peeling for body and flexural hyperpigmentation: A review.' Journal of Cosmetic Dermatology, 16(4), 481-487 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Kutlubay%2C%20Z.%2C%20G%C3%B6ks%C3%BCg%C3%BCr%2C%20N.%2C%20%26%20Engin%2C%20B.%20(2017).%20Chemical%20peeling%20for%20body%20and%20flexural%20hyperpigmentation%3A%20A%20review.%20Journal%20of%20Cosmetic%20Dermatology%2C%2016(4)%2C%20481-487.",
+    "4. Phiske, M. M. (2014). 'An approach to acanthosis nigricans.' Indian Dermatology Online Journal, 5(3), 239-249 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Phiske%2C%20M.%20M.%20(2014).%20An%20approach%20to%20acanthosis%20nigricans.%20Indian%20Dermatology%20Online%20Journal%2C%205(3)%2C%20239-249."
   ]
 };
 

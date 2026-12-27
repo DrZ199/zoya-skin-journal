@@ -199,10 +199,10 @@ In patients of Fitzpatrick phototypes IV, V, and VI, any aesthetic needle interv
     }
   ],
   references: [
-    "Squadrito, F., Bitto, A., Altavilla, D., et al. (2017). Polydeoxyribonucleotide (PDRN) Promotes Human Wound Healing Through the Activation of Adenosine A2A Receptors. Frontiers in Pharmacology, 8, 224. PMID: 28503146; DOI: 10.3389/fphar.2017.00224.",
-    "Pak, C. S., Lee, J., Lee, H., et al. (2014). A Phase III, Randomized, Double-Blind, Controlled Clinical Trial to Evaluate the Efficacy and Safety of Polydeoxyribonucleotide in the Improvement of Skin Wrinkles. Clinical and Experimental Dermatology, 39(8), 921–927. PMID: 25424756.",
-    "Araco, A., & Araco, F. (2021). Preliminary Prospective and Randomized Study of Highly Purified Polynucleotide vs Hyaluronic Acid for Rejuvenation of the Periorbital Area. Aesthetic Surgery Journal, 41(7), NP866–NP874. PMID: 33454763; DOI: 10.1093/asj/sjab016.",
-    "Galeano, M., Bitto, A., Altavilla, D., et al. (2008). Polydeoxyribonucleotide Stimulates Angiogenesis and Wound Healing in the Genetically Diabetic Mouse. Wound Repair and Regeneration, 16(2), 208–217. PMID: 18284534; DOI: 10.1111/j.1524-475X.2008.00361.x."
+    "Squadrito, F., Bitto, A., Altavilla, D., et al. (2017). Polydeoxyribonucleotide (PDRN) Promotes Human Wound Healing Through the Activation of Adenosine A2A Receptors. Frontiers in Pharmacology, 8, 224. PMID: 28503146; DOI: 10.3389/fphar.2017.00224 — https://doi.org/10.3389/fphar.2017.00224",
+    "Pak, C. S., Lee, J., Lee, H., et al. (2014). A Phase III, Randomized, Double-Blind, Controlled Clinical Trial to Evaluate the Efficacy and Safety of Polydeoxyribonucleotide in the Improvement of Skin Wrinkles. Clinical and Experimental Dermatology, 39(8), 921–927. PMID: 25424756 — https://pubmed.ncbi.nlm.nih.gov/25424756/",
+    "Araco, A., & Araco, F. (2021). Preliminary Prospective and Randomized Study of Highly Purified Polynucleotide vs Hyaluronic Acid for Rejuvenation of the Periorbital Area. Aesthetic Surgery Journal, 41(7), NP866–NP874. PMID: 33454763; DOI: 10.1093/asj/sjab016 — https://doi.org/10.1093/asj/sjab016",
+    "Galeano, M., Bitto, A., Altavilla, D., et al. (2008). Polydeoxyribonucleotide Stimulates Angiogenesis and Wound Healing in the Genetically Diabetic Mouse. Wound Repair and Regeneration, 16(2), 208–217. PMID: 18284534; DOI: 10.1111/j.1524-475X.2008.00361.x — https://doi.org/10.1111/j.1524-475X.2008.00361.x"
   ]
 };
 

@@ -134,10 +134,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Teede, H. J., et al. (2023). 'Recommendations from the international evidence-based guideline for the assessment and management of polycystic ovary syndrome.' Human Reproduction, 38(9), 1655-1679.",
-    "2. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033.",
-    "3. Unfer, V., et al. (2017). 'Myo-inositol effects in women with PCOS: a meta-analysis of randomized controlled trials.' Endocrine Connections, 6(8), 647-658.",
-    "4. Layton, A. M., et al. (2017). 'Spironolactone for the treatment of acne in adult females: an evidence-based narrative review.' British Journal of Dermatology, 177(5), 1180-1191."
+    "1. Teede, H. J., et al. (2023). 'Recommendations from the international evidence-based guideline for the assessment and management of polycystic ovary syndrome.' Human Reproduction, 38(9), 1655-1679 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Teede%2C%20H.%20J.%2C%20et%20al.%20(2023).%20Recommendations%20from%20the%20international%20evidence-based%20guideline%20for%20the%20assessment%20and%20management%20of%20polycystic%20ovary%20syndrome.%20Human%20Reproduction%2C%2038(9)%2C%201655-1679.",
+    "2. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Zaenglein%2C%20A.%20L.%2C%20et%20al.%20(2024).%20Guidelines%20of%20care%20for%20the%20management%20of%20acne%20vulgaris.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2090(5)%2C%201006-1033.",
+    "3. Unfer, V., et al. (2017). 'Myo-inositol effects in women with PCOS: a meta-analysis of randomized controlled trials.' Endocrine Connections, 6(8), 647-658 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Unfer%2C%20V.%2C%20et%20al.%20(2017).%20Myo-inositol%20effects%20in%20women%20with%20PCOS%3A%20a%20meta-analysis%20of%20randomized%20controlled%20trials.%20Endocrine%20Connections%2C%206(8)%2C%20647-658.",
+    "4. Layton, A. M., et al. (2017). 'Spironolactone for the treatment of acne in adult females: an evidence-based narrative review.' British Journal of Dermatology, 177(5), 1180-1191 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Layton%2C%20A.%20M.%2C%20et%20al.%20(2017).%20Spironolactone%20for%20the%20treatment%20of%20acne%20in%20adult%20females%3A%20an%20evidence-based%20narrative%20review.%20British%20Journal%20of%20Dermatology%2C%20177(5)%2C%201180-1191."
   ]
 };
 

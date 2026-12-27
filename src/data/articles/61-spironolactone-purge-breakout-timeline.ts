@@ -157,10 +157,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033.",
-    "2. Plovanich, M., et al. (2015). 'Low Usefulness of Potassium Monitoring Among Healthy Young Women Taking Spironolactone for Acne.' JAMA Dermatology, 151(9), 941-944.",
-    "3. Roberts, E. E., et al. (2020). 'Spironolactone for adult female acne: a review of the clinical and molecular evidence.' International Journal of Women's Dermatology, 6(4), 263-268.",
-    "4. Layton, A. M., et al. (2023). 'Real-world evidence on the efficacy and safety of spironolactone in female adult acne: a UK multi-centre study.' British Journal of Dermatology, 189(3), 312-321."
+    "1. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Zaenglein%2C%20A.%20L.%2C%20et%20al.%20(2024).%20Guidelines%20of%20care%20for%20the%20management%20of%20acne%20vulgaris.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2090(5)%2C%201006-1033.",
+    "2. Plovanich, M., et al. (2015). 'Low Usefulness of Potassium Monitoring Among Healthy Young Women Taking Spironolactone for Acne.' JAMA Dermatology, 151(9), 941-944 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Plovanich%2C%20M.%2C%20et%20al.%20(2015).%20Low%20Usefulness%20of%20Potassium%20Monitoring%20Among%20Healthy%20Young%20Women%20Taking%20Spironolactone%20for%20Acne.%20JAMA%20Dermatology%2C%20151(9)%2C%20941-944.",
+    "3. Roberts, E. E., et al. (2020). 'Spironolactone for adult female acne: a review of the clinical and molecular evidence.' International Journal of Women's Dermatology, 6(4), 263-268 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Roberts%2C%20E.%20E.%2C%20et%20al.%20(2020).%20Spironolactone%20for%20adult%20female%20acne%3A%20a%20review%20of%20the%20clinical%20and%20molecular%20evidence.%20International%20Journal%20of%20Womens%20Dermatology%2C%206(4)%2C%20263-268.",
+    "4. Layton, A. M., et al. (2023). 'Real-world evidence on the efficacy and safety of spironolactone in female adult acne: a UK multi-centre study.' British Journal of Dermatology, 189(3), 312-321 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Layton%2C%20A.%20M.%2C%20et%20al.%20(2023).%20Real-world%20evidence%20on%20the%20efficacy%20and%20safety%20of%20spironolactone%20in%20female%20adult%20acne%3A%20a%20UK%20multi-centre%20study.%20British%20Journal%20of%20Dermatology%2C%20189(3)%2C%20312-321."
   ]
 };
 

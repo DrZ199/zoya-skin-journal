@@ -166,10 +166,10 @@ When inflammatory dermatitis takes hold, it triggers an inflammatory telogen eff
     }
   ],
   references: [
-    "Messenger, A. G., & Rundegren, J. (2004). Minoxidil: mechanisms of action on hair growth. British Journal of Dermatology, 150(2), 186–194. PMID: 14871212; DOI: 10.1111/j.1365-2133.2004.05785.x.",
-    "Goren, A., Shapiro, J., Roberts, J., et al. (2015). Clinical utility and validity of minoxidil response testing in androgenetic alopecia. Dermatologic Therapy, 28(1), 13–16. PMID: 25424434; DOI: 10.1111/dth.12185.",
-    "Randolph, M., & Tosti, A. (2021). Oral minoxidil treatment for hair loss: A review of efficacy and safety. Journal of the American Academy of Dermatology, 84(3), 737–746. PMID: 32622886; DOI: 10.1016/j.jaad.2020.06.1009.",
-    "Sharma, A. N., Michelle, L., Juhasz, M., et al. (2020). Low-dose oral minoxidil for the treatment of androgenetic alopecia: A comprehensive review of efficacy, safety, and patient selection. Journal of Cosmetic Dermatology, 19(12), 3169–3180. PMID: 32743846; DOI: 10.1111/jocd.13657."
+    "Messenger, A. G., & Rundegren, J. (2004). Minoxidil: mechanisms of action on hair growth. British Journal of Dermatology, 150(2), 186–194. PMID: 14871212; DOI: 10.1111/j.1365-2133.2004.05785.x — https://doi.org/10.1111/j.1365-2133.2004.05785.x",
+    "Goren, A., Shapiro, J., Roberts, J., et al. (2015). Clinical utility and validity of minoxidil response testing in androgenetic alopecia. Dermatologic Therapy, 28(1), 13–16. PMID: 25424434; DOI: 10.1111/dth.12185 — https://doi.org/10.1111/dth.12185",
+    "Randolph, M., & Tosti, A. (2021). Oral minoxidil treatment for hair loss: A review of efficacy and safety. Journal of the American Academy of Dermatology, 84(3), 737–746. PMID: 32622886; DOI: 10.1016/j.jaad.2020.06.1009 — https://doi.org/10.1016/j.jaad.2020.06.1009",
+    "Sharma, A. N., Michelle, L., Juhasz, M., et al. (2020). Low-dose oral minoxidil for the treatment of androgenetic alopecia: A comprehensive review of efficacy, safety, and patient selection. Journal of Cosmetic Dermatology, 19(12), 3169–3180. PMID: 32743846; DOI: 10.1111/jocd.13657 — https://doi.org/10.1111/jocd.13657"
   ]
 };
 

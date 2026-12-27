@@ -155,10 +155,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Thomas, M., & Khopkar, U. S. (2012). 'Keratosis pilaris revisited: is it more than just a follicular keratosis?' International Journal of Trichology, 4(4), 255–258. PMID: 23766609; DOI: 10.4103/0974-7753.111201.",
-    "Babilas, P., et al. (2012). 'Cosmetic and dermatologic use of alpha hydroxy acids.' Journal of the German Society of Dermatology (JDDG), 10(7), 488–491. PMID: 22515570; DOI: 10.1111/j.1610-0387.2012.07937.x.",
-    "Celleno, L. (2018). 'Topical urea in skincare: A review of its physiological mechanisms and clinical efficacy.' Dermatologic Therapy, 31(6), e12690. PMID: 30378206; DOI: 10.1111/dth.12690.",
-    "Briden, M. E. (2004). 'Alpha-hydroxyacid chemical peeling agents.' Clinics in Dermatology, 22(6), 464–471. PMID: 15596316; DOI: 10.1016/j.clindermatol.2004.07.003."
+    "Thomas, M., & Khopkar, U. S. (2012). 'Keratosis pilaris revisited: is it more than just a follicular keratosis?' International Journal of Trichology, 4(4), 255–258. PMID: 23766609; DOI: 10.4103/0974-7753.111201 — https://doi.org/10.4103/0974-7753.111201",
+    "Babilas, P., et al. (2012). 'Cosmetic and dermatologic use of alpha hydroxy acids.' Journal of the German Society of Dermatology (JDDG), 10(7), 488–491. PMID: 22515570; DOI: 10.1111/j.1610-0387.2012.07937.x — https://doi.org/10.1111/j.1610-0387.2012.07937.x",
+    "Celleno, L. (2018). 'Topical urea in skincare: A review of its physiological mechanisms and clinical efficacy.' Dermatologic Therapy, 31(6), e12690. PMID: 30378206; DOI: 10.1111/dth.12690 — https://doi.org/10.1111/dth.12690",
+    "Briden, M. E. (2004). 'Alpha-hydroxyacid chemical peeling agents.' Clinics in Dermatology, 22(6), 464–471. PMID: 15596316; DOI: 10.1016/j.clindermatol.2004.07.003 — https://doi.org/10.1016/j.clindermatol.2004.07.003"
   ]
 };
 

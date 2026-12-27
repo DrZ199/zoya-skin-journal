@@ -192,10 +192,10 @@ Blood is drawn and spun; the rich liquid PRF layer is immediately aspirated into
     }
   ],
   references: [
-    "Choukroun, J., & Ghanaati, S. (2018). Reduction of Relative Centrifugation Force Within Injectable PRF-Tubes: A Novel Concept to Generate Advanced PRF. European Journal of Trauma and Emergency Surgery, 44(1), 87–95. PMID: 29080072; DOI: 10.1007/s00068-017-0857-7.",
-    "Elghblawi, E. (2017). Platelet-Rich Fibrin (PRF) and Platelet-Rich Plasma (PRP) in Aesthetic Dermatology: A Comparative Review. Journal of Cosmetic Dermatology, 16(4), 543–548. PMID: 28670732; DOI: 10.1111/jocd.12384.",
-    "Nightingale, K., et al. (2020). Autologous Platelet-Rich Fibrin (PRF) in Facial Rejuvenation and Periorbital Dark Circles: Clinical Outcomes and Patient Satisfaction. Aesthetic Plastic Surgery, 44(6), 2198–2207. PMID: 32661556; DOI: 10.1007/s00266-020-01867-y.",
-    "Gentile, P., & Garcovich, S. (2020). Systematic Review of Platelet-Rich Plasma (PRP) and Platelet-Rich Fibrin (PRF) in Hair Loss and Androgenetic Alopecia: Evidence and Clinical Guidelines. International Journal of Molecular Sciences, 21(8), 2711. PMID: 32295093; PMCID: PMC7215947."
+    "Choukroun, J., & Ghanaati, S. (2018). Reduction of Relative Centrifugation Force Within Injectable PRF-Tubes: A Novel Concept to Generate Advanced PRF. European Journal of Trauma and Emergency Surgery, 44(1), 87–95. PMID: 29080072; DOI: 10.1007/s00068-017-0857-7 — https://doi.org/10.1007/s00068-017-0857-7",
+    "Elghblawi, E. (2017). Platelet-Rich Fibrin (PRF) and Platelet-Rich Plasma (PRP) in Aesthetic Dermatology: A Comparative Review. Journal of Cosmetic Dermatology, 16(4), 543–548. PMID: 28670732; DOI: 10.1111/jocd.12384 — https://doi.org/10.1111/jocd.12384",
+    "Nightingale, K., et al. (2020). Autologous Platelet-Rich Fibrin (PRF) in Facial Rejuvenation and Periorbital Dark Circles: Clinical Outcomes and Patient Satisfaction. Aesthetic Plastic Surgery, 44(6), 2198–2207. PMID: 32661556; DOI: 10.1007/s00266-020-01867-y — https://doi.org/10.1007/s00266-020-01867-y",
+    "Gentile, P., & Garcovich, S. (2020). Systematic Review of Platelet-Rich Plasma (PRP) and Platelet-Rich Fibrin (PRF) in Hair Loss and Androgenetic Alopecia: Evidence and Clinical Guidelines. International Journal of Molecular Sciences, 21(8), 2711. PMID: 32295093; PMCID: PMC7215947 — https://pubmed.ncbi.nlm.nih.gov/32295093/"
   ]
 };
 

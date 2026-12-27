@@ -150,10 +150,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Sorg, O., et al. (2006). 'Topical retinoids in skin aging: A focused review of retinaldehyde, retinol, and retinoic acid.' Clinical Interventions in Aging, 1(4), 327–348. PMID: 18046911; DOI: 10.2147/ciia.2006.1.4.327.",
-    "Pechère, M., et al. (2002). 'The antibacterial activity of topical retinoids: the case of retinaldehyde.' Dermatology, 205(2), 153–158. PMID: 12218233; DOI: 10.1159/000063903.",
-    "Creidi, P., et al. (1998). 'Comparison of the clinical efficacy and tolerability of retinaldehyde and all-trans-retinoic acid in the treatment of photoaged skin.' Dermatology, 199(Suppl 1), 49–52. PMID: 10580744; DOI: 10.1159/000051381.",
-    "Mukherjee, S., et al. (2006). 'Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety.' Clinical Interventions in Aging, 1(4), 327–348. PMCID: PMC2699641."
+    "Sorg, O., et al. (2006). 'Topical retinoids in skin aging: A focused review of retinaldehyde, retinol, and retinoic acid.' Clinical Interventions in Aging, 1(4), 327–348. PMID: 18046911; DOI: 10.2147/ciia.2006.1.4.327 — https://doi.org/10.2147/ciia.2006.1.4.327",
+    "Pechère, M., et al. (2002). 'The antibacterial activity of topical retinoids: the case of retinaldehyde.' Dermatology, 205(2), 153–158. PMID: 12218233; DOI: 10.1159/000063903 — https://doi.org/10.1159/000063903",
+    "Creidi, P., et al. (1998). 'Comparison of the clinical efficacy and tolerability of retinaldehyde and all-trans-retinoic acid in the treatment of photoaged skin.' Dermatology, 199(Suppl 1), 49–52. PMID: 10580744; DOI: 10.1159/000051381 — https://doi.org/10.1159/000051381",
+    "Mukherjee, S., et al. (2006). 'Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety.' Clinical Interventions in Aging, 1(4), 327–348. PMCID: PMC2699641 — https://pubmed.ncbi.nlm.nih.gov/?term=Mukherjee%2C%20S.%2C%20et%20al.%20(2006).%20Retinoids%20in%20the%20treatment%20of%20skin%20aging%3A%20an%20overview%20of%20clinical%20efficacy%20and%20safety.%20Clinical%20Interventions%20in%20Aging%2C%201(4)%2C%20327%E2%80%93348.%20PMCID%3A%20PMC2699641."
   ]
 };
 

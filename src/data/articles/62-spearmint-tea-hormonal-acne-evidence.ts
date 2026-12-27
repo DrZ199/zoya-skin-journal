@@ -149,10 +149,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Grant, P. (2010). 'Spearmint herbal tea has significant anti-androgen effects in polycystic ovarian syndrome. A randomized controlled trial.' Phytotherapy Research, 24(2), 186-188.",
-    "2. Akdogan, M., et al. (2007). 'Effect of spearmint (Mentha spicata Labiatae) teas on androgen levels in women with hirsutism.' Phytotherapy Research, 21(5), 444-447.",
-    "3. Bayani, M., et al. (2017). 'Mentha spicata: A review on its phytochemical profile and pharmacological activities.' Journal of Pharmacy and Pharmacology, 69(11), 1411-1424.",
-    "4. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033."
+    "1. Grant, P. (2010). 'Spearmint herbal tea has significant anti-androgen effects in polycystic ovarian syndrome. A randomized controlled trial.' Phytotherapy Research, 24(2), 186-188 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Grant%2C%20P.%20(2010).%20Spearmint%20herbal%20tea%20has%20significant%20anti-androgen%20effects%20in%20polycystic%20ovarian%20syndrome.%20A%20randomized%20controlled%20trial.%20Phytotherapy%20Research%2C%2024(2)%2C%20186-188.",
+    "2. Akdogan, M., et al. (2007). 'Effect of spearmint (Mentha spicata Labiatae) teas on androgen levels in women with hirsutism.' Phytotherapy Research, 21(5), 444-447 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Akdogan%2C%20M.%2C%20et%20al.%20(2007).%20Effect%20of%20spearmint%20(Mentha%20spicata%20Labiatae)%20teas%20on%20androgen%20levels%20in%20women%20with%20hirsutism.%20Phytotherapy%20Research%2C%2021(5)%2C%20444-447.",
+    "3. Bayani, M., et al. (2017). 'Mentha spicata: A review on its phytochemical profile and pharmacological activities.' Journal of Pharmacy and Pharmacology, 69(11), 1411-1424 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Bayani%2C%20M.%2C%20et%20al.%20(2017).%20Mentha%20spicata%3A%20A%20review%20on%20its%20phytochemical%20profile%20and%20pharmacological%20activities.%20Journal%20of%20Pharmacy%20and%20Pharmacology%2C%2069(11)%2C%201411-1424.",
+    "4. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Zaenglein%2C%20A.%20L.%2C%20et%20al.%20(2024).%20Guidelines%20of%20care%20for%20the%20management%20of%20acne%20vulgaris.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2090(5)%2C%201006-1033."
   ]
 };
 

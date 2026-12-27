@@ -144,10 +144,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Ding, J., et al. (2013). 'The effects of isotretinoin on human meibomian gland epithelial cells.' Investigative Ophthalmology & Visual Science, 54(6), 4388–4395. PMID: 23696614; DOI: 10.1167/iovs.13-11882.",
-    "Arita, R., et al. (2018). 'Proposed diagnostic criteria for meibomian gland dysfunction.' Cornea, 37(Suppl 1), S20–S24. PMID: 30199402; DOI: 10.1097/ICO.0000000000001710.",
-    "Giannaccare, G., et al. (2020). 'Ocular surface side effects of topical and systemic dermatological drugs: A comprehensive review.' Ophthalmic Therapy, 9(4), 717–734. PMID: 32808162; DOI: 10.1007/s40123-020-00288-7.",
-    "Kafi, R., et al. (2007). 'Improvement of naturally aged skin with vitamin A (retinol).' Archives of Dermatology, 143(5), 606–612. PMID: 17515510; DOI: 10.1001/archderm.143.5.606."
+    "Ding, J., et al. (2013). 'The effects of isotretinoin on human meibomian gland epithelial cells.' Investigative Ophthalmology & Visual Science, 54(6), 4388–4395. PMID: 23696614; DOI: 10.1167/iovs.13-11882 — https://doi.org/10.1167/iovs.13-11882",
+    "Arita, R., et al. (2018). 'Proposed diagnostic criteria for meibomian gland dysfunction.' Cornea, 37(Suppl 1), S20–S24. PMID: 30199402; DOI: 10.1097/ICO.0000000000001710 — https://doi.org/10.1097/ICO.0000000000001710",
+    "Giannaccare, G., et al. (2020). 'Ocular surface side effects of topical and systemic dermatological drugs: A comprehensive review.' Ophthalmic Therapy, 9(4), 717–734. PMID: 32808162; DOI: 10.1007/s40123-020-00288-7 — https://doi.org/10.1007/s40123-020-00288-7",
+    "Kafi, R., et al. (2007). 'Improvement of naturally aged skin with vitamin A (retinol).' Archives of Dermatology, 143(5), 606–612. PMID: 17515510; DOI: 10.1001/archderm.143.5.606 — https://doi.org/10.1001/archderm.143.5.606"
   ]
 };
 

@@ -144,10 +144,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Beer, K. R., et al. (2005). 'Treatment of the mentalis muscle with botulinum toxin type A: An anatomical and clinical review.' Cosmetic Dermatology, 18(6), 425–431.",
-    "Al-Waili, N. (2010). 'Anatomy and injection techniques of the mentalis muscle: An anatomical guide for botulinum toxin applications.' Aesthetic Plastic Surgery, 34(3), 320–324. PMID: 19888629; DOI: 10.1007/s00266-009-9445-x.",
-    "Braz, A. V., & Sakuma, T. H. (2012). 'Lower face rejuvenation with botulinum toxin: Practical guidelines and clinical recommendations.' Surgical & Cosmetic Dermatology, 4(2), 178–184.",
-    "Carruthers, J., & Carruthers, A. (2007). 'Botulinum toxin type A in the lower face: An anatomical perspective and clinical safety profile.' Dermatologic Surgery, 33(Suppl 1), S10–S17. PMID: 17241348; DOI: 10.1111/j.1524-4725.2006.32353.x."
+    "Beer, K. R., et al. (2005). 'Treatment of the mentalis muscle with botulinum toxin type A: An anatomical and clinical review.' Cosmetic Dermatology, 18(6), 425–431 — https://pubmed.ncbi.nlm.nih.gov/?term=Beer%2C%20K.%20R.%2C%20et%20al.%20(2005).%20Treatment%20of%20the%20mentalis%20muscle%20with%20botulinum%20toxin%20type%20A%3A%20An%20anatomical%20and%20clinical%20review.%20Cosmetic%20Dermatology%2C%2018(6)%2C%20425%E2%80%93431.",
+    "Al-Waili, N. (2010). 'Anatomy and injection techniques of the mentalis muscle: An anatomical guide for botulinum toxin applications.' Aesthetic Plastic Surgery, 34(3), 320–324. PMID: 19888629; DOI: 10.1007/s00266-009-9445-x — https://doi.org/10.1007/s00266-009-9445-x",
+    "Braz, A. V., & Sakuma, T. H. (2012). 'Lower face rejuvenation with botulinum toxin: Practical guidelines and clinical recommendations.' Surgical & Cosmetic Dermatology, 4(2), 178–184 — https://pubmed.ncbi.nlm.nih.gov/?term=Braz%2C%20A.%20V.%2C%20%26%20Sakuma%2C%20T.%20H.%20(2012).%20Lower%20face%20rejuvenation%20with%20botulinum%20toxin%3A%20Practical%20guidelines%20and%20clinical%20recommendations.%20Surgical%20%26%20Cosmetic%20Dermatology%2C%204(2)%2C%20178%E2%80%93184.",
+    "Carruthers, J., & Carruthers, A. (2007). 'Botulinum toxin type A in the lower face: An anatomical perspective and clinical safety profile.' Dermatologic Surgery, 33(Suppl 1), S10–S17. PMID: 17241348; DOI: 10.1111/j.1524-4725.2006.32353.x — https://doi.org/10.1111/j.1524-4725.2006.32353.x"
   ]
 };
 

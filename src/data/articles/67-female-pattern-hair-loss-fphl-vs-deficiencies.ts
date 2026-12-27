@@ -153,10 +153,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Sinclair, R., et al. (2015). 'Female pattern hair loss: an update on diagnosis and treatment.' Journal of the European Academy of Dermatology and Venereology, 29(11), 2068-2076.",
-    "2. Trost, L. W., et al. (2006). 'The diagnosis and treatment of iron deficiency and its potential relationship to hair loss.' Journal of the American Academy of Dermatology, 54(5), 824-844.",
-    "3. van Zuuren, E. J., et al. (2016). 'Interventions for female pattern hair loss.' Cochrane Database of Systematic Reviews, (5), CD007628.",
-    "4. Zaenglein, A. L., et al. (2024). 'Management of Alopecia and Telogen Effluvium in Clinical Dermatology.' British Journal of Dermatology, 190(2), 178-189."
+    "1. Sinclair, R., et al. (2015). 'Female pattern hair loss: an update on diagnosis and treatment.' Journal of the European Academy of Dermatology and Venereology, 29(11), 2068-2076 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Sinclair%2C%20R.%2C%20et%20al.%20(2015).%20Female%20pattern%20hair%20loss%3A%20an%20update%20on%20diagnosis%20and%20treatment.%20Journal%20of%20the%20European%20Academy%20of%20Dermatology%20and%20Venereology%2C%2029(11)%2C%202068-2076.",
+    "2. Trost, L. W., et al. (2006). 'The diagnosis and treatment of iron deficiency and its potential relationship to hair loss.' Journal of the American Academy of Dermatology, 54(5), 824-844 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Trost%2C%20L.%20W.%2C%20et%20al.%20(2006).%20The%20diagnosis%20and%20treatment%20of%20iron%20deficiency%20and%20its%20potential%20relationship%20to%20hair%20loss.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2054(5)%2C%20824-844.",
+    "3. van Zuuren, E. J., et al. (2016). 'Interventions for female pattern hair loss.' Cochrane Database of Systematic Reviews, (5), CD007628 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20van%20Zuuren%2C%20E.%20J.%2C%20et%20al.%20(2016).%20Interventions%20for%20female%20pattern%20hair%20loss.%20Cochrane%20Database%20of%20Systematic%20Reviews%2C%20(5)%2C%20CD007628.",
+    "4. Zaenglein, A. L., et al. (2024). 'Management of Alopecia and Telogen Effluvium in Clinical Dermatology.' British Journal of Dermatology, 190(2), 178-189 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Zaenglein%2C%20A.%20L.%2C%20et%20al.%20(2024).%20Management%20of%20Alopecia%20and%20Telogen%20Effluvium%20in%20Clinical%20Dermatology.%20British%20Journal%20of%20Dermatology%2C%20190(2)%2C%20178-189."
   ]
 };
 

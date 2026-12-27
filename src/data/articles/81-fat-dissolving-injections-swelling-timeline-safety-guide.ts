@@ -152,10 +152,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Rotunda, A. M., et al. (2004). 'Detergent by default: How sodium deoxycholate was discovered to be the active constituent of phosphatidylcholine/deoxycholate lipolysis injections.' Dermatologic Surgery, 30(7), 1001–1008. PMID: 15209709; DOI: 10.1111/j.1524-4725.2004.30303.x.",
-    "Jones, D. H., et al. (2016). 'REFINE-1, a multicenter, randomized, double-blind, placebo-controlled, phase 3 trial with ATX-101, an injectable drug for submental fat reduction.' Dermatologic Surgery, 42(1), 38–49. PMID: 26716710; DOI: 10.1097/DSS.0000000000000578.",
-    "Dayan, S. H., et al. (2016). 'Safety and efficacy of ATX-101 (deoxycholic acid injection) for submental fat reduction: Results of a pooled analysis of 4 randomized, double-blind, placebo-controlled phase 3 studies.' Journal of the American Academy of Dermatology, 75(4), 739–747. PMID: 27543213; DOI: 10.1016/j.jaad.2016.05.029.",
-    "Shridharani, S. M. (2017). 'Early experience with ATX-101 (deoxycholic acid) for submental fat reduction: A single-center review of 100 consecutive cases.' Aesthetic Surgery Journal, 37(Suppl 1), S35–S44. PMID: 28549117; DOI: 10.1093/asj/sjw259."
+    "Rotunda, A. M., et al. (2004). 'Detergent by default: How sodium deoxycholate was discovered to be the active constituent of phosphatidylcholine/deoxycholate lipolysis injections.' Dermatologic Surgery, 30(7), 1001–1008. PMID: 15209709; DOI: 10.1111/j.1524-4725.2004.30303.x — https://doi.org/10.1111/j.1524-4725.2004.30303.x",
+    "Jones, D. H., et al. (2016). 'REFINE-1, a multicenter, randomized, double-blind, placebo-controlled, phase 3 trial with ATX-101, an injectable drug for submental fat reduction.' Dermatologic Surgery, 42(1), 38–49. PMID: 26716710; DOI: 10.1097/DSS.0000000000000578 — https://doi.org/10.1097/DSS.0000000000000578",
+    "Dayan, S. H., et al. (2016). 'Safety and efficacy of ATX-101 (deoxycholic acid injection) for submental fat reduction: Results of a pooled analysis of 4 randomized, double-blind, placebo-controlled phase 3 studies.' Journal of the American Academy of Dermatology, 75(4), 739–747. PMID: 27543213; DOI: 10.1016/j.jaad.2016.05.029 — https://doi.org/10.1016/j.jaad.2016.05.029",
+    "Shridharani, S. M. (2017). 'Early experience with ATX-101 (deoxycholic acid) for submental fat reduction: A single-center review of 100 consecutive cases.' Aesthetic Surgery Journal, 37(Suppl 1), S35–S44. PMID: 28549117; DOI: 10.1093/asj/sjw259 — https://doi.org/10.1093/asj/sjw259"
   ]
 };
 

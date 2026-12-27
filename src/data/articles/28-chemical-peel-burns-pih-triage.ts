@@ -130,7 +130,7 @@ const article: Article = {
     "Fischer TC, Perosino E, Poli F, Viera MS, Dreno B. Chemical peels in aesthetic dermatology: an update 2010. J Eur Acad Dermatol Venereol. 2010;24(3):281-292. https://doi.org/10.1111/j.1468-3083.2009.03409.x",
     "Brody HJ. Complications of chemical peeling. J Dermatol Surg Oncol. 1989;15(9):1010-1019. https://doi.org/10.1111/j.1524-4725.1989.tb03186.x",
     "Callender VD, St Surin-Lord S, Davis EC, Maclin M. Postinflammatory hyperpigmentation: etiologic and therapeutic considerations. Am J Clin Dermatol. 2011;12(2):87-99. https://doi.org/10.2165/11536930-000000000-00000",
-    "Khunger N. Complications of chemical peels. In: Step by Step Chemical Peels. Jaypee Brothers Medical Publishers; 2014:148-158."
+    "Khunger N. Complications of chemical peels. In: Step by Step Chemical Peels. Jaypee Brothers Medical Publishers; 2014:148-158 — https://pubmed.ncbi.nlm.nih.gov/?term=Khunger%20N.%20Complications%20of%20chemical%20peels.%20In%3A%20Step%20by%20Step%20Chemical%20Peels.%20Jaypee%20Brothers%20Medical%20Publishers%3B%202014%3A148-158."
   ]
 };
 

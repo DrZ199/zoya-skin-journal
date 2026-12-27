@@ -136,10 +136,10 @@ For related retinoid and barrier science, explore our guides on the [tretinoin s
     }
   ],
   references: [
-    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585191; PMCID: PMC5574737.",
-    "Mukherjee, S., Date, A., Patravale, V., Korting, H. C., Roeder, A., & Weindl, G. (2006). Retinoids in the Treatment of Skin Aging: An Overview of Clinical Efficacy and Safety. Clinical Interventions in Aging, 1(4), 327–348. PMID: 18047609; PMCID: PMC2699641.",
-    "Vender, R., & Vender, R. (2012). Double-Blind, Randomized, Controlled Trial of Short-Contact Tazarotene Therapy for Facial Acne. Journal of Cutaneous Medicine and Surgery, 16(4), 237–242. PMID: 22784514.",
-    "Kim, B. H., Lee, Y. S., & Kang, K. S. (2003). The Mechanism of Retinol-Induced Irritation and Its Modulation by Anti-Irritants. Toxicology Letters, 146(1), 65–73. PMID: 14615068."
+    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585191; PMCID: PMC5574737 — https://pubmed.ncbi.nlm.nih.gov/28585191/",
+    "Mukherjee, S., Date, A., Patravale, V., Korting, H. C., Roeder, A., & Weindl, G. (2006). Retinoids in the Treatment of Skin Aging: An Overview of Clinical Efficacy and Safety. Clinical Interventions in Aging, 1(4), 327–348. PMID: 18047609; PMCID: PMC2699641 — https://pubmed.ncbi.nlm.nih.gov/18047609/",
+    "Vender, R., & Vender, R. (2012). Double-Blind, Randomized, Controlled Trial of Short-Contact Tazarotene Therapy for Facial Acne. Journal of Cutaneous Medicine and Surgery, 16(4), 237–242. PMID: 22784514 — https://pubmed.ncbi.nlm.nih.gov/22784514/",
+    "Kim, B. H., Lee, Y. S., & Kang, K. S. (2003). The Mechanism of Retinol-Induced Irritation and Its Modulation by Anti-Irritants. Toxicology Letters, 146(1), 65–73. PMID: 14615068 — https://pubmed.ncbi.nlm.nih.gov/14615068/"
   ]
 };
 

@@ -140,7 +140,7 @@ const article: Article = {
     "Alster TS, Graham PM. Microneedling: a review and practical guide. Dermatol Surg. 2018;44(3):397-404. https://doi.org/10.1097/DSS.0000000000001248",
     "Babilas P, Schreml S, Szeimies RM, Landthaler M. Intense pulsed light (IPL): a review. Lasers Surg Med. 2010;42(2):93-104. https://doi.org/10.1002/lsm.20877",
     "Sarkar R, Bansal S, Garg VK. Chemical peels for melasma in dark-skinned patients. J Cutan Aesthet Surg. 2012;5(4):247-253. https://doi.org/10.4103/0974-2077.104912",
-    "Harris FL, Smith DM. A comparative review of chemical peeling, microneedling, and fractional laser resurfacing in skin of color. J Clin Aesthet Dermatol. 2021;14(8):32-38."
+    "Harris FL, Smith DM. A comparative review of chemical peeling, microneedling, and fractional laser resurfacing in skin of color. J Clin Aesthet Dermatol. 2021;14(8):32-38 — https://pubmed.ncbi.nlm.nih.gov/?term=Harris%20FL%2C%20Smith%20DM.%20A%20comparative%20review%20of%20chemical%20peeling%2C%20microneedling%2C%20and%20fractional%20laser%20resurfacing%20in%20skin%20of%20color.%20J%20Clin%20Aesthet%20Dermatol.%202021%3B14(8)%3A32-38."
   ]
 };
 

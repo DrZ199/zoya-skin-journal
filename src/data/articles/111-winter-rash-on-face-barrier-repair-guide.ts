@@ -126,10 +126,10 @@ For comprehensive active management and barrier healing protocols, read our deta
     }
   ],
   references: [
-    "Elias, P. M. (2005). Stratum Corneum Defensive Functions: An Integrated View. Journal of Investigative Dermatology, 125(2), 183–200. PMID: 16098026; DOI: 10.1111/j.0022-202X.2005.23668.x.",
-    "Ghadially, R., Brown, B. E., Sequeira-Martin, S. M., Feingold, K. R., & Elias, P. M. (1995). The Aged Epidermal Permeability Barrier: Structural, Functional, and Lipid Biochemical Abnormalities in Humans and a Senescent Murine Model. Journal of Clinical Investigation, 95(5), 2281–2290. PMID: 7738193.",
-    "Rawlings, A. V., & Harding, C. R. (2004). Moisturization and Skin Barrier Function. Dermatologic Therapy, 17(Suppl 1), 43–48. PMID: 14728698.",
-    "Engebretsen, K. A., Johansen, J. D., Kezic, S., Linneberg, A., & Thyssen, J. P. (2016). The Effect of Environmental Humidity and Temperature on Skin Barrier Function and Dermatitis. Journal of the European Academy of Dermatology and Venereology, 30(2), 223–249. PMID: 26449379."
+    "Elias, P. M. (2005). Stratum Corneum Defensive Functions: An Integrated View. Journal of Investigative Dermatology, 125(2), 183–200. PMID: 16098026; DOI: 10.1111/j.0022-202X.2005.23668.x — https://doi.org/10.1111/j.0022-202X.2005.23668.x",
+    "Ghadially, R., Brown, B. E., Sequeira-Martin, S. M., Feingold, K. R., & Elias, P. M. (1995). The Aged Epidermal Permeability Barrier: Structural, Functional, and Lipid Biochemical Abnormalities in Humans and a Senescent Murine Model. Journal of Clinical Investigation, 95(5), 2281–2290. PMID: 7738193 — https://pubmed.ncbi.nlm.nih.gov/7738193/",
+    "Rawlings, A. V., & Harding, C. R. (2004). Moisturization and Skin Barrier Function. Dermatologic Therapy, 17(Suppl 1), 43–48. PMID: 14728698 — https://pubmed.ncbi.nlm.nih.gov/14728698/",
+    "Engebretsen, K. A., Johansen, J. D., Kezic, S., Linneberg, A., & Thyssen, J. P. (2016). The Effect of Environmental Humidity and Temperature on Skin Barrier Function and Dermatitis. Journal of the European Academy of Dermatology and Venereology, 30(2), 223–249. PMID: 26449379 — https://pubmed.ncbi.nlm.nih.gov/26449379/"
   ]
 };
 

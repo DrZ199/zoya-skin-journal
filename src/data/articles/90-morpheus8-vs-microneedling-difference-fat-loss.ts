@@ -180,10 +180,10 @@ With Morpheus8, however, two technical vulnerabilities exist:
     }
   ],
   references: [
-    "Dayan, E., Chia, C., Burns, A. J., & Theodorou, S. (2019). Adjustable Depth Fractional Radiofrequency Combined With Bipolar Radiofrequency: A Minimally Invasive Combination Treatment for Skin Laxity. Aesthetic Surgery Journal, 39(Suppl_3), S112–S119. PMID: 30869752; DOI: 10.1093/asj/sjz055.",
-    "Alster, T. S., & Graham, P. M. (2018). Microneedling: A Review and Practical Guide. Dermatologic Surgery, 44(3), 397–404. PMID: 29194159; DOI: 10.1097/DSS.0000000000001411.",
-    "Weiner, S. F. (2019). Radiofrequency Microneedling: Overview of Technology, Advantages, and Applications. Facial Plastic Surgery Clinics of North America, 27(3), 291–303. PMID: 31280842; DOI: 10.1016/j.fsc.2019.03.002.",
-    "Tan, M. G., Sheehan, C., & Rao, B. (2021). A Systematic Review of Fractional Radiofrequency for the Treatment of Facial Skin Laxity and Rhytids. Journal of Clinical and Aesthetic Dermatology, 14(11), 32–38. PMID: 34980968; PMCID: PMC8675344."
+    "Dayan, E., Chia, C., Burns, A. J., & Theodorou, S. (2019). Adjustable Depth Fractional Radiofrequency Combined With Bipolar Radiofrequency: A Minimally Invasive Combination Treatment for Skin Laxity. Aesthetic Surgery Journal, 39(Suppl_3), S112–S119. PMID: 30869752; DOI: 10.1093/asj/sjz055 — https://doi.org/10.1093/asj/sjz055",
+    "Alster, T. S., & Graham, P. M. (2018). Microneedling: A Review and Practical Guide. Dermatologic Surgery, 44(3), 397–404. PMID: 29194159; DOI: 10.1097/DSS.0000000000001411 — https://doi.org/10.1097/DSS.0000000000001411",
+    "Weiner, S. F. (2019). Radiofrequency Microneedling: Overview of Technology, Advantages, and Applications. Facial Plastic Surgery Clinics of North America, 27(3), 291–303. PMID: 31280842; DOI: 10.1016/j.fsc.2019.03.002 — https://doi.org/10.1016/j.fsc.2019.03.002",
+    "Tan, M. G., Sheehan, C., & Rao, B. (2021). A Systematic Review of Fractional Radiofrequency for the Treatment of Facial Skin Laxity and Rhytids. Journal of Clinical and Aesthetic Dermatology, 14(11), 32–38. PMID: 34980968; PMCID: PMC8675344 — https://pubmed.ncbi.nlm.nih.gov/34980968/"
   ]
 };
 

@@ -178,10 +178,10 @@ To combine winter lasers harmoniously with gentle in-clinic priming, explore our
     },
   ],
   references: [
-    "Anderson RR, Parrish JA. (1983). Selective photothermolysis: Precise microsurgery by selective absorption of pulsed radiation. Science. PMID: 6836297 | DOI: 10.1126/science.6836297.",
-    "Preissig J, Hamilton K, Markus R. (2012). Current laser resurfacing technologies: A review that delves beneath the surface. Seminars in Plastic Surgery. PMCID: PMC2884835.",
-    "Alexis AF. (2013). Lasers and light-based therapies in ethnic skin: Treatment options and recommendations for Fitzpatrick skin types V and VI. British Journal of Dermatology. PMID: 24102344 | DOI: 10.1111/bjd.12526.",
-    "Grimes PE, Callender VD. (2006). Tazarotene cream for postinflammatory hyperpigmentation and acne vulgaris in darker skin: A double-blind, randomized, vehicle-controlled study. Cutis. PMID: 16566290."
+    "Anderson RR, Parrish JA. (1983). Selective photothermolysis: Precise microsurgery by selective absorption of pulsed radiation. Science. PMID: 6836297 | DOI: 10.1126/science.6836297 — https://doi.org/10.1126/science.6836297",
+    "Preissig J, Hamilton K, Markus R. (2012). Current laser resurfacing technologies: A review that delves beneath the surface. Seminars in Plastic Surgery. PMCID: PMC2884835 — https://pubmed.ncbi.nlm.nih.gov/?term=Preissig%20J%2C%20Hamilton%20K%2C%20Markus%20R.%20(2012).%20Current%20laser%20resurfacing%20technologies%3A%20A%20review%20that%20delves%20beneath%20the%20surface.%20Seminars%20in%20Plastic%20Surgery.%20PMCID%3A%20PMC2884835.",
+    "Alexis AF. (2013). Lasers and light-based therapies in ethnic skin: Treatment options and recommendations for Fitzpatrick skin types V and VI. British Journal of Dermatology. PMID: 24102344 | DOI: 10.1111/bjd.12526 — https://doi.org/10.1111/bjd.12526",
+    "Grimes PE, Callender VD. (2006). Tazarotene cream for postinflammatory hyperpigmentation and acne vulgaris in darker skin: A double-blind, randomized, vehicle-controlled study. Cutis. PMID: 16566290 — https://pubmed.ncbi.nlm.nih.gov/16566290/"
   ],
 };
 

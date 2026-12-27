@@ -123,11 +123,11 @@ const article: Article = {
     }
   ],
   references: [
-    "Ishack S, Lipner SR. Exogenous ochronosis associated with hydroquinone: a systematic review. PMID: 34486734.",
-    "1. Kramer, K. E., Lopez, A., & Sanchez, M. (2018). 'Exogenous Ochronosis: A Comprehensive Review of Pathogenesis, Clinical Presentation, and Treatment Options.' Journal of Clinical and Aesthetic Dermatology, 11(8), 31-39.",
-    "2. Simmons, B. J., Griffith, R. D., Bray, F. N., & Falto-Aizpurua, L. A. (2015). 'Exogenous ochronosis: a review.' Journal of the European Academy of Dermatology and Venereology, 29(11), 2091-2104.",
-    "3. Charlín, R., Barcaui, C. B., Kac, B. K., et al. (2008). 'Hydroquinone-induced exogenous ochronosis: a dermatoscopic approach.' Journal of the American Academy of Dermatology, 59(5), S105-S107.",
-    "4. Dlova, N. C., Hamed, S. H., Tsoka-Gwegweni, J., & Grobler, A. (2015). 'Skin lightening practices: an epidemiological study of South African women of African and Indian origin.' PLoS ONE, 10(7), e0133554."
+    "Ishack S, Lipner SR. Exogenous ochronosis associated with hydroquinone: a systematic review. PMID: 34486734 — https://pubmed.ncbi.nlm.nih.gov/34486734/",
+    "1. Kramer, K. E., Lopez, A., & Sanchez, M. (2018). 'Exogenous Ochronosis: A Comprehensive Review of Pathogenesis, Clinical Presentation, and Treatment Options.' Journal of Clinical and Aesthetic Dermatology, 11(8), 31-39 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Kramer%2C%20K.%20E.%2C%20Lopez%2C%20A.%2C%20%26%20Sanchez%2C%20M.%20(2018).%20Exogenous%20Ochronosis%3A%20A%20Comprehensive%20Review%20of%20Pathogenesis%2C%20Clinical%20Presentation%2C%20and%20Treatment%20Options.%20Journal%20of%20Clinical%20and%20Aesthetic%20Dermato",
+    "2. Simmons, B. J., Griffith, R. D., Bray, F. N., & Falto-Aizpurua, L. A. (2015). 'Exogenous ochronosis: a review.' Journal of the European Academy of Dermatology and Venereology, 29(11), 2091-2104 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Simmons%2C%20B.%20J.%2C%20Griffith%2C%20R.%20D.%2C%20Bray%2C%20F.%20N.%2C%20%26%20Falto-Aizpurua%2C%20L.%20A.%20(2015).%20Exogenous%20ochronosis%3A%20a%20review.%20Journal%20of%20the%20European%20Academy%20of%20Dermatology%20and%20Venereology%2C%2029(11)%2C%202091-2104.",
+    "3. Charlín, R., Barcaui, C. B., Kac, B. K., et al. (2008). 'Hydroquinone-induced exogenous ochronosis: a dermatoscopic approach.' Journal of the American Academy of Dermatology, 59(5), S105-S107 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Charl%C3%ADn%2C%20R.%2C%20Barcaui%2C%20C.%20B.%2C%20Kac%2C%20B.%20K.%2C%20et%20al.%20(2008).%20Hydroquinone-induced%20exogenous%20ochronosis%3A%20a%20dermatoscopic%20approach.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2059(5)%2C%20S105-S107.",
+    "4. Dlova, N. C., Hamed, S. H., Tsoka-Gwegweni, J., & Grobler, A. (2015). 'Skin lightening practices: an epidemiological study of South African women of African and Indian origin.' PLoS ONE, 10(7), e0133554 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Dlova%2C%20N.%20C.%2C%20Hamed%2C%20S.%20H.%2C%20Tsoka-Gwegweni%2C%20J.%2C%20%26%20Grobler%2C%20A.%20(2015).%20Skin%20lightening%20practices%3A%20an%20epidemiological%20study%20of%20South%20African%20women%20of%20African%20and%20Indian%20origin.%20PLoS%20ONE%2C%2010(7)%2C%20e0133"
   ]
 };
 

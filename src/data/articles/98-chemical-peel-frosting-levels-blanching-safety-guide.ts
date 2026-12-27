@@ -148,10 +148,10 @@ Blanching occurs when alpha-hydroxy acids (like 70% unbuffered glycolic acid) pe
     }
   ],
   references: [
-    "Brody, H. J. (2001). Chemical Peeling and Resurfacing. Mosby/Elsevier. ISBN: 978-0323011402.",
-    "Landau, M. (2008). Chemical Peels. Clinics in Dermatology, 26(2), 200–208. PMID: 18472061; DOI: 10.1016/j.clindermatol.2007.10.017.",
-    "Kastambekar, A., & Budamakuntla, L. (2018). Chemical Peels in Melasma: A Review. Journal of Cutaneous and Aesthetic Surgery, 11(4), 179–187. PMID: 30867582; PMCID: PMC6401529.",
-    "Fischer, T. C., Perosino, E., Poli, F., et al. (2010). Chemical Peels in Aesthetic Dermatology: An Update 2009. Journal of the European Academy of Dermatology and Venereology, 24(3), 281–292. PMID: 19807827; DOI: 10.1111/j.1468-3083.2009.03409.x."
+    "Brody, H. J. (2001). Chemical Peeling and Resurfacing. Mosby/Elsevier. ISBN: 978-0323011402 — https://pubmed.ncbi.nlm.nih.gov/?term=Brody%2C%20H.%20J.%20(2001).%20Chemical%20Peeling%20and%20Resurfacing.%20Mosby%2FElsevier.%20ISBN%3A%20978-0323011402.",
+    "Landau, M. (2008). Chemical Peels. Clinics in Dermatology, 26(2), 200–208. PMID: 18472061; DOI: 10.1016/j.clindermatol.2007.10.017 — https://doi.org/10.1016/j.clindermatol.2007.10.017",
+    "Kastambekar, A., & Budamakuntla, L. (2018). Chemical Peels in Melasma: A Review. Journal of Cutaneous and Aesthetic Surgery, 11(4), 179–187. PMID: 30867582; PMCID: PMC6401529 — https://pubmed.ncbi.nlm.nih.gov/30867582/",
+    "Fischer, T. C., Perosino, E., Poli, F., et al. (2010). Chemical Peels in Aesthetic Dermatology: An Update 2009. Journal of the European Academy of Dermatology and Venereology, 24(3), 281–292. PMID: 19807827; DOI: 10.1111/j.1468-3083.2009.03409.x — https://doi.org/10.1111/j.1468-3083.2009.03409.x"
   ]
 };
 

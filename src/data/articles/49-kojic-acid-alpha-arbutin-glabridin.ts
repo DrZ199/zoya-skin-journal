@@ -120,11 +120,11 @@ const article: Article = {
     }
   ],
   references: [
-    "Split-face randomized pilot study of topical alpha-arbutin and kojic acid versus triple combination cream for melasma. PMID: 39555866.",
-    "1. Saeedi, M., Eslamifar, M., & Khezri, K. (2019). 'Kojic acid applications in cosmetic and pharmaceutical preparations.' Biomedicine & Pharmacotherapy, 110, 582-593.",
-    "2. Boo, Y. C. (2021). 'Arbutin as a Skin Depigmenting Agent: Systematic Review of Evidence from In Vitro, In Vivo and Clinical Studies.' International Journal of Molecular Sciences, 22(18), 9870.",
-    "3. Yokota, T., Nishio, H., Kubota, Y., & Mizoguchi, M. (1998). 'The inhibitory effect of glabridin from licorice extracts on melanogenesis and inflammation.' Pigment Cell Research, 11(6), 355-361.",
-    "4. Sarkar, R., Arora, P., & Garg, K. V. (2013). 'Cosmeceuticals for Hyperpigmentation: What is Available?' Journal of Cutaneous and Aesthetic Surgery, 6(1), 4-11."
+    "Split-face randomized pilot study of topical alpha-arbutin and kojic acid versus triple combination cream for melasma. PMID: 39555866 — https://pubmed.ncbi.nlm.nih.gov/39555866/",
+    "1. Saeedi, M., Eslamifar, M., & Khezri, K. (2019). 'Kojic acid applications in cosmetic and pharmaceutical preparations.' Biomedicine & Pharmacotherapy, 110, 582-593 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Saeedi%2C%20M.%2C%20Eslamifar%2C%20M.%2C%20%26%20Khezri%2C%20K.%20(2019).%20Kojic%20acid%20applications%20in%20cosmetic%20and%20pharmaceutical%20preparations.%20Biomedicine%20%26%20Pharmacotherapy%2C%20110%2C%20582-593.",
+    "2. Boo, Y. C. (2021). 'Arbutin as a Skin Depigmenting Agent: Systematic Review of Evidence from In Vitro, In Vivo and Clinical Studies.' International Journal of Molecular Sciences, 22(18), 9870 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Boo%2C%20Y.%20C.%20(2021).%20Arbutin%20as%20a%20Skin%20Depigmenting%20Agent%3A%20Systematic%20Review%20of%20Evidence%20from%20In%20Vitro%2C%20In%20Vivo%20and%20Clinical%20Studies.%20International%20Journal%20of%20Molecular%20Sciences%2C%2022(18)%2C%209870.",
+    "3. Yokota, T., Nishio, H., Kubota, Y., & Mizoguchi, M. (1998). 'The inhibitory effect of glabridin from licorice extracts on melanogenesis and inflammation.' Pigment Cell Research, 11(6), 355-361 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Yokota%2C%20T.%2C%20Nishio%2C%20H.%2C%20Kubota%2C%20Y.%2C%20%26%20Mizoguchi%2C%20M.%20(1998).%20The%20inhibitory%20effect%20of%20glabridin%20from%20licorice%20extracts%20on%20melanogenesis%20and%20inflammation.%20Pigment%20Cell%20Research%2C%2011(6)%2C%20355-361.",
+    "4. Sarkar, R., Arora, P., & Garg, K. V. (2013). 'Cosmeceuticals for Hyperpigmentation: What is Available?' Journal of Cutaneous and Aesthetic Surgery, 6(1), 4-11 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Sarkar%2C%20R.%2C%20Arora%2C%20P.%2C%20%26%20Garg%2C%20K.%20V.%20(2013).%20Cosmeceuticals%20for%20Hyperpigmentation%3A%20What%20is%20Available%3F%20Journal%20of%20Cutaneous%20and%20Aesthetic%20Surgery%2C%206(1)%2C%204-11."
   ]
 };
 

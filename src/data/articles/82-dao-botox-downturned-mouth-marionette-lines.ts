@@ -142,10 +142,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Choi, Y. J., et al. (2014). 'Anatomy of the depressor anguli oris muscle for botulinum toxin injection.' Dermatologic Surgery, 40(10), 1107–1112. PMID: 25192176; DOI: 10.1097/DSS.0000000000000128.",
-    "Almeida, A. R., et al. (2013). 'Botulinum toxin type A in the treatment of the lower face: a prospective, randomized study.' Dermatologic Surgery, 39(1 Pt 2), 125–133. PMID: 23216892; DOI: 10.1111/dsu.12028.",
-    "Carruthers, J., & Carruthers, A. (2007). 'Botulinum toxin A in the mid and lower face and neck.' Dermatologic Clinics, 25(3), 381–391. PMID: 17658210; DOI: 10.1016/j.det.2007.04.004.",
-    "Braz, A. V., & Sakuma, T. H. (2010). 'Lower face rejuvenation with botulinum toxin.' Surgical & Cosmetic Dermatology, 2(4), 282–288."
+    "Choi, Y. J., et al. (2014). 'Anatomy of the depressor anguli oris muscle for botulinum toxin injection.' Dermatologic Surgery, 40(10), 1107–1112. PMID: 25192176; DOI: 10.1097/DSS.0000000000000128 — https://doi.org/10.1097/DSS.0000000000000128",
+    "Almeida, A. R., et al. (2013). 'Botulinum toxin type A in the treatment of the lower face: a prospective, randomized study.' Dermatologic Surgery, 39(1 Pt 2), 125–133. PMID: 23216892; DOI: 10.1111/dsu.12028 — https://doi.org/10.1111/dsu.12028",
+    "Carruthers, J., & Carruthers, A. (2007). 'Botulinum toxin A in the mid and lower face and neck.' Dermatologic Clinics, 25(3), 381–391. PMID: 17658210; DOI: 10.1016/j.det.2007.04.004 — https://doi.org/10.1016/j.det.2007.04.004",
+    "Braz, A. V., & Sakuma, T. H. (2010). 'Lower face rejuvenation with botulinum toxin.' Surgical & Cosmetic Dermatology, 2(4), 282–288 — https://pubmed.ncbi.nlm.nih.gov/?term=Braz%2C%20A.%20V.%2C%20%26%20Sakuma%2C%20T.%20H.%20(2010).%20Lower%20face%20rejuvenation%20with%20botulinum%20toxin.%20Surgical%20%26%20Cosmetic%20Dermatology%2C%202(4)%2C%20282%E2%80%93288."
   ]
 };
 

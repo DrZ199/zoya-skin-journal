@@ -124,10 +124,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Higgins, S. P., Freemark, M., & Prose, N. S. (2008). 'Acanthosis nigricans: a practical approach to evaluation and management.' Dermatology Online Journal, 14(9), 2.",
-    "2. Cho, S. B., Zheng, Z., & Oh, S. H. (2010). 'Friction melanosis: clinical features and treatment with 1,064-nm Q-switched Nd:YAG laser.' Dermatologic Surgery, 36(8), 1272-1278.",
-    "3. Berk, D. R. (2012). 'Terra firma-forme dermatosis: a review of 79 patients.' Pediatric Dermatology, 29(4), 460-463.",
-    "4. Osmundsen, P. E. (1970). 'Pigmented contact dermatitis.' British Journal of Dermatology, 83(2), 296-301."
+    "1. Higgins, S. P., Freemark, M., & Prose, N. S. (2008). 'Acanthosis nigricans: a practical approach to evaluation and management.' Dermatology Online Journal, 14(9), 2 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Higgins%2C%20S.%20P.%2C%20Freemark%2C%20M.%2C%20%26%20Prose%2C%20N.%20S.%20(2008).%20Acanthosis%20nigricans%3A%20a%20practical%20approach%20to%20evaluation%20and%20management.%20Dermatology%20Online%20Journal%2C%2014(9)%2C%202.",
+    "2. Cho, S. B., Zheng, Z., & Oh, S. H. (2010). 'Friction melanosis: clinical features and treatment with 1,064-nm Q-switched Nd:YAG laser.' Dermatologic Surgery, 36(8), 1272-1278 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Cho%2C%20S.%20B.%2C%20Zheng%2C%20Z.%2C%20%26%20Oh%2C%20S.%20H.%20(2010).%20Friction%20melanosis%3A%20clinical%20features%20and%20treatment%20with%201%2C064-nm%20Q-switched%20Nd%3AYAG%20laser.%20Dermatologic%20Surgery%2C%2036(8)%2C%201272-1278.",
+    "3. Berk, D. R. (2012). 'Terra firma-forme dermatosis: a review of 79 patients.' Pediatric Dermatology, 29(4), 460-463 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Berk%2C%20D.%20R.%20(2012).%20Terra%20firma-forme%20dermatosis%3A%20a%20review%20of%2079%20patients.%20Pediatric%20Dermatology%2C%2029(4)%2C%20460-463.",
+    "4. Osmundsen, P. E. (1970). 'Pigmented contact dermatitis.' British Journal of Dermatology, 83(2), 296-301 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Osmundsen%2C%20P.%20E.%20(1970).%20Pigmented%20contact%20dermatitis.%20British%20Journal%20of%20Dermatology%2C%2083(2)%2C%20296-301."
   ]
 };
 

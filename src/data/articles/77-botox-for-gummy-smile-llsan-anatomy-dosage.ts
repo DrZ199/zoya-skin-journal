@@ -157,10 +157,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Hwang, W. S., et al. (2014). 'Surface anatomy of the lip elevator muscles for the treatment of gummy smile using botulinum toxin.' The Angle Orthodontist, 84(1), 70–74. PMID: 23805820; DOI: 10.2319/022813-170.1.",
-    "Mazzuco, R., & Hexsel, D. (2010). 'Gummy smile and botulinum toxin: A new approach based on the gingival exposure area.' Journal of the American Academy of Dermatology, 63(6), 1042–1051. PMID: 20864216; DOI: 10.1016/j.jaad.2010.02.053.",
-    "Polo, M. (2005). 'Botulinum toxin type A in the treatment of excessive gingival display.' American Journal of Orthodontics and Dentofacial Orthopedics, 127(2), 214–218. PMID: 15750541; DOI: 10.1016/j.ajodo.2004.09.013.",
-    "Dinker, S., et al. (2014). 'Botulinum toxin type A for the treatment of excessive gingival display: a systematic review.' Journal of Clinical and Diagnostic Research, 8(10), ZE11–ZE14. PMID: 25478465; PMCID: PMC4253488."
+    "Hwang, W. S., et al. (2014). 'Surface anatomy of the lip elevator muscles for the treatment of gummy smile using botulinum toxin.' The Angle Orthodontist, 84(1), 70–74. PMID: 23805820; DOI: 10.2319/022813-170.1 — https://doi.org/10.2319/022813-170.1",
+    "Mazzuco, R., & Hexsel, D. (2010). 'Gummy smile and botulinum toxin: A new approach based on the gingival exposure area.' Journal of the American Academy of Dermatology, 63(6), 1042–1051. PMID: 20864216; DOI: 10.1016/j.jaad.2010.02.053 — https://doi.org/10.1016/j.jaad.2010.02.053",
+    "Polo, M. (2005). 'Botulinum toxin type A in the treatment of excessive gingival display.' American Journal of Orthodontics and Dentofacial Orthopedics, 127(2), 214–218. PMID: 15750541; DOI: 10.1016/j.ajodo.2004.09.013 — https://doi.org/10.1016/j.ajodo.2004.09.013",
+    "Dinker, S., et al. (2014). 'Botulinum toxin type A for the treatment of excessive gingival display: a systematic review.' Journal of Clinical and Diagnostic Research, 8(10), ZE11–ZE14. PMID: 25478465; PMCID: PMC4253488 — https://pubmed.ncbi.nlm.nih.gov/25478465/"
   ]
 };
 

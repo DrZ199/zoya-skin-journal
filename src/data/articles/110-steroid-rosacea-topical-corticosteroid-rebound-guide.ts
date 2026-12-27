@@ -122,10 +122,10 @@ For related barrier and prescription-active guidance, read our guides to [topica
     }
   ],
   references: [
-    "Coondoo, A., Phiske, M., Verma, S., & Lahiri, K. (2014). Adverse Effects of Topical Corticosteroids: An Overview. Indian Dermatology Online Journal, 5(4), 416–425. PMID: 25396122; PMCID: PMC4228634.",
-    "Hajar, T., Leshem, Y. A., Hanifin, J. M., et al. (2015). A Systematic Review of Topical Corticosteroid Withdrawal ('Steroid Addiction') in Patients with Atopic Dermatitis and Other Dermatoses. Journal of the American Academy of Dermatology, 72(3), 541–549. PMID: 25592622; DOI: 10.1016/j.jaad.2014.11.024.",
-    "Luu, M., & Nedorost, S. (2018). Steroid Rosacea and Perioral Dermatitis: Recognition and Management. Dermatologic Clinics, 36(2), 111–117. PMID: 29499794.",
-    "Rathi, S. K., & D'Souza, P. (2012). Rational and Ethical Use of Topical Corticosteroids Based on Safety and Efficacy. Indian Journal of Dermatology, 57(4), 251–259. PMID: 22837556; PMCID: PMC3401837."
+    "Coondoo, A., Phiske, M., Verma, S., & Lahiri, K. (2014). Adverse Effects of Topical Corticosteroids: An Overview. Indian Dermatology Online Journal, 5(4), 416–425. PMID: 25396122; PMCID: PMC4228634 — https://pubmed.ncbi.nlm.nih.gov/25396122/",
+    "Hajar, T., Leshem, Y. A., Hanifin, J. M., et al. (2015). A Systematic Review of Topical Corticosteroid Withdrawal ('Steroid Addiction') in Patients with Atopic Dermatitis and Other Dermatoses. Journal of the American Academy of Dermatology, 72(3), 541–549. PMID: 25592622; DOI: 10.1016/j.jaad.2014.11.024 — https://doi.org/10.1016/j.jaad.2014.11.024",
+    "Luu, M., & Nedorost, S. (2018). Steroid Rosacea and Perioral Dermatitis: Recognition and Management. Dermatologic Clinics, 36(2), 111–117. PMID: 29499794 — https://pubmed.ncbi.nlm.nih.gov/29499794/",
+    "Rathi, S. K., & D'Souza, P. (2012). Rational and Ethical Use of Topical Corticosteroids Based on Safety and Efficacy. Indian Journal of Dermatology, 57(4), 251–259. PMID: 22837556; PMCID: PMC3401837 — https://pubmed.ncbi.nlm.nih.gov/22837556/"
   ]
 };
 

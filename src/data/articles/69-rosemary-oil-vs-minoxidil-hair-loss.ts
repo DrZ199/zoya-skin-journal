@@ -145,10 +145,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Panahi, Y., et al. (2015). 'Rosemary oil vs minoxidil 2% for the treatment of androgenetic alopecia: a randomized comparative trial.' Skinmed, 13(1), 15-21.",
-    "2. Olsen, E. A., et al. (2002). 'A randomized clinical trial of 5% topical minoxidil versus 2% topical minoxidil and placebo in the treatment of androgenetic alopecia in men.' Journal of the American Academy of Dermatology, 47(3), 377-385.",
-    "3. Murata, K., et al. (2013). 'Promotion of hair growth by Rosmarinus officinalis leaf extract.' Phytotherapy Research, 27(2), 212-217.",
-    "4. Jimenez-Cauhe, J., et al. (2020). 'Effectiveness and safety of low-dose oral minoxidil in male androgenetic alopecia.' Journal of the American Academy of Dermatology, 83(1), 262-263."
+    "1. Panahi, Y., et al. (2015). 'Rosemary oil vs minoxidil 2% for the treatment of androgenetic alopecia: a randomized comparative trial.' Skinmed, 13(1), 15-21 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Panahi%2C%20Y.%2C%20et%20al.%20(2015).%20Rosemary%20oil%20vs%20minoxidil%202%25%20for%20the%20treatment%20of%20androgenetic%20alopecia%3A%20a%20randomized%20comparative%20trial.%20Skinmed%2C%2013(1)%2C%2015-21.",
+    "2. Olsen, E. A., et al. (2002). 'A randomized clinical trial of 5% topical minoxidil versus 2% topical minoxidil and placebo in the treatment of androgenetic alopecia in men.' Journal of the American Academy of Dermatology, 47(3), 377-385 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Olsen%2C%20E.%20A.%2C%20et%20al.%20(2002).%20A%20randomized%20clinical%20trial%20of%205%25%20topical%20minoxidil%20versus%202%25%20topical%20minoxidil%20and%20placebo%20in%20the%20treatment%20of%20androgenetic%20alopecia%20in%20men.%20Journal%20of%20the%20American%20Ac",
+    "3. Murata, K., et al. (2013). 'Promotion of hair growth by Rosmarinus officinalis leaf extract.' Phytotherapy Research, 27(2), 212-217 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Murata%2C%20K.%2C%20et%20al.%20(2013).%20Promotion%20of%20hair%20growth%20by%20Rosmarinus%20officinalis%20leaf%20extract.%20Phytotherapy%20Research%2C%2027(2)%2C%20212-217.",
+    "4. Jimenez-Cauhe, J., et al. (2020). 'Effectiveness and safety of low-dose oral minoxidil in male androgenetic alopecia.' Journal of the American Academy of Dermatology, 83(1), 262-263 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Jimenez-Cauhe%2C%20J.%2C%20et%20al.%20(2020).%20Effectiveness%20and%20safety%20of%20low-dose%20oral%20minoxidil%20in%20male%20androgenetic%20alopecia.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2083(1)%2C%20262-263."
   ]
 };
 

@@ -162,10 +162,10 @@ If chronic winter scalp scaling is paired with severe diffuse shedding or patchy
     },
   ],
   references: [
-    "Borda LJ, Wikramanayake TC. (2015). Seborrheic dermatitis and dandruff: A comprehensive review. Journal of Clinical and Investigative Dermatology. PMID: 27148560 | PMCID: PMC4852869.",
-    "Celleno L, Tamburi F, Falcone M, et al. (2022). The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp. Clinical, Cosmetic and Investigational Dermatology. PMID: 36387960 | DOI: 10.2147/CCID.S377718.",
-    "Schwartz JR, Messenger AG, Tosti A, et al. (2013). A comprehensive pathophysiology of dandruff and seborrheic dermatitis – Towards a more precise definition of scalp health. Acta Dermato-Venereologica. PMID: 22990683 | DOI: 10.2340/00015555-1416.",
-    "Dawson TL Jr. (2007). Malassezia globosa and restricta: Breakthrough understanding of the etiology and treatment of dandruff and seborrheic dermatitis through whole-genome analysis. Journal of Investigative Dermatology Symposium Proceedings. PMID: 18004291 | DOI: 10.1038/sj.jidsymp.5650049."
+    "Borda LJ, Wikramanayake TC. (2015). Seborrheic dermatitis and dandruff: A comprehensive review. Journal of Clinical and Investigative Dermatology. PMID: 27148560 | PMCID: PMC4852869 — https://pubmed.ncbi.nlm.nih.gov/27148560/",
+    "Celleno L, Tamburi F, Falcone M, et al. (2022). The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp. Clinical, Cosmetic and Investigational Dermatology. PMID: 36387960 | DOI: 10.2147/CCID.S377718 — https://doi.org/10.2147/CCID.S377718",
+    "Schwartz JR, Messenger AG, Tosti A, et al. (2013). A comprehensive pathophysiology of dandruff and seborrheic dermatitis – Towards a more precise definition of scalp health. Acta Dermato-Venereologica. PMID: 22990683 | DOI: 10.2340/00015555-1416 — https://doi.org/10.2340/00015555-1416",
+    "Dawson TL Jr. (2007). Malassezia globosa and restricta: Breakthrough understanding of the etiology and treatment of dandruff and seborrheic dermatitis through whole-genome analysis. Journal of Investigative Dermatology Symposium Proceedings. PMID: 18004291 | DOI: 10.1038/sj.jidsymp.5650049 — https://doi.org/10.1038/sj.jidsymp.5650049"
   ],
 };
 

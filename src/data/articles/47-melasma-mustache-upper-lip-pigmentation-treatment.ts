@@ -118,10 +118,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Handel, A. C., Miot, L. D., & Miot, H. A. (2014). 'Melasma: a clinical and enzymological review.' Anais Brasileiros de Dermatologia, 89(5), 771-782.",
-    "2. Passeron, T., & Picardo, M. (2018). 'Melasma, a photoaging disorder.' Pigment Cell & Melanoma Research, 31(4), 461-465.",
-    "3. Mahmoud, B. H., Ruvolo, E., Hexsel, C. L., et al. (2010). 'Impact of long-wavelength UVA and visible light on melanocompetent skin.' Journal of Investigative Dermatology, 130(8), 2092-2097.",
-    "4. Duteil, L., Cardot-Leccia, N., Queille-Roussel, C., et al. (2014). 'Differences in visible light-induced pigmentation according to wavelengths: a clinical and histological study in comparison with UVB exposure.' Pigment Cell & Melanoma Research, 27(5), 822-826."
+    "1. Handel, A. C., Miot, L. D., & Miot, H. A. (2014). 'Melasma: a clinical and enzymological review.' Anais Brasileiros de Dermatologia, 89(5), 771-782 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Handel%2C%20A.%20C.%2C%20Miot%2C%20L.%20D.%2C%20%26%20Miot%2C%20H.%20A.%20(2014).%20Melasma%3A%20a%20clinical%20and%20enzymological%20review.%20Anais%20Brasileiros%20de%20Dermatologia%2C%2089(5)%2C%20771-782.",
+    "2. Passeron, T., & Picardo, M. (2018). 'Melasma, a photoaging disorder.' Pigment Cell & Melanoma Research, 31(4), 461-465 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Passeron%2C%20T.%2C%20%26%20Picardo%2C%20M.%20(2018).%20Melasma%2C%20a%20photoaging%20disorder.%20Pigment%20Cell%20%26%20Melanoma%20Research%2C%2031(4)%2C%20461-465.",
+    "3. Mahmoud, B. H., Ruvolo, E., Hexsel, C. L., et al. (2010). 'Impact of long-wavelength UVA and visible light on melanocompetent skin.' Journal of Investigative Dermatology, 130(8), 2092-2097 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Mahmoud%2C%20B.%20H.%2C%20Ruvolo%2C%20E.%2C%20Hexsel%2C%20C.%20L.%2C%20et%20al.%20(2010).%20Impact%20of%20long-wavelength%20UVA%20and%20visible%20light%20on%20melanocompetent%20skin.%20Journal%20of%20Investigative%20Dermatology%2C%20130(8)%2C%202092-2097.",
+    "4. Duteil, L., Cardot-Leccia, N., Queille-Roussel, C., et al. (2014). 'Differences in visible light-induced pigmentation according to wavelengths: a clinical and histological study in comparison with UVB exposure.' Pigment Cell & Melanoma Research, 27(5), 822-826 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Duteil%2C%20L.%2C%20Cardot-Leccia%2C%20N.%2C%20Queille-Roussel%2C%20C.%2C%20et%20al.%20(2014).%20Differences%20in%20visible%20light-induced%20pigmentation%20according%20to%20wavelengths%3A%20a%20clinical%20and%20histological%20study%20in%20comparison%20with%20U"
   ]
 };
 

@@ -163,10 +163,10 @@ Twenty minutes before leaving shelter, apply a dense, fragrance-free ceramide-sq
     },
   ],
   references: [
-    "D'Orazio J, Jarrett S, Amaro-Ortiz A, Scott T. (2013). UV radiation and the skin. International Journal of Molecular Sciences. PMID: 23749111 | DOI: 10.3390/ijms140612222.",
-    "Matsui MS, Pelle E, Dong K, Pernodet N. (2016). Biological rhythms in the skin. International Journal of Molecular Sciences. PMID: 27213358.",
-    "Schiele-Töpfer N, et al. (2018). The impact of ultraviolet radiation on barrier function in human skin: Molecular mechanisms and topical therapeutics. Current Medicinal Chemistry. PMID: 29110595 | DOI: 10.2174/0929867324666171106164916.",
-    "Engebretsen KA, Johansen JD, Kezic S, Linneberg A, Thyssen JP. (2016). The effect of environmental humidity and temperature on skin barrier function and dermatitis. Journal of the European Academy of Dermatology and Venereology. PMID: 26449379 | DOI: 10.1111/jdv.13301."
+    "D'Orazio J, Jarrett S, Amaro-Ortiz A, Scott T. (2013). UV radiation and the skin. International Journal of Molecular Sciences. PMID: 23749111 | DOI: 10.3390/ijms140612222 — https://doi.org/10.3390/ijms140612222",
+    "Matsui MS, Pelle E, Dong K, Pernodet N. (2016). Biological rhythms in the skin. International Journal of Molecular Sciences. PMID: 27213358 — https://pubmed.ncbi.nlm.nih.gov/27213358/",
+    "Schiele-Töpfer N, et al. (2018). The impact of ultraviolet radiation on barrier function in human skin: Molecular mechanisms and topical therapeutics. Current Medicinal Chemistry. PMID: 29110595 | DOI: 10.2174/0929867324666171106164916 — https://doi.org/10.2174/0929867324666171106164916",
+    "Engebretsen KA, Johansen JD, Kezic S, Linneberg A, Thyssen JP. (2016). The effect of environmental humidity and temperature on skin barrier function and dermatitis. Journal of the European Academy of Dermatology and Venereology. PMID: 26449379 | DOI: 10.1111/jdv.13301 — https://doi.org/10.1111/jdv.13301"
   ],
 };
 

@@ -147,10 +147,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Sahan, A., & Funda, T. (2018). 'Four-point botulinum toxin type A injection of the upper lip: A reliable technique for gummy smile and lip flip.' Journal of Cosmetic Dermatology, 17(6), 1001–1007. PMID: 29744983; DOI: 10.1111/jocd.12563.",
-    "Cotofana, S., et al. (2020). 'The anatomy of the labial arteries: A multi-center ultrasound study for safe lip filler injections.' Aesthetic Surgery Journal, 40(10), 1104–1112. PMID: 31922543; DOI: 10.1093/asj/sjaa014.",
-    "Swift, A., et al. (2021). 'Facial aesthetics: Principles of beauty and lip rejuvenation using dermal fillers.' Clinics in Plastic Surgery, 48(4), 543–558. PMID: 34503718; DOI: 10.1016/j.cps.2021.05.003.",
-    "DeLorenzi, C. (2014). 'Complications of injectables: Recognition and management of vascular occlusion.' Aesthetic Surgery Journal, 34(4), 584–600. PMID: 24714603; DOI: 10.1177/1090820X14528148."
+    "Sahan, A., & Funda, T. (2018). 'Four-point botulinum toxin type A injection of the upper lip: A reliable technique for gummy smile and lip flip.' Journal of Cosmetic Dermatology, 17(6), 1001–1007. PMID: 29744983; DOI: 10.1111/jocd.12563 — https://doi.org/10.1111/jocd.12563",
+    "Cotofana, S., et al. (2020). 'The anatomy of the labial arteries: A multi-center ultrasound study for safe lip filler injections.' Aesthetic Surgery Journal, 40(10), 1104–1112. PMID: 31922543; DOI: 10.1093/asj/sjaa014 — https://doi.org/10.1093/asj/sjaa014",
+    "Swift, A., et al. (2021). 'Facial aesthetics: Principles of beauty and lip rejuvenation using dermal fillers.' Clinics in Plastic Surgery, 48(4), 543–558. PMID: 34503718; DOI: 10.1016/j.cps.2021.05.003 — https://doi.org/10.1016/j.cps.2021.05.003",
+    "DeLorenzi, C. (2014). 'Complications of injectables: Recognition and management of vascular occlusion.' Aesthetic Surgery Journal, 34(4), 584–600. PMID: 24714603; DOI: 10.1177/1090820X14528148 — https://doi.org/10.1177/1090820X14528148"
   ]
 };
 

@@ -147,10 +147,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Al-Himdani, S., et al. (2014). 'Striae distensae: a comprehensive review and evidence-based evaluation of prophylaxis and treatments.' British Journal of Dermatology, 170(3), 527–547. PMID: 24125059; DOI: 10.1111/bjd.12681.",
-    "Ud-Din, S., et al. (2016). 'Topical management of striae distensae (stretch marks): prevention and therapy of striae rubrae and albae.' Journal of the European Academy of Dermatology and Venereology, 30(2), 211–222. PMID: 26486337; DOI: 10.1111/jdv.13223.",
-    "El-Domyati, M., et al. (2015). 'Fractional versus ablative erbium:YAG laser in the treatment of striae distensae: a histological and clinical study.' Journal of Cosmetic Dermatology, 14(4), 288–297. PMID: 26177112; DOI: 10.1111/jocd.12158.",
-    "Manuskiatti, W., et al. (2009). 'Treatment of striae distensae with a fractional 1540-nm erbium:glass laser: a prospective clinical and histological study.' Dermatologic Surgery, 35(3), 343–353. PMID: 19250302; DOI: 10.1111/j.1524-4725.2008.01073.x."
+    "Al-Himdani, S., et al. (2014). 'Striae distensae: a comprehensive review and evidence-based evaluation of prophylaxis and treatments.' British Journal of Dermatology, 170(3), 527–547. PMID: 24125059; DOI: 10.1111/bjd.12681 — https://doi.org/10.1111/bjd.12681",
+    "Ud-Din, S., et al. (2016). 'Topical management of striae distensae (stretch marks): prevention and therapy of striae rubrae and albae.' Journal of the European Academy of Dermatology and Venereology, 30(2), 211–222. PMID: 26486337; DOI: 10.1111/jdv.13223 — https://doi.org/10.1111/jdv.13223",
+    "El-Domyati, M., et al. (2015). 'Fractional versus ablative erbium:YAG laser in the treatment of striae distensae: a histological and clinical study.' Journal of Cosmetic Dermatology, 14(4), 288–297. PMID: 26177112; DOI: 10.1111/jocd.12158 — https://doi.org/10.1111/jocd.12158",
+    "Manuskiatti, W., et al. (2009). 'Treatment of striae distensae with a fractional 1540-nm erbium:glass laser: a prospective clinical and histological study.' Dermatologic Surgery, 35(3), 343–353. PMID: 19250302; DOI: 10.1111/j.1524-4725.2008.01073.x — https://doi.org/10.1111/j.1524-4725.2008.01073.x"
   ]
 };
 

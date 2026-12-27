@@ -134,10 +134,10 @@ For related active and barrier guidance, read our guides to [retinal vs retinol]
     }
   ],
   references: [
-    "Callender, V. D., Baldwin, H., Cook-Bolden, F. E., et al. (2022). Effects of Topical Retinoids on Acne and Post-inflammatory Hyperpigmentation in Patients with Skin of Color. The Journal of Clinical and Aesthetic Dermatology, 15(7), 41–48. PMID: 35911021; PMCID: PMC9304911.",
-    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585142; DOI: 10.1007/s13555-017-0185-2.",
-    "Tan, J., Bissonnette, R., Laroche, B., et al. (2019). Clinical Efficacy and Safety of Tretinoin in Acne Vulgaris: A Systematic Review. Journal of Cutaneous Medicine and Surgery, 23(4), 395–404. PMID: 30971146; DOI: 10.1177/1203475419842416.",
-    "Zaenglein, A. L., Pathy, A. L., Schlosser, B. J., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973.e33. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029."
+    "Callender, V. D., Baldwin, H., Cook-Bolden, F. E., et al. (2022). Effects of Topical Retinoids on Acne and Post-inflammatory Hyperpigmentation in Patients with Skin of Color. The Journal of Clinical and Aesthetic Dermatology, 15(7), 41–48. PMID: 35911021; PMCID: PMC9304911 — https://pubmed.ncbi.nlm.nih.gov/35911021/",
+    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585142; DOI: 10.1007/s13555-017-0185-2 — https://doi.org/10.1007/s13555-017-0185-2",
+    "Tan, J., Bissonnette, R., Laroche, B., et al. (2019). Clinical Efficacy and Safety of Tretinoin in Acne Vulgaris: A Systematic Review. Journal of Cutaneous Medicine and Surgery, 23(4), 395–404. PMID: 30971146; DOI: 10.1177/1203475419842416 — https://doi.org/10.1177/1203475419842416",
+    "Zaenglein, A. L., Pathy, A. L., Schlosser, B. J., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973.e33. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029 — https://doi.org/10.1016/j.jaad.2015.12.029"
   ]
 };
 

@@ -162,10 +162,10 @@ For related energy and resurfacing reading, see our guides to [laser hair remova
     }
   ],
   references: [
-    "Arsiwala, S. Z., & Desai, S. R. (2019). Chemical Peels: A Review for Skin of Color. Indian Journal of Dermatology, Venereology and Leprology, 85(2), 121–133. PMID: 30421712; DOI: 10.4103/ijdvl.IJDVL_885_17.",
-    "Babilas, P., Schreml, S., Szeimies, R. M., et al. (2012). Intense Pulsed Light and Laser Resurfacing for Melasma and Hyperpigmentation: Clinical Pitfalls. Journal of the European Academy of Dermatology and Venereology, 26(4), 405–411. PMID: 21623924.",
-    "Kim, J. E., Lee, B. H., & Park, K. Y. (2018). The Efficacy and Safety of Q-Switched Nd:YAG Laser Peel with Carbon Lotion for Acne Vulgaris and Enlarged Pores. Journal of Cosmetic and Laser Therapy, 20(3), 132–138. PMID: 29112450; DOI: 10.1080/14764172.2017.1383611.",
-    "Oumeish, O. Y., & Parish, L. C. (2010). Chemical Peeling: A Comprehensive Review. Clinics in Dermatology, 28(1), 18–22. PMID: 20082806; DOI: 10.1016/j.clindermatol.2009.04.004."
+    "Arsiwala, S. Z., & Desai, S. R. (2019). Chemical Peels: A Review for Skin of Color. Indian Journal of Dermatology, Venereology and Leprology, 85(2), 121–133. PMID: 30421712; DOI: 10.4103/ijdvl.IJDVL_885_17 — https://doi.org/10.4103/ijdvl.IJDVL_885_17",
+    "Babilas, P., Schreml, S., Szeimies, R. M., et al. (2012). Intense Pulsed Light and Laser Resurfacing for Melasma and Hyperpigmentation: Clinical Pitfalls. Journal of the European Academy of Dermatology and Venereology, 26(4), 405–411. PMID: 21623924 — https://pubmed.ncbi.nlm.nih.gov/21623924/",
+    "Kim, J. E., Lee, B. H., & Park, K. Y. (2018). The Efficacy and Safety of Q-Switched Nd:YAG Laser Peel with Carbon Lotion for Acne Vulgaris and Enlarged Pores. Journal of Cosmetic and Laser Therapy, 20(3), 132–138. PMID: 29112450; DOI: 10.1080/14764172.2017.1383611 — https://doi.org/10.1080/14764172.2017.1383611",
+    "Oumeish, O. Y., & Parish, L. C. (2010). Chemical Peeling: A Comprehensive Review. Clinics in Dermatology, 28(1), 18–22. PMID: 20082806; DOI: 10.1016/j.clindermatol.2009.04.004 — https://doi.org/10.1016/j.clindermatol.2009.04.004"
   ]
 };
 

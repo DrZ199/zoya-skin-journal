@@ -146,10 +146,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Luelmo-Aguilar, J., & Santandreu, M. S. (2004). 'Folliculitis: recognition and management.' American Journal of Clinical Dermatology, 5(5), 301–310. PMID: 15387778; DOI: 10.2165/00128071-200405050-00003.",
-    "Rubenstein, R. M., & Malerich, S. A. (2014). 'Malassezia (Pityrosporum) folliculitis.' The Journal of Clinical and Aesthetic Dermatology, 7(3), 37–41. PMCID: PMC3970831; PMID: 24688625.",
-    "Chomiczewska, D., et al. (2012). 'The role of bacterial and fungal infections in folliculitis of the buttocks.' Postepy Dermatologii i Alergologii, 29(4), 282–287.",
-    "Dreno, B., et al. (2004). 'Microbiology and treatment of folliculitis.' Dermatology, 208(4), 312–318. PMID: 15178913; DOI: 10.1159/000077840."
+    "Luelmo-Aguilar, J., & Santandreu, M. S. (2004). 'Folliculitis: recognition and management.' American Journal of Clinical Dermatology, 5(5), 301–310. PMID: 15387778; DOI: 10.2165/00128071-200405050-00003 — https://doi.org/10.2165/00128071-200405050-00003",
+    "Rubenstein, R. M., & Malerich, S. A. (2014). 'Malassezia (Pityrosporum) folliculitis.' The Journal of Clinical and Aesthetic Dermatology, 7(3), 37–41. PMCID: PMC3970831; PMID: 24688625 — https://pubmed.ncbi.nlm.nih.gov/24688625/",
+    "Chomiczewska, D., et al. (2012). 'The role of bacterial and fungal infections in folliculitis of the buttocks.' Postepy Dermatologii i Alergologii, 29(4), 282–287 — https://pubmed.ncbi.nlm.nih.gov/?term=Chomiczewska%2C%20D.%2C%20et%20al.%20(2012).%20The%20role%20of%20bacterial%20and%20fungal%20infections%20in%20folliculitis%20of%20the%20buttocks.%20Postepy%20Dermatologii%20i%20Alergologii%2C%2029(4)%2C%20282%E2%80%93287.",
+    "Dreno, B., et al. (2004). 'Microbiology and treatment of folliculitis.' Dermatology, 208(4), 312–318. PMID: 15178913; DOI: 10.1159/000077840 — https://doi.org/10.1159/000077840"
   ]
 };
 

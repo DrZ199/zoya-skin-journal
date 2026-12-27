@@ -140,7 +140,7 @@ const article: Article = {
   references: [
     "Kligman D, Kligman AM. Salicylic acid as a peeling agent for the treatment of acne. Dermatol Surg. 1998;24(3):325-328. https://doi.org/10.1111/j.1524-4725.1998.tb04162.x",
     "Sharad J. Glycolic acid peel therapy – a current review. Clin Cosmet Investig Dermatol. 2013;6:281-288. https://doi.org/10.2147/CCID.S34029",
-    "Bari AU. Peeling with salicylic acid in active acne and post-acne scarring in skin types IV-VI. J Coll Physicians Surg Pak. 2008;18(8):471-474.",
+    "Bari AU. Peeling with salicylic acid in active acne and post-acne scarring in skin types IV-VI. J Coll Physicians Surg Pak. 2008;18(8):471-474 — https://pubmed.ncbi.nlm.nih.gov/?term=Bari%20AU.%20Peeling%20with%20salicylic%20acid%20in%20active%20acne%20and%20post-acne%20scarring%20in%20skin%20types%20IV-VI.%20J%20Coll%20Physicians%20Surg%20Pak.%202008%3B18(8)%3A471-474.",
     "Kornhauser A, Coelho SG, Hearing VJ. Applications of hydroxy acids: classification, mechanisms, and photoefficacy. Clin Cosmet Investig Dermatol. 2010;3:135-142. https://doi.org/10.2147/CCID.S9042"
   ]
 };

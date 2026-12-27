@@ -166,10 +166,10 @@ To understand safer pigment and rebound management, read our guides to [hydroqui
     }
   ],
   references: [
-    "Dogliotti, M., & Leibowitz, M. (1979). Granulomatous Ochronosis: A Unique Pigmentary Anomaly in African Skin. Dermatologica, 158(5), 312–318. PMID: 446736; DOI: 10.1159/000250774.",
-    "Hardwick, N., Van Gelder, L. W., Van der Merwe, C. A., & Botes, M. (1989). Exogenous Ochronosis: An Epidemiological Study. British Journal of Dermatology, 120(2), 229–238. PMID: 2923793; DOI: 10.1111/j.1365-2133.1989.tb07787.x.",
-    "Kramer, K. E., Lopez, A., & Stefanato, C. M. (2014). Exogenous Ochronosis: A Clinical and Histopathological Review. Clinical and Experimental Dermatology, 39(8), 857–864. PMID: 25381845; DOI: 10.1111/ced.12423.",
-    "Ribas, J., Schettini, A. P., & Cavalcante, M. S. (2010). Exogenous Ochronosis: Clinical and Dermoscopic Features. Anais Brasileiros de Dermatologia, 85(5), 698–701. PMID: 21152802."
+    "Dogliotti, M., & Leibowitz, M. (1979). Granulomatous Ochronosis: A Unique Pigmentary Anomaly in African Skin. Dermatologica, 158(5), 312–318. PMID: 446736; DOI: 10.1159/000250774 — https://doi.org/10.1159/000250774",
+    "Hardwick, N., Van Gelder, L. W., Van der Merwe, C. A., & Botes, M. (1989). Exogenous Ochronosis: An Epidemiological Study. British Journal of Dermatology, 120(2), 229–238. PMID: 2923793; DOI: 10.1111/j.1365-2133.1989.tb07787.x — https://doi.org/10.1111/j.1365-2133.1989.tb07787.x",
+    "Kramer, K. E., Lopez, A., & Stefanato, C. M. (2014). Exogenous Ochronosis: A Clinical and Histopathological Review. Clinical and Experimental Dermatology, 39(8), 857–864. PMID: 25381845; DOI: 10.1111/ced.12423 — https://doi.org/10.1111/ced.12423",
+    "Ribas, J., Schettini, A. P., & Cavalcante, M. S. (2010). Exogenous Ochronosis: Clinical and Dermoscopic Features. Anais Brasileiros de Dermatologia, 85(5), 698–701. PMID: 21152802 — https://pubmed.ncbi.nlm.nih.gov/21152802/"
   ]
 };
 

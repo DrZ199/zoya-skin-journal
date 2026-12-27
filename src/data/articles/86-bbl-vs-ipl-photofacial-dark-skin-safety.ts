@@ -143,10 +143,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Bitter, P. (2013). 'Retrospective evaluation of the long-term effects of broad band light therapy on the appearance of facial skin.' Journal of Cosmetic and Laser Therapy, 15(4), 220–225. PMID: 23682600; DOI: 10.3109/14764172.2013.787865.",
-    "Chang, A. L. S., et al. (2012). 'Rejuvenation of gene expression pattern of aged human skin by broadband light treatment.' Journal of Investigative Dermatology, 133(2), 394–402. PMID: 22931923; DOI: 10.1038/jid.2012.287.",
-    "Gold, M. H., et al. (2020). 'Broadband light therapy in aesthetic dermatology: An updated clinical review.' Journal of Cosmetic Dermatology, 19(8), 1835–1842. PMID: 32415714; DOI: 10.1111/jocd.13481.",
-    "Babilas, P., et al. (2010). 'Intense pulsed light (IPL): A review of technology and clinical applications.' Lasers in Surgery and Medicine, 42(2), 93–104. PMID: 20166155; DOI: 10.1002/lsm.20877."
+    "Bitter, P. (2013). 'Retrospective evaluation of the long-term effects of broad band light therapy on the appearance of facial skin.' Journal of Cosmetic and Laser Therapy, 15(4), 220–225. PMID: 23682600; DOI: 10.3109/14764172.2013.787865 — https://doi.org/10.3109/14764172.2013.787865",
+    "Chang, A. L. S., et al. (2012). 'Rejuvenation of gene expression pattern of aged human skin by broadband light treatment.' Journal of Investigative Dermatology, 133(2), 394–402. PMID: 22931923; DOI: 10.1038/jid.2012.287 — https://doi.org/10.1038/jid.2012.287",
+    "Gold, M. H., et al. (2020). 'Broadband light therapy in aesthetic dermatology: An updated clinical review.' Journal of Cosmetic Dermatology, 19(8), 1835–1842. PMID: 32415714; DOI: 10.1111/jocd.13481 — https://doi.org/10.1111/jocd.13481",
+    "Babilas, P., et al. (2010). 'Intense pulsed light (IPL): A review of technology and clinical applications.' Lasers in Surgery and Medicine, 42(2), 93–104. PMID: 20166155; DOI: 10.1002/lsm.20877 — https://doi.org/10.1002/lsm.20877"
   ]
 };
 

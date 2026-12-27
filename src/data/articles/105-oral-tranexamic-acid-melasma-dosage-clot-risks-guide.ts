@@ -204,10 +204,10 @@ For related pigment care, read our guides to [topical tranexamic acid for melasm
     }
   ],
   references: [
-    "Del Rosario, E., Florez-Pollack, S., Zapata, L. Jr., et al. (2018). Randomized, Placebo-Controlled, Double-Blind Study of Oral Tranexamic Acid in the Treatment of Moderate-to-Severe Melasma. Journal of the American Academy of Dermatology, 78(2), 363–369. PMID: 29054748; DOI: 10.1016/j.jaad.2017.09.053.",
-    "Bala, H. R., Lee, S., Wong, C., Pandya, A. G., & Rodrigues, M. (2018). Oral Tranexamic Acid for the Treatment of Melasma: A Review. Dermatologic Surgery, 44(6), 814–825. PMID: 29528892; DOI: 10.1097/DSS.0000000000001518.",
-    "Tan, A. W. M., Sen, P., Chua, S. H., & Goh, B. K. (2017). Oral Tranexamic Acid Lightens Refractory Melasma with Acceptable Safety Profile: A Retrospective Review of 561 Patients. Journal of Dermatology, 44(8), 927–932. PMID: 28247444; DOI: 10.1111/1346-8138.13824.",
-    "Wang, J. V., Jhawar, N., & Saedi, N. (2019). Tranexamic Acid for Melasma: Evaluating the Various Formulations. Journal of Clinical and Aesthetic Dermatology, 12(8), E73–E74. PMID: 31531172; PMCID: PMC6715124."
+    "Del Rosario, E., Florez-Pollack, S., Zapata, L. Jr., et al. (2018). Randomized, Placebo-Controlled, Double-Blind Study of Oral Tranexamic Acid in the Treatment of Moderate-to-Severe Melasma. Journal of the American Academy of Dermatology, 78(2), 363–369. PMID: 29054748; DOI: 10.1016/j.jaad.2017.09.053 — https://doi.org/10.1016/j.jaad.2017.09.053",
+    "Bala, H. R., Lee, S., Wong, C., Pandya, A. G., & Rodrigues, M. (2018). Oral Tranexamic Acid for the Treatment of Melasma: A Review. Dermatologic Surgery, 44(6), 814–825. PMID: 29528892; DOI: 10.1097/DSS.0000000000001518 — https://doi.org/10.1097/DSS.0000000000001518",
+    "Tan, A. W. M., Sen, P., Chua, S. H., & Goh, B. K. (2017). Oral Tranexamic Acid Lightens Refractory Melasma with Acceptable Safety Profile: A Retrospective Review of 561 Patients. Journal of Dermatology, 44(8), 927–932. PMID: 28247444; DOI: 10.1111/1346-8138.13824 — https://doi.org/10.1111/1346-8138.13824",
+    "Wang, J. V., Jhawar, N., & Saedi, N. (2019). Tranexamic Acid for Melasma: Evaluating the Various Formulations. Journal of Clinical and Aesthetic Dermatology, 12(8), E73–E74. PMID: 31531172; PMCID: PMC6715124 — https://pubmed.ncbi.nlm.nih.gov/31531172/"
   ]
 };
 

@@ -192,10 +192,10 @@ For complementary reading, see our guides to [chemical peels for brown skin](/ar
     }
   ],
   references: [
-    "Rawlings, A. V., Davies, A., Carlomusto, M., et al. (1996). Effect of Lactic Acid Isomers on Keratinocyte Ceramide Synthesis, Stratum Corneum Lipid Levels and Stratum Corneum Barrier Function. Archives of Dermatological Research, 288(7), 383–390. PMID: 8814238; DOI: 10.1007/BF02505221.",
-    "Usuki, A., Ohashi, A., Sato, H., Ochiai, Y., Ichihashi, M., & Funasaka, Y. (2003). The Inhibitory Effect of Glycolic Acid and Lactic Acid on Melanin Synthesis in Melanoma Cells. Experimental Dermatology, 12(s2), 43–50. PMID: 14756523; DOI: 10.1034/j.1600-0625.12.s2.7.x.",
-    "Kornhauser, A., Coelho, S. G., & Hearing, V. J. (2010). Applications of Hydroxy Acids: Classification, Mechanisms, and Photoactivity. Clinical, Cosmetic and Investigational Dermatology, 3, 135–142. PMID: 21437068; PMCID: PMC3047947.",
-    "Sarkar, R., Bansal, S., & Garg, V. K. (2012). Chemical Peels in Melasma: A Review with Consensus Recommendations by Indian Task Force. Indian Journal of Dermatology, Venereology and Leprology, 78(4), 412–421. PMID: 22772611; DOI: 10.4103/0378-6323.98072."
+    "Rawlings, A. V., Davies, A., Carlomusto, M., et al. (1996). Effect of Lactic Acid Isomers on Keratinocyte Ceramide Synthesis, Stratum Corneum Lipid Levels and Stratum Corneum Barrier Function. Archives of Dermatological Research, 288(7), 383–390. PMID: 8814238; DOI: 10.1007/BF02505221 — https://doi.org/10.1007/BF02505221",
+    "Usuki, A., Ohashi, A., Sato, H., Ochiai, Y., Ichihashi, M., & Funasaka, Y. (2003). The Inhibitory Effect of Glycolic Acid and Lactic Acid on Melanin Synthesis in Melanoma Cells. Experimental Dermatology, 12(s2), 43–50. PMID: 14756523; DOI: 10.1034/j.1600-0625.12.s2.7.x — https://doi.org/10.1034/j.1600-0625.12.s2.7.x",
+    "Kornhauser, A., Coelho, S. G., & Hearing, V. J. (2010). Applications of Hydroxy Acids: Classification, Mechanisms, and Photoactivity. Clinical, Cosmetic and Investigational Dermatology, 3, 135–142. PMID: 21437068; PMCID: PMC3047947 — https://pubmed.ncbi.nlm.nih.gov/21437068/",
+    "Sarkar, R., Bansal, S., & Garg, V. K. (2012). Chemical Peels in Melasma: A Review with Consensus Recommendations by Indian Task Force. Indian Journal of Dermatology, Venereology and Leprology, 78(4), 412–421. PMID: 22772611; DOI: 10.4103/0378-6323.98072 — https://doi.org/10.4103/0378-6323.98072"
   ]
 };
 

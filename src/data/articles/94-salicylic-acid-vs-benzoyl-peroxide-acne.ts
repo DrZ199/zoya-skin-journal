@@ -206,10 +206,10 @@ Salicylic acid possesses intrinsic anti-inflammatory properties due to its close
     }
   ],
   references: [
-    "Mills, O. H., Kligman, A. M., Pochi, P., & Strauss, H. (1986). Comparing 2.5%, 5%, and 10% Benzoyl Peroxide on Inflammatory Acne Vulgaris. International Journal of Dermatology, 25(10), 664–667. PMID: 2948929; DOI: 10.1111/j.1365-4362.1986.tb04534.x.",
-    "Bowe, W. P., & Shalita, A. R. (2008). Effective Over-the-Counter Acne Treatments. Seminars in Cutaneous Medicine and Surgery, 27(3), 170–176. PMID: 18786494; DOI: 10.1016/j.sder.2008.07.001.",
-    "Del Rosso, J. Q. (2008). What is the Role of Benzoyl Peroxide in Acne Management? The Journal of Clinical and Aesthetic Dermatology, 1(3), 48–51. PMID: 21103328; PMCID: PMC3016935.",
-    "Davis, E. C., & Callender, V. D. (2010). A Review of Acne in Ethnic Skin: Pathogenesis, Clinical Manifestations, and Management Strategies. The Journal of Clinical and Aesthetic Dermatology, 3(4), 24–38. PMID: 20725569; PMCID: PMC2921758."
+    "Mills, O. H., Kligman, A. M., Pochi, P., & Strauss, H. (1986). Comparing 2.5%, 5%, and 10% Benzoyl Peroxide on Inflammatory Acne Vulgaris. International Journal of Dermatology, 25(10), 664–667. PMID: 2948929; DOI: 10.1111/j.1365-4362.1986.tb04534.x — https://doi.org/10.1111/j.1365-4362.1986.tb04534.x",
+    "Bowe, W. P., & Shalita, A. R. (2008). Effective Over-the-Counter Acne Treatments. Seminars in Cutaneous Medicine and Surgery, 27(3), 170–176. PMID: 18786494; DOI: 10.1016/j.sder.2008.07.001 — https://doi.org/10.1016/j.sder.2008.07.001",
+    "Del Rosso, J. Q. (2008). What is the Role of Benzoyl Peroxide in Acne Management? The Journal of Clinical and Aesthetic Dermatology, 1(3), 48–51. PMID: 21103328; PMCID: PMC3016935 — https://pubmed.ncbi.nlm.nih.gov/21103328/",
+    "Davis, E. C., & Callender, V. D. (2010). A Review of Acne in Ethnic Skin: Pathogenesis, Clinical Manifestations, and Management Strategies. The Journal of Clinical and Aesthetic Dermatology, 3(4), 24–38. PMID: 20725569; PMCID: PMC2921758 — https://pubmed.ncbi.nlm.nih.gov/20725569/"
   ]
 };
 

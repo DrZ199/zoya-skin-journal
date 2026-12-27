@@ -161,10 +161,10 @@ To explore related hormonal acne care, read our guides to the [PCOS hormonal acn
     }
   ],
   references: [
-    "Garg, V. D., Choi, J. K., James, W. D., & Barbieri, J. S. (2021). Long-term Outcomes of Spironolactone Therapy for Acne in Women. Journal of the American Academy of Dermatology, 85(4), 1012–1014. PMID: 33713753; DOI: 10.1016/j.jaad.2021.03.011.",
-    "Layton, A. M. (2009). The Use of Isotretinoin in Acne. Dermato-Endocrinology, 1(3), 162–169. PMID: 20436884; PMCID: PMC2835909.",
-    "Plovanich, M., Weng, Q. Y., & Mostaghimi, A. (2015). Low Usefulness of Potassium Monitoring Among Healthy Young Women Taking Spironolactone for Acne. JAMA Dermatology, 151(9), 941–944. PMID: 25793616; DOI: 10.1001/jamadermatol.2015.34.",
-    "Zaenglein, A. L., Pathy, A. L., Schlosser, B. J., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973.e33. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029."
+    "Garg, V. D., Choi, J. K., James, W. D., & Barbieri, J. S. (2021). Long-term Outcomes of Spironolactone Therapy for Acne in Women. Journal of the American Academy of Dermatology, 85(4), 1012–1014. PMID: 33713753; DOI: 10.1016/j.jaad.2021.03.011 — https://doi.org/10.1016/j.jaad.2021.03.011",
+    "Layton, A. M. (2009). The Use of Isotretinoin in Acne. Dermato-Endocrinology, 1(3), 162–169. PMID: 20436884; PMCID: PMC2835909 — https://pubmed.ncbi.nlm.nih.gov/20436884/",
+    "Plovanich, M., Weng, Q. Y., & Mostaghimi, A. (2015). Low Usefulness of Potassium Monitoring Among Healthy Young Women Taking Spironolactone for Acne. JAMA Dermatology, 151(9), 941–944. PMID: 25793616; DOI: 10.1001/jamadermatol.2015.34 — https://doi.org/10.1001/jamadermatol.2015.34",
+    "Zaenglein, A. L., Pathy, A. L., Schlosser, B. J., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973.e33. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029 — https://doi.org/10.1016/j.jaad.2015.12.029"
   ]
 };
 

@@ -185,10 +185,10 @@ Patients must be strictly counselled **never to refill lips within 14 days of di
     }
   ],
   references: [
-    "DeLorenzi, C. (2014). Complications of Injectable Fillers, Part 2: Vascular Complications and Hyaluronidase. Aesthetic Surgery Journal, 34(4), 584–600. PMID: 24706596; DOI: 10.1177/1090820X14525035.",
-    "Heydenrych, I., De Boulle, K., Kapoor, K. M., & Bertossi, D. (2020). The 10-Point Plan 2.0: An Updated Approach to Preventing and Managing Complications in Facial Injectable Treatments. Clinical, Cosmetic and Investigational Dermatology, 13, 771–781. PMID: 33116744; PMCID: PMC7585885.",
-    "Sattler, G., & Gout, U. (2017). Illustrated Guide to Injectable Fillers: Basics, Indications, Uses. Quintessence Publishing. ISBN: 978-1850972518.",
-    "Signorini, M., Liew, S., Sundaram, H., et al. (2016). Global Aesthetics Consensus: Avoidance and Management of Complications from Hyaluronic Acid Fillers. Plastic and Reconstructive Surgery, 137(6), 961e–971e. PMID: 27219266; DOI: 10.1097/PRS.0000000000002184."
+    "DeLorenzi, C. (2014). Complications of Injectable Fillers, Part 2: Vascular Complications and Hyaluronidase. Aesthetic Surgery Journal, 34(4), 584–600. PMID: 24706596; DOI: 10.1177/1090820X14525035 — https://doi.org/10.1177/1090820X14525035",
+    "Heydenrych, I., De Boulle, K., Kapoor, K. M., & Bertossi, D. (2020). The 10-Point Plan 2.0: An Updated Approach to Preventing and Managing Complications in Facial Injectable Treatments. Clinical, Cosmetic and Investigational Dermatology, 13, 771–781. PMID: 33116744; PMCID: PMC7585885 — https://pubmed.ncbi.nlm.nih.gov/33116744/",
+    "Sattler, G., & Gout, U. (2017). Illustrated Guide to Injectable Fillers: Basics, Indications, Uses. Quintessence Publishing. ISBN: 978-1850972518 — https://pubmed.ncbi.nlm.nih.gov/?term=Sattler%2C%20G.%2C%20%26%20Gout%2C%20U.%20(2017).%20Illustrated%20Guide%20to%20Injectable%20Fillers%3A%20Basics%2C%20Indications%2C%20Uses.%20Quintessence%20Publishing.%20ISBN%3A%20978-1850972518.",
+    "Signorini, M., Liew, S., Sundaram, H., et al. (2016). Global Aesthetics Consensus: Avoidance and Management of Complications from Hyaluronic Acid Fillers. Plastic and Reconstructive Surgery, 137(6), 961e–971e. PMID: 27219266; DOI: 10.1097/PRS.0000000000002184 — https://doi.org/10.1097/PRS.0000000000002184"
   ]
 };
 

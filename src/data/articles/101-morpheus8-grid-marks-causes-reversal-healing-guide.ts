@@ -145,10 +145,10 @@ If you are weighing resurfacing options or recovering from unwanted track marks,
     }
   ],
   references: [
-    "Dayan, E., Chia, C., Burns, A. J., & Theodorou, S. (2020). Adjustable Depth Fractional Radiofrequency Combined With Bipolar Radiofrequency: A Multi-Center Study. Aesthetic Surgery Journal, 40(12), NP685–NP694. PMID: 32219416; DOI: 10.1093/asj/sjaa080.",
-    "El-Domyati, M., El-Ammawi, T. S., Medhat, W., et al. (2014). Radiofrequency Facial Rejuvenation: Evidence-Based Effect. Journal of the American Academy of Dermatology, 70(4), 656–668. PMID: 24472428.",
-    "Gold, M. H., Biron, J., & Sensing, W. (2016). Facial Skin Rejuvenation by a Novel Fractional Radiofrequency Microneedle Device. Journal of Cosmetic Dermatology, 15(4), 415–422. PMID: 27121752; DOI: 10.1111/jocd.12224.",
-    "Schanbacher, C. F. (2021). Complications and Management of Fractional Bipolar Radiofrequency Microneedling in Skin of Color. Dermatologic Surgery, 47(11), 1482–1487. PMID: 34510012."
+    "Dayan, E., Chia, C., Burns, A. J., & Theodorou, S. (2020). Adjustable Depth Fractional Radiofrequency Combined With Bipolar Radiofrequency: A Multi-Center Study. Aesthetic Surgery Journal, 40(12), NP685–NP694. PMID: 32219416; DOI: 10.1093/asj/sjaa080 — https://doi.org/10.1093/asj/sjaa080",
+    "El-Domyati, M., El-Ammawi, T. S., Medhat, W., et al. (2014). Radiofrequency Facial Rejuvenation: Evidence-Based Effect. Journal of the American Academy of Dermatology, 70(4), 656–668. PMID: 24472428 — https://pubmed.ncbi.nlm.nih.gov/24472428/",
+    "Gold, M. H., Biron, J., & Sensing, W. (2016). Facial Skin Rejuvenation by a Novel Fractional Radiofrequency Microneedle Device. Journal of Cosmetic Dermatology, 15(4), 415–422. PMID: 27121752; DOI: 10.1111/jocd.12224 — https://doi.org/10.1111/jocd.12224",
+    "Schanbacher, C. F. (2021). Complications and Management of Fractional Bipolar Radiofrequency Microneedling in Skin of Color. Dermatologic Surgery, 47(11), 1482–1487. PMID: 34510012 — https://pubmed.ncbi.nlm.nih.gov/34510012/"
   ]
 };
 

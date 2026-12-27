@@ -152,10 +152,10 @@ Once your skin exhibits zero flaking, erythema, or stinging, transition to activ
     }
   ],
   references: [
-    "Kligman, A. M. (1993). Topical Treatments for Melasma: The Superiority of Azelaic Acid and Tretinoin Combinations. Journal of Dermatological Treatment, 4(sup1), S15–S18. DOI: 10.3109/09546639309082218.",
-    "Fitton, A., & Goa, K. L. (1991). Azelaic Acid: A Review of its Pharmacological Properties and Clinical Efficacy in Acne and Hyperpigmentary Skin Disorders. Drugs, 41(5), 780–798. PMID: 1712709; DOI: 10.2165/00003495-199141050-00007.",
-    "Bandyopadhyay, D. (2009). Topical Anti-Bacterial and Anti-Inflammatory Agents in Acne Vulgaris: Focus on Azelaic Acid. Indian Journal of Dermatology, 54(1), 23–28. PMID: 20101328; PMCID: PMC2807702.",
-    "Sarkar, R., Garg, V., Bansal, S., et al. (2014). Comparative Evaluation of Efficacy and Tolerability of Glycolic Acid, Salicylic Acid, and Azelaic Acid in Combination with Tretinoin in Melasma. Dermatologic Surgery, 40(7), 772–780. PMID: 24949823; DOI: 10.1111/dsu.0000000000000028."
+    "Kligman, A. M. (1993). Topical Treatments for Melasma: The Superiority of Azelaic Acid and Tretinoin Combinations. Journal of Dermatological Treatment, 4(sup1), S15–S18. DOI: 10.3109/09546639309082218 — https://doi.org/10.3109/09546639309082218",
+    "Fitton, A., & Goa, K. L. (1991). Azelaic Acid: A Review of its Pharmacological Properties and Clinical Efficacy in Acne and Hyperpigmentary Skin Disorders. Drugs, 41(5), 780–798. PMID: 1712709; DOI: 10.2165/00003495-199141050-00007 — https://doi.org/10.2165/00003495-199141050-00007",
+    "Bandyopadhyay, D. (2009). Topical Anti-Bacterial and Anti-Inflammatory Agents in Acne Vulgaris: Focus on Azelaic Acid. Indian Journal of Dermatology, 54(1), 23–28. PMID: 20101328; PMCID: PMC2807702 — https://pubmed.ncbi.nlm.nih.gov/20101328/",
+    "Sarkar, R., Garg, V., Bansal, S., et al. (2014). Comparative Evaluation of Efficacy and Tolerability of Glycolic Acid, Salicylic Acid, and Azelaic Acid in Combination with Tretinoin in Melasma. Dermatologic Surgery, 40(7), 772–780. PMID: 24949823; DOI: 10.1111/dsu.0000000000000028 — https://doi.org/10.1111/dsu.0000000000000028"
   ]
 };
 

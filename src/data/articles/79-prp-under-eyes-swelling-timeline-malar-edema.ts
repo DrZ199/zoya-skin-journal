@@ -152,10 +152,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Aust, M. C., et al. (2010). 'Platelet-rich plasma for skin rejuvenation: facts, fiction, and clinical reality.' Facial Plastic Surgery Clinics of North America, 18(4), 547–554. PMID: 20951336; DOI: 10.1016/j.fsc.2010.06.008.",
-    "Muccini, J. A., et al. (2020). 'Platelet-Rich Plasma in periorbital and facial rejuvenation: A systematic review of clinical trials.' Dermatologic Surgery, 46(12), 1544–1553. PMID: 32675765; DOI: 10.1097/DSS.0000000000002598.",
-    "Haddock, N. T., et al. (2009). 'Lower eyelid and midface anatomy: relevance to aesthetic surgery.' Clinics in Plastic Surgery, 36(3), 393–404. PMID: 19515367; DOI: 10.1016/j.cps.2009.02.004.",
-    "Doi, K., et al. (2017). 'Periorbital fat grafting and Platelet-Rich Plasma for tear trough deformity correction: anatomical considerations.' Aesthetic Plastic Surgery, 41(5), 1184–1193. PMID: 28623403; DOI: 10.1007/s00266-017-0906-8."
+    "Aust, M. C., et al. (2010). 'Platelet-rich plasma for skin rejuvenation: facts, fiction, and clinical reality.' Facial Plastic Surgery Clinics of North America, 18(4), 547–554. PMID: 20951336; DOI: 10.1016/j.fsc.2010.06.008 — https://doi.org/10.1016/j.fsc.2010.06.008",
+    "Muccini, J. A., et al. (2020). 'Platelet-Rich Plasma in periorbital and facial rejuvenation: A systematic review of clinical trials.' Dermatologic Surgery, 46(12), 1544–1553. PMID: 32675765; DOI: 10.1097/DSS.0000000000002598 — https://doi.org/10.1097/DSS.0000000000002598",
+    "Haddock, N. T., et al. (2009). 'Lower eyelid and midface anatomy: relevance to aesthetic surgery.' Clinics in Plastic Surgery, 36(3), 393–404. PMID: 19515367; DOI: 10.1016/j.cps.2009.02.004 — https://doi.org/10.1016/j.cps.2009.02.004",
+    "Doi, K., et al. (2017). 'Periorbital fat grafting and Platelet-Rich Plasma for tear trough deformity correction: anatomical considerations.' Aesthetic Plastic Surgery, 41(5), 1184–1193. PMID: 28623403; DOI: 10.1007/s00266-017-0906-8 — https://doi.org/10.1007/s00266-017-0906-8"
   ]
 };
 

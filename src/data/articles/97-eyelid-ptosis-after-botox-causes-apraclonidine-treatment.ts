@@ -142,10 +142,10 @@ Because Müller's muscle is smooth muscle innervated by the sympathetic nervous 
     }
   ],
   references: [
-    "King, M. (2016). Management of Ptosis After Botulinum Toxin Injections. Journal of Clinical and Aesthetic Dermatology, 9(3), E1–E4. PMID: 27386049; PMCID: PMC4928424.",
-    "Steinsapir, K. D., & Woodward, J. A. (2017). Chloroprocaine as a Diagnostic and Therapeutic Tool for Ptosis Induced by Botulinum Toxin. Ophthalmic Plastic and Reconstructive Surgery, 33(3S), S120–S123. PMID: 27124372; DOI: 10.1097/IOP.0000000000000685.",
-    "Scheinfeld, N. (2005). The Use of Apraclonidine Eyedrops to Treat Ptosis After the Administration of Botulinum Toxin to the Upper Face. Dermatology Online Journal, 11(1), 9. PMID: 15748550.",
-    "Carruthers, J., & Carruthers, A. (2007). Complications of Botulinum Toxin Type A in Facial Rejuvenation. Facial Plastic Surgery Clinics of North America, 15(1), 51–54. PMID: 17317556; DOI: 10.1016/j.fsc.2006.10.002."
+    "King, M. (2016). Management of Ptosis After Botulinum Toxin Injections. Journal of Clinical and Aesthetic Dermatology, 9(3), E1–E4. PMID: 27386049; PMCID: PMC4928424 — https://pubmed.ncbi.nlm.nih.gov/27386049/",
+    "Steinsapir, K. D., & Woodward, J. A. (2017). Chloroprocaine as a Diagnostic and Therapeutic Tool for Ptosis Induced by Botulinum Toxin. Ophthalmic Plastic and Reconstructive Surgery, 33(3S), S120–S123. PMID: 27124372; DOI: 10.1097/IOP.0000000000000685 — https://doi.org/10.1097/IOP.0000000000000685",
+    "Scheinfeld, N. (2005). The Use of Apraclonidine Eyedrops to Treat Ptosis After the Administration of Botulinum Toxin to the Upper Face. Dermatology Online Journal, 11(1), 9. PMID: 15748550 — https://pubmed.ncbi.nlm.nih.gov/15748550/",
+    "Carruthers, J., & Carruthers, A. (2007). Complications of Botulinum Toxin Type A in Facial Rejuvenation. Facial Plastic Surgery Clinics of North America, 15(1), 51–54. PMID: 17317556; DOI: 10.1016/j.fsc.2006.10.002 — https://doi.org/10.1016/j.fsc.2006.10.002"
   ]
 };
 

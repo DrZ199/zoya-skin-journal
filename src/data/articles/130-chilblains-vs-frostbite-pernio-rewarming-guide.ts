@@ -161,10 +161,10 @@ If painful winter nodules blister, ulcerate, turn dusky year-round, or recur agg
     },
   ],
   references: [
-    "Souwer IH, Bor JHJ, Smits P, Lagro-Janssen ALM. (2017). Nifedipine vs placebo for treatment of chronic chilblains: A randomized controlled trial. Annals of Family Medicine. PMID: 28483889 | PMCID: PMC5394377.",
-    "Dowd PM, Rustin MH, Lanigan S. (1986). Nifedipine in the treatment of chilblains. British Medical Journal. PMID: 3094717 | PMCID: PMC1341713.",
-    "McIntosh SE, Freer L, Grissom CK, et al. (2024). Wilderness Medical Society clinical practice guidelines for the prevention and treatment of frostbite: 2024 update. Wilderness & Environmental Medicine. PMID: 38577729 | DOI: 10.1177/10806032231222359.",
-    "Nyssen A, Benhadou F, Magnée M, André J, Koopmansch C, Wautrecht JC. (2020). Chilblains. Vasa. PMID: 31808732 | DOI: 10.1024/0301-1526/a000838."
+    "Souwer IH, Bor JHJ, Smits P, Lagro-Janssen ALM. (2017). Nifedipine vs placebo for treatment of chronic chilblains: A randomized controlled trial. Annals of Family Medicine. PMID: 28483889 | PMCID: PMC5394377 — https://pubmed.ncbi.nlm.nih.gov/28483889/",
+    "Dowd PM, Rustin MH, Lanigan S. (1986). Nifedipine in the treatment of chilblains. British Medical Journal. PMID: 3094717 | PMCID: PMC1341713 — https://pubmed.ncbi.nlm.nih.gov/3094717/",
+    "McIntosh SE, Freer L, Grissom CK, et al. (2024). Wilderness Medical Society clinical practice guidelines for the prevention and treatment of frostbite: 2024 update. Wilderness & Environmental Medicine. PMID: 38577729 | DOI: 10.1177/10806032231222359 — https://doi.org/10.1177/10806032231222359",
+    "Nyssen A, Benhadou F, Magnée M, André J, Koopmansch C, Wautrecht JC. (2020). Chilblains. Vasa. PMID: 31808732 | DOI: 10.1024/0301-1526/a000838 — https://doi.org/10.1024/0301-1526/a000838"
   ],
 };
 

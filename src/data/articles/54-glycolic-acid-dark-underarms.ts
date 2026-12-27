@@ -120,10 +120,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Sharad, J. (2013). 'Glycolic acid peel therapy – a current review.' Clinical, Cosmetic and Investigational Dermatology, 6, 281-288.",
-    "2. Leyden, J. J., McGinley, K. J., Hölzle, E., et al. (1981). 'The microbiology of the human axilla and its relationship to axillary odor.' Journal of Investigative Dermatology, 77(5), 413-416.",
-    "3. Davis, E. C., & Callender, V. D. (2010). 'Postinflammatory hyperpigmentation: a review of the epidemiology, clinical features, and treatment options in skin of color.' The Journal of Clinical and Aesthetic Dermatology, 3(7), 20-31.",
-    "4. Babilas, P., Knie, U., & Sporbeck, B. (2012). 'Cosmetic and dermatologic use of alpha hydroxy acids.' JDDG: Journal der Deutschen Dermatologischen Gesellschaft, 10(7), 488-491."
+    "1. Sharad, J. (2013). 'Glycolic acid peel therapy – a current review.' Clinical, Cosmetic and Investigational Dermatology, 6, 281-288 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Sharad%2C%20J.%20(2013).%20Glycolic%20acid%20peel%20therapy%20%E2%80%93%20a%20current%20review.%20Clinical%2C%20Cosmetic%20and%20Investigational%20Dermatology%2C%206%2C%20281-288.",
+    "2. Leyden, J. J., McGinley, K. J., Hölzle, E., et al. (1981). 'The microbiology of the human axilla and its relationship to axillary odor.' Journal of Investigative Dermatology, 77(5), 413-416 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Leyden%2C%20J.%20J.%2C%20McGinley%2C%20K.%20J.%2C%20H%C3%B6lzle%2C%20E.%2C%20et%20al.%20(1981).%20The%20microbiology%20of%20the%20human%20axilla%20and%20its%20relationship%20to%20axillary%20odor.%20Journal%20of%20Investigative%20Dermatology%2C%2077(5)%2C%20413-416.",
+    "3. Davis, E. C., & Callender, V. D. (2010). 'Postinflammatory hyperpigmentation: a review of the epidemiology, clinical features, and treatment options in skin of color.' The Journal of Clinical and Aesthetic Dermatology, 3(7), 20-31 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Davis%2C%20E.%20C.%2C%20%26%20Callender%2C%20V.%20D.%20(2010).%20Postinflammatory%20hyperpigmentation%3A%20a%20review%20of%20the%20epidemiology%2C%20clinical%20features%2C%20and%20treatment%20options%20in%20skin%20of%20color.%20The%20Journal%20of%20Clinical%20and%20Aes",
+    "4. Babilas, P., Knie, U., & Sporbeck, B. (2012). 'Cosmetic and dermatologic use of alpha hydroxy acids.' JDDG: Journal der Deutschen Dermatologischen Gesellschaft, 10(7), 488-491 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Babilas%2C%20P.%2C%20Knie%2C%20U.%2C%20%26%20Sporbeck%2C%20B.%20(2012).%20Cosmetic%20and%20dermatologic%20use%20of%20alpha%20hydroxy%20acids.%20JDDG%3A%20Journal%20der%20Deutschen%20Dermatologischen%20Gesellschaft%2C%2010(7)%2C%20488-491."
   ]
 };
 

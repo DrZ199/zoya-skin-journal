@@ -123,10 +123,10 @@ For deeper insights on barrier protection, read our clinical guides to [damaged 
     }
   ],
   references: [
-    "Papakonstantinou, E., Roth, M., & Karakiulakis, G. (2012). Hyaluronic Acid: A Key Molecule in Skin Aging. Dermato-Endocrinology, 4(3), 253–258. PMID: 23467280; PMCID: PMC3583886.",
-    "Essendoubi, M., Gobinet, C., Reynaud, R., Dionisi, F., Marchand, M., & Manfait, M. (2016). Human Skin Penetration of Hyaluronic Acid of Different Molecular Weights as Probed by Raman Spectroscopy. Skin Research and Technology, 22(1), 55–62. PMID: 25877441.",
-    "Fluhr, J. W., Darlenski, R., & Surber, C. (2008). Glycerol and the Skin: Holistic Approach to Its Functions and Mechanisms. British Journal of Dermatology, 159(1), 23–34. PMID: 18510666.",
-    "Bayer, I. S. (2020). Hyaluronic Acid and Controlled Release: A Review. Molecules, 25(11), 2649. PMID: 32517278."
+    "Papakonstantinou, E., Roth, M., & Karakiulakis, G. (2012). Hyaluronic Acid: A Key Molecule in Skin Aging. Dermato-Endocrinology, 4(3), 253–258. PMID: 23467280; PMCID: PMC3583886 — https://pubmed.ncbi.nlm.nih.gov/23467280/",
+    "Essendoubi, M., Gobinet, C., Reynaud, R., Dionisi, F., Marchand, M., & Manfait, M. (2016). Human Skin Penetration of Hyaluronic Acid of Different Molecular Weights as Probed by Raman Spectroscopy. Skin Research and Technology, 22(1), 55–62. PMID: 25877441 — https://pubmed.ncbi.nlm.nih.gov/25877441/",
+    "Fluhr, J. W., Darlenski, R., & Surber, C. (2008). Glycerol and the Skin: Holistic Approach to Its Functions and Mechanisms. British Journal of Dermatology, 159(1), 23–34. PMID: 18510666 — https://pubmed.ncbi.nlm.nih.gov/18510666/",
+    "Bayer, I. S. (2020). Hyaluronic Acid and Controlled Release: A Review. Molecules, 25(11), 2649. PMID: 32517278 — https://pubmed.ncbi.nlm.nih.gov/32517278/"
   ]
 };
 

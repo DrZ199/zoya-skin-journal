@@ -158,10 +158,10 @@ Ready to map a safe, phototype-calibrated clinical peel series? Explore our phys
     },
   ],
   references: [
-    "Safoury OS, Zaki NM, El Nabarawy EA, Farag EA. (2009). A study comparing chemical peeling using modified Jessner's solution and 15% trichloroacetic acid versus 15% trichloroacetic acid in the treatment of melasma. Indian Journal of Dermatology. PMID: 20049266 | PMCID: PMC2800869.",
-    "Bhardwaj V, et al. (2024). Treatment of post-inflammatory hyperpigmentation in skin of colour: A systematic review. Journal of Clinical and Aesthetic Dermatology / PMC. PMCID: PMC11514325.",
-    "Monheit GD. (1989). The Jessner's + TCA peel: A medium-depth chemical peel. Journal of Dermatologic Surgery and Oncology. PMID: 2778177 | DOI: 10.1111/j.1524-4725.1989.tb03181.x.",
-    "Sarkar R, Bansal S, Garg VK. (2012). Chemical peels for melasma in dark-skinned patients. Journal of Cutaneous and Aesthetic Surgery. PMID: 23378706 | DOI: 10.4103/0974-2077.104912."
+    "Safoury OS, Zaki NM, El Nabarawy EA, Farag EA. (2009). A study comparing chemical peeling using modified Jessner's solution and 15% trichloroacetic acid versus 15% trichloroacetic acid in the treatment of melasma. Indian Journal of Dermatology. PMID: 20049266 | PMCID: PMC2800869 — https://pubmed.ncbi.nlm.nih.gov/20049266/",
+    "Bhardwaj V, et al. (2024). Treatment of post-inflammatory hyperpigmentation in skin of colour: A systematic review. Journal of Clinical and Aesthetic Dermatology / PMC. PMCID: PMC11514325 — https://pubmed.ncbi.nlm.nih.gov/?term=Bhardwaj%20V%2C%20et%20al.%20(2024).%20Treatment%20of%20post-inflammatory%20hyperpigmentation%20in%20skin%20of%20colour%3A%20A%20systematic%20review.%20Journal%20of%20Clinical%20and%20Aesthetic%20Dermatology%20%2F%20PMC.%20PMCID%3A%20PMC11514325.",
+    "Monheit GD. (1989). The Jessner's + TCA peel: A medium-depth chemical peel. Journal of Dermatologic Surgery and Oncology. PMID: 2778177 | DOI: 10.1111/j.1524-4725.1989.tb03181.x — https://doi.org/10.1111/j.1524-4725.1989.tb03181.x",
+    "Sarkar R, Bansal S, Garg VK. (2012). Chemical peels for melasma in dark-skinned patients. Journal of Cutaneous and Aesthetic Surgery. PMID: 23378706 | DOI: 10.4103/0974-2077.104912 — https://doi.org/10.4103/0974-2077.104912"
   ],
 };
 

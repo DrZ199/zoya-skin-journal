@@ -171,10 +171,10 @@ If winter flares interfere with outdoor work, exercise, or travel—or if you ha
     },
   ],
   references: [
-    "Zuberbier T, Abdul Latiff AH, Abuzakouk M, Aquilina S, Asero R, Baker D, et al. (2022). The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis, and management of urticaria. Allergy. PMID: 34536239 | DOI: 10.1111/all.15090.",
-    "Maurer M, Fluhr JW, Khan DA. (2018). How to approach chronic inducible urticaria. Journal of Allergy and Clinical Immunology: In Practice. PMID: 29705158 | DOI: 10.1016/j.jaip.2018.03.007.",
-    "Abajian M, Schoepke N, Altrichter S, Zuberbier T, Maurer M. (2014). Physical urticarias and cholinergic urticaria. Immunology and Allergy Clinics of North America. PMID: 24262680 | DOI: 10.1016/j.iac.2013.09.010.",
-    "Singleton R, Halverstam CP. (2016). Diagnosis and management of cold urticaria. Cutis. PMID: 26820471."
+    "Zuberbier T, Abdul Latiff AH, Abuzakouk M, Aquilina S, Asero R, Baker D, et al. (2022). The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis, and management of urticaria. Allergy. PMID: 34536239 | DOI: 10.1111/all.15090 — https://doi.org/10.1111/all.15090",
+    "Maurer M, Fluhr JW, Khan DA. (2018). How to approach chronic inducible urticaria. Journal of Allergy and Clinical Immunology: In Practice. PMID: 29705158 | DOI: 10.1016/j.jaip.2018.03.007 — https://doi.org/10.1016/j.jaip.2018.03.007",
+    "Abajian M, Schoepke N, Altrichter S, Zuberbier T, Maurer M. (2014). Physical urticarias and cholinergic urticaria. Immunology and Allergy Clinics of North America. PMID: 24262680 | DOI: 10.1016/j.iac.2013.09.010 — https://doi.org/10.1016/j.iac.2013.09.010",
+    "Singleton R, Halverstam CP. (2016). Diagnosis and management of cold urticaria. Cutis. PMID: 26820471 — https://pubmed.ncbi.nlm.nih.gov/26820471/"
   ],
 };
 

@@ -123,10 +123,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Goldie, K., Peeters, W., Alghoul, M., et al. (2020). 'Global Consensus Guidelines for the Injection of Diluted and Hyperdiluted Calcium Hydroxylapatite for Skin Tightening.' Dermatologic Surgery, 46(1), S13-S21.",
-    "2. Rawlings, A. V., & Harding, C. R. (2004). 'Moisturization and skin barrier function: the role of urea and ammonium lactate.' Dermatologic Therapy, 17(s1), 43-48.",
-    "3. Fabi, S. G., & Goldman, M. P. (2014). 'The safety and efficacy of microfocused ultrasound with visualization for tightening of the upper arms.' Dermatologic Surgery, 40(7), 748-756.",
-    "4. Fisher, G. J., Kang, S., Varani, J., et al. (2002). 'Mechanisms of photoaging and chronological skin aging.' Archives of Dermatology, 138(11), 1462-1470."
+    "1. Goldie, K., Peeters, W., Alghoul, M., et al. (2020). 'Global Consensus Guidelines for the Injection of Diluted and Hyperdiluted Calcium Hydroxylapatite for Skin Tightening.' Dermatologic Surgery, 46(1), S13-S21 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Goldie%2C%20K.%2C%20Peeters%2C%20W.%2C%20Alghoul%2C%20M.%2C%20et%20al.%20(2020).%20Global%20Consensus%20Guidelines%20for%20the%20Injection%20of%20Diluted%20and%20Hyperdiluted%20Calcium%20Hydroxylapatite%20for%20Skin%20Tightening.%20Dermatologic%20Surgery%2C%2046(",
+    "2. Rawlings, A. V., & Harding, C. R. (2004). 'Moisturization and skin barrier function: the role of urea and ammonium lactate.' Dermatologic Therapy, 17(s1), 43-48 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Rawlings%2C%20A.%20V.%2C%20%26%20Harding%2C%20C.%20R.%20(2004).%20Moisturization%20and%20skin%20barrier%20function%3A%20the%20role%20of%20urea%20and%20ammonium%20lactate.%20Dermatologic%20Therapy%2C%2017(s1)%2C%2043-48.",
+    "3. Fabi, S. G., & Goldman, M. P. (2014). 'The safety and efficacy of microfocused ultrasound with visualization for tightening of the upper arms.' Dermatologic Surgery, 40(7), 748-756 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Fabi%2C%20S.%20G.%2C%20%26%20Goldman%2C%20M.%20P.%20(2014).%20The%20safety%20and%20efficacy%20of%20microfocused%20ultrasound%20with%20visualization%20for%20tightening%20of%20the%20upper%20arms.%20Dermatologic%20Surgery%2C%2040(7)%2C%20748-756.",
+    "4. Fisher, G. J., Kang, S., Varani, J., et al. (2002). 'Mechanisms of photoaging and chronological skin aging.' Archives of Dermatology, 138(11), 1462-1470 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Fisher%2C%20G.%20J.%2C%20Kang%2C%20S.%2C%20Varani%2C%20J.%2C%20et%20al.%20(2002).%20Mechanisms%20of%20photoaging%20and%20chronological%20skin%20aging.%20Archives%20of%20Dermatology%2C%20138(11)%2C%201462-1470."
   ]
 };
 

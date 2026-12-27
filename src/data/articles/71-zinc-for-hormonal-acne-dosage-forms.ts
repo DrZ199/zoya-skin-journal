@@ -152,10 +152,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Dreno, B., et al. (2001). 'Multicenter randomized comparative double-blind controlled clinical trial of the safety and efficacy of zinc gluconate versus minocycline hydrochloride in the treatment of inflammatory acne vulgaris.' Dermatology, 203(2), 135-140.",
-    "2. Cervantes, J., et al. (2018). 'The role of zinc in the treatment of acne: A review of the literature.' Dermatologic Therapy, 31(1), e12576.",
-    "3. Barrie, S. A., et al. (1987). 'Comparative absorption of zinc picolinate, zinc citrate and zinc gluconate in humans.' Agents and Actions, 21(1-2), 223-228.",
-    "4. Duncan, A., et al. (2015). 'The role of zinc and copper in clinical nutrition and haematology.' Annals of Clinical Biochemistry, 52(Pt 1), 6-22."
+    "1. Dreno, B., et al. (2001). 'Multicenter randomized comparative double-blind controlled clinical trial of the safety and efficacy of zinc gluconate versus minocycline hydrochloride in the treatment of inflammatory acne vulgaris.' Dermatology, 203(2), 135-140 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Dreno%2C%20B.%2C%20et%20al.%20(2001).%20Multicenter%20randomized%20comparative%20double-blind%20controlled%20clinical%20trial%20of%20the%20safety%20and%20efficacy%20of%20zinc%20gluconate%20versus%20minocycline%20hydrochloride%20in%20the%20treatment%20of",
+    "2. Cervantes, J., et al. (2018). 'The role of zinc in the treatment of acne: A review of the literature.' Dermatologic Therapy, 31(1), e12576 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Cervantes%2C%20J.%2C%20et%20al.%20(2018).%20The%20role%20of%20zinc%20in%20the%20treatment%20of%20acne%3A%20A%20review%20of%20the%20literature.%20Dermatologic%20Therapy%2C%2031(1)%2C%20e12576.",
+    "3. Barrie, S. A., et al. (1987). 'Comparative absorption of zinc picolinate, zinc citrate and zinc gluconate in humans.' Agents and Actions, 21(1-2), 223-228 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Barrie%2C%20S.%20A.%2C%20et%20al.%20(1987).%20Comparative%20absorption%20of%20zinc%20picolinate%2C%20zinc%20citrate%20and%20zinc%20gluconate%20in%20humans.%20Agents%20and%20Actions%2C%2021(1-2)%2C%20223-228.",
+    "4. Duncan, A., et al. (2015). 'The role of zinc and copper in clinical nutrition and haematology.' Annals of Clinical Biochemistry, 52(Pt 1), 6-22 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Duncan%2C%20A.%2C%20et%20al.%20(2015).%20The%20role%20of%20zinc%20and%20copper%20in%20clinical%20nutrition%20and%20haematology.%20Annals%20of%20Clinical%20Biochemistry%2C%2052(Pt%201)%2C%206-22."
   ]
 };
 

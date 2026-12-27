@@ -153,10 +153,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Melnik, B. C. (2012). 'Dietary intervention in acne: Attenuation of diet-induced increased insulin-like growth factor 1 signaling and the role of amino acids.' Dermato-Endocrinology, 4(1), 20-32.",
-    "2. Adebamowo, C. A., et al. (2005). 'High school dietary dairy intake and teenage acne.' Journal of the American Academy of Dermatology, 52(2), 207-214.",
-    "3. Pontes, T. D. C., et al. (2013). 'Incidence of acne vulgaris in young adult users of protein-calorie supplements in three gyms in João Pessoa - PB.' Anais Brasileiros de Dermatologia, 88(6), 907-912.",
-    "4. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033."
+    "1. Melnik, B. C. (2012). 'Dietary intervention in acne: Attenuation of diet-induced increased insulin-like growth factor 1 signaling and the role of amino acids.' Dermato-Endocrinology, 4(1), 20-32 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Melnik%2C%20B.%20C.%20(2012).%20Dietary%20intervention%20in%20acne%3A%20Attenuation%20of%20diet-induced%20increased%20insulin-like%20growth%20factor%201%20signaling%20and%20the%20role%20of%20amino%20acids.%20Dermato-Endocrinology%2C%204(1)%2C%2020-32.",
+    "2. Adebamowo, C. A., et al. (2005). 'High school dietary dairy intake and teenage acne.' Journal of the American Academy of Dermatology, 52(2), 207-214 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Adebamowo%2C%20C.%20A.%2C%20et%20al.%20(2005).%20High%20school%20dietary%20dairy%20intake%20and%20teenage%20acne.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2052(2)%2C%20207-214.",
+    "3. Pontes, T. D. C., et al. (2013). 'Incidence of acne vulgaris in young adult users of protein-calorie supplements in three gyms in João Pessoa - PB.' Anais Brasileiros de Dermatologia, 88(6), 907-912 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Pontes%2C%20T.%20D.%20C.%2C%20et%20al.%20(2013).%20Incidence%20of%20acne%20vulgaris%20in%20young%20adult%20users%20of%20protein-calorie%20supplements%20in%20three%20gyms%20in%20Jo%C3%A3o%20Pessoa%20-%20PB.%20Anais%20Brasileiros%20de%20Dermatologia%2C%2088(6)%2C%20907-912.",
+    "4. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Zaenglein%2C%20A.%20L.%2C%20et%20al.%20(2024).%20Guidelines%20of%20care%20for%20the%20management%20of%20acne%20vulgaris.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2090(5)%2C%201006-1033."
   ]
 };
 

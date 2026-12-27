@@ -127,10 +127,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Berlin, A. L., Hussain, M., & Goldberg, D. J. (2008). 'Calcium Hydroxylapatite Filler for Facial Soft Tissue Augmentation.' Journal of Drugs in Dermatology, 7(11), 1033–1040.",
-    "2. Vleggaar, D., & Bauer, U. (2004). 'Facial Volumetric Correction with Poly-L-Lactic Acid: A Long-Term Study.' Journal of the European Academy of Dermatology and Venereology, 18(Suppl 1), 60–63.",
-    "3. Goldie, K., Peeters, W., Alghoul, M., et al. (2018). 'Global Consensus Guidelines for the Injection of Diluted and Hyperdiluted Calcium Hydroxylapatite for Skin Tightening.' Dermatologic Surgery, 44(Suppl 1), S32–S41.",
-    "4. Lacombe, V. (2009). 'Sculptra: A Stimulatory Filler.' Facial Plastic Surgery Clinics of North America, 17(2), 295–307."
+    "1. Berlin, A. L., Hussain, M., & Goldberg, D. J. (2008). 'Calcium Hydroxylapatite Filler for Facial Soft Tissue Augmentation.' Journal of Drugs in Dermatology, 7(11), 1033–1040 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Berlin%2C%20A.%20L.%2C%20Hussain%2C%20M.%2C%20%26%20Goldberg%2C%20D.%20J.%20(2008).%20Calcium%20Hydroxylapatite%20Filler%20for%20Facial%20Soft%20Tissue%20Augmentation.%20Journal%20of%20Drugs%20in%20Dermatology%2C%207(11)%2C%201033%E2%80%931040.",
+    "2. Vleggaar, D., & Bauer, U. (2004). 'Facial Volumetric Correction with Poly-L-Lactic Acid: A Long-Term Study.' Journal of the European Academy of Dermatology and Venereology, 18(Suppl 1), 60–63 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Vleggaar%2C%20D.%2C%20%26%20Bauer%2C%20U.%20(2004).%20Facial%20Volumetric%20Correction%20with%20Poly-L-Lactic%20Acid%3A%20A%20Long-Term%20Study.%20Journal%20of%20the%20European%20Academy%20of%20Dermatology%20and%20Venereology%2C%2018(Suppl%201)%2C%2060%E2%80%9363.",
+    "3. Goldie, K., Peeters, W., Alghoul, M., et al. (2018). 'Global Consensus Guidelines for the Injection of Diluted and Hyperdiluted Calcium Hydroxylapatite for Skin Tightening.' Dermatologic Surgery, 44(Suppl 1), S32–S41 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Goldie%2C%20K.%2C%20Peeters%2C%20W.%2C%20Alghoul%2C%20M.%2C%20et%20al.%20(2018).%20Global%20Consensus%20Guidelines%20for%20the%20Injection%20of%20Diluted%20and%20Hyperdiluted%20Calcium%20Hydroxylapatite%20for%20Skin%20Tightening.%20Dermatologic%20Surgery%2C%2044(",
+    "4. Lacombe, V. (2009). 'Sculptra: A Stimulatory Filler.' Facial Plastic Surgery Clinics of North America, 17(2), 295–307 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Lacombe%2C%20V.%20(2009).%20Sculptra%3A%20A%20Stimulatory%20Filler.%20Facial%20Plastic%20Surgery%20Clinics%20of%20North%20America%2C%2017(2)%2C%20295%E2%80%93307."
   ]
 };
 

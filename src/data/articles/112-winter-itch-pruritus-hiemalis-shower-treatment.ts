@@ -127,10 +127,10 @@ For related barrier and prescription-active guidance, explore our articles on [d
     }
   ],
   references: [
-    "Ward, J. R., & Bernhard, J. D. (2005). Willan's Itch and Other Causes of Pruritus in the Elderly. International Journal of Dermatology, 44(4), 267–273. PMID: 15811075; DOI: 10.1111/j.1365-4632.2004.02547.x.",
-    "Rawlings, A. V., Canestrari, D. A., & Dobkowski, B. (2004). Urea and the Skin. International Journal of Cosmetic Science, 26(6), 283–288. PMID: 18492147.",
-    "Sur, R., Nigam, A., Grotendorst, G., Zerweck, E., & Lyte, P. A. (2008). Avenanthramides, Polyphenols from Oats, Exhibit Anti-inflammatory and Anti-itch Activity. Archives of Dermatological Research, 300(10), 569–574. PMID: 18461339.",
-    "Yosipovitch, G., & Bernhard, J. D. (2013). Clinical Practice: Chronic Pruritus. New England Journal of Medicine, 368(17), 1625–1634. PMID: 23614588."
+    "Ward, J. R., & Bernhard, J. D. (2005). Willan's Itch and Other Causes of Pruritus in the Elderly. International Journal of Dermatology, 44(4), 267–273. PMID: 15811075; DOI: 10.1111/j.1365-4632.2004.02547.x — https://doi.org/10.1111/j.1365-4632.2004.02547.x",
+    "Rawlings, A. V., Canestrari, D. A., & Dobkowski, B. (2004). Urea and the Skin. International Journal of Cosmetic Science, 26(6), 283–288. PMID: 18492147 — https://pubmed.ncbi.nlm.nih.gov/18492147/",
+    "Sur, R., Nigam, A., Grotendorst, G., Zerweck, E., & Lyte, P. A. (2008). Avenanthramides, Polyphenols from Oats, Exhibit Anti-inflammatory and Anti-itch Activity. Archives of Dermatological Research, 300(10), 569–574. PMID: 18461339 — https://pubmed.ncbi.nlm.nih.gov/18461339/",
+    "Yosipovitch, G., & Bernhard, J. D. (2013). Clinical Practice: Chronic Pruritus. New England Journal of Medicine, 368(17), 1625–1634. PMID: 23614588 — https://pubmed.ncbi.nlm.nih.gov/23614588/"
   ]
 };
 

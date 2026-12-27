@@ -144,10 +144,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Patel, N. U., et al. (2018). 'Cutaneous manifestations of insulin resistance: Acanthosis nigricans, skin tags, and beyond.' Journal of the American Academy of Dermatology, 79(2), 203–211. PMID: 29501712; DOI: 10.1016/j.jaad.2018.02.043.",
-    "Baker, S. J., et al. (1963). 'Hyperpigmentation of the skin in vitamin B12 deficiency.' British Medical Journal, 1(5347), 1713–1715. PMID: 13969132; PMCID: PMC2124316.",
-    "Rao, G. S., et al. (2015). 'Cutaneous changes in nutritional deficiency states.' Indian Journal of Dermatology, Venereology and Leprology, 81(1), 12–19. PMID: 25560824; DOI: 10.4103/0378-6323.148560.",
-    "Bhat, R. M., et al. (2014). 'Exogenous ochronosis: A clinical and histopathological study of 12 cases.' Indian Journal of Dermatology, 59(1), 41–46. PMID: 24470659; PMCID: PMC3884928."
+    "Patel, N. U., et al. (2018). 'Cutaneous manifestations of insulin resistance: Acanthosis nigricans, skin tags, and beyond.' Journal of the American Academy of Dermatology, 79(2), 203–211. PMID: 29501712; DOI: 10.1016/j.jaad.2018.02.043 — https://doi.org/10.1016/j.jaad.2018.02.043",
+    "Baker, S. J., et al. (1963). 'Hyperpigmentation of the skin in vitamin B12 deficiency.' British Medical Journal, 1(5347), 1713–1715. PMID: 13969132; PMCID: PMC2124316 — https://pubmed.ncbi.nlm.nih.gov/13969132/",
+    "Rao, G. S., et al. (2015). 'Cutaneous changes in nutritional deficiency states.' Indian Journal of Dermatology, Venereology and Leprology, 81(1), 12–19. PMID: 25560824; DOI: 10.4103/0378-6323.148560 — https://doi.org/10.4103/0378-6323.148560",
+    "Bhat, R. M., et al. (2014). 'Exogenous ochronosis: A clinical and histopathological study of 12 cases.' Indian Journal of Dermatology, 59(1), 41–46. PMID: 24470659; PMCID: PMC3884928 — https://pubmed.ncbi.nlm.nih.gov/24470659/"
   ]
 };
 

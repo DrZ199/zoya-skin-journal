@@ -153,10 +153,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Kalluri, R., & LeBleu, V. S. (2020). 'The biology, function, and biomedical applications of exosomes.' Science, 367(6478), eaau6977. PMID: 32029601; DOI: 10.1126/science.aau6977.",
-    "Zhang, Y., et al. (2021). 'Exosomes derived from human umbilical cord mesenchymal stem cells promote hair follicle growth through activating Wnt/beta-catenin signaling.' Stem Cell Research & Therapy, 12(1), 184. PMID: 33731175; DOI: 10.1186/s13287-021-02251-5.",
-    "Alves, R., & Grimalt, R. (2018). 'A review of platelet-rich plasma: history, biology, mechanism of action, and classification.' Skin Appendage Disorders, 4(1), 18–24. PMID: 29457008; PMCID: PMC5806188.",
-    "Hu, S., et al. (2019). 'Needle-free injection of exosomes derived from human dermal fibroblasts accelerates skin regeneration.' ACS Nano, 13(10), 11273–11282. PMID: 31566373; DOI: 10.1021/acsnano.9b04384."
+    "Kalluri, R., & LeBleu, V. S. (2020). 'The biology, function, and biomedical applications of exosomes.' Science, 367(6478), eaau6977. PMID: 32029601; DOI: 10.1126/science.aau6977 — https://doi.org/10.1126/science.aau6977",
+    "Zhang, Y., et al. (2021). 'Exosomes derived from human umbilical cord mesenchymal stem cells promote hair follicle growth through activating Wnt/beta-catenin signaling.' Stem Cell Research & Therapy, 12(1), 184. PMID: 33731175; DOI: 10.1186/s13287-021-02251-5 — https://doi.org/10.1186/s13287-021-02251-5",
+    "Alves, R., & Grimalt, R. (2018). 'A review of platelet-rich plasma: history, biology, mechanism of action, and classification.' Skin Appendage Disorders, 4(1), 18–24. PMID: 29457008; PMCID: PMC5806188 — https://pubmed.ncbi.nlm.nih.gov/29457008/",
+    "Hu, S., et al. (2019). 'Needle-free injection of exosomes derived from human dermal fibroblasts accelerates skin regeneration.' ACS Nano, 13(10), 11273–11282. PMID: 31566373; DOI: 10.1021/acsnano.9b04384 — https://doi.org/10.1021/acsnano.9b04384"
   ]
 };
 

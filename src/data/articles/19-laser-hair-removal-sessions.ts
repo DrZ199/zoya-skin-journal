@@ -135,7 +135,9 @@ const article: Article = {
   ],
   "references": [
     "American Academy of Dermatology · Laser hair removal FAQs — https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs",
-    "American Academy of Dermatology · Laser hair removal: Preparation — https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-preparation"
+    "American Academy of Dermatology · Laser hair removal: Preparation — https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-preparation",
+    "Laser treatment in hirsutism: parameters and clinical considerations — https://pmc.ncbi.nlm.nih.gov/articles/PMC7190465/",
+    "Anderson RR, Parrish JA. Selective photothermolysis. Science (1983) — https://pubmed.ncbi.nlm.nih.gov/6836297/"
   ]
 };
 

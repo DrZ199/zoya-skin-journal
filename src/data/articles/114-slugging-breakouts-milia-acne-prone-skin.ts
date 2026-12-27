@@ -123,10 +123,10 @@ For comprehensive clinical guidance on managing breakouts and barrier distress, 
     }
   ],
   references: [
-    "Ghadially, R., Halkier-Sorensen, L., & Elias, P. M. (1992). Effects of Petrolatum on Clinically Normal Versus Chemically Injured Human Skin. Journal of the American Academy of Dermatology, 26(3 Pt 2), 387–396. PMID: 1564142.",
-    "Kligman, A. M. (1970). Petrolatum Is Not Comedogenic in Humans. Journal of the Society of Cosmetic Chemists, 21, 623–630.",
-    "Bolognia, J. L., Schaffer, J. V., & Cerroni, L. (2018). Dermatology (4th ed.). Elsevier. ISBN: 978-0702062759.",
-    "Thielitz, A., Abdel-Naser, M. B., Fluhr, J. W., Zouboulis, C. C., & Gollnick, H. (2008). Topical Retinoids in Acne—An Evidence-Based Overview. Journal of the German Society of Dermatology, 6(12), 1023–1031. PMID: 18842128."
+    "Ghadially, R., Halkier-Sorensen, L., & Elias, P. M. (1992). Effects of Petrolatum on Clinically Normal Versus Chemically Injured Human Skin. Journal of the American Academy of Dermatology, 26(3 Pt 2), 387–396. PMID: 1564142 — https://pubmed.ncbi.nlm.nih.gov/1564142/",
+    "Kligman, A. M. (1970). Petrolatum Is Not Comedogenic in Humans. Journal of the Society of Cosmetic Chemists, 21, 623–630 — https://pubmed.ncbi.nlm.nih.gov/?term=Kligman%2C%20A.%20M.%20(1970).%20Petrolatum%20Is%20Not%20Comedogenic%20in%20Humans.%20Journal%20of%20the%20Society%20of%20Cosmetic%20Chemists%2C%2021%2C%20623%E2%80%93630.",
+    "Bolognia, J. L., Schaffer, J. V., & Cerroni, L. (2018). Dermatology (4th ed.). Elsevier. ISBN: 978-0702062759 — https://pubmed.ncbi.nlm.nih.gov/?term=Bolognia%2C%20J.%20L.%2C%20Schaffer%2C%20J.%20V.%2C%20%26%20Cerroni%2C%20L.%20(2018).%20Dermatology%20(4th%20ed.).%20Elsevier.%20ISBN%3A%20978-0702062759.",
+    "Thielitz, A., Abdel-Naser, M. B., Fluhr, J. W., Zouboulis, C. C., & Gollnick, H. (2008). Topical Retinoids in Acne—An Evidence-Based Overview. Journal of the German Society of Dermatology, 6(12), 1023–1031. PMID: 18842128 — https://pubmed.ncbi.nlm.nih.gov/18842128/"
   ]
 };
 

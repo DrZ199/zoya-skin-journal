@@ -203,10 +203,10 @@ Once a patient has experienced the Tyndall effect, re-injecting hyaluronic acid 
     }
   ],
   references: [
-    "Deli, W., & Lambros, V. (2018). Hyaluronidase for the Treatment of Complications of Hyaluronic Acid Fillers: A Review. Dermatologic Surgery, 44(8), 1089–1097. PMID: 29742602; DOI: 10.1097/DSS.0000000000001552.",
-    "King, M., Convery, C., & Davies, E. (2018). This Month's Guideline: The Use of Hyaluronidase in Aesthetic Practice (ACE Group). Journal of Clinical and Aesthetic Dermatology, 11(6), E61–E68. PMID: 29942426; PMCID: PMC6011868.",
-    "Wortsman, X. (2015). Identification and Complications of Cosmetic Facial Fillers: The Role of Ultrasound. Journal of Ultrasound in Medicine, 34(7), 1163–1172. PMID: 26112618; DOI: 10.7863/ultra.34.7.1163.",
-    "Stephan, P. L., & Kenkel, J. M. (2010). Updates in Tear Trough and Infraorbital Rejuvenation. Aesthetic Surgery Journal, 30(2), 244–249. PMID: 20442100; DOI: 10.1177/1090820X10368565."
+    "Deli, W., & Lambros, V. (2018). Hyaluronidase for the Treatment of Complications of Hyaluronic Acid Fillers: A Review. Dermatologic Surgery, 44(8), 1089–1097. PMID: 29742602; DOI: 10.1097/DSS.0000000000001552 — https://doi.org/10.1097/DSS.0000000000001552",
+    "King, M., Convery, C., & Davies, E. (2018). This Month's Guideline: The Use of Hyaluronidase in Aesthetic Practice (ACE Group). Journal of Clinical and Aesthetic Dermatology, 11(6), E61–E68. PMID: 29942426; PMCID: PMC6011868 — https://pubmed.ncbi.nlm.nih.gov/29942426/",
+    "Wortsman, X. (2015). Identification and Complications of Cosmetic Facial Fillers: The Role of Ultrasound. Journal of Ultrasound in Medicine, 34(7), 1163–1172. PMID: 26112618; DOI: 10.7863/ultra.34.7.1163 — https://doi.org/10.7863/ultra.34.7.1163",
+    "Stephan, P. L., & Kenkel, J. M. (2010). Updates in Tear Trough and Infraorbital Rejuvenation. Aesthetic Surgery Journal, 30(2), 244–249. PMID: 20442100; DOI: 10.1177/1090820X10368565 — https://doi.org/10.1177/1090820X10368565"
   ]
 };
 

@@ -200,10 +200,10 @@ The nasal bridge and alar margins are high-friction zones. When metal comedone e
     }
   ],
   references: [
-    "Plewig, G., & Kligman, A. M. (2000). Sebaceous Filaments. In: Acne and Rosacea. Springer, Berlin, Heidelberg. DOI: 10.1007/978-3-642-59715-2_6.",
-    "Bremmer, S., & Berson, D. (2014). An Overview of Salicylic Acid and Its Role in Dermatology. Journal of Clinical and Aesthetic Dermatology, 7(4), 18–25. PMID: 24782845.",
-    "Zaenglein, A. L., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029.",
-    "Kafi, R., et al. (2007). Improvement of Naturally Aged Skin With Vitamin A (Retinol). Archives of Dermatology, 143(5), 606–612. PMID: 17515510; DOI: 10.1001/archderm.143.5.606."
+    "Plewig, G., & Kligman, A. M. (2000). Sebaceous Filaments. In: Acne and Rosacea. Springer, Berlin, Heidelberg. DOI: 10.1007/978-3-642-59715-2_6 — https://doi.org/10.1007/978-3-642-59715-2_6",
+    "Bremmer, S., & Berson, D. (2014). An Overview of Salicylic Acid and Its Role in Dermatology. Journal of Clinical and Aesthetic Dermatology, 7(4), 18–25. PMID: 24782845 — https://pubmed.ncbi.nlm.nih.gov/24782845/",
+    "Zaenglein, A. L., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029 — https://doi.org/10.1016/j.jaad.2015.12.029",
+    "Kafi, R., et al. (2007). Improvement of Naturally Aged Skin With Vitamin A (Retinol). Archives of Dermatology, 143(5), 606–612. PMID: 17515510; DOI: 10.1001/archderm.143.5.606 — https://doi.org/10.1001/archderm.143.5.606"
   ]
 };
 

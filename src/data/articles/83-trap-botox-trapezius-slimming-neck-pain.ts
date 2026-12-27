@@ -146,10 +146,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Yi, K. H., et al. (2022). 'Anatomical proposal for botulinum neurotoxin injection targeting the trapezius muscle for shoulder contouring.' Toxins, 14(11), 748. PMID: 36356000; DOI: 10.3390/toxins14110748.",
-    "Kim, H. S., et al. (2018). 'Trapezius muscle hypertrophy and botulinum toxin type A: Evaluation of safety and efficacy for shoulder contouring.' Journal of Cosmetic Dermatology, 17(5), 720–726. PMID: 29468778; DOI: 10.1111/jocd.12502.",
-    "Bae, H. J., et al. (2021). 'Botulinum toxin type A for the treatment of myofascial pain syndrome in the upper trapezius muscle: A randomized, double-blind, placebo-controlled trial.' Toxins, 13(12), 856. PMID: 34941694; DOI: 10.3390/toxins13120856.",
-    "Muller, B. C., et al. (2023). 'The aesthetic application of botulinum toxin in the neck and shoulders: A comprehensive clinical review.' Aesthetic Surgery Journal, 43(8), NP620–NP628."
+    "Yi, K. H., et al. (2022). 'Anatomical proposal for botulinum neurotoxin injection targeting the trapezius muscle for shoulder contouring.' Toxins, 14(11), 748. PMID: 36356000; DOI: 10.3390/toxins14110748 — https://doi.org/10.3390/toxins14110748",
+    "Kim, H. S., et al. (2018). 'Trapezius muscle hypertrophy and botulinum toxin type A: Evaluation of safety and efficacy for shoulder contouring.' Journal of Cosmetic Dermatology, 17(5), 720–726. PMID: 29468778; DOI: 10.1111/jocd.12502 — https://doi.org/10.1111/jocd.12502",
+    "Bae, H. J., et al. (2021). 'Botulinum toxin type A for the treatment of myofascial pain syndrome in the upper trapezius muscle: A randomized, double-blind, placebo-controlled trial.' Toxins, 13(12), 856. PMID: 34941694; DOI: 10.3390/toxins13120856 — https://doi.org/10.3390/toxins13120856",
+    "Muller, B. C., et al. (2023). 'The aesthetic application of botulinum toxin in the neck and shoulders: A comprehensive clinical review.' Aesthetic Surgery Journal, 43(8), NP620–NP628 — https://pubmed.ncbi.nlm.nih.gov/?term=Muller%2C%20B.%20C.%2C%20et%20al.%20(2023).%20The%20aesthetic%20application%20of%20botulinum%20toxin%20in%20the%20neck%20and%20shoulders%3A%20A%20comprehensive%20clinical%20review.%20Aesthetic%20Surgery%20Journal%2C%2043(8)%2C%20NP620%E2%80%93NP628."
   ]
 };
 

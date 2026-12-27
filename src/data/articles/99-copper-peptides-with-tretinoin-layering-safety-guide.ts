@@ -149,10 +149,10 @@ If you prefer using copper peptides at night, apply your products in order of mo
     }
   ],
   references: [
-    "Pickart, L., & Margolina, A. (2018). Regenerative and Protective Actions of the GHK-Cu Peptide in the Light of the New Gene Data. International Journal of Molecular Sciences, 19(7), 1987. PMID: 30018442; PMCID: PMC6073405.",
-    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585125; PMCID: PMC5574737.",
-    "Badenhorst, T., Svirskis, D., & Merrilees, M. (2014). Effects of GHK-Cu on Matrix Metalloproteinases and Extracellular Matrix Remodeling in Human Fibroblasts. Journal of Dermatological Science, 76(2), 121–128. PMID: 25175412; DOI: 10.1016/j.jdermsci.2014.08.003.",
-    "Mukherjee, S., Date, A., Patravale, V., et al. (2006). Retinoids in the Treatment of Skin Aging: An Overview of Clinical Efficacy and Safety. Clinical Interventions in Aging, 1(4), 327–348. PMID: 18046911; PMCID: PMC2699641."
+    "Pickart, L., & Margolina, A. (2018). Regenerative and Protective Actions of the GHK-Cu Peptide in the Light of the New Gene Data. International Journal of Molecular Sciences, 19(7), 1987. PMID: 30018442; PMCID: PMC6073405 — https://pubmed.ncbi.nlm.nih.gov/30018442/",
+    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585125; PMCID: PMC5574737 — https://pubmed.ncbi.nlm.nih.gov/28585125/",
+    "Badenhorst, T., Svirskis, D., & Merrilees, M. (2014). Effects of GHK-Cu on Matrix Metalloproteinases and Extracellular Matrix Remodeling in Human Fibroblasts. Journal of Dermatological Science, 76(2), 121–128. PMID: 25175412; DOI: 10.1016/j.jdermsci.2014.08.003 — https://doi.org/10.1016/j.jdermsci.2014.08.003",
+    "Mukherjee, S., Date, A., Patravale, V., et al. (2006). Retinoids in the Treatment of Skin Aging: An Overview of Clinical Efficacy and Safety. Clinical Interventions in Aging, 1(4), 327–348. PMID: 18046911; PMCID: PMC2699641 — https://pubmed.ncbi.nlm.nih.gov/18046911/"
   ]
 };
 
