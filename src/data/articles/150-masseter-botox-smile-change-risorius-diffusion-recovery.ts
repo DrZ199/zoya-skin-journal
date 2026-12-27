@@ -111,6 +111,60 @@ Bringing smiling comparison photographs from your previous recovery helps your p
     },
   
     {
+      heading: "7. Why Asymmetry Looks Worse Than It Is: Reading Your Own Smile Objectively",
+      content: `A changed smile is genuinely unsettling, and the first week after noticing it is when most patients make decisions they later regret — booking another clinic, demanding extra toxin, or panicking about permanence. A little objectivity helps.
+
+**Most faces are already asymmetric.** Perfectly symmetrical smiles are rare; one side typically lifts slightly more, or shows slightly more gum. Patients rarely notice their baseline asymmetry until something changes. Photographs from before treatment — a wedding, a family picture — are often the most reassuring evidence available.
+
+**The compensation trap.** Someone whose left risorius is weakened unconsciously recruits other muscles, tilting the mouth or raising the cheek differently. This makes the change look larger than the nerve effect itself. It usually settles as the brain adapts over two to four weeks.
+
+**A simple self-assessment you can bring to your clinician:**
+
+1. Photograph at rest, then a relaxed smile, then a broad smile — in the same light, same distance.
+2. Note which side lifts less and whether the difference is present at rest (suggesting something else) or only on movement (suggesting muscle weakness).
+3. Record when the change began relative to the injection.
+4. Note any change in chewing, whistling, holding liquid, or lipstick application.
+
+**What the clinician will look for.** Power in each lip elevator, the height of the oral commissure on command, the depth of the nasolabial fold on each side, and any asymmetry at rest. This maps which muscle groups are contributing.
+
+**Reassurance grounded in pharmacology.** Neuromodulator effect is temporary by design. The risorius and neighbouring elevators regain function as the toxin is cleared, typically over six to twelve weeks, and full normal smile excursion is usual by three months. What does **not** help is adding toxin to the "strong" side in the first fortnight: it risks a symmetrical but flatter smile, which is harder to live with than a mild asymmetry.`,
+    },
+    {
+      heading: "8. Consent and Communication: What a Safe Masseter Consultation Should Cover",
+      content: `Masseter treatment is a functional procedure as much as an aesthetic one, and the consultation should reflect that.
+
+**Assessment first.** The practitioner should palpate the masseter at rest and on clenching, look for dental wear, ask about grinding and jaw pain, and check for existing asymmetry. A patient whose "wide jaw" is actually skeletal (a broad mandibular angle) will not slim with toxin and should be told so before paying.
+
+**Risks that should be named explicitly:**
+
+- **Chewing fatigue** for days to weeks, and rarely difficulty with tough food.
+- **Smile change or asymmetry** from diffusion to the risorius or lip elevators — the subject of this article.
+- **Paradoxical bulging** of the masseter with uneven dosing.
+- **Jowl appearance** if skin laxity is present and muscle support is removed too quickly.
+- **Headache or bruising** at injection sites, and the possibility that results fade faster than expected in high-turnover patients.
+- **Pregnancy and breastfeeding** — elective treatment is deferred.
+
+**Dose and product clarity.** Ask which product, the total units, how they are divided across the muscle, and how many injection points per side. A clinic that cannot answer is not documenting properly.
+
+**Written aftercare.** No vigorous massage of the treated area, avoid prolonged chewing of gum or tough meat for a few days, and a review at two weeks if asymmetry is a concern. Patients should know they can telephone if something feels wrong rather than waiting for the next appointment.
+
+**The two-week review is the safety net.** Most smile changes are first noticed around day seven to fourteen. A scheduled review — in person or by photograph — means the clinician can document, reassure, and decide whether to wait or intervene. Patients who are told "come back in four months for your next dose" have been given a sales schedule, not a care plan.
+
+**A reasonable closing question for the patient:** if my smile changes, what is your plan, and who pays for the review and any corrective treatment? A clinic with a clear answer is one worth staying with.`,
+    },
+    {
+      heading: "9. Recovery Aids: What Helps, What Does Not, and What to Avoid",
+      content: `Patients often ask what they can do to speed recovery from a smile change. The honest answer is that time does most of the work, but a few measures help comfort and a few can make things worse.
+
+**Measures with reasonable rationale.** Gentle facial exercises — deliberately practising a symmetrical smile in a mirror for a minute or two, several times a day — help retrain compensatory movement patterns, though they do not accelerate toxin clearance. Warm compresses over the masseter for five minutes in the evening ease chewing fatigue. Soft foods for the first week reduce muscle demand.
+
+**What does not work.** Massage over the risorius or lip elevators does not "spread" or remove toxin and may increase local bruising. Electrical stimulation devices marketed for facial recovery have no good evidence in this setting. Vitamin supplements and "detox" products do not affect neuromodulator duration.
+
+**What to avoid.** Adding more toxin in the first fortnight — it is the single most common error and can turn a mild asymmetry into a flat, symmetrical smile. Also avoid trying to force a wide smile repeatedly in the first days, which can increase fatigue and bruising.
+
+**When to seek review rather than self-manage:** difficulty speaking or swallowing, drooling, weakness spreading to the mouth corner at rest, or any sign of systemic weakness. These are not typical risorius-related smile changes and require medical assessment.`,
+    },
+    {
       heading: "Further clinical reading",
       content: `- [Botox for Gummy Smile (2026): LLSAN Anatomy, Injection Points & Dosage Guide](/articles/botox-for-gummy-smile-llsan-anatomy-dosage)
 - [Jawline Filler vs Masseter Botox (2026): Structural Volume vs Masseter Reduction](/articles/jawline-filler-vs-masseter-botox-contouring-guide)`,

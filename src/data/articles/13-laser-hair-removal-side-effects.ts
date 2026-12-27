@@ -96,6 +96,49 @@ const article: Article = {
     }
   ,
     {
+      id: "delayed-reactions",
+      title: "Delayed reactions: pigment change, folliculitis and the two-week window",
+      paragraphs: [
+        "Most unexpected laser side effects appear between days three and fourteen, after the initial redness has settled. Recognising this window helps patients interpret what is normal.",
+        "**Post-inflammatory hyperpigmentation (PIH)** presents as brown or grey-brown patches matching the treated field, usually one to three weeks after the session. It is the most common significant complication in Fitzpatrick III–VI and reflects melanocyte response to heat and inflammation rather than a burn. Sun protection from day one, and prompt pigment-directed care once it appears, shorten the course considerably.",
+        "**Post-laser folliculitis** shows as crops of small pustules in the treated area, often a week or so after treatment, especially in occlusion-prone sites such as the beard area, bikini line or underarms. Warmth, sweat and tight clothing contribute. Gentle cleansing, avoiding occlusive balms and reviewing with the clinic are the first steps; persistent or spreading pustules need assessment to exclude infection.",
+        "**Delayed urticaria** produces raised, itchy welts that may appear hours to a couple of days after treatment and can recur. It is usually self-limiting and responds to a non-sedating antihistamine, but recurrent hives merit review.",
+        "**Prolonged erythema** beyond a few days, or tenderness that worsens rather than improves, is the pattern to report same-day. It may indicate excessive fluence or a developing burn rather than an expected reaction.",
+      ],
+    },
+    {
+      id: "when-to-seek-urgent-care",
+      title: "When to seek urgent care rather than waiting for the next session",
+      paragraphs: [
+        "Most post-laser reactions can be watched for a few days. A short list of findings should not wait.",
+        "Seek same-day review for blistering, weeping or broken skin; spreading redness or warmth; increasing pain rather than easing; fever; honey-coloured crusting; a rash that spreads beyond the treated area; or any sudden swelling of the eyelids, lips or throat. Eye pain or visual change after facial treatment requires urgent assessment.",
+        "Patients who bruise or bleed readily, take anticoagulants, or have a history of keloid scarring should mention this before any future session — it changes the settings and the aftercare plan rather than preventing treatment entirely.",
+        "Bring photographs taken on the day of treatment and one week later. Comparing the trajectory of change is far more useful to the clinician than a description at day ten, and it prevents both missed complications and unnecessary treatment of normal healing.",
+      ],
+    },
+    {
+      id: "device-differences",
+      title: "Device differences: how wavelength and device type change the risk profile",
+      paragraphs: [
+        "Not every hair-removal device carries the same side-effect profile, and device type is often the single biggest determinant of whether a treatment is safe for your skin.",
+        "**Long-pulsed 1064 nm Nd:YAG.** The standard for darker phototypes (Fitzpatrick IV–VI) because its longer wavelength bypasses epidermal melanin, and it is the device least associated with burns and persistent pigment change when used properly. Side effects are usually limited to perifollicular oedema, transient redness and occasional bruising or folliculitis.",
+        "**Diode (800–810 nm).** Effective on lighter phototypes; higher melanin absorption means greater risk of epidermal injury and post-inflammatory hyperpigmentation in darker skin, particularly at aggressive fluences or with poor contact cooling.",
+        "**Alexandrite (755 nm).** Highly absorbed by melanin, which makes it effective but makes pigment injury more likely in Fitzpatrick IV–VI. It should generally be used with caution, lower fluences and test patches — and is often not the appropriate device for the darkest phototypes at all.",
+        "**IPL (broadband light).** Not a laser. Broad spectrum and shallow penetration mean it is the device most frequently associated with insufficient efficacy on facial hair and with paradoxical hypertrichosis in fine vellus hair. It is also the device most often operated outside medical settings.",
+        "**Pattern understood:** the higher the melanin absorption at a given wavelength, the narrower the therapeutic window in darker skin. That is not a reason to avoid laser hair removal, but it is a reason to choose the device and the operator deliberately — and to ask which device is being used before booking.",
+      ],
+    },
+    {
+      id: "session-checklist",
+      title: "A practical checklist: before, during and after each session",
+      paragraphs: [
+        "**Before.** Shave the area the evening before or morning of treatment — do not wax, thread or pluck for two to four weeks beforehand, as the hair shaft needs to be present in the follicle. Disclose every medication, including antibiotics, blood thinners and isotretinoin. Avoid sun exposure and fake tan for two weeks, and arrive with clean skin free of deodorant, make-up and lotions.",
+        "**During.** Ask which device and settings are being used, and whether a test patch was done previously. Cool contact or cold air should be part of the treatment. Say immediately if the sensation is sharper than a warm snap — heat that builds rather than flashes is a sign to reduce fluence or increase cooling.",
+        "**After.** Apply cool compresses for ten minutes if the area feels hot, use a bland moisturiser on intact skin, and keep the area free of heat, friction and occlusive clothing for 48 hours. Mineral SPF 50+ on exposed areas is essential, particularly in melanin-rich skin, and exfoliants, retinoids and scrubs wait at least a week.",
+        "**Between sessions.** Hair sheds over two to three weeks and patches generally thin with each visit. Note any unusual reaction in a simple log — date, device, area, what happened — so the next appointment starts with accurate information rather than a vague memory.",
+      ],
+    },
+    {
       id: "further-clinical-reading",
       title: "Further clinical reading",
       paragraphs: [
