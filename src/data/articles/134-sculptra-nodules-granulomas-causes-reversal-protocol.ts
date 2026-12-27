@@ -123,6 +123,43 @@ Second, delayed inflammatory granulomas on deeply pigmented cheeks present as **
     },
   
     {
+      heading: "8. Week-by-Week After Treatment: What Is Normal and When to Call",
+      content: `Patients who are going to develop a nodule almost always notice it during a window in which they are also still experiencing normal post-treatment changes. Knowing the sequence helps you decide whether to watch or telephone.
+
+**Days 1–7.** Swelling is expected and often asymmetric; the treated area may feel firm, tender and slightly lumpy because of oedema and the aqueous suspension. This is the period in which early, technique-related nodules can sometimes be felt — but they are difficult to distinguish from swelling until it settles. Do not massage aggressively; follow your clinician's aftercare instructions, which for most modern protocols involve neither vigorous massage nor heavy pressure.
+
+**Weeks 2–8.** Swelling resolves and the skin softens. Small, firm, non-tender papules that persist after swelling has gone may be **early non-inflammatory nodules** — typically shallow, immobile and felt rather than seen. Most settle spontaneously over weeks to months; some clinicians use intralesional corticosteroid diluted for shallow papules. Late in this window the first delayed inflammatory nodules can also appear.
+
+**Months 2–6.** **Delayed-onset nodules and granulomas** are more likely in this period, often against a background of a viral illness, vaccination or dental infection. They are characteristically red, tender, sometimes warm, and may enlarge slowly. This is where the ultrasound-guided assessment described above earns its keep — it distinguishes a fluid or inflammatory collection from product clumping and guides treatment.
+
+| Timing | Finding | Usual next step |
+| :--- | :--- | :--- |
+| Days 1–7 | Firm, tender, asymmetric swelling | Reassure, cold compresses, review at week 2 |
+| Weeks 2–8 | Small firm papules after swelling settles | Serial photographs; consider dilute steroid if persistent |
+| Months 2–6 | Red, tender, enlarging nodules | Ultrasound assessment; intralesional steroid ± 5-FU if confirmed |
+| Months 6+ | Residual firm papule, no inflammation | Observation or gentle steroid injection; rarely excision |
+
+**Self-checks that are useful.** Photograph the area in consistent light weekly for the first three months. Note any new redness, warmth or tenderness against the date. Avoid squeezing, needling or applying acne treatments to a suspected nodule — trauma worsens foreign-body reactions and risks infection.
+
+**Serious features that need prompt review:** rapidly expanding, hot, red swelling; fever; broken or discharging skin; a nodule sitting over a vessel; or any numbness. These suggest infection or vascular compression rather than a sterile granuloma and should be seen the same week rather than at the next planned review.`,
+    },
+    {
+      heading: "9. Consent, Documentation and Choosing the Right Practitioner",
+      content: `Biostimulators are elective, expensive and slow to reverse if something goes wrong. The single most protective step is choosing who performs them and what is documented beforehand.
+
+**What a thorough consent conversation includes.** The regenerative, gradual nature of the result; that no immediate volume will be visible; the expected timing of change (two to three sessions, results building over three to six months); the difference between early papules and delayed granulomas; the possibility that nodules may need steroid injections, and rarely ultrasound-guided treatment; and the alternative options, including hyaluronic acid filler or no treatment at all. Consent for a biostimulator is consent to a **process**, not a single event.
+
+**Documentation worth asking for.** Product name, batch number and expiry; total volume and reconstitution volume; number and depth of passes or cannula placement; whether ultrasound guidance was used; photographs taken at baseline; and written aftercare instructions. If a complication occurs later, this record determines how quickly it can be diagnosed. Clinics that decline to record product details are a reason to walk away.
+
+**Practical questions about the environment.** Is the practitioner licensed to inject in this jurisdiction, and do they hold injecting qualifications beyond a weekend course? Is there a plan for a vascular or infectious complication, including access to hyaluronidase and referral pathways? Is the product purchased through a licensed wholesaler rather than an informal market? In Pakistan, where counterfeit and parallel-import fillers circulate, asking to see the sealed vial and reading the label with your own eyes is entirely reasonable.
+
+**Red flags in marketing.** Promises of "permanent filler", "instant lifting", "no downtime, no lumps", prices far below the market rate for the named product, treatment offered at a home or salon without medical registration, or pressure to pay for a multi-session package before any assessment.
+
+**An honest framing of the risk-to-benefit trade-off.** PLLA produces more durable collagen stimulation than an equivalent volume of HA, and for many patients with facial volume loss that makes it worthwhile. It is also the biostimulator most likely to produce nodules, and once they appear the course is slower to remedy and less predictable than dissolving HA. A patient who understands both halves of that sentence is far better equipped to make the choice than one who has only heard the first.
+
+**Before you book, ask yourself:** do I know which product is being used, and where it comes from? Do I know what a nodule would look like and who to call? Have I compared it with the simpler, reversible alternative? If the answer to any of these is no, that is a gap to close before treatment, not afterwards.`,
+    },
+    {
       heading: "Further clinical reading",
       content: `- [Dermal Filler Complications (2026) — Vascular Occlusion Triage, High-Risk Danger Zones & Emergency Protocol](/articles/dermal-filler-complications-vascular-occlusion-triage)
 - [PDRN vs Polynucleotides (2026): Monomer Length, Biostimulation & Clinical Differences](/articles/pdrn-vs-polynucleotides-differences-biostimulation-guide)

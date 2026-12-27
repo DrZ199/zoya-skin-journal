@@ -113,6 +113,42 @@ Document baseline jawline photographs every 4 weeks under identical lighting to 
     },
   
     {
+      heading: "7. What Response Looks Like: Week-by-Week Expectations for Each Route",
+      content: `Hormonal acne treatments are judged on the wrong timetable more often than on the wrong molecule. Both routes need eight to twelve weeks before a fair verdict, and each has its own pattern of early change.
+
+**Topical clascoterone (Winlevi).** Because it acts on the sebocyte and the follicular androgen receptor locally, the earliest change is usually in **sebum quality and skin feel** — less greasy shine, fewer new inflammatory papules — rather than in comedones. Patients often notice at weeks three to four that their skin is less reactive, and only see measurable lesion reduction around weeks eight to twelve. Apply a thin film to the whole affected area rather than to individual spots; the target is the follicle. Expect the vehicle to feel slightly tacky, which is why most clinicians suggest it as the first layer at night, before moisturiser.
+
+**Oral spironolactone.** The sequence is different and typically earlier for severe hormonal papules: sebum output drops over weeks two to four, and inflammatory lesion counts follow. Cyclical premenstrual flares often soften by the second or third cycle. Because its onset depends on cumulative receptor blockade, doses are adjusted gradually and response is judged after at least twelve weeks at a stable dose.
+
+| Timeframe | Topical clascoterone | Oral spironolactone |
+| :--- | :--- | :--- |
+| Weeks 1–4 | Tolerance settles; oiliness begins to reduce | Early sebum reduction; possible fatigue, dizziness, breast tenderness |
+| Weeks 4–8 | Fewer new inflammatory papules; comedones unchanged | Clear softening of cyclical flares in many patients |
+| Weeks 8–12 | First fair assessment of efficacy | First fair assessment of efficacy; dose may be reviewed |
+| Month 4+ | Continue as maintenance, often with a retinoid | Continue maintenance; review monitoring and pregnancy plans |
+
+**Why adding a retinoid matters for both.** Androgen blockade reduces the inflammatory and sebum component of hormonal acne but does not clear established comedones or remodel post-acne marks. A topical retinoid — adapalene or tretinoin, introduced slowly — addresses the microcomedone that starts each lesion. In melanin-rich skin, adding azelaic acid alongside gives an anti-inflammatory and pigment-directed layer that is particularly useful for jawline post-inflammatory hyperpigmentation.
+
+**A note on honesty about "hormonal" acne.** The label is often used loosely. Cyclical jawline papules with premenstrual worsening, seborrhoea, hirsutism, or a history of irregular cycles support a hormonal contribution; isolated comedonal acne on the forehead or closed comedones along the jaw in a regular cycle does not, and those patients often do better with retinoid-led care than with any androgen blocker.`,
+    },
+    {
+      heading: "8. Cost, Access and Practical Decision-Making in Pakistan and Internationally",
+      content: `Two very different practical realities sit behind this comparison: one product is widely available and inexpensive, the other is newer, patented and often unavailable outside specialist channels.
+
+**Oral spironolactone.** Generic spironolactone is inexpensive and stocked in virtually every pharmacy in Pakistan and internationally. A month of treatment costs a small fraction of most prescription skincare routines, and blood monitoring for potassium and renal function is widely available. The real costs are time, monitoring and the need for reliable contraception in patients of reproductive potential.
+
+**Topical clascoterone.** Availability is limited in many markets, and where it is available, cost is the limiting factor. Patients should be wary of unlabelled products marketed as "androgen blockers" or "hormone creams" through social media: without a regulated supply chain there is no way to confirm the active ingredient, and some contain corticosteroids that temporarily blanch acne while producing dependence.
+
+**A pragmatic decision framework:**
+
+1. **Mild-to-moderate hormonal acne, patient prefers to avoid oral medication** → topical clascoterone is a sensible first step, with a retinoid and azelaic acid if PIH is a concern.
+2. **Moderate-to-severe cyclical jawline acne, contraception already in place** → oral spironolactone remains the workhorse and is usually the more effective route.
+3. **Pregnancy planned within twelve months** → neither androgen blocker is a good choice; plan a washout conversation and consider azelaic acid with retinoid-free topical care.
+4. **Clascoterone unavailable or unaffordable** → don't substitute an unregulated cream; move to the oral route with monitoring, or use retinoid plus BPO with azelaic acid and a longer timeline.
+
+**What to ask before starting either route:** how long until I can expect change; what monitoring is needed; what the plan is if I miss a period or find I am pregnant; what I should stop if my skin becomes irritated; and what the maintenance plan looks like once the acne is controlled. A treatment that clears the jawline but has no plan for the following year usually ends in relapse rather than remission.`,
+    },
+    {
       heading: "Further clinical reading",
       content: `- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)
 - [Spironolactone Breast Tenderness (2026): Estrogen Receptor Modulation & Management](/articles/spironolactone-breast-tenderness-hormonal-acne-causes)`,
