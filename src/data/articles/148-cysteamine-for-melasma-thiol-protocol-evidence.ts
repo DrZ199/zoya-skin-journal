@@ -113,6 +113,57 @@ Remember that heat itself (saunas, steaming kitchens, hot yoga) independently dr
     },
   
     {
+      heading: "7. Evidence and Realistic Expectations: What Cysteamine Can and Cannot Do",
+      content: `Cysteamine is one of the more interesting molecules in melasma care, and also one of the most over-promised. Neither enthusiasm nor dismissal serves patients well.
+
+**What the trials suggest.** The published literature consists of small randomised and split-face studies, mostly comparing cysteamine cream with placebo or with hydroquinone. Several report meaningful reductions in Melasma Area and Severity Index scores over eight to sixteen weeks, with some suggesting comparable efficacy to hydroquinone and a lower rate of irritation. The limitations are consistent across that literature: small samples, short follow-up, heterogeneity in formulation and concentration, and few studies in Fitzpatrick V–VI. There is no large, long-term safety registry.
+
+**What that means in practice.** Cysteamine is a reasonable **second-line or partnering option**, especially where hydroquinone has caused irritation, ochronosis risk or rebound, and where someone wants to avoid a bleaching agent. It is not a cure, does not prevent recurrence on its own, and does not remove the need for photoprotection — which remains the single most powerful intervention in melasma.
+
+**Claims that should raise a flag.** "Permanent cure", "works in two weeks", "no need for sunscreen", "safe in pregnancy" (pregnancy data are lacking; check with your clinician), or unlabelled products sold without an ingredient declaration. Cysteamine is unstable in some vehicles; a product that has oxidised or been decanted into an unsealed jar may smell strongly of sulphur and irritate the skin.
+
+**Where it sits in a hierarchy of care.** In practice the layered approach usually looks like: photoprotection and barrier care first; then a tyrosinase inhibitor such as azelaic acid, alpha-arbutin, kojic acid or topical tranexamic acid; then either hydroquinone with a planned taper, or cysteamine; then oral tranexamic acid where appropriate and medically supervised; then procedural work with peels or low-fluence lasers performed cautiously. Cysteamine's role in that stack is as a well-tolerated thiol alternative rather than as the single answer.
+
+**A fair expectation.** Pigment lightening of roughly a quarter to a third over three months, judged on standardised photographs, is a realistic good outcome. Recurrence within a year is common in melasma regardless of which topical is used, which is why maintenance therapy and long-term sun discipline matter more than the choice of the active ingredient.`,
+    },
+    {
+      heading: "8. The Six-Month Cysteamine Calendar: Priming, Active Phase and Maintenance",
+      content: `Melasma is a chronic, relapsing condition, so a calendar beats a product. What follows is the structure that many clinics use, adapted for cysteamine.
+
+| Phase | Duration | What happens | Why it matters |
+| :--- | :--- | :--- | :--- |
+| Priming | 2–4 weeks before the active phase, or continuously | Broad-spectrum SPF 50+ with iron oxide, ceramide barrier care, no irritants | Reduces baseline inflammation and pigment reactivity |
+| Active phase | 8–16 weeks | Cysteamine applied at the prescribed duration per leaflet, once or twice daily | The interval over which trials show measurable change |
+| Assessment | Week 16 | Standardised photographs in the same light, dermatologist review | Decides whether to continue, switch or add |
+| Maintenance | 3–6 months+ | Lower frequency or a slower tyrosinase inhibitor, plus relentless photoprotection | Where most relapses are prevented |
+
+**Photograph properly.** Take photographs every four weeks at the same time of day, in the same indoor light, with the same expression and no make-up. Melasma fluctuates with ambient temperature, heat and stress, so comparison in different conditions shows noise rather than progress.
+
+**The rules that survive the hype.**
+
+- **Wear sunscreen, reapplied.** Visible light and heat matter in melasma, which is why iron-oxide tinted formulations are preferred over clear or universally-tinted ones.
+- **Treat the whole patch, not individual spots.** Field therapy is the standard in melasma; spot application on a diffuse patch does nothing.
+- **Avoid heat.** Cooking over open flame, saunas, hot yoga and long car journeys with the sun on one cheek all flare melasma.
+- **Do not layer chemical peels on top of an active thiol phase.** Allow the skin to settle, and let a clinician choose whether a peel belongs in the plan at all.
+- **Stay through the flat weeks.** Melasma improvement is not linear; weeks three and four often look no different from baseline.
+
+**When to stop and reassess.** If the patches have become darker, if the skin is persistently irritated, if a grey-ash coronet appears around the eyes, or if there has been no change by week sixteen on confirmed adherence, the answer is a review rather than another product. Melasma is treatable but rarely cured; a plan that is honest about that produces better outcomes than one that promises more than the evidence allows.`,
+    },
+    {
+      heading: "9. Questions Patients Ask in Clinic About Cysteamine",
+      content: `**"Can I use it with my retinoid?"** Usually not on the same evening — the combination is not dangerous but is more irritating, and melasma dislikes irritation. Most clinicians alternate nights or finish the cysteamine course before reintroducing a retinoid at low frequency.
+
+**"Do I need to wear sunscreen indoors?"** Yes, if daylight enters the room you spend time in. Visible light, not just UV, drives melasma, which is why iron-oxide tinted formulas are preferred. A tinted mineral SPF 50+ each morning is the single most reliable habit in the plan.
+
+**"How long should one tube last, and can I keep it in the bathroom?"** Follow the manufacturer's instruction on duration of use. Store away from heat and light — a bathroom shelf beside a hot shower is the worst place for an unstable thiol cream, and an oxidised product smells far stronger and tends to irritate.
+
+**"Is it safe if I am pregnant or breastfeeding?"** There are not enough data to consider it established as safe in pregnancy, so most clinicians defer it. Discuss alternatives with your doctor; azelaic acid is usually the topical of choice in that period.
+
+**"Will it work on my upper lip melasma?"** Upper lip pigment is often more treatment-resistant, and in darker phototypes it must first be distinguished from hair-related pigmentation shadow and from erythema. It responds best when combined with photoprotection and, where appropriate, hair reduction.
+
+**"What if I stop and the melasma returns?"** It often does, slowly, over months. That is the nature of melasma rather than a failure of cysteamine — which is why maintenance and sun discipline continue indefinitely.`,
+    },
+    {
       heading: "Further clinical reading",
       content: `- [Chemical Peels for Melasma: Protocol, Depth & Safety (2026)](/articles/chemical-peels-for-melasma-pigment-protocol)
 - [The 'Melasma Mustache' (2026) — Upper Lip Pigmentation Causes & Treatment](/articles/melasma-mustache-upper-lip-pigmentation-treatment)`,
