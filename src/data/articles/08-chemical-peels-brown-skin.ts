@@ -26,6 +26,8 @@ const article: Article = {
   date: publishDate,
   category: "Chemical Peels",
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   reviewedDate: "December 3, 2026",
   primaryKeyword: "chemical peels for dark skin pigmentation",

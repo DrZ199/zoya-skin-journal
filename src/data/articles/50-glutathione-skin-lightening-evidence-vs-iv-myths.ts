@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "glutathione-skin-lightening-evidence-vs-iv-myths",
   title: "Glutathione for Skin Lightening (2026) — Medical Evidence vs IV Drip Myths",

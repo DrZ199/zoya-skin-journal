@@ -52,7 +52,7 @@ const article: Article = {
       suitablePhototypes: "Fitzpatrick I–IV (Rosacea-prone phototypes)"
     }
   ],
-  warningSign: {
+  warningSigns: {
     title: "Cutaneous Contact Allergy vs Normal Retinoid-Like Irritation",
     warningSymptoms: [
       "Severe periorbital swelling, eyelid edema, or acute facial urticaria (Type IV Allergic Contact Dermatitis from BPO)",

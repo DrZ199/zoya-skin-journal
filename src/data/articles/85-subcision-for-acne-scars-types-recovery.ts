@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "subcision-for-acne-scars-types-recovery",
   title: "Subcision for Acne Scars: Cannula vs Nokor Needle & Healing Timeline (2026)",

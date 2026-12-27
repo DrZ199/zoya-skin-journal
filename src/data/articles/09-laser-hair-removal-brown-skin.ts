@@ -31,6 +31,8 @@ const article: Article = {
   date: publishDate,
   category: "Laser Hair Reduction",
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   reviewedDate: "December 4, 2026",
   directAnswerHeading: "Direct answer: Which laser wavelength is best for melanin-rich skin?",

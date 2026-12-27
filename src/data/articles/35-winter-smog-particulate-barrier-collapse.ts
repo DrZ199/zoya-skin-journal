@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "winter-smog-particulate-matter-barrier-collapse-defense",
   title: "Winter Smog & Skin Barrier Collapse (2026) — PM2.5 Defense & Repair Protocol",

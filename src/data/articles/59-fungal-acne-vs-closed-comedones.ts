@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "fungal-acne-vs-closed-comedones-triage",
   title: "Fungal Acne vs Closed Comedones (2026) — A Physician's Guide to Diagnosing Stubborn Forehead & Jawline Bumps",

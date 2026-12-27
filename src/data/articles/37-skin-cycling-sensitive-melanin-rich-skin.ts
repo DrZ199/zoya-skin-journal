@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "skin-cycling-sensitive-melanin-rich-skin-protocol",
   title: "Skin Cycling for Sensitive & Melanin-Rich Skin (2026) — A Physician's Active Spacing Guide",

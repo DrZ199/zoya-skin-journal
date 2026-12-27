@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "crepey-skin-on-arms-treatment-guide",
   title: "Crepey Skin on Arms (2026) — Elastin Loss, Retinol Body Balms & Injectable Biostimulators",

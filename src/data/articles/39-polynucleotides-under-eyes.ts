@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "polynucleotides-under-eyes-pdrn-dark-circles-guide",
   title: "Polynucleotides Under the Eyes (2026) — PDRN for Tear Troughs, Crepiness & Dark Circles",

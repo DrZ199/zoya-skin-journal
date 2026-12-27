@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "radiesse-vs-sculptra-biostimulator-collagen-guide",
   title: "Radiesse vs Sculptra (2026) — Calcium Hydroxylapatite vs PLLA: Cellular Collagen Neogenesis & Safety Guide",

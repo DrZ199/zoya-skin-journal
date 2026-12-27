@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "chemical-peels-vs-microneedling-vs-laser-comparison",
   title: "Chemical Peels vs Microneedling vs Laser: Decision Guide (2026)",

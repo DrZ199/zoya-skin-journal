@@ -19,6 +19,8 @@ const article: Article = {
     date: publishDate,
     category: microneedlingTopic,
     author: authorName,
+    reviewedBy: "Dr. Zoya Arshad",
+    reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
     authorCredentials: credentials,
     reviewedDate: "December 3, 2026",
         primaryKeyword: "bb glow vs microneedling differences",

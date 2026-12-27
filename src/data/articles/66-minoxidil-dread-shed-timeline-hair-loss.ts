@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "minoxidil-dread-shed-timeline-hair-loss",
   title: "Minoxidil Dread Shed: How Long It Lasts & Week-by-Week Survival Guide (2026)",

@@ -97,7 +97,7 @@ Look closely at the **telltale facial clue**: if winter scalp flaking arrives al
     },
     {
       heading: "3. Why Hot Hair Oiling Often Backfires on Winter Dandruff",
-      content: `Across South Asian, Mediterranean, and global hair-care traditions, warm overnight oiling with **coconut, olive, mustard, or almond oil** represents a beloved winter ritual for lustre and relaxation. For an intact hair *shaft* (mid-lengths and ends), pre-wash vegetable oils genuinely reduce hygral fatigue and mechanical friction.
+      content: `Across regional hair-care traditions such as those of South Asia and the Mediterranean, warm overnight oiling with **coconut, olive, mustard, or almond oil** represents a beloved winter ritual for lustre and relaxation. For an intact hair *shaft* (mid-lengths and ends), pre-wash vegetable oils genuinely reduce hygral fatigue and mechanical friction.
 
 On a **seborrhoeic, dandruff-prone *scalp***, however, saturating follicles overnight acts like nutritional rocket fuel for *Malassezia*. Because *Malassezia globosa* and *restricta* lack the enzymatic machinery to synthesise their own fatty acids, they depend completely on exogenous lipids—specifically C12–C24 fatty acid chains abundant in coconut, olive, and sesame oils. Leaving warm oil trapped under a towel or bonnet for eight hours fuels exponential yeast growth, spikes free oleic acid release, triggers heavy perifollicular inflammation, and can paradoxically accelerate **telogen effluvium (diffuse winter hair shedding)** alongside painful scalp pustules.
 

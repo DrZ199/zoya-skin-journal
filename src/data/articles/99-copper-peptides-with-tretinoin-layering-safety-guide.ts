@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "copper-peptides-with-tretinoin-layering-safety-guide",
   title: "Can You Use Copper Peptides with Tretinoin? Layering Rules & pH Science (2026)",
@@ -49,7 +51,7 @@ const article: Article = {
       suitablePhototypes: "All phototypes (Fitzpatrick I–VI)"
     }
   ],
-  warningSign: {
+  warningSigns: {
     title: "Barrier Toxicity & Incompatible Layering Flags",
     warningSymptoms: [
       "Mixing copper peptide serum directly with pure L-ascorbic acid (Vitamin C), AHA, or BHA in the same step (causes immediate copper ion dissociation and free radical skin damage)",

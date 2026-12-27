@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "profhilo-vs-dermal-fillers-bio-remodelling-guide",
   title: "Profhilo vs Dermal Fillers (2026) — A Physician's Guide to Bio-Remodelling vs Volume",

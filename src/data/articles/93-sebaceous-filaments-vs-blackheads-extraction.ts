@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "sebaceous-filaments-vs-blackheads-extraction",
   title: "Sebaceous Filaments vs Blackheads: Extraction Damage & Pore Refining Protocol (2026)",
@@ -157,7 +159,7 @@ To prevent the desquamated cells of the follicular canal from clumping into thic
     },
     {
       heading: "Clinical Management in Melanin-Rich Skin (Fitzpatrick IV–VI)",
-      content: `In patients of Fitzpatrick skin types IV, V, and VI (including South Asian, Middle Eastern, and African skin), aggressive attempts to squeeze or extract nasal pores carry catastrophic pigmentary risks.
+      content: `In patients of Fitzpatrick skin types IV, V, and VI (melanin-rich skin), aggressive attempts to squeeze or extract nasal pores carry catastrophic pigmentary risks.
 
 ### The Danger of Post-Inflammatory Hyperpigmentation (PIH)
 The nasal bridge and alar margins are high-friction zones. When metal comedone extractors are pressed firmly into melanin-dense skin:

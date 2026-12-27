@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "damaged-skin-barrier-vs-perioral-dermatitis-triage",
   title: "Damaged Skin Barrier vs Perioral Dermatitis (2026) — How to Tell the Difference",

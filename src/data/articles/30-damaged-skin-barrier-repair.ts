@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "damaged-skin-barrier-repair-protocol",
   title: "How to Repair a Damaged Skin Barrier (2026) — A Physician's 4-Phase Protocol",
@@ -102,7 +104,7 @@ const article: Article = {
       paragraphs: [
         "Barrier breakdown is rarely driven by topical products alone; ambient atmospheric conditions dictate the velocity of trans-epidermal evaporation and lipid oxidation.",
         "**Dry Arid & Centrally Heated Environments (North America & Europe)**: When indoor relative humidity plummets below 30%, the stratum corneum loses its plasticising water content. Natural moisturising factors (NMF)—predominantly pyrrolidone carboxylic acid and urea derived from filaggrin proteolysis—crystallise, leaving the skin brittle and prone to micro-fissuring.",
-        "**Intense Subtropical Smog & Particulate Pollution (South Asian Megacities & High-AQI Regions)**: In metropolitan regions like Lahore, Karachi, or Delhi during winter inversions (where AQI often exceeds 300–500), airborne particulate matter (PM2.5) acts as an environmental catalyst. Heavy metals and polycyclic aromatic hydrocarbons (PAHs) adhere to the skin, depleting cutaneous alpha-tocopherol (Vitamin E) and oxidising squalene.",
+        "**Intense Subtropical Smog & Particulate Pollution (High-AQI Urban Climates)**: In metropolitan regions like Lahore, Karachi, or Delhi during winter inversions (where AQI often exceeds 300–500), airborne particulate matter (PM2.5) acts as an environmental catalyst. Heavy metals and polycyclic aromatic hydrocarbons (PAHs) adhere to the skin, depleting cutaneous alpha-tocopherol (Vitamin E) and oxidising squalene.",
         "This oxidation produces squalene monohydroperoxide, a highly comedogenic and pro-inflammatory lipid that damages the stratum corneum directly. In these environments, barrier repair cannot rely solely on thick occlusive balms—it requires non-stripping double cleansing to dislodge particulate debris, coupled with intracellular antioxidant shields such as ectoin and physiological barrier creams."
       ]
     },

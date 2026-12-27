@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "zinc-for-hormonal-acne-picolinate-gluconate-dosage",
   title: "Zinc for Hormonal Acne (2026): Elemental Dosages, Copper Depletion & Picolinate vs Gluconate Evidence",
@@ -46,7 +48,7 @@ const article: Article = {
       typicalPlan: "Separate zinc supplement intake by at least 2 to 3 hours from phytate-rich meals (whole wheat chapati, lentils, unfermented soy); combine with organic acids (ascorbic acid or citrate).",
       clinicalNote: "Phytic acid forms insoluble, non-absorbable chelate complexes with zinc cations in the intestinal lumen, reducing intestinal bioavailability by up to 50% to 70%.",
       recoveryEstimate: "Normalized intestinal absorption and enhanced cutaneous bioavailability",
-      suitablePhototypes: "Particularly crucial in South Asian, Middle Eastern, and strict vegan dietary contexts"
+      suitablePhototypes: "Especially relevant for restrictive, plant-based and high-phytate dietary patterns"
     }
   ],
   sections: [
@@ -95,8 +97,8 @@ const article: Article = {
       title: "Dietary Phytates & Clinical Context in South Asia (Pakistan & Global Diets)",
       paragraphs: [
         "In our international aesthetic consultations—particularly with patients across Pakistan, India, and the Middle East—we routinely observe biochemical zinc deficiencies despite diets seemingly rich in whole grains and legumes.",
-        "The Phytate Chelation Problem: Traditional South Asian diets rely heavily on whole-wheat unleavened flatbreads (roti/chapati), lentils (daal), chickpeas, and unrefined grains. These staple foods are naturally packed with phytic acid (myo-inositol hexakisphosphate). Phytic acid is an exceptionally potent mineral chelator. In the intestinal lumen, negatively charged phosphate groups on the phytate molecule bind tightly to zinc cations, forming insoluble, non-absorbable precipitates that pass straight through the digestive tract.",
-        "Because South Asian flatbreads are unleavened (unlike fermented European sourdough, where microbial phytase enzymes break down phytic acid during dough rising), the phytate load remains intact, blocking up to 60% of dietary zinc absorption.",
+        "The Phytate Chelation Problem: Traditional unleavened whole-grain diets rely heavily on whole-wheat flatbreads (roti/chapati), lentils (daal), chickpeas, and unrefined grains. These staple foods are naturally packed with phytic acid (myo-inositol hexakisphosphate). Phytic acid is an exceptionally potent mineral chelator. In the intestinal lumen, negatively charged phosphate groups on the phytate molecule bind tightly to zinc cations, forming insoluble, non-absorbable precipitates that pass straight through the digestive tract.",
+        "Because traditional flatbreads are unleavened (unlike fermented European sourdough, where microbial phytase enzymes break down phytic acid during dough rising), the phytate load remains intact, blocking up to 60% of dietary zinc absorption.",
         "The Environmental Pollution Factor: Furthermore, in dense urban metropolitan centers like Lahore, Karachi, and Delhi, intense winter smog contains massive concentrations of fine particulate matter (PM2.5) loaded with heavy metals (lead, cadmium). Cadmium competes directly with zinc for cellular enzyme binding sites, increasing cutaneous oxidative stress and depleting tissue antioxidant defenses.",
         "Clinical Actionable Strategy: Instruct patients to consume their zinc supplement either 3 hours away from phytate-dense meals (roti, beans, raw seeds), or consume it alongside vitamin C-rich foods (citrus fruits, bell peppers), which partially counteract phytate binding."
       ]

@@ -52,7 +52,7 @@ const article: Article = {
       suitablePhototypes: "All phototypes (Fitzpatrick I–VI)"
     }
   ],
-  warningSign: {
+  warningSigns: {
     title: "Thromboembolic Emergency Red-Flag Symptoms",
     warningSymptoms: [
       "Unilateral calf or thigh swelling, warmth, tenderness, or painful cramp (Deep Vein Thrombosis)",

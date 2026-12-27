@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "masseter-botox-jawline-slimming-bruxism-protocol",
   title: "Masseter Botox (2026) — Jawline Slimming, Dosing & Preventing Smile Asymmetry",

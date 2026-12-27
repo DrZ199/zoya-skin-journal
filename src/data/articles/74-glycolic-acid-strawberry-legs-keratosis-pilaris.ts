@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "glycolic-acid-strawberry-legs-keratosis-pilaris",
   title: "Glycolic Acid for Strawberry Legs (2026): Keratosis Pilaris & Follicular Plugging Protocol",

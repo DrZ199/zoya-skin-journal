@@ -3,6 +3,8 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  reviewedBy: "Dr. Zoya Arshad",
+  reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
   slug: "tranexamic-acid-melasma-dark-spots-protocol",
   title: "Tranexamic Acid for Melasma (2026) — Topical Formulations vs Oral Dosing Protocols",
