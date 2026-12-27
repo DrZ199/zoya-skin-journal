@@ -4,6 +4,7 @@ import { useMemo, useState, type ReactNode } from "react";
 import { PageIntro } from "@/components/editorial";
 import { medicalNotice } from "@/data/editorial";
 import checkerCss from "../checker.css?url";
+import editorialSystemCss from "../editorial-system.css?url";
 
 export const Route = createFileRoute("/checker")({
   head: () => ({
@@ -23,7 +24,10 @@ export const Route = createFileRoute("/checker")({
       },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "stylesheet", href: checkerCss }],
+    links: [
+      { rel: "stylesheet", href: checkerCss },
+      { rel: "stylesheet", href: editorialSystemCss },
+    ],
   }),
   component: CheckerPage,
 });

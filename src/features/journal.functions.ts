@@ -2,7 +2,7 @@ import { createClient } from "@supabase/supabase-js";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import fallbackImage from "@/assets/skincare-journal-hero.png";
-import { articles, type Article } from "@/data/editorial";
+import { articles, resolvePillar, type Article } from "@/data/editorial";
 import type { Database } from "@/integrations/supabase/types";
 import { canRequestConsultationOn } from "@/lib/consultation-date";
 
@@ -47,6 +47,7 @@ function summary(row: Summary): Article {
     excerpt: row.excerpt,
     topic: row.topic,
     category: row.topic,
+    pillar: resolvePillar(row.slug, row.topic, row.topic),
     image: /^https:\/\//i.test(row.cover_image) ? row.cover_image : fallbackImage,
     readMinutes: row.read_minutes,
     date: date(row.published_at),

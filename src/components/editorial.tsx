@@ -38,13 +38,22 @@ export function SiteHeader() {
     return () => document.removeEventListener("keydown", onKey);
   }, []);
 
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
     <>
       <div className="announcement">
         A thoughtful journal for skin, science & self-care <span aria-hidden="true">—</span> by Dr.
         Zoya Arshad
       </div>
-      <header className="site-header">
+      <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
         <Link to="/" className="brand-lockup" aria-label="Dr. Zoya Skin & Aesthetics home">
           <span className="brand-mark" aria-hidden="true">Z</span>
           <span className="brand-text">
@@ -244,14 +253,22 @@ export function ArticleCard({ article, featured = false, showDate = false }: { a
       </Link>
       ) : null}
       <div className="article-card-copy">
-        <p className="eyebrow">
-          {article.topic} <span aria-hidden="true">·</span> {article.readMinutes} min read
-          {showDate && article.date && <> · {article.date}</>}
-        </p>
+        <p className="eyebrow">{article.pillar ?? article.topic}</p>
         <h3>
           <Link to="/articles/$slug" params={{ slug: article.slug }}>{article.title}</Link>
         </h3>
         <p>{cardSummaries[article.slug] ?? article.excerpt}</p>
+        <p className="article-card-meta">
+          <span>{article.readMinutes} min read</span>
+          <span aria-hidden="true">·</span>
+          <span>{article.reviewedDate ? "Medically reviewed" : "Awaiting clinical review"}</span>
+          {showDate && article.date ? (
+            <>
+              <span aria-hidden="true">·</span>
+              <span>{article.date}</span>
+            </>
+          ) : null}
+        </p>
       </div>
     </article>
   );

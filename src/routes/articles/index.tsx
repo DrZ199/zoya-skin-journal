@@ -9,10 +9,12 @@ const collections = clinicalPillars;
 const allTopics = "All topics";
 
 function displayTopic(topic: string) {
-  // The editorial .map() already overrides topic to one of the 8 clinical pillars.
-  // If the topic matches a pillar, return it directly; otherwise fall back to the first pillar.
   const match = collections.find((c) => c === topic);
   return match ?? topic;
+}
+
+function pillarOf(article: { pillar?: string; topic: string }) {
+  return article.pillar ?? displayTopic(article.topic);
 }
 
 export const Route = createFileRoute("/articles/")({
@@ -43,23 +45,33 @@ function ArticleLibrary() {
   const articles = Route.useLoaderData();
   const [search, setSearch] = useState("");
   const [limit, setLimit] = useState(12);
+  const [alphabetical, setAlphabetical] = useState(false);
   const { topic: requestedTopic } = Route.useSearch();
   const navigate = Route.useNavigate();
-  const topics = [allTopics, ...new Set(articles.map((article) => displayTopic(article.topic)))];
+  const topics = [allTopics, ...collections];
   const topic = requestedTopic && topics.includes(requestedTopic) ? requestedTopic : allTopics;
-  const filtered = useMemo(
-    () =>
-      articles.filter(
-        (article) =>
-          (topic === allTopics || displayTopic(article.topic) === topic) &&
-          `${article.title} ${article.excerpt} ${article.topic} ${displayTopic(article.topic)}`
-            .toLowerCase()
-            .includes(search.trim().toLowerCase()),
-      ),
-    [articles, search, topic],
-  );
+  const counts = useMemo(() => {
+    const tally: Record<string, number> = { [allTopics]: articles.length };
+    for (const article of articles) {
+      const pillar = pillarOf(article);
+      tally[pillar] = (tally[pillar] ?? 0) + 1;
+    }
+    return tally;
+  }, [articles]);
+  const filtered = useMemo(() => {
+    const matches = articles.filter(
+      (article) =>
+        (topic === allTopics || pillarOf(article) === topic) &&
+        `${article.title} ${article.excerpt} ${pillarOf(article)}`
+          .toLowerCase()
+          .includes(search.trim().toLowerCase()),
+    );
+    return alphabetical
+      ? [...matches].sort((a, b) => a.title.localeCompare(b.title, "en"))
+      : matches;
+  }, [articles, search, topic, alphabetical]);
 
-  const browsing = !search.trim() && topic === allTopics;
+  const browsing = !search.trim() && topic === allTopics && !alphabetical;
   const newest = browsing ? filtered.slice(0, 3) : [];
   const remaining = filtered.slice(newest.length);
 
@@ -79,7 +91,7 @@ function ArticleLibrary() {
             aria-current={topic === collection ? "page" : undefined}
             onClick={() => { setSearch(""); setLimit(12); }}
           >
-            {collection} <span className="v3-collection-count">{collection === allTopics ? articles.length : articles.filter((a) => displayTopic(a.topic) === collection).length}</span>
+            {collection} <span className="v3-collection-count">{counts[collection] ?? 0}</span>
           </Link>
         ))}
       </nav>
@@ -93,21 +105,21 @@ function ArticleLibrary() {
             onChange={(event) => { setSearch(event.target.value); setLimit(12); }}
           />
         </label>
-        <label className="sr-only" htmlFor="library-topic">
-          Filter by topic
-        </label>
-        <select id="library-topic" value={topic} onChange={(event) => {
-          const selected = event.target.value;
-          setLimit(12);
-          void navigate({ search: selected === allTopics ? {} : { topic: selected }, replace: true });
-        }}>
-          {topics.map((item) => (
-            <option key={item}>{item}</option>
-          ))}
-        </select>
         <span className="result-count" aria-live="polite">
           {filtered.length} {filtered.length === 1 ? "story" : "stories"}
         </span>
+        <button
+          type="button"
+          className="library-sort"
+          aria-pressed={alphabetical}
+          onClick={() => {
+            setAlphabetical((value) => !value);
+            setLimit(12);
+            void navigate({ search: topic === allTopics ? {} : { topic }, replace: true });
+          }}
+        >
+          {alphabetical ? "Sort: A–Z" : "Sort: Latest"}
+        </button>
       </section>
       {newest.length > 0 && (
         <section className="journal-shelf" aria-labelledby="recent-publications">

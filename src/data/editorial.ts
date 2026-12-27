@@ -255,6 +255,7 @@ export type Article = {
   readMinutes: number;
   date: string;
   category: string;
+  pillar?: string;
   sections: ArticleSection[];
   references: string[];
   author?: string;
@@ -395,6 +396,74 @@ const articlePillarBySlug: Record<string, number> = {
 function pillarForSlug(slug: string): string | undefined {
   const idx = articlePillarBySlug[slug];
   return idx !== undefined ? clinicalPillars[idx] : undefined;
+}
+
+// Older clusters carry their own descriptive category labels. These aliases map
+// every label onto one of the eight clinical pillars so filters, indexes and
+// navigation always agree on a single taxonomy.
+const pillarByCategory: Record<string, number> = {
+  "Microneedling": 0,
+  "Microneedling & Collagen Induction": 0,
+  "Bridal Skincare": 0,
+  "Medical Laser & Energy Devices": 1,
+  "Laser Hair Reduction": 1,
+  "Laser Dermatology & Medical Devices": 1,
+  "Chemical Peels": 2,
+  "Treatments": 2,
+  "Chemical Peels & Clinical Resurfacing": 2,
+  "Prescription Actives & Barrier": 3,
+  "Prescription Actives": 3,
+  "Prescription Actives & Barrier Science": 3,
+  "Prescription Actives & Retinoids": 3,
+  "Prescription Topicals & Barrier Science": 3,
+  "Active Ingredients & Exfoliation": 3,
+  "Active Ingredients & Clinical Pharmacology": 3,
+  "Environmental Dermatology": 3,
+  "Clinical Dermatology": 3,
+  "Injectables & Skin Boosters": 4,
+  "Injectables, Neuromodulators & Bio-Remodelling": 4,
+  "Neuromodulators & Facial Aesthetics": 4,
+  "Regenerative Aesthetics & Periorbital Treatments": 4,
+  "Injectable Lipolysis & Facial Contouring": 4,
+  "Lip Enhancement & Perioral Aesthetics": 4,
+  "Regenerative Aesthetics & Hair Restoration": 0,
+  "Clinical Technology & Skin Remodelling": 1,
+  "Melasma, Pigmentation & Body Discolouration": 5,
+  "Body Hyperpigmentation & Acanthosis Nigricans": 5,
+  "Body Hyperpigmentation & Keratosis Pilaris": 5,
+  "Body Hyperpigmentation & Folliculitis": 5,
+  "Body Scarring & Stretch Marks": 1,
+  "Body Dermatology & Hormonal Health": 5,
+  "Hormonal Acne & Clinical Nutrition": 6,
+  "Hormonal Health, Hair & Clinical Nutrition": 6,
+  "Hair Restoration & Scalp Health": 7,
+  "Trichology & Scalp Health": 7,
+};
+
+const pillarBySlugOverride: Record<string, number> = {
+  "minoxidil-dread-shed-timeline-hair-loss": 7,
+  "buttock-folliculitis-vs-butt-acne-treatment-guide": 6,
+  "subcision-for-acne-scars-types-recovery": 0,
+  "exosomes-vs-prp-skin-rejuvenation-hair-loss": 0,
+  "chemical-peels-lasers-for-stretch-marks-striae-guide": 1,
+};
+
+export function resolvePillar(slug: string, category: string, topic = ""): string {
+  const direct = articlePillarBySlug[slug] ?? pillarBySlugOverride[slug];
+  if (direct !== undefined) return clinicalPillars[direct] ?? "Prescription Actives & Barrier Science";
+  const aliased = pillarByCategory[category] ?? pillarByCategory[topic];
+  if (aliased !== undefined) return clinicalPillars[aliased] ?? "Prescription Actives & Barrier Science";
+
+  const probe = `${category} ${topic}`.toLowerCase();
+  if (/microneedling/.test(probe)) return "Microneedling & Collagen Induction";
+  if (/chemical peel|resurfacing/.test(probe)) return "Chemical Peels & Clinical Resurfacing";
+  if (/laser|energy device|medical device/.test(probe)) return "Medical Laser & Energy Devices";
+  if (/injectable|neuromodulator|aesthetic|bio-remodelling|lip|contouring|periorbital/.test(probe))
+    return "Injectables, Neuromodulators & Bio-Remodelling";
+  if (/melasma|pigment/.test(probe)) return "Melasma, Pigmentation & Body Discolouration";
+  if (/hormonal|acne|nutrition/.test(probe)) return "Hormonal Acne & Clinical Nutrition";
+  if (/hair|scalp|trichology/.test(probe)) return "Trichology & Scalp Health";
+  return "Prescription Actives & Barrier Science";
 }
 
 function formatReference(entry: ArticleReferenceEntry): string {
@@ -632,6 +701,7 @@ export const articles: Article[] = ([
   const result: Article = {
     ...rest,
     sections,
+    pillar: resolvePillar(article.slug, article.category, article.topic),
     references: (sourceReferences ?? []).map(formatReference),
     category: pillar ?? article.category,
     topic: pillar ?? article.topic,

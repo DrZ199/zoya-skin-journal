@@ -16,6 +16,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Check, Shield, AlertTriangle, Sparkles } from "lucide-react";
 import quizCss from "../quiz.css?url";
+import editorialSystemCss from "../editorial-system.css?url";
 
 // ─────────────────────────────────── Data ───────────────────────────────────
 
@@ -152,7 +153,10 @@ export const Route = createFileRoute("/quiz")({
       },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "stylesheet", href: quizCss }],
+    links: [
+      { rel: "stylesheet", href: quizCss },
+      { rel: "stylesheet", href: editorialSystemCss },
+    ],
   }),
   component: QuizPage,
 });

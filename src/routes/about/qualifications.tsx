@@ -78,7 +78,7 @@ function QualificationsPage() {
         <h1>Qualifications & Board Registration</h1>
         <p className="lede">
           Dr. Zoya Arshad's verified medical credentials, international aesthetic certifications,
-          and clinical scope of practice — established for patient safety and Google E-E-A-T authority.
+          and clinical scope of practice — published for clinical transparency and patient safety.
         </p>
       </header>
       <nav className="v3-guide-nav" aria-label="Qualifications sections"><a href="#creds-heading">Credentials</a><a href="#scope-heading">Scope of practice</a><a href="#seals-heading">Registration and training</a></nav>

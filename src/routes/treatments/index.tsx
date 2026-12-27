@@ -1,13 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  ArrowRight,
-  Calendar,
-  Droplets,
-  Sparkles,
-  Zap,
-  ScanLine,
-} from "lucide-react";
-import type { ReactNode } from "react";
+import { ArrowRight, Calendar } from "lucide-react";
 import { PageIntro } from "@/components/editorial";
 import { medicalNotice } from "@/data/editorial";
 import {
@@ -39,14 +31,8 @@ export const Route = createFileRoute("/treatments/")({
   component: TreatmentsIndexPage,
 });
 
-// Per-treatment icons keyed by slug — kept in sync with treatmentsData.
-// A Sparkles fallback is used if a slug is not yet mapped.
-const treatmentIcons: Record<string, ReactNode> = {
-  "chemical-peels": <Droplets aria-hidden="true" />,
-  "microneedling-cit": <Sparkles aria-hidden="true" />,
-  "ndyag-laser": <Zap aria-hidden="true" />,
-  "hydrafacial-barrier-infusion": <ScanLine aria-hidden="true" />,
-};
+// Per-treatment imagery lives on treatmentsData so the homepage strip and this
+// directory share a single source of truth.
 
 function TreatmentsIndexPage() {
   return (
@@ -120,12 +106,10 @@ function TreatmentCard({
 }) {
   return (
     <article className="treatment-card">
-      <div className="treatment-number" aria-hidden="true">
-        {number}
+      <div className="treatment-media">
+        <img src={treatment.image} alt={treatment.imageAlt} loading="lazy" decoding="async" />
       </div>
-      <div className="treatment-icon" aria-hidden="true">
-        {treatmentIcons[treatment.slug] ?? <Sparkles aria-hidden="true" />}
-      </div>
+      <span className="sr-only">{number}</span>
       <p className="eyebrow">{treatment.category}</p>
       <h2 className="treatment-name">
         <Link to="/treatments/$slug" params={{ slug: treatment.slug }}>
@@ -134,14 +118,10 @@ function TreatmentCard({
       </h2>
       <p className="treatment-description">{treatment.shortDescription}</p>
       <p className="treatment-detail">
+        <span className="treatment-detail-pair">Downtime · {treatment.downtime}</span>
+        <span className="treatment-detail-pair">Sessions · {treatment.recommendedSessions}</span>
         <span className="treatment-detail-pair">
-          Downtime · {treatment.downtime}
-        </span>
-        <span className="treatment-detail-pair">
-          Sessions · {treatment.recommendedSessions}
-        </span>
-        <span className="treatment-detail-pair">
-          {treatment.sensation}
+          Fitzpatrick · {treatment.idealFitzpatrick}
         </span>
       </p>
       <Link
