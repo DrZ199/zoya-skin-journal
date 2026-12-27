@@ -17,6 +17,7 @@ import { skinConditions } from "@/data/conditions";
 import { treatmentsData, type Treatment } from "@/data/treatments";
 import { treatmentSafety } from "@/data/treatment-safety";
 import treatmentsCss from "../../treatments.css?url";
+import editorialSystemCss from "../../editorial-system.css?url";
 
 export const Route = createFileRoute("/treatments/$slug")({
   loader: ({ params }) => {
@@ -38,7 +39,10 @@ export const Route = createFileRoute("/treatments/$slug")({
           },
           { property: "og:title", content: "Treatment not found | Dr. Zoya Skin" },
         ],
-        links: [{ rel: "stylesheet", href: treatmentsCss }],
+        links: [
+          { rel: "stylesheet", href: treatmentsCss },
+          { rel: "stylesheet", href: editorialSystemCss },
+        ],
       };
     }
     const { treatment } = loaderData;
@@ -53,7 +57,11 @@ export const Route = createFileRoute("/treatments/$slug")({
         { property: "og:type", content: "article" },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [{ rel: "stylesheet", href: treatmentsCss }, { rel: "canonical", href: `https://www.drzoyaskinaesthetics.com/treatments/${treatment.slug}` }],
+      links: [
+        { rel: "stylesheet", href: treatmentsCss },
+        { rel: "stylesheet", href: editorialSystemCss },
+        { rel: "canonical", href: `https://www.drzoyaskinaesthetics.com/treatments/${treatment.slug}` },
+      ],
       scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "MedicalProcedure", name: treatment.name, procedureType: treatment.slug === "microneedling-cit" ? "https://schema.org/PercutaneousProcedure" : "https://schema.org/NoninvasiveProcedure", howPerformed: treatment.clinicalOverview, followup: treatment.postTreatmentCare.join(" "), adverseOutcome: (treatmentSafety[treatment.slug]?.risks ?? []).map(name => ({ "@type": "MedicalEntity", name })) }) }],
     };
   },

@@ -1700,3 +1700,767 @@ body {
     width: 40px;
   }
 }
+
+/* ══════════════════════════════════════════════════════════════════════
+   READING EXPERIENCE — long-form article chrome
+   ══════════════════════════════════════════════════════════════════════ */
+
+.article-page .v3-reading-progress > div {
+  background: linear-gradient(90deg, var(--ed-gold) 0%, #e2cfa4 100%);
+  box-shadow: 0 0 12px rgb(201 169 106 / 55%);
+}
+
+.article-page .article-topline {
+  font-size: 0.64rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ed-ink-muted);
+}
+
+.article-page .article-reading-layout {
+  padding-bottom: clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
+}
+
+.article-page .article-body {
+  font-size: 1.02rem;
+  line-height: 1.85;
+  color: #33362f;
+  letter-spacing: 0.002em;
+}
+
+.article-page .article-body > section > p {
+  max-width: 66ch;
+  margin-bottom: 1.15rem;
+}
+
+.article-page .article-body h2 {
+  position: relative;
+  margin: 0 0 1.1rem;
+  padding-top: 1.35rem;
+  font-size: clamp(1.65rem, 2.6vw, 2.05rem);
+  line-height: 1.22;
+  letter-spacing: -0.012em;
+  color: var(--ed-ink);
+}
+
+.article-page .article-body h2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 42px;
+  height: 1px;
+  background: var(--ed-gold);
+}
+
+.article-page .article-body h3,
+.article-page .article-body h4 {
+  font-family: var(--ed-display);
+  font-weight: 400;
+  color: var(--ed-ink);
+  letter-spacing: -0.008em;
+}
+
+.article-page .article-body h3 {
+  font-size: 1.3rem;
+  margin: 1.6rem 0 0.6rem;
+}
+
+.article-page .article-body blockquote {
+  margin: 2rem 0;
+  padding: 0.4rem 0 0.4rem 1.6rem;
+  border-left: 2px solid var(--ed-gold);
+  font-size: 1.3rem;
+  line-height: 1.5;
+  color: var(--ed-forest);
+}
+
+.article-page .article-body blockquote span {
+  margin-top: 0.85rem;
+  letter-spacing: 0.18em;
+  color: var(--ed-ink-muted);
+}
+
+/* Contents rail */
+
+.article-page .contents-card {
+  top: 118px;
+  padding: 1.35rem 1.25rem;
+  background: #fbf8f0;
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-top: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  max-height: calc(100vh - 150px);
+  overflow: auto;
+  scrollbar-width: none;
+}
+
+.article-page .contents-card::-webkit-scrollbar {
+  display: none;
+}
+
+.article-page .contents-card > strong {
+  display: block;
+  font-family: var(--ed-sans);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ed-gold-ink);
+}
+
+.article-page .contents-card nav {
+  gap: 0.55rem;
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--ed-hairline);
+}
+
+.article-page .contents-card a {
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--ed-ink-soft);
+  transition: color 200ms var(--ed-ease), padding-left 200ms var(--ed-ease);
+}
+
+.article-page .contents-card a:hover {
+  color: var(--ed-forest);
+  padding-left: 4px;
+}
+
+/* FAQ accordion */
+
+.article-page .article-faqs details {
+  border: 0;
+  border-top: 1px solid var(--ed-hairline);
+  border-radius: 0;
+  padding: 1.05rem 0;
+  margin: 0;
+  background: transparent;
+}
+
+.article-page .article-faqs details:last-of-type {
+  border-bottom: 1px solid var(--ed-hairline);
+}
+
+.article-page .article-faqs summary {
+  font-family: var(--ed-display);
+  font-weight: 400;
+  font-size: 1.06rem;
+  line-height: 1.35;
+  color: var(--ed-ink);
+  list-style: none;
+  transition: color 200ms var(--ed-ease);
+}
+
+.article-page .article-faqs summary::-webkit-details-marker {
+  display: none;
+}
+
+.article-page .article-faqs summary:hover {
+  color: var(--ed-forest);
+}
+
+.article-page .article-faqs summary {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.article-page .article-faqs summary::after {
+  content: "+";
+  flex: none;
+  font-family: var(--ed-sans);
+  font-size: 1.05rem;
+  line-height: 1.3;
+  color: var(--ed-gold-ink);
+}
+
+.article-page .article-faqs details[open] summary::after {
+  content: "–";
+}
+
+.article-page .article-faqs details p {
+  margin: 0.7rem 0 0;
+  font-size: 0.97rem;
+  line-height: 1.8;
+  color: var(--ed-ink-soft);
+  max-width: 64ch;
+}
+
+/* References */
+
+.article-page .references-details {
+  margin: 2.75rem 0 2.25rem;
+  padding: 0;
+  border: 1px solid var(--ed-hairline);
+  border-top: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  background: #fbf8f0;
+}
+
+.article-page .references-details summary {
+  padding: 1.15rem 1.35rem;
+  font-family: var(--ed-display);
+  font-size: 1.1rem;
+  color: var(--ed-ink);
+}
+
+.article-page .references-details summary svg {
+  color: var(--ed-gold-ink);
+}
+
+.article-page .references-details ol {
+  margin: 0;
+  padding: 0 1.35rem 1.35rem 2.5rem;
+  font-size: 0.82rem;
+  line-height: 1.75;
+  color: var(--ed-ink-soft);
+}
+
+.article-page .references-details li {
+  margin-bottom: 0.7rem;
+}
+
+.article-page .references-details a {
+  color: var(--ed-forest);
+  text-decoration-color: rgb(201 169 106 / 70%);
+  text-underline-offset: 0.18em;
+}
+
+.article-page .references-details a:hover {
+  color: var(--ed-gold-ink);
+}
+
+/* Editorial tables */
+
+.article-page .journal-table-scroll,
+.condition-detail .journal-table-scroll {
+  border: 1px solid rgb(36 63 52 / 12%);
+  border-radius: 2px;
+  box-shadow: 0 22px 46px -40px rgb(36 63 52 / 55%);
+}
+
+.article-page .journal-table,
+.condition-detail .journal-table {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #2f352f;
+}
+
+.article-page .journal-table :is(th, td),
+.condition-detail .journal-table :is(th, td) {
+  padding: 0.85rem 1rem;
+  border-right: 1px solid rgb(36 63 52 / 10%);
+  border-bottom: 1px solid rgb(36 63 52 / 10%);
+}
+
+.article-page .journal-table thead th,
+.condition-detail .journal-table thead th {
+  background: #f2eee2;
+  color: var(--ed-forest);
+  font-family: var(--ed-sans);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.article-page .journal-table tbody tr:nth-child(even),
+.condition-detail .journal-table tbody tr:nth-child(even) {
+  background: #fbf9f3;
+}
+
+.article-page .journal-table tbody th,
+.condition-detail .journal-table tbody th {
+  color: var(--ed-ink);
+}
+
+/* Clinical decision guide and warning panels inside articles */
+
+.article-page .clinical-decision-table {
+  background: #fbf8f0;
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-radius: 2px;
+  padding: 1.5rem 1.6rem;
+}
+
+.article-page .clinical-decision-table h2 {
+  font-family: var(--ed-sans);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ed-gold-ink);
+  margin-bottom: 1rem;
+}
+
+/* Clinical warning stays distinct: warm amber, not champagne */
+
+.article-page .clinical-warning {
+  border-left: 3px solid #b3843f;
+  background: #fbf6ec;
+  border-color: #e6d6bd;
+}
+
+.article-page .clinical-warning strong {
+  color: #6c4d1c;
+}
+
+@media (max-width: 900px) {
+  .article-page .contents-card {
+    position: static;
+    max-height: none;
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* ── Consultation journey and supporting pages ──────────────────────── */
+
+.consultation-page .v3-consult-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: clamp(1rem, 2vw, 1.35rem);
+  max-width: 1180px;
+  margin-inline: auto;
+  padding: clamp(1rem, 2.5vw, 2rem) clamp(1.25rem, 4vw, 3rem) 0;
+}
+
+.consultation-page .v3-consult-steps article {
+  padding: clamp(1.35rem, 2.4vw, 1.85rem);
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-top: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  background: #fbf8f0;
+  box-shadow: 0 22px 44px -40px rgb(36 63 52 / 50%);
+}
+
+.consultation-page .v3-consult-steps span {
+  display: block;
+  margin-bottom: 0.55rem;
+  font-family: var(--ed-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.05em;
+  color: var(--ed-gold-ink);
+}
+
+.consultation-page .v3-consult-steps h2 {
+  margin: 0 0 0.5rem;
+  font: 400 1.3rem/1.25 var(--ed-display);
+  color: var(--ed-ink);
+}
+
+.consultation-page .v3-consult-steps p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--ed-ink-soft);
+}
+
+.consultation-page .consultation-heading {
+  max-width: 1180px;
+  margin: clamp(1.75rem, 3.5vw, 2.75rem) auto 0;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+.consultation-page .v3-library-note,
+.consultation-page .medical-note {
+  max-width: 1180px;
+  margin: clamp(1.25rem, 2.5vw, 2rem) auto 0;
+}
+
+.cluster0-page .v3-guide-nav {
+  margin-bottom: clamp(1rem, 2vw, 1.6rem);
+}
+
+.checker-page {
+  max-width: 900px;
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   MOBILE NAVIGATION — deep forest drawer
+   ══════════════════════════════════════════════════════════════════════ */
+
+.mobile-nav-overlay {
+  background: rgb(16 26 21 / 62%);
+  backdrop-filter: blur(4px);
+}
+
+.mobile-nav-drawer {
+  background: linear-gradient(180deg, #20382e 0%, #16281f 100%);
+  color: rgb(253 252 247 / 86%);
+  border-left: 1px solid rgb(201 169 106 / 30%);
+}
+
+.mobile-nav-drawer .brand-mark {
+  color: #fdfcf7;
+  border-color: rgb(201 169 106 / 80%);
+  box-shadow: none;
+}
+
+.mobile-nav-drawer .brand-text strong {
+  color: #fdfcf7;
+}
+
+.mobile-nav-drawer .brand-text small {
+  color: rgb(201 169 106 / 92%);
+}
+
+.mobile-nav-drawer .mobile-nav-close {
+  color: #fdfcf7;
+  border-color: rgb(253 252 247 / 22%);
+}
+
+.mobile-nav-drawer .mobile-nav-header {
+  border-bottom: 1px solid rgb(201 169 106 / 25%);
+}
+
+.mobile-nav-drawer .mobile-nav-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.05rem;
+  font-family: var(--ed-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #fdfcf7;
+  border-bottom: 1px solid rgb(253 252 247 / 12%);
+  text-decoration: none;
+}
+
+.mobile-nav-drawer .mobile-nav-links a svg {
+  color: var(--ed-gold);
+  transition: transform 260ms var(--ed-ease);
+}
+
+.mobile-nav-drawer .mobile-nav-links a:hover svg {
+  transform: translateX(4px);
+}
+
+.mobile-nav-drawer .mobile-nav-divider {
+  background: rgb(253 252 247 / 14%);
+}
+
+.mobile-nav-drawer .mobile-nav-actions .button-dark {
+  background: #fdfcf7;
+  border-color: #fdfcf7;
+  color: var(--ed-forest);
+}
+
+.mobile-nav-drawer .mobile-nav-actions .text-link {
+  color: rgb(253 252 247 / 82%);
+  border-bottom-color: rgb(253 252 247 / 32%);
+}
+
+.mobile-nav-drawer .mobile-nav-actions .text-link:hover {
+  color: var(--ed-gold);
+}
+
+.mobile-nav-drawer .mobile-nav-credentials .eyebrow {
+  color: rgb(201 169 106 / 95%);
+}
+
+.mobile-nav-drawer .mobile-nav-name {
+  color: #fdfcf7;
+  font-family: var(--ed-display);
+  font-size: 1.15rem;
+}
+
+.mobile-nav-drawer .mobile-nav-creds {
+  color: rgb(253 252 247 / 62%);
+  line-height: 1.6;
+}
+
+.mobile-nav-drawer .instagram-link {
+  color: rgb(253 252 247 / 82%);
+}
+
+.mobile-nav-drawer .instagram-link:hover {
+  color: var(--ed-gold);
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   TREATMENT DETAIL — editorial clinical brief
+   ══════════════════════════════════════════════════════════════════════ */
+
+.page-wrap.treatment-detail {
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+  padding-bottom: var(--ed-section-space);
+}
+
+.treatment-detail .treatment-back {
+  padding-top: 1.75rem;
+}
+
+.treatment-detail .treatment-back-link {
+  font-size: 0.64rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ed-ink-muted);
+  text-decoration: none;
+}
+
+.treatment-detail .treatment-back-link:hover {
+  color: var(--ed-forest);
+}
+
+.treatment-detail .v3-guide-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+  margin: 1.5rem 0 clamp(2rem, 4vw, 3rem);
+  padding: 0.35rem clamp(0.6rem, 1.5vw, 1rem);
+  max-width: none;
+  border: 1px solid var(--ed-hairline);
+  border-radius: 2px;
+  background: #fbf8f0;
+  box-shadow: none;
+}
+
+.treatment-detail .v3-guide-nav a {
+  padding: 0.65rem clamp(0.7rem, 1.4vw, 1.1rem);
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ed-forest);
+  text-decoration: none;
+  border-left: 1px solid var(--ed-hairline);
+  background: transparent;
+}
+
+.treatment-detail .v3-guide-nav a:first-child {
+  border-left: 0;
+}
+
+.treatment-detail .v3-guide-nav a:hover {
+  color: var(--ed-gold-ink);
+}
+
+.treatment-detail .treatment-header {
+  max-width: 900px;
+  padding-bottom: clamp(1.5rem, 3vw, 2.5rem);
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+  border-bottom: 1px solid var(--ed-hairline);
+}
+
+.treatment-detail .treatment-category-badge {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.42rem 0.85rem;
+  border: 1px solid rgb(201 169 106 / 45%);
+  border-radius: 999px;
+  background: #fffdf7;
+  color: var(--ed-gold-ink);
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+}
+
+.treatment-detail .treatment-header h1 {
+  margin: 0 0 1rem;
+  font: 400 clamp(2.1rem, 4.2vw, 3.5rem) / 1.08 var(--ed-display);
+  letter-spacing: -0.02em;
+  color: var(--ed-ink);
+  text-wrap: balance;
+}
+
+.treatment-detail .treatment-short-description {
+  max-width: 62ch;
+  margin: 0;
+  font-size: clamp(1rem, 1.35vw, 1.15rem);
+  line-height: 1.72;
+  color: var(--ed-ink-soft);
+}
+
+.treatment-detail .treatment-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  max-width: none;
+  margin: 1.9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.treatment-detail .metric-card {
+  padding: 1.25rem 1.35rem;
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-top: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  background: #fbf8f0;
+  box-shadow: 0 22px 44px -40px rgb(36 63 52 / 50%);
+}
+
+.treatment-detail .metric-icon {
+  display: inline-flex;
+  color: var(--ed-gold-ink);
+}
+
+.treatment-detail .metric-label {
+  margin: 0.65rem 0 0.3rem;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ed-gold-ink);
+}
+
+.treatment-detail .metric-value {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--ed-ink);
+}
+
+.treatment-detail .treatment-section {
+  max-width: 900px;
+  padding-block: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--ed-hairline);
+  margin: 0;
+}
+
+.treatment-detail .treatment-section h2 {
+  margin: 0 0 0.9rem;
+  font: 400 clamp(1.55rem, 2.6vw, 2.05rem) / 1.2 var(--ed-display);
+  letter-spacing: -0.012em;
+  color: var(--ed-ink);
+}
+
+.treatment-detail .treatment-section-intro {
+  max-width: 66ch;
+  margin: 0 0 1rem;
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: var(--ed-ink-soft);
+}
+
+.treatment-detail .treatment-overview {
+  max-width: 68ch;
+  font-size: 1.02rem;
+  line-height: 1.82;
+  color: var(--ed-ink-soft);
+}
+
+.treatment-detail .treatment-checklist {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.treatment-detail .checklist-item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: start;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--ed-hairline);
+  border-radius: 2px;
+  background: #fffefb;
+}
+
+.treatment-detail .checklist-number,
+.treatment-detail .checklist-icon {
+  color: var(--ed-gold-ink);
+  font-family: var(--ed-display);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.treatment-detail .checklist-text {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--ed-ink-soft);
+}
+
+.treatment-detail .treatment-warning {
+  max-width: 900px;
+  margin: clamp(1.5rem, 3vw, 2.25rem) 0;
+  padding: clamp(1.35rem, 2.6vw, 2rem);
+  border: 1px solid #e6d6bd;
+  border-left: 3px solid #b3843f;
+  border-radius: 2px;
+  background: #fbf6ec;
+}
+
+.treatment-detail .warning-title {
+  margin: 0 0 0.5rem;
+  font: 400 clamp(1.25rem, 2vw, 1.55rem) / 1.25 var(--ed-display);
+  color: #6c4d1c;
+}
+
+.treatment-detail .warning-intro,
+.treatment-detail .warning-list {
+  max-width: 66ch;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #6c5730;
+}
+
+.treatment-detail .warning-list {
+  margin: 0.85rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.treatment-detail .condition-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.treatment-detail .condition-pills a {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid rgb(201 169 106 / 45%);
+  border-radius: 999px;
+  background: #fffdf7;
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  color: var(--ed-forest);
+  text-decoration: none;
+}
+
+.treatment-detail .condition-pills a:hover {
+  border-color: var(--ed-forest);
+}
+
+.treatment-detail .related-articles {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.treatment-detail .related-articles a {
+  display: block;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--ed-hairline);
+  border-radius: 2px;
+  background: #fffefb;
+  color: var(--ed-ink);
+  text-decoration: none;
+  font-family: var(--ed-display);
+  font-size: 1.02rem;
+  transition: border-color 220ms var(--ed-ease), transform 220ms var(--ed-ease);
+}
+
+.treatment-detail .related-articles a:hover {
+  border-color: rgb(201 169 106 / 60%);
+  transform: translateX(4px);
+}
+
+.treatment-detail .treatment-cta {
+  max-width: 900px;
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
