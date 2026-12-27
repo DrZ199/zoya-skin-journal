@@ -15,6 +15,7 @@ export const Route = createFileRoute("/checker")({
           "Compare two skincare ingredients and search common label names, from glycerol and panthenol to retinoids and exfoliating acids.",
       },
       { property: "og:title", content: "Ingredient Compatibility Checker | Dr. Zoya Skin" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content:

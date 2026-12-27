@@ -28,6 +28,7 @@ export const Route = createFileRoute("/articles/")({
           "Evidence-informed stories on skin health, aesthetic medicine and holistic wellbeing by Dr. Zoya Arshad.",
       },
       { property: "og:title", content: "The Journal | Dr. Zoya" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content: "Thoughtful reading for a more informed relationship with your skin.",

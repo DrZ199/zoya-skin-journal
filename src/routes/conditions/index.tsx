@@ -31,6 +31,7 @@ export const Route = createFileRoute("/conditions/")({
           "A clinical-grade dermatology library for diverse skin phototypes — melasma, PIH, acne scars, rosacea, hair loss and more, with Fitzpatrick-aware guidance.",
       },
       { property: "og:title", content: "Skin Conditions A–Z | Dr. Zoya" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content:

@@ -13,6 +13,7 @@ export const Route = createFileRoute("/about/medical-review")({
           "How to read the journal’s medical review labels, check article sources and report a correction.",
       },
       { property: "og:title", content: "Medical Review Process | Dr. Zoya Skin" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content:

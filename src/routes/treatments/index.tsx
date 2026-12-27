@@ -27,6 +27,7 @@ export const Route = createFileRoute("/treatments/")({
           "A focused portfolio of evidence-informed in-clinic treatments — chemical peels, microneedling, Nd:YAG laser, and medical-grade hydrafacials — calibrated for Fitzpatrick III–VI skin.",
       },
       { property: "og:title", content: "Treatments | Dr. Zoya Skin & Aesthetics" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content:

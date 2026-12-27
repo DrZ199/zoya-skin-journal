@@ -14,10 +14,11 @@ const article: Article = {
   excerpt:
     "A physician's differential diagnosis guide distinguishing simple skin barrier disruption from perioral dermatitis, irritant contact dermatitis, and steroid-induced rosacea: clinical signs, contraindications, and zero-therapy protocols.",
   topic: "Prescription Actives & Barrier Rehabilitation",
-  image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=85",
-  imageAlt: "Dermatologist conducting clinical skin diagnosis with dermatoscope for facial dermatitis",
-  imageWidth: 1200,
-  imageHeight: 630,
+  image: "/images/journal/36-damaged-barrier-vs-perioral-dermatitis.jpeg",
+  imageAlt:
+    "Editorial clinical still life of two serum dropper bottles in amber and rose glass beside a glass slab on linen over travertine, illustrating barrier-repair product layering",
+  imageWidth: 1344,
+  imageHeight: 756,
   readMinutes: 10,
   date: "December 7, 2026",
   reviewedDate: "December 2026",

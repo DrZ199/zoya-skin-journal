@@ -2,7 +2,7 @@ import { Fragment, useEffect, useRef, type ReactElement, type ReactNode } from "
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, ChevronDown, ShieldAlert, ShieldCheck } from "lucide-react";
 import { ArticleCard, AuthorLine, Eyebrow } from "@/components/editorial";
-import { articles as archivedArticles, medicalNotice } from "@/data/editorial";
+import { articles as archivedArticles, isComparisonRow, medicalNotice, type ArticleDecisionRow } from "@/data/editorial";
 
 import { listArticles, readArticle } from "@/features/journal.functions";
 
@@ -113,9 +113,12 @@ function parseFormatting(value: string, baseIndex: number): ReactNode[] {
   });
 }
 
+function stripUnclosedLeadingMarkers(text: string) {
+  return text.replace(/^\*{1,3}(?=[A-Z0-9])/, (marker) => (text.indexOf(marker, marker.length) === -1 ? "" : marker));
+}
+
 function articleText(text: string, destinations: ReadonlyMap<string, string>) {
-  // Clean up any unclosed heading asterisks at the start of a block
-  const sanitized = text.replace(/^\*{1,3}(?=[A-Z0-9])/gm, "");
+  const sanitized = stripUnclosedLeadingMarkers(text);
 
   const links = /\[([^\]\n]+)\]\((https:\/\/[^\s)]+|\/(?:articles|conditions|treatments)\/[a-z0-9-]+|\/about(?:\/(?:qualifications|medical-review))?|\/consultation(?:\/process)?)\)/g;
   const parts: ReactNode[] = [];
@@ -146,13 +149,22 @@ function articleParagraph(paragraph: string, destinations: ReadonlyMap<string, s
   let prose: string[] = [];
   function flushProse() {
     if (!prose.length) return;
-    const key = blocks.length;
-    if (prose.every((line) => line.startsWith("- ") || line.startsWith("* "))) {
-      blocks.push(<ul key={key}>{prose.map((line, i) => <li key={i}>{articleText(line.replace(/^[-*]\s+/, ""), destinations)}</li>)}</ul>);
-    } else if (prose.every((line) => /^\d+\. /.test(line))) {
-      blocks.push(<ol key={key}>{prose.map((line, i) => <li key={i}>{articleText(line.replace(/^\d+\. /, ""), destinations)}</li>)}</ol>);
-    } else {
-      blocks.push(<p key={key}>{articleText(prose.join("\n"), destinations)}</p>);
+    const runs: { kind: "ul" | "ol" | "p"; lines: string[] }[] = [];
+    for (const line of prose) {
+      const kind = line.startsWith("- ") || line.startsWith("* ") ? "ul" : /^\d+\. /.test(line) ? "ol" : "p";
+      const last = runs[runs.length - 1];
+      if (last && last.kind === kind) last.lines.push(line);
+      else runs.push({ kind, lines: [line] });
+    }
+    for (const run of runs) {
+      const key = blocks.length;
+      if (run.kind === "ul") {
+        blocks.push(<ul key={key}>{run.lines.map((line, i) => <li key={i}>{articleText(line.replace(/^[-*]\s+/, ""), destinations)}</li>)}</ul>);
+      } else if (run.kind === "ol") {
+        blocks.push(<ol key={key}>{run.lines.map((line, i) => <li key={i}>{articleText(line.replace(/^\d+\. /, ""), destinations)}</li>)}</ol>);
+      } else {
+        blocks.push(<p key={key}>{articleText(run.lines.join("\n"), destinations)}</p>);
+      }
     }
     prose = [];
   }
@@ -223,6 +235,11 @@ function ArticleDetail() {
   }
   const referral = article.referralCard;
   const referralHref = referral && destinations.get(`/articles/${referral.slug}`);
+  const decisionRowEntries = article.decisionRows ?? [];
+  const comparisonRows = decisionRowEntries.filter(isComparisonRow);
+  const standardRows = decisionRowEntries.filter(
+    (row): row is ArticleDecisionRow => !isComparisonRow(row),
+  );
   const directHeading = article.directAnswerHeading ?? (directory ? "Direct answer: What is laser hair removal and how does it work?" : undefined);
   const related = articles
     .filter((item) => item.slug !== article.slug && item.topic === article.topic)
@@ -298,15 +315,37 @@ function ArticleDetail() {
           </ul>
         </aside>
       ) : null}
-      {article.decisionRows?.length ? (
+      {decisionRowEntries.length ? (
         <section className="clinical-decision-table" aria-labelledby="decision-guide">
           <h2 id="decision-guide">Quick clinical decision guide</h2>
-          <div className="journal-table-scroll" role="region" aria-labelledby="decision-guide" tabIndex={0}>
-            <table className="journal-table">
-              <thead><tr><th scope="col">Concern</th><th scope="col">Typical plan</th><th scope="col">Clinical note</th></tr></thead>
-              <tbody>{article.decisionRows.map((row) => <tr key={row.concern}><th scope="row">{row.concern}</th><td>{row.typicalPlan}</td><td>{row.clinicalNote}</td></tr>)}</tbody>
-            </table>
-          </div>
+          {comparisonRows.length ? (
+            <div className="journal-table-scroll" role="region" aria-label="Comparison of two treatment options" tabIndex={0}>
+              <table className="journal-table">
+                <thead><tr><th scope="col">Factor</th><th scope="col">Option A</th><th scope="col">Option B</th></tr></thead>
+                <tbody>{comparisonRows.map((row) => (
+                  <tr key={row.label}>
+                    <th scope="row">{articleText(row.label, destinations)}</th>
+                    <td>{articleText(row.valueA, destinations)}</td>
+                    <td>{articleText(row.valueB, destinations)}</td>
+                  </tr>
+                ))}</tbody>
+              </table>
+            </div>
+          ) : null}
+          {standardRows.length ? (
+            <div className="journal-table-scroll" role="region" aria-labelledby="decision-guide" tabIndex={0}>
+              <table className="journal-table">
+                <thead><tr><th scope="col">Concern</th><th scope="col">Typical plan</th><th scope="col">Clinical note</th></tr></thead>
+                <tbody>{standardRows.map((row) => (
+                  <tr key={row.concern}>
+                    <th scope="row">{articleText(row.concern, destinations)}</th>
+                    <td>{articleText(row.typicalPlan, destinations)}</td>
+                    <td>{articleText(row.clinicalNote ?? "", destinations)}</td>
+                  </tr>
+                ))}</tbody>
+              </table>
+            </div>
+          ) : null}
         </section>
       ) : null}
       {article.clinicalWarning ? <aside className="clinical-warning"><strong>When to contact an aesthetic physician</strong><p>{article.clinicalWarning}</p></aside> : null}

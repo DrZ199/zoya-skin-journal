@@ -144,6 +144,7 @@ export const Route = createFileRoute("/quiz")({
           "A 5-question Fitzpatrick skin type and post-inflammatory hyperpigmentation (PIH) risk quiz, with melanin-aware guidance for diverse skin phototypes.",
       },
       { property: "og:title", content: "Fitzpatrick Skin Type & PIH Risk Quiz | Dr. Zoya Skin" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content:

@@ -12,6 +12,18 @@ export const Route = createFileRoute("/consultation")({
     meta: [
       { title: "Consultation Enquiry | Dr. Zoya Skin & Aesthetics" },
       { name: "description", content: "Contact Dr. Zoya’s practice to ask about an online skin consultation." },
+      { property: "og:title", content: "Consultation Enquiry | Dr. Zoya Skin & Aesthetics" },
+      {
+        property: "og:description",
+        content: "Contact Dr. Zoya’s practice to ask about an online skin consultation.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Consultation Enquiry | Dr. Zoya Skin & Aesthetics" },
+      {
+        name: "twitter:description",
+        content: "Contact Dr. Zoya’s practice to ask about an online skin consultation.",
+      },
     ],
     links: [{ rel: "canonical", href: "https://www.drzoyaskinaesthetics.com/consultation" }],
   } : {},

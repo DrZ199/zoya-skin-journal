@@ -31,6 +31,7 @@ export const Route = createFileRoute("/")({
           "Discover physician-led skin care, evidence-informed aesthetic treatments and personalised online consultations with Dr. Zoya Arshad.",
       },
       { property: "og:title", content: "Dr. Zoya Skin & Aesthetics" },
+      { property: "og:type", content: "website" },
       {
         property: "og:description",
         content:
