@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Everyday sunscreen and soothing neck cream illustrating how to get rid of neck lines",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "how to get rid of neck lines",
@@ -121,6 +121,12 @@ If you notice sudden itchy rashes, fast-darkening velvety skin, or lumps along y
 - **Myth:** Only dedicated luxury neck creams work. **Fact:** Your everyday gentle moisturiser and daily sunscreen protect neck skin just as well when smoothed downward.
 - **Myth:** Rubbing firmly upward erases deep neck rings. **Fact:** Rough tugging irritates thin neck skin; gentle downward sunscreen and better phone posture help far more.
 - **Myth:** Strong retinoids work faster on neck skin. **Fact:** Neck skin has fewer oil glands and burns rapidly—low-strength buffered retinol twice a week is much safer.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `If you are considering injectables for horizontal neck lines, read about [the Nefertiti lift for platysmal bands and jawline](/articles/nefertiti-lift-botox-platysma-neck-jawline-contouring) and [jawline filler versus masseter botox](/articles/jawline-filler-vs-masseter-botox-contouring-guide).
+
+Dark, velvety skin on the neck is a different problem: see [dark neck causes and treatments](/articles/dark-neck-causes-and-treatments-guide) and [acanthosis nigricans versus dirt](/articles/acanthosis-nigricans-vs-dirty-neck-diagnosis). And protect your neck as you would your face: [how long sunscreen lasts](/articles/how-long-does-sunscreen-last).`
     }
   ],
   faqs: [
@@ -143,18 +149,28 @@ If you notice sudden itchy rashes, fast-darkening velvety skin, or lumps along y
     {
       question: "Does spraying perfume on my neck cause skin ageing or marks?",
       answer: "Alcohol and fragrance in perfume combined with strong sunlight can irritate delicate neck skin and sometimes trigger patchy brown discolouration along the sides. Spray onto clothing or behind your ears instead."
+    },
+    {
+      question: "Should I use a different cream on my neck than on my face?",
+      answer: "Usually not. Your face cream will do the job, applied lightly and massaged upward. If the neck stings or breaks out, use a fragrance-free cream and introduce actives more slowly there. The main reason a separate neck cream exists is marketing, not biology."
+    },
+    {
+      question: "Can I use retinoid on my neck while breastfeeding?",
+      answer: "Retinoids should be avoided during pregnancy and while breastfeeding unless your doctor specifically advises otherwise. Stick to a gentle moisturiser and sunscreen on the neck. If you are keen to work on texture, ask your clinician about safe alternatives such as glycolic acid or peels."
     }
   ],
   references: [
     {
-      title: "Neck skin care and sun protection",
+      title: "Sun protection",
       journal: "American Academy of Dermatology (AAD)",
-      year: "2024"
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/sun-protection"
     },
     {
-      title: "Photoageing and neck lines",
-      journal: "DermNet NZ",
-      year: "2023"
+      title: "11 ways to reduce premature skin aging",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/reduce-premature-aging-skin"
     },
     {
       title: "Acanthosis nigricans (dark velvety neck skin)",
@@ -163,9 +179,16 @@ If you notice sudden itchy rashes, fast-darkening velvety skin, or lumps along y
       url: "https://www.nhs.uk/conditions/acanthosis-nigricans/"
     },
     {
-      title: "Safe retinoid use on sensitive areas",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Retinoid or retinol?",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol"
+    },
+    {
+      title: "The Aging neck-A Case base treatment algorithm",
+      journal: "J Cosmet Dermatol",
+      year: "2021",
+      url: "https://pubmed.ncbi.nlm.nih.gov/33340202/"
     }
   ]
 };

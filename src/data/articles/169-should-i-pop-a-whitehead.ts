@@ -127,6 +127,12 @@ If acne keeps leaving stubborn marks despite gentle care, an online review with 
 - **Myth:** Steaming your face over boiling water opens pores safely. **Fact:** Hot steam widens surface blood vessels and irritates delicate nose skin without clearing trapped clogs.
 - **Myth:** Applying toothpaste dries a whitehead cleanly. **Fact:** Toothpaste burns healthy surrounding skin, leaving flaky brown rings.
 - **Myth:** Pimple patches only work on popped spots. **Fact:** Plain hydrocolloid patches absorb surface fluid gently on soft whiteheads overnight without a single scratch.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `If you have a deep, painful spot rather than a surfaced whitehead, read [how to deal with a blind pimple](/articles/how-to-get-rid-of-blind-pimple). Worried about the mark left behind? Our guides on [dark spots from acne](/articles/how-to-get-rid-of-dark-spots-from-acne) and [PIE versus PIH](/articles/pie-vs-pih-difference-treatment-guide) explain what happens next.
+
+If breakouts keep coming back, compare [Epiduo and tretinoin](/articles/epiduo-vs-tretinoin-acne-treatment-comparison) as prescription options and check your products against the [comedogenic ingredient scale](/articles/acne-cosmetica-pore-clogging-ingredients-comedogenic-scale).`
     }
   ],
   faqs: [
@@ -149,6 +155,14 @@ If acne keeps leaving stubborn marks despite gentle care, an online review with 
     {
       question: "What happens if a whitehead pops on its own while washing?",
       answer: "Simply rinse gently, blot softly with a clean tissue without squeezing further, and seal the tiny spot with a clean hydrocolloid patch so it heals flat and clean."
+    },
+    {
+      question: "Are salon or clinic extractions safer than popping at home?",
+      answer: "When done with sterile tools and proper technique, yes, they are safer and less likely to leave marks. A professional knows when a spot is ready to come out and when it should be left alone, and can stop before damaging the follicle. Skip unlicensed beauty therapists, cheap facial-bar extras and anything involving needles at home."
+    },
+    {
+      question: "Why do I get whiteheads in the same places over and over?",
+      answer: "Usually because something keeps clogging those pores: heavy hair products along the hairline, sunscreen or makeup that does not wash off, friction from a headscarf, or a skincare routine too rich for your skin. Change one product at a time for two weeks and watch whether the pattern shifts."
     }
   ],
   references: [
@@ -171,9 +185,16 @@ If acne keeps leaving stubborn marks despite gentle care, an online review with 
       url: "https://dermnetnz.org/topics/acne-vulgaris"
     },
     {
-      title: "Preventing acne scarring",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Acne scarring",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/acne-scarring"
+    },
+    {
+      title: "Excoriation (skin-picking) disorder among adolescents and young adults with acne-induced postinflammatory hyperpigmentation and scars",
+      journal: "Int J Dermatol",
+      year: "2021",
+      url: "https://pubmed.ncbi.nlm.nih.gov/33860536/"
     }
   ]
 };

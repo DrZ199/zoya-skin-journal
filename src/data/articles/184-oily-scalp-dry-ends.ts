@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Gentle clear shampoo and soft conditioning hair mask showing oily scalp dry ends balance",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "oily scalp dry ends",
@@ -123,6 +123,12 @@ For stubborn scalp itching or thinning concerns, Dr. Zoya Arshad offers online c
 - **Myth:** Conditioner belongs from root to tip for softness. **Fact:** Conditioner on roots flattens hair and triggers greasy hair after one day; keep it ear-level down.
 - **Myth:** Heavy oiling cures every itchy scalp. **Fact:** Soaking flaky, greasy scalps in thick oil overnight can worsen dandruff-type buildup.
 - **Myth:** Squeaking clean hair is healthier. **Fact:** Rough stripping damages dry fragile ends; gently cleanse scalp skin only.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Is your scalp truly dry or is it dandruff? Compare the two in [dry scalp in winter versus dandruff](/articles/dry-scalp-in-winter-vs-dandruff-diagnosis).
+
+If shedding is part of the picture, read [the postpartum hair loss timeline](/articles/postpartum-hair-loss-timeline) and [hair loss, ferritin and thyroid checks](/articles/female-pattern-hair-loss-fphl-vs-deficiencies-ferritin-thyroid). For growth claims, our evidence review of [rosemary oil versus minoxidil](/articles/rosemary-oil-vs-minoxidil-hair-loss-clinical-evidence) is a quick reality check. Peeling nails often come along too: see [why your nails peel](/articles/why-are-my-nails-peeling).`
     }
   ],
   faqs: [
@@ -145,13 +151,22 @@ For stubborn scalp itching or thinning concerns, Dr. Zoya Arshad offers online c
     {
       question: "Does hard water really make hair greasy at roots and dry at ends?",
       answer: "Yes. Minerals like calcium build an invisible sticky film on strands that traps scalp oil near the top while blocking conditioner from softening dry ends. A mild clarifying wash once every 1–2 weeks lifts it cleanly."
+    },
+    {
+      question: "Can I oil my scalp before washing if my roots get greasy quickly?",
+      answer: "It is usually counterproductive. Heavy oils on an already oily scalp can worsen itching, flaking and seborrhoeic dermatitis. If you like an oil treatment, keep it to the lengths and ends for thirty minutes before washing, and use a clarifying or medicated shampoo on the scalp as usual."
+    },
+    {
+      question: "Does wearing a headscarf or hijab make an oily scalp worse?",
+      answer: "It can trap heat and sweat, so plan around it: wash on the morning of a long day, use a gentle shampoo focused on the scalp, and let hair dry completely before covering it. Choose breathable cotton or chiffon undercaps, wash them often, and skip heavy leave-in products at the roots."
     }
   ],
   references: [
     {
-      title: "How to wash hair properly",
+      title: "Is your dry scalp something more serious?",
       journal: "American Academy of Dermatology (AAD)",
-      year: "2024"
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/hair-scalp-care/scalp/dry-scalp-conditions"
     },
     {
       title: "Dandruff and itchy scalp",
@@ -166,9 +181,28 @@ For stubborn scalp itching or thinning concerns, Dr. Zoya Arshad offers online c
       url: "https://dermnetnz.org/topics/seborrhoeic-dermatitis"
     },
     {
-      title: "Scalp care and gentle cleansing",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Shampoos",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/shampoo"
+    },
+    {
+      title: "Tips for healthy hair",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips"
+    },
+    {
+      title: "Diagnosis and treatment of seborrheic dermatitis",
+      journal: "Am Fam Physician",
+      year: "2015",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25822272/"
+    },
+    {
+      title: "Understanding the Scalp: Dandruff and Seborrheic Dermatitis",
+      journal: "J Cutan Med Surg",
+      year: "2025",
+      url: "https://pubmed.ncbi.nlm.nih.gov/41133934/"
     }
   ]
 };

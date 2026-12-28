@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Cleansing oil pump bottle and micellar water bottle comparing cleansing oil vs micellar water",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "cleansing oil vs micellar water",
@@ -126,6 +126,12 @@ If you struggle with recurring breakouts or stubborn clogged pores and want a si
       content: `- **Never reuse damp cotton pads:** Always grab a fresh clean pad so leftover mascara and bacteria do not touch your eyes tomorrow.
 - **Avoid essential oils right around eyelids:** Strongly scented citrus or lavender cleansing oils easily sting watery eyes.
 - **Wash reusable bamboo/microfibre pads hot:** Rinse them straight after use with mild soap and air-dry completely so mildew never builds up.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `If you are weighing a first cleanse for acne-prone skin, our guide to [double cleansing for acne-prone skin](/articles/double-cleansing-for-acne-prone-skin) is the natural next step. Then check whether your moisturiser is working with your cleanser in [the best moisturiser for acne-prone skin](/articles/best-moisturizer-for-acne-prone-skin).
+
+Suspicious of clogged pores from oils and balms? The [comedogenic scale and pore-clogging ingredients](/articles/acne-cosmetica-pore-clogging-ingredients-comedogenic-scale) explains what is worth worrying about. If your skin feels tight and sore after washing, the fix belongs in [repairing a damaged skin barrier](/articles/damaged-skin-barrier-repair-protocol).`
     }
   ],
   faqs: [
@@ -148,6 +154,14 @@ If you struggle with recurring breakouts or stubborn clogged pores and want a si
     {
       question: "Why does my skin feel filmy after cleansing oil?",
       answer: "A filmy feel usually means you skipped the emulsifying step (adding lukewarm water to turn the oil milky white before rinsing) or forgot your gentle water-based second cleanser. Both steps together leave skin clean, soft, and balanced."
+    },
+    {
+      question: "Can I use cleansing oil or micellar water around my eyes if I wear contact lenses?",
+      answer: "Take your lenses out before you cleanse, or keep your eyes tightly closed. Cleansing oils can leave a film that clouds a lens, and micellar water often contains surfactants that sting. Use a separate eye-friendly remover on a soft pad, keep the pad flat rather than dragging downward, and rinse the lid area with plain lukewarm water afterwards."
+    },
+    {
+      question: "Do I need to double cleanse if I only use cleansing oil?",
+      answer: "A cleansing oil is the first cleanse by design, so finish with a gentle water-based cleanser to remove the oil residue. If you skip that step and your skin tolerates it, you can occasionally get away with a warm damp cloth and a light rinse, but most people prone to clogged pores do better with the second step."
     }
   ],
   references: [
@@ -158,20 +172,28 @@ If you struggle with recurring breakouts or stubborn clogged pores and want a si
       url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101"
     },
     {
-      title: "Cleansers and skin care",
+      title: "Soaps and cleansers",
       journal: "DermNet NZ",
-      year: "2023",
-      url: "https://dermnetnz.org/topics/cleansers"
+      year: "2024",
+      url: "https://dermnetnz.org/topics/soaps-and-cleansers"
     },
     {
-      title: "Daily skin care basics",
-      journal: "NHS",
-      year: "2024"
+      title: "Skin care basics",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics"
     },
     {
-      title: "Gentle cleansing for sensitive and acne-prone skin",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Soaps and cleansers",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/soaps-and-cleansers"
+    },
+    {
+      title: "Cleansing and moisturizing in acne patients",
+      journal: "Am J Clin Dermatol",
+      year: "2009",
+      url: "https://pubmed.ncbi.nlm.nih.gov/19209947/"
     }
   ]
 };

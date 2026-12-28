@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Calm bedroom desk with gentle cleanser showing does stress cause acne and recovery tips",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 8,
+  readMinutes: 7,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "does stress cause acne",
@@ -127,6 +127,12 @@ Dr. Zoya Arshad offers online skin consultations to build a steady, low-stress a
 - **Myth:** Scrubbing harder during stressful weeks stops breakouts. **Fact:** Rough scrubbing irritates swelling and pushes healing back by weeks.
 - **Myth:** One bad night of sleep leaves permanent scars. **Fact:** Short-term flares settle smoothly within 1–2 weeks once you return to gentle basics and rest.
 - **Myth:** Chocolate alone explains every stress pimple. **Fact:** Cortisol, short sleep, face-touching, and skipped evening cleansing play much bigger roles.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `For the science behind the cortisol theory, read our deep dive on [stress, cortisol and the gut–skin axis](/articles/stress-cortisol-acne-crh-gut-skin-axis). If your breakouts land on the jawline, compare [PCOS and hormonal jawline acne](/articles/pcos-acne-treatment-hormonal-jawline-guide).
+
+What you eat may also matter: read [dairy, whey protein and acne](/articles/dairy-whey-protein-acne-igf1-mtorc1-leucine-mechanism) and, if breakouts appeared after stopping the pill, [post-pill acne rebound](/articles/post-pill-acne-rebound-timeline-treatment).`
     }
   ],
   faqs: [
@@ -149,13 +155,22 @@ Dr. Zoya Arshad offers online skin consultations to build a steady, low-stress a
     {
       question: "Should I avoid trying new skincare right before a wedding?",
       answer: "Yes. Keep your routine calm and familiar in the two to three weeks before a major event. Never introduce strong acids, peels, or new retinoids last minute."
+    },
+    {
+      question: "Does sleep matter as much as stress for breakouts?",
+      answer: "Sleep is one of the most practical levers you have. Short, broken sleep raises the same stress hormones that make skin oilier and inflammation more stubborn. Aim for a realistic seven hours, keep screens down in the last half hour, and put a simple moisturiser beside your bed so late nights do not turn into skipped routines."
+    },
+    {
+      question: "Should I go straight to a dermatologist if stress acne keeps returning?",
+      answer: "If deep lumps appear regularly, leave marks, or persist more than a few months, yes. A clinician can check whether this is truly stress-related acne or hormonal, and offer prescription treatment that works faster than over-the-counter options. Bring dates, photos, your cycle pattern and any products you use."
     }
   ],
   references: [
     {
-      title: "Acne and stress",
+      title: "6 skin and hair conditions linked to stress",
       journal: "American Academy of Dermatology (AAD)",
-      year: "2024"
+      year: "2024",
+      url: "https://www.aad.org/public/diseases/a-z/stress-skin-conditions"
     },
     {
       title: "Acne triggers and self-care",
@@ -164,14 +179,22 @@ Dr. Zoya Arshad offers online skin consultations to build a steady, low-stress a
       url: "https://www.nhs.uk/conditions/acne/treatment/"
     },
     {
-      title: "Stress and skin disorders",
-      journal: "DermNet NZ",
-      year: "2023"
+      title: "Stress-induced interaction of skin immune cells, hormones, and neurotransmitters",
+      journal: "Clin Ther",
+      year: "2020",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32276734/"
     },
     {
-      title: "Acne management guidance",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Acne: Diagnosis and treatment",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/diseases/acne/derm-treat/treat"
+    },
+    {
+      title: "Role of stress in skin diseases: A neuroendocrine-immune interaction view",
+      journal: "Brain Behav Immun",
+      year: "2024",
+      url: "https://pubmed.ncbi.nlm.nih.gov/38128623/"
     }
   ]
 };

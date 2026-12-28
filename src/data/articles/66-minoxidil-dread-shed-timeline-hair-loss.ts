@@ -146,6 +146,10 @@ When inflammatory dermatitis takes hold, it triggers an inflammatory telogen eff
 - [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)
 - [Rosemary Oil vs 5% Minoxidil (2026): What the 2015 Comparative Trial Actually Proved](/articles/rosemary-oil-vs-minoxidil-hair-loss-clinical-evidence)`,
     },
+    {
+      heading: "Where to Read Next",
+      content: `If your shedding began after pregnancy rather than from a treatment, read [the postpartum hair loss timeline](/articles/postpartum-hair-loss-timeline). For the scalp and ends side of hair health, our guide to [oily scalp and dry ends](/articles/oily-scalp-dry-ends) covers washing, clarifying and gentle care.`
+    }
   ],
   faqs: [
     {

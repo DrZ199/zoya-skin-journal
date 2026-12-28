@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Soft cotton towel and gentle ceramide cream for flaky skin on face recovery",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 8,
+  readMinutes: 7,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "flaky skin on face",
@@ -128,6 +128,12 @@ For stubborn flaking that ignores plain moisturiser, Dr. Zoya Arshad offers onli
 - **Myth:** Scrubbing dry patches daily reveals glowing skin. **Fact:** Scrubbing rips away fresh healthy cells underneath, leaving stingy red patches.
 - **Myth:** Drinking extra water instantly erases flaky cheeks. **Fact:** Drinking water helps overall health, yet flaky surface skin needs gentle ceramides applied directly on damp skin.
 - **Myth:** Expensive sleeping masks work better than plain cream. **Fact:** Plain fragrance-free ceramide cream beats scented luxury jars on stressed skin.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Flaky, sore and tingly? That points to the barrier rather than simple dryness: read [how to repair a damaged skin barrier](/articles/damaged-skin-barrier-repair-protocol) and the [3:1:1 lipid ratio explained](/articles/skin-barrier-repair-ingredients-lipid-ratio-guide).
+
+If the whole face is peeling rather than just flaking, our companion guide on [skin peeling on the face](/articles/skin-peeling-on-face) covers that. For tight, rough patches around the cheeks, [urea cream for dry facial skin](/articles/urea-cream-for-dry-skin-face-barrier-repair) is a practical option.`
     }
   ],
   faqs: [
@@ -150,6 +156,14 @@ For stubborn flaking that ignores plain moisturiser, Dr. Zoya Arshad offers onli
     {
       question: "Is Vaseline safe over flaky cheeks at night?",
       answer: "Yes, a very thin layer of plain petroleum jelly over plain moisturiser ('buffering') works safely to lock moisture inside very dry, windburned cheeks overnight—just avoid it over active pimples or greasy nose creases."
+    },
+    {
+      question: "Is flaky skin on the face contagious?",
+      answer: "No. Flakiness is usually a barrier or dryness issue, not an infection, so it cannot be passed on. Seborrhoeic dermatitis and eczema are also not contagious. If a family member has similar symptoms in the same area, it is more likely to be shared climate and habits than something spreading between you."
+    },
+    {
+      question: "Can I use a hyaluronic acid serum on flaky skin?",
+      answer: "Yes, but only under a cream. Hyaluronic acid holds water, and in very dry or air-conditioned rooms it can pull moisture from a flaky surface if it is not sealed in. Apply a damp layer of serum, then a ceramide cream on top to lock it in."
     }
   ],
   references: [
@@ -172,9 +186,16 @@ For stubborn flaking that ignores plain moisturiser, Dr. Zoya Arshad offers onli
       url: "https://dermnetnz.org/topics/dry-skin"
     },
     {
-      title: "Emollients and barrier protection",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Skin barrier function",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/skin-barrier-function"
+    },
+    {
+      title: "Moisturization and skin barrier function",
+      journal: "Dermatol Ther",
+      year: "2004",
+      url: "https://pubmed.ncbi.nlm.nih.gov/14728698/"
     }
   ]
 };

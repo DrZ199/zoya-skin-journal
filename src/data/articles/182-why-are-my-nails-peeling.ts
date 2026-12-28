@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Gentle hand cream and rubber cleaning gloves illustrating why are my nails peeling",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 8,
+  readMinutes: 7,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "why are my nails peeling",
@@ -131,6 +131,12 @@ Dr. Zoya Arshad offers online consultations to review nail photos alongside nutr
 - **Myth:** Soaking nails in warm olive oil repairs split tips permanently. **Fact:** Light moisture feels soft, yet gloves for wet chores and trimming splits cleanly fix peeling far better.
 - **Myth:** High-dose biotin gummies work safely for everyone. **Fact:** Excess biotin can distort thyroid and cardiac blood tests and worsen acne in some people.
 - **Myth:** Gel polish protects weak nails from peeling. **Fact:** Constant soaking, scraping, and peeling gel off actually strips healthy upper keratin sheets.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Nail peeling often travels with hair and skin dryness, so it pays to look at the bigger picture. Start with [hair loss, ferritin and thyroid deficiencies](/articles/female-pattern-hair-loss-fphl-vs-deficiencies-ferritin-thyroid), [oily scalp and dry ends](/articles/oily-scalp-dry-ends), and [postpartum hair loss timeline](/articles/postpartum-hair-loss-timeline).
+
+For the skin side of the same barrier story, read [the 3:1:1 lipid ratio](/articles/skin-barrier-repair-ingredients-lipid-ratio-guide) and [dry hands and cracked fingers](/articles/dry-hands-cracked-fingers-winter-barrier-repair).`
     }
   ],
   faqs: [
@@ -153,20 +159,28 @@ Dr. Zoya Arshad offers online consultations to review nail photos alongside nutr
     {
       question: "How long does it take peeling nails to grow out strong?",
       answer: "Fingernails grow about 3 mm per month. You will usually notice fewer snags within 3 to 4 weeks of gentle care, with a fully renewed stronger nail tip in 3 to 6 months."
+    },
+    {
+      question: "Can I still get manicures if my nails are peeling?",
+      answer: "Give them a break from gel, acrylics and harsh removals until the peeling grows out. If you want polish, choose a breathable nail strengthener or regular polish removed with an acetone-free remover. Keep nails short, wear gloves for washing up and cleaning, and use a simple cream or oil on the nails and cuticles nightly."
+    },
+    {
+      question: "Do my peeling nails mean I have a thyroid problem?",
+      answer: "Occasionally, yes, especially if nails also split easily, feel dry and break, and you notice hair thinning, fatigue or weight change. Brittle nails are more often from water, chemicals and trauma, but your doctor can check iron, thyroid function, vitamin D and vitamin B12 if the history fits."
     }
   ],
   references: [
     {
-      title: "Tips for healthy nails",
+      title: "11 dermatologists' tips for healthy nails",
       journal: "American Academy of Dermatology (AAD)",
       year: "2024",
-      url: "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/healthy-nails"
+      url: "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/healthy-nail-tips"
     },
     {
-      title: "Brittle and splitting nails (onychoschizia)",
+      title: "Nail disorders",
       journal: "DermNet NZ",
-      year: "2023",
-      url: "https://dermnetnz.org/topics/brittle-nails"
+      year: "2024",
+      url: "https://dermnetnz.org/topics/nail-disorders"
     },
     {
       title: "Nail problems overview",
@@ -175,9 +189,22 @@ Dr. Zoya Arshad offers online consultations to review nail photos alongside nutr
       url: "https://www.nhs.uk/conditions/nail-problems/"
     },
     {
-      title: "Nutritional clues in nail changes",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "12 nail changes a dermatologist should examine",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine"
+    },
+    {
+      title: "Pathogenesis, Clinical Signs and Treatment Recommendations in Brittle Nails: A Review",
+      journal: "Dermatol Ther (Heidelb)",
+      year: "2020",
+      url: "https://pubmed.ncbi.nlm.nih.gov/31749091/"
+    },
+    {
+      title: "Brittle nail syndrome: a pathogenesis-based approach with a proposed grading system",
+      journal: "J Am Acad Dermatol",
+      year: "2005",
+      url: "https://pubmed.ncbi.nlm.nih.gov/16198786/"
     }
   ]
 };

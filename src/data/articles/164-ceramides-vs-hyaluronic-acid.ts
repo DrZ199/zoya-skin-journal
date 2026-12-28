@@ -133,6 +133,12 @@ Adding a plain, fragrance-free ceramide cream right onto damp skin morning and n
 **Skip double-washing dry mornings:** If your skin feels papery when you wake up, simply splash lukewarm water instead of scrubbing with foaming cleanser, then go straight into damp moisturising and daily sunscreen.
 
 **Run a bedside humidifier in deep winter:** Adding gentle moisture back into bone-dry heated bedroom air stops hyaluronic acid from feeling tight overnight.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `If your barrier has genuinely broken down, a moisturiser alone may not be enough. Read about [repairing a damaged skin barrier](/articles/damaged-skin-barrier-repair-protocol) and the [3:1:1 lipid ratio behind ceramide creams](/articles/skin-barrier-repair-ingredients-lipid-ratio-guide).
+
+Dry heated rooms and winter air twist the hyaluronic story: our piece on [hyaluronic acid in dry winter air](/articles/hyaluronic-acid-in-winter-dry-air-paradox) explains how to use it without tightness. Still unsure which humectant suits your skin? Compare [niacinamide and hyaluronic acid](/articles/niacinamide-vs-hyaluronic-acid).`
     }
   ],
   faqs: [
@@ -155,6 +161,14 @@ Adding a plain, fragrance-free ceramide cream right onto damp skin morning and n
     {
       question: "How long do ceramides take to repair a damaged skin barrier?",
       answer: "Surface tightness and flaking often soften within a few days, while a stinging, over-exfoliated skin barrier usually needs 10 to 14 days of steady gentle care to feel completely calm again."
+    },
+    {
+      question: "If my skin is dehydrated but also breaking out, which should I reach for first?",
+      answer: "Start with a light hyaluronic or glycerin serum under a simple gel-cream moisturiser that also lists ceramides. That gives water and barrier support without heavy oils. Add one product at a time and give it two weeks, because breakouts from a new cream often show up several days later rather than overnight."
+    },
+    {
+      question: "Do ceramide creams expire more quickly once opened?",
+      answer: "Treat them like any moisturiser. Most stay fresh for six to twelve months after opening, less if they are stored somewhere hot or dip-fingers jars are used daily. Use a clean spatula, keep the lid closed, and replace the cream if the texture separates or smells different. Damaged barriers need a predictable product, not an old one."
     }
   ],
   references: [
@@ -177,9 +191,16 @@ Adding a plain, fragrance-free ceramide cream right onto damp skin morning and n
       url: "https://www.nhs.uk/conditions/emollients/"
     },
     {
-      title: "Skin barrier function and ceramides",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "A lipid mixture enriched by ceramide NP with fatty acids of diverse chain lengths contributes to restore the skin barrier function impaired by topical corticosteroid",
+      journal: "Skin Pharmacol Physiol",
+      year: "2022",
+      url: "https://pubmed.ncbi.nlm.nih.gov/34348350/"
+    },
+    {
+      title: "New treatments for restoring impaired epidermal barrier permeability: skin barrier repair creams",
+      journal: "Clin Dermatol",
+      year: "2012",
+      url: "https://pubmed.ncbi.nlm.nih.gov/22507050/"
     }
   ]
 };

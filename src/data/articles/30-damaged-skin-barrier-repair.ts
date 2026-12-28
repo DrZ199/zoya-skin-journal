@@ -134,6 +134,15 @@ const article: Article = {
         "- High concentrations of denatured alcohol (alcohol denat, SD alcohol).",
         "- High-potency chemical sunscreen filters (avobenzone, oxybenzone) which can trigger stinging on damaged barriers; opt for micronised zinc oxide until healed."
       ]
+    },
+    {
+      id: "where-to-read-next",
+      title: "Where to Read Next",
+      paragraphs: [
+        `For the everyday version of this protocol, our guides on [why your moisturiser burns](/articles/why-does-my-moisturizer-burn) and [flaky skin on the face](/articles/flaky-skin-on-face) explain how to tell a true barrier problem from dryness, eczema or a product reaction.
+
+If you are choosing a moisturiser to rebuild the barrier, compare [ceramides versus hyaluronic acid](/articles/ceramides-vs-hyaluronic-acid) before you buy anything.`
+      ]
     }
   ],
   references: [

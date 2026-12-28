@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Clean minimalist skincare bottles showing why does my sunscreen pill when layered",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 8,
+  readMinutes: 10,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "why does my sunscreen pill",
@@ -142,6 +142,12 @@ If you need help trimming a confusing cabinet full of actives into a simple rout
 - **Less likely to pill:** Thin runny SPF fluids, Japanese/Korean-style watery milks, light cream-gels without heavy wax, and simple moisturisers with glycerin rather than thick gummy polymers.
 - **More likely to pill:** Heavy silicone blurring primers, ultra-high-weight hyaluronic gels applied thick, thick zinc pastes rubbed over dry flakes, and matte "velvet" sunscreens stacked over sticky aloe serums.
 - **Remember the golden pace:** Waiting just **two calm minutes** between layers solves more pilling problems than buying a brand-new expensive bottle.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Pilling is really a question of how much you use and how you layer it, which is exactly what our guide to [how long sunscreen lasts](/articles/how-long-does-sunscreen-last) explains. If the flaking spoils your makeup, [reapplying sunscreen over makeup without lifting your base](/articles/how-to-reapply-sunscreen-over-makeup) shows you how to touch up cleanly.
+
+Sometimes the formula under your SPF is the problem. Compare [niacinamide versus hyaluronic acid](/articles/niacinamide-vs-hyaluronic-acid) for lighter hydration, and read about [vitamin C and niacinamide layering](/articles/can-you-use-vitamin-c-and-niacinamide-together) if your morning serum is the step that does not sit well.`
     }
   ],
   faqs: [
@@ -164,6 +170,14 @@ If you need help trimming a confusing cabinet full of actives into a simple rout
     {
       question: "Why do mineral sunscreens seem to pill more often?",
       answer: "Mineral sunscreens use physical powders like zinc oxide and titanium dioxide suspended in creamy bases. Those thicker particles grip onto dry skin flakes or silky gel serums easily, so applying them slowly over well-settled moisturiser prevents clumping."
+    },
+    {
+      question: "Does pilling happen more in humid weather?",
+      answer: "Yes, humidity and heat can make it worse. In a sticky climate your moisturiser never quite settles, so the sunscreen film sits on top of a damp layer and slides into flakes when you rub or press it. Give your moisturiser a few extra minutes to absorb, apply sunscreen in thin passes rather than one thick blob, and press it on gently instead of rubbing it in circles."
+    },
+    {
+      question: "Should I change my sunscreen, or my moisturiser, first?",
+      answer: "Change one thing at a time. If you have used the same moisturiser for months without trouble, try a lighter or more fluid sunscreen first, because silicone- and powder-heavy formulas are the usual culprits. If the sunscreen is your long-time favourite, test a gel-cream or serum-textured moisturiser underneath for a week. Keep both products gentle and fragrance-free so you can read the result clearly."
     }
   ],
   references: [
@@ -190,6 +204,18 @@ If you need help trimming a confusing cabinet full of actives into a simple rout
       journal: "NHS",
       year: "2024",
       url: "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/"
+    },
+    {
+      title: "5 common sunscreen mistakes — and how to avoid them",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/common-sunscreen-mistakes"
+    },
+    {
+      title: "Sunscreen lotions in the dermatological prescription: review of concepts and controversies",
+      journal: "An Bras Dermatol",
+      year: "2022",
+      url: "https://pubmed.ncbi.nlm.nih.gov/35039207/"
     }
   ]
 };

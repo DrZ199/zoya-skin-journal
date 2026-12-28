@@ -127,6 +127,12 @@ If you are unsure whether under-eye bumps are milia, syringomas (tiny harmless s
 - **Myth:** Harsh eye scrubs dissolve milia safely. **Fact:** Scrubbing thin eyelid skin only causes bruising, redness, and fine creping.
 - **Myth:** Only oily skin develops milia. **Fact:** Dry skin people actually get them frequently when applying thick heavy eye creams or overnight ointment slugging.
 - **Myth:** Home needle popping is fine if sterilised with fire. **Fact:** Attempting home extraction millimetres from your eyeball risks serious injury, infection, and permanent dark scarring.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `If heavy night creams were part of your routine, our guide to [slugging, milia and breakouts](/articles/slugging-breakouts-milia-acne-prone-skin) is worth reading before you layer anything else near your eyes. If you have been using retinoids around the eyes, [tretinoin under the eyes](/articles/tretinoin-under-eyes-wrinkles-dry-eye-safety) and [retinol burn under the eyes](/articles/retinol-burn-under-eyes-causes-rescue-treatment) cover the risks.
+
+Dry or flaky lids? See [dry eyelids in winter](/articles/dry-eyelids-in-winter-periocular-eczema-care). If you are considering a gentle extraction, our section on clinic care explains what to expect.`
     }
   ],
   faqs: [
@@ -149,29 +155,40 @@ If you are unsure whether under-eye bumps are milia, syringomas (tiny harmless s
     {
       question: "Are milia under the eyes contagious?",
       answer: "Not at all. Milia are simply harmless trapped beads of your own natural skin protein (keratin) and cannot spread from person to person."
+    },
+    {
+      question: "Can I use an eye cream or retinoid around my eyes after a milia extraction?",
+      answer: "Wait until the tiny marks from extraction have healed, usually a few days, and keep the area clean and out of direct sun. Then reintroduce a light, fragrance-free eye product. Ask your practitioner when it is safe to restart a retinoid near the eye area; it is rarely needed there."
+    },
+    {
+      question: "Could the bumps under my eyes be something else?",
+      answer: "Yes. Milia are small, firm, pearl-white and smooth, but syringomas, hidrocystomas, flat warts and even xanthelasma can appear in the same area. Anything that is growing, changing colour, bleeding, or feels hard should be checked by a dermatologist rather than treated with creams."
     }
   ],
   references: [
     {
-      title: "Milia overview",
+      title: "Milium, milia",
       journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/milium"
+    },
+    {
+      title: "Milium, milia",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/milium"
+    },
+    {
+      title: "Milia",
+      journal: "StatPearls",
       year: "2023",
-      url: "https://dermnetnz.org/topics/milia"
+      url: "https://pubmed.ncbi.nlm.nih.gov/32809316/"
     },
     {
-      title: "Tiny white bumps on the face (milia)",
-      journal: "NHS",
-      year: "2024"
-    },
-    {
-      title: "What are milia?",
-      journal: "American Academy of Dermatology (AAD)",
-      year: "2024"
-    },
-    {
-      title: "Benign eyelid lesions",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Evaluation and management of benign tumors of the eye and eyelid",
+      journal: "Clin Dermatol",
+      year: "2024",
+      url: "https://pubmed.ncbi.nlm.nih.gov/38281689/"
     }
   ]
 };

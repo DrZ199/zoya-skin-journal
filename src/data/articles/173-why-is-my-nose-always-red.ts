@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Gentle soothing cream and clean soft tissue illustrating why is my nose always red",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "why is my nose always red",
@@ -128,6 +128,12 @@ Getting this distinction right matters because a simple doctor-chosen gentle cre
 - **Stop squeezing nose pores in magnifying mirrors:** Tiny grey dots on your nose are usually harmless oil plugs (sebaceous filaments), not dirt. Gentle salicylic acid keeps them quieter without bruising blood vessels.
 - **Shield the bridge of your nose with SPF and sunglasses:** The nose catches the highest direct overhead UV dose on your whole face.
 - **Keep hot facial steam away from sensitive cheeks:** Cool, calm cleansing always protects delicate vessels better.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Redness that spreads across the cheeks, chin and forehead needs a broader look: read [why your face is red and blotchy](/articles/why-is-my-face-red-and-blotchy) and our guide to [rosacea in cold weather and windburn](/articles/rosacea-cold-weather-windburn-flushing-guide).
+
+If visible tiny vessels are part of the picture, compare notes with [broken capillaries on the face](/articles/broken-capillaries-on-face). And if a cream seemed to help at first then made things worse, read [steroid rosacea and topical corticosteroid rebound](/articles/steroid-rosacea-topical-corticosteroid-rebound-guide).`
     }
   ],
   faqs: [
@@ -150,6 +156,14 @@ Getting this distinction right matters because a simple doctor-chosen gentle cre
     {
       question: "Are blackhead nose strips bad for a red nose?",
       answer: "Yes. Ripping strong adhesive strips off sensitive nostril skin bruises delicate surface vessels and triggers lingering redness and peeling. Gentle salicylic acid once or twice a week is much kinder."
+    },
+    {
+      question: "Will my red nose go away if I stop using all skincare for a week?",
+      answer: "Sometimes a short break helps, especially if actives or fragranced products are irritating the skin. Cleanse with lukewarm water, use one plain moisturiser and sunscreen, and keep the area out of hot showers. If the redness persists beyond two or three weeks of simple care, it is time to let a clinician take a closer look."
+    },
+    {
+      question: "Does diet or hot drinks make a red nose worse?",
+      answer: "Spicy food, hot tea or coffee, and alcohol can trigger flushing in people whose skin vessels react easily, but they rarely cause lasting redness on their own. Notice your own pattern with a short diary rather than cutting out everything. Avoid applying ice directly for long periods, as this itself can irritate the skin."
     }
   ],
   references: [
@@ -172,9 +186,22 @@ Getting this distinction right matters because a simple doctor-chosen gentle cre
       url: "https://www.nhs.uk/conditions/rosacea/"
     },
     {
-      title: "Facial redness and telangiectasia",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "10 reasons your face is red",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/skin-care-secrets/face/facial-redness"
+    },
+    {
+      title: "Rosacea: New Concepts in Classification and Treatment",
+      journal: "Am J Clin Dermatol",
+      year: "2021",
+      url: "https://pubmed.ncbi.nlm.nih.gov/33759078/"
+    },
+    {
+      title: "Rosacea: Common Questions and Answers",
+      journal: "Am Fam Physician",
+      year: "2024",
+      url: "https://pubmed.ncbi.nlm.nih.gov/38905551/"
     }
   ]
 };

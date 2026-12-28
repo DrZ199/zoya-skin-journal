@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Fragrance-free plain ceramide cream illustrating why does my moisturizer burn",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 8,
+  readMinutes: 7,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "why does my moisturizer burn",
@@ -129,6 +129,12 @@ Reintroduce just **one** active product every two weeks so your skin stays comfo
 - **Myth:** Fragrance-free and unscented mean the same thing. **Fact:** "Unscented" can still contain masking perfumes; always look specifically for **fragrance-free** on sensitive labels.
 - **Myth:** Using more cream stops burning faster. **Fact:** Thin layers of ultra-simple ointment or minimal ceramide cream soothe far better than thick perfumed lotions.
 - **Myth:** Sensitive skin only affects fair skin tones. **Fact:** Melanin-rich skin experiences burning and barrier damage just as often—and needs calm care to prevent dark marks.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Sensitive skin usually points back to the barrier: read [how to repair a damaged skin barrier](/articles/damaged-skin-barrier-repair-protocol), then compare [barrier damage versus perioral dermatitis](/articles/damaged-skin-barrier-vs-perioral-dermatitis-triage) if there are small bumps around the nose and mouth.
+
+If you have used steroid creams on your face, [steroid rosacea and steroid rebound](/articles/steroid-rosacea-topical-corticosteroid-rebound-guide) explains why stinging often follows. Dry, flaky patches that sting can also follow [flaky skin on the face](/articles/flaky-skin-on-face).`
     }
   ],
   faqs: [
@@ -151,6 +157,14 @@ Reintroduce just **one** active product every two weeks so your skin stays comfo
     {
       question: "How long does it take to stop stinging?",
       answer: "Most mild over-exfoliated barriers calm noticeably within 5 to 10 days once you pause all acids, retinoids, scrubs, and fragrances."
+    },
+    {
+      question: "Why does a product I used for years suddenly sting?",
+      answer: "Because your skin changed, even if the product did not. Weather, illness, over-exfoliation, new medication, stress and age can all thin the barrier. Pause the product for a couple of weeks, calm the skin with a plain ointment, then try it again on a small area. If it stings a second time, retire it."
+    },
+    {
+      question: "Should I choose a thicker ointment if creams sting?",
+      answer: "Very often, yes. Ointments contain fewer preservatives and no added water, so they tend to cause the least stinging on raw skin. A thin layer of plain petroleum jelly or a simple fragrance-free ointment can feel comfortable where a lotion burns. Once the skin settles, you can move back to a lighter cream."
     }
   ],
   references: [
@@ -167,14 +181,28 @@ Reintroduce just **one** active product every two weeks so your skin stays comfo
       url: "https://dermnetnz.org/topics/emollients-and-moisturisers"
     },
     {
-      title: "Topical steroid misuse on the face",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Topical steroids (corticosteroid creams)",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/topical-steroid"
     },
     {
-      title: "Dry and sensitive skin care",
-      journal: "NHS",
-      year: "2024"
+      title: "Dry skin: Overview",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/diseases/a-z/dry-skin-overview"
+    },
+    {
+      title: "Improving Sensitive Skin Diagnosis by Integrating Diagnostic Questionnaires, Lactic Acid Sting Test, and Lipid Profiling",
+      journal: "J Cosmet Dermatol",
+      year: "2025",
+      url: "https://pubmed.ncbi.nlm.nih.gov/40029145/"
+    },
+    {
+      title: "Tolerance profile of a sterile moisturizer and moisturizing cleanser in irritated and sensitive skin",
+      journal: "Am J Contact Dermat",
+      year: "2000",
+      url: "https://pubmed.ncbi.nlm.nih.gov/11012004/"
     }
   ]
 };

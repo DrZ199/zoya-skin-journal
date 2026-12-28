@@ -145,6 +145,12 @@ If you want help picking a safe weekly rhythm—or deciding whether an in-clinic
 **Hot, humid summers:** Extra sweat, heavy sunscreen, and oil make pores feel fuller. Most oily or combination skin types enjoy steady gentle exfoliation twice a week during summer.
 
 **Dry winters or heavy smog seasons:** Cold outdoor air and indoor heaters already pull moisture out of your top layer. Drop exfoliation down to **once a week** (or once every ten days) and pair it with a richer ceramide moisturiser right afterwards so your cheeks stay soft and calm rather than tight and flaky.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Once you know your frequency, the next question is which tool to use. Compare [physical versus chemical exfoliation](/articles/physical-vs-chemical-exfoliation) for a clear decision, then weigh [glycolic acid against salicylic acid](/articles/glycolic-acid-vs-salicylic-acid) if a pharmacy counter left you confused.
+
+If your acid keeps glancing at clinical strengths, our deeper protocol on [salicylic versus glycolic peels](/articles/salicylic-acid-vs-glycolic-acid-peels-comparison) explains the difference. Skin that already stings or flakes needs a break first: read [how to repair a damaged skin barrier](/articles/damaged-skin-barrier-repair-protocol) and [the 3:1:1 lipid ratio for barrier repair](/articles/skin-barrier-repair-ingredients-lipid-ratio-guide).`
     }
   ],
   faqs: [
@@ -167,6 +173,14 @@ If you want help picking a safe weekly rhythm—or deciding whether an in-clinic
     {
       question: "Do I still need to exfoliate if I use retinol?",
       answer: "Usually not right away. Retinol already speeds up how quickly your skin sheds old cells. While you are getting used to retinol, avoid extra acids completely. Even later, only consider a mild exfoliating night if your skin is totally calm."
+    },
+    {
+      question: "Can I exfoliate my back, arms or legs more often than my face?",
+      answer: "Usually yes. Body skin is thicker and has far fewer oil glands, so it tolerates a gentle chemical exfoliant or soft scrub two or three times a week. Keep the same rules though: stop if skin stings, flakes or darkens, and use sunscreen on exposed arms and legs daily. Face skin is the thinnest and most visible, so it stays on the once-or-twice weekly schedule."
+    },
+    {
+      question: "Does exfoliating help with dark marks left by old pimples?",
+      answer: "Only in a limited way. A gentle alpha-hydroxy acid can speed up surface turnover and help brown marks fade, but overdoing it makes pigment darker, not lighter. Exfoliation works best alongside daily sunscreen and a steady brightening serum. Bulletproof advice: if a mark is not budging after three months of gentle care, let a clinician look at it rather than scrubbing harder."
     }
   ],
   references: [
@@ -177,20 +191,28 @@ If you want help picking a safe weekly rhythm—or deciding whether an in-clinic
       url: "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home"
     },
     {
-      title: "Chemical peels and exfoliants",
+      title: "Alpha hydroxy acid facial treatments",
       journal: "DermNet NZ",
-      year: "2023",
-      url: "https://dermnetnz.org/topics/alpha-hydroxy-acids"
+      year: "2024",
+      url: "https://dermnetnz.org/topics/alpha-hydroxy-acid-facial-treatments"
     },
     {
-      title: "Over-exfoliation and irritant contact dermatitis",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Irritant contact dermatitis",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/irritant-contact-dermatitis"
     },
     {
-      title: "Daily skin care basics",
-      journal: "NHS",
-      year: "2024"
+      title: "Skin care basics",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics"
+    },
+    {
+      title: "Topical azelaic acid, salicylic acid, nicotinamide, sulphur, zinc and fruit acid (alpha-hydroxy acid) for acne",
+      journal: "Cochrane Database Syst Rev",
+      year: "2020",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32356369/"
     }
   ]
 };

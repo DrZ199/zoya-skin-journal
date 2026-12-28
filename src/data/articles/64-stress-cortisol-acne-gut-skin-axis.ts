@@ -124,6 +124,13 @@ const article: Article = {
         "- [Dairy & Whey Protein Acne (2026): The IGF-1, Leucine & mTORC1 Molecular Axis Explained](/articles/dairy-whey-protein-acne-igf1-mtorc1-leucine-mechanism)\n- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)\n- [Subcision for Acne Scars: Cannula vs Nokor Needle & Healing Timeline (2026)](/articles/subcision-for-acne-scars-types-recovery)",
       ],
     },
+    {
+      id: "where-to-read-next",
+      title: "Where to Read Next",
+      paragraphs: [
+        `For a lighter, practical take on the same biology, read [does stress cause acne](/articles/does-stress-cause-acne), which focuses on what to do during exams, deadlines and busy weeks. If stress shows up as deep, sore lumps that never surface, our guide to [blind pimples](/articles/how-to-get-rid-of-blind-pimple) explains how to calm them without squeezing.`
+      ]
+    }
   ],
   clinicalWarning: "Never prescribe high-dose oral corticosteroids (such as prednisone) for stress-related acne flares unless managing acute, ulcerating acne fulminans in a hospital setting. Corticosteroids induce a violent, monomorphic follicular eruption known as 'steroid acne' and will profoundly worsen underlying adrenal and gut dysbiosis upon withdrawal.",
   keyTakeaways: [

@@ -5,7 +5,7 @@ export const article: Article = {
   slug: "hives-vs-rash",
   title: "Hives vs Rash: How to Tell Them Apart (and When to Get Urgent Care)",
   seoTitle: "Hives vs Rash: How to Tell Apart | Dr. Zoya Arshad",
-  excerpt: "Comparing hives vs rash? Learn the fast 24-hour moving test, the glass-press test, safe calming steps, and emergency signs that need urgent care right away.",
+  excerpt: "Comparing hives vs rash? Learn the 24-hour moving test, the glass-press test, safe calming steps, and the emergency signs that need urgent care right away.",
   author: authorName,
   credentials: credentials,
   reviewedBy: "Dr. Zoya Arshad",
@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Clean cool cloth and clear drinking glass illustrating hives vs rash glass test",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "hives vs rash",
@@ -127,6 +127,12 @@ If mild hives keep returning for **more than 6 weeks**, or a dry fixed rash igno
 - **Myth:** Hives spread to others when you scratch them. **Fact:** Hives are an internal histamine signal and are never contagious.
 - **Myth:** All rashes look bright red. **Fact:** On melanin-rich skin, hives and rashes often look skin-coloured, pale-centred, or dusky purple—so puffiness, itch, and the 24-hour test matter most.
 - **Myth:** Hot showers soothe itchy hives cleanly. **Fact:** Hot water flares itching dramatically; cool damp cloths calm skin much faster.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Cold air and icy wind can bring on a very specific kind of hives: read about [cold urticaria on the face in winter](/articles/cold-urticaria-face-winter-allergy-treatment). If the rash appeared after sun, compare [windburn and sunburn](/articles/windburn-vs-sunburn-winter-skin-damage).
+
+Sudden blotchy redness with no welts is often a flushing or barrier problem: see [why your face is red and blotchy](/articles/why-is-my-face-red-and-blotchy) and [barrier damage versus perioral dermatitis](/articles/damaged-skin-barrier-vs-perioral-dermatitis-triage).`
     }
   ],
   faqs: [
@@ -149,6 +155,14 @@ If mild hives keep returning for **more than 6 weeks**, or a dry fixed rash igno
     {
       question: "Can stress cause hives?",
       answer: "Yes. High stress or sudden body heat can trigger temporary histamine release in sensitive people, causing itchy moving welts that calm with cool clothes and rest."
+    },
+    {
+      question: "Can I take an antihistamine before I know whether it is hives or a rash?",
+      answer: "A non-drowsy antihistamine is reasonable for itchy hives if you have used it before without problems and you are not pregnant or breastfeeding without advice. It will not help most viral or contact rashes and it can mask a reaction that needs attention. If there is any fever, breathlessness, lip swelling or confusion, get emergency help instead."
+    },
+    {
+      question: "How long should I watch a rash before seeing a doctor?",
+      answer: "For a mild rash with no fever and no other symptoms, a few days is reasonable. See a doctor sooner if it spreads quickly, blisters, affects the mouth or eyes, comes with joint pain or feeling unwell, or if you have started a new medication in the last few weeks. Keep a photo with the date on your phone so you can show the pattern."
     }
   ],
   references: [
@@ -175,6 +189,24 @@ If mild hives keep returning for **more than 6 weeks**, or a dry fixed rash igno
       journal: "NHS",
       year: "2024",
       url: "https://www.nhs.uk/conditions/meningitis/symptoms/"
+    },
+    {
+      title: "Hives: How to get relief at home",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/diseases/a-z/hives-self-care"
+    },
+    {
+      title: "Urticaria",
+      journal: "Nat Rev Dis Primers",
+      year: "2022",
+      url: "https://pubmed.ncbi.nlm.nih.gov/36109590/"
+    },
+    {
+      title: "Acute and Chronic Urticaria: Evaluation and Treatment",
+      journal: "Am Fam Physician",
+      year: "2026",
+      url: "https://pubmed.ncbi.nlm.nih.gov/41839072/"
     }
   ]
 };

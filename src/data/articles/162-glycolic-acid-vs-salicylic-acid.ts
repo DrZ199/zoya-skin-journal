@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Clean glass bottles showing glycolic acid vs salicylic acid exfoliating skincare",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "glycolic acid vs salicylic acid",
@@ -131,6 +131,12 @@ For guidance on matching acids to your skin tone without triggering dark spots, 
 - **If you already use benzoyl peroxide wash:** Skip leave-on acids on the exact same night; alternate days once calm.
 - **If you already use retinol or tretinoin:** Pause separate glycolic or salicylic leave-on toners while your skin adjusts during the first two to three months. Even later, keep acids strictly on **rest nights** with zero retinoid layered on top.
 - **If you use vitamin C:** Keep vitamin C in the morning and gentle exfoliating acids at night so each ingredient works cleanly without biting.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `If you want the clinical comparison of the two acids used in salon peels, read [salicylic versus glycolic acid peels](/articles/salicylic-acid-vs-glycolic-acid-peels-comparison) and our guide to [glycolic versus lactic acid for pigment in darker skin](/articles/glycolic-acid-vs-lactic-acid-molecular-size-pigment-safety).
+
+Two practical neighbours: [how often you should exfoliate your face](/articles/how-often-should-you-exfoliate-your-face), and [physical versus chemical exfoliation](/articles/physical-vs-chemical-exfoliation) if you are unsure whether a scrub belongs in your routine at all. Already using tretinoin? Read [salicylic acid with tretinoin](/articles/salicylic-acid-with-tretinoin-layering-safety-guide) before combining them.`
     }
   ],
   faqs: [
@@ -153,14 +159,22 @@ For guidance on matching acids to your skin tone without triggering dark spots, 
     {
       question: "Should I use a salicylic acid wash or a leave-on serum?",
       answer: "A wash is gentler and ideal for sensitive skin or beginners because you rinse it off after 30 to 60 seconds. A leave-on liquid stays on the skin longer and works slightly deeper on stubborn blackheads once your skin tolerates it."
+    },
+    {
+      question: "Which acid is safer if I have rosacea or very sensitive skin?",
+      answer: "Neither is a first choice when your skin is easily flushed or stinging. Azelaic acid or a gentle mandelic or lactic acid is usually better tolerated, and even then only a few times a week. Calm the skin first, get a baseline routine working, and ask a clinician before adding any exfoliating acid to rosacea-prone skin."
+    },
+    {
+      question: "Can I use these acids on my body, like my underarms or back?",
+      answer: "Body skin is thicker and often tolerates a salicylic or glycolic wash a few times a week for back spots, bumpy upper arms or dark underarms. Keep it off broken, freshly shaved or sunburnt skin, and rinse thoroughly. Do not mix a body acid with a body scrub on the same day."
     }
   ],
   references: [
     {
-      title: "Alpha hydroxy acids (AHAs)",
+      title: "Alpha hydroxy acid facial treatments",
       journal: "DermNet NZ",
-      year: "2023",
-      url: "https://dermnetnz.org/topics/alpha-hydroxy-acids"
+      year: "2024",
+      url: "https://dermnetnz.org/topics/alpha-hydroxy-acid-facial-treatments"
     },
     {
       title: "Salicylic acid",
@@ -175,9 +189,22 @@ For guidance on matching acids to your skin tone without triggering dark spots, 
       url: "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home"
     },
     {
-      title: "Chemical exfoliants and darker skin tones",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Chemical peels for melasma in dark-skinned patients",
+      journal: "J Cutan Aesthet Surg",
+      year: "2012",
+      url: "https://pubmed.ncbi.nlm.nih.gov/23378706/"
+    },
+    {
+      title: "Assessment of the efficacy and safety of 50% glycolic acid, 30% salicylic acid, and modified Jessner's chemical peels in the treatment of active acne and post-acne hyperpigmentation: Randomized controlled trial",
+      journal: "J Am Acad Dermatol",
+      year: "2026",
+      url: "https://pubmed.ncbi.nlm.nih.gov/42264092/"
+    },
+    {
+      title: "Chemical peels for acne vulgaris: a systematic review of randomised controlled trials",
+      journal: "BMJ Open",
+      year: "2018",
+      url: "https://pubmed.ncbi.nlm.nih.gov/29705755/"
     }
   ]
 };

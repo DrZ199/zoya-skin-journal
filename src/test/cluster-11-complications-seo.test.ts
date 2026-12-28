@@ -26,9 +26,9 @@ describe("Cluster 11 — Complications, Reversal & Clinical Safety", () => {
     }
   });
 
-  it("keeps the archive at 155 unique published articles", () => {
-    expect(articles).toHaveLength(155);
-    expect(new Set(articles.map((article) => article.slug)).size).toBe(155);
+  it("keeps the archive at 185 unique published articles", () => {
+    expect(articles).toHaveLength(185);
+    expect(new Set(articles.map((article) => article.slug)).size).toBe(185);
   });
 
   it("gives every cluster 11 article attribution, image dimensions and a clinical warning", () => {

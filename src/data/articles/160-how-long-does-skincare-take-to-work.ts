@@ -141,6 +141,12 @@ If you want a calm, honest 12-week plan tailored to your skin without guessing, 
 - New clusters of deep clogged bumps keep popping up in areas that used to stay clear, lasting beyond six weeks.
 - Twelve full weeks have passed with faithful daily use and sunscreen, yet zero improvement appears in your daylight photos.
 - The bottle changed colour, separated into watery layers, or smells sour.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Wondering whether a sudden flare is a purge or a genuine breakout? Our guides on [purging versus breakout with retinoids and acids](/articles/skin-purging-vs-breakout-retinoid-acid-timeline) and [tretinoin purge versus breakout](/articles/tretinoin-purge-vs-breakout-diagnostic-guide) walk you through the timeline.
+
+If your goal is to fade marks, read [how to get rid of dark spots from acne](/articles/how-to-get-rid-of-dark-spots-from-acne) and learn how [niacinamide compares with hyaluronic acid](/articles/niacinamide-vs-hyaluronic-acid) for a calmer route to an even tone.`
     }
   ],
   faqs: [
@@ -163,6 +169,14 @@ If you want a calm, honest 12-week plan tailored to your skin without guessing, 
     {
       question: "Should I stop a product if it stings slightly at first?",
       answer: "A brief mild tingle for a few seconds with strong actives can be harmless, though it should never feel painful. If stinging lingers past a minute, leaves red patches, or makes your plain moisturiser burn, take a break and simplify your routine."
+    },
+    {
+      question: "Is it better to introduce one product at a time or start everything together?",
+      answer: "One at a time, spaced by about two weeks. Adding cleanser, serum, acid and moisturiser on the same evening saves a little time but confuses the results: if a rash appears you will not know which bottle caused it. Staggering also lets you judge whether a single product is doing anything before you commit to buying the next one."
+    },
+    {
+      question: "Do results fade if I stop using a product?",
+      answer: "Mostly yes, and that is normal rather than a failure. Retinoids, vitamin C, azelaic acid and sunscreen work while they are used: mist for a few weeks and the fine texture, brightness or protection they were giving you slips back. The upside is that the basics are cheap to keep going: cleanser, moisturiser, sunscreen and one targeted active will carry the whole routine."
     }
   ],
   references: [
@@ -185,9 +199,16 @@ If you want a calm, honest 12-week plan tailored to your skin without guessing, 
       url: "https://www.nhs.uk/conditions/acne/treatment/"
     },
     {
-      title: "Topical vitamin C and skin brightening",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Vitamin C cream",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/topical-vitamin-c"
+    },
+    {
+      title: "Effects of tazarotene 0.1 % cream in the treatment of facial acne vulgaris: pooled results from two multicenter, double-blind, randomized, vehicle-controlled, parallel-group trials",
+      journal: "Clin Ther",
+      year: "2004",
+      url: "https://pubmed.ncbi.nlm.nih.gov/15639698/"
     }
   ]
 };

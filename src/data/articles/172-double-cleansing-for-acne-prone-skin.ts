@@ -5,7 +5,7 @@ export const article: Article = {
   slug: "double-cleansing-for-acne-prone-skin",
   title: "Double Cleansing for Acne-Prone Skin: Does It Help or Cause Breakouts?",
   seoTitle: "Double Cleansing for Acne-Prone Skin | Dr. Zoya Arshad",
-  excerpt: "Curious about double cleansing for acne prone skin? Learn who actually needs it, whether cleansing oil clogs pores, and the 60-second emulsify-and-rinse rule.",
+  excerpt: "Curious about double cleansing for acne prone skin? Learn who needs it, whether cleansing oil clogs pores, and the 60-second emulsify-and-rinse rule.",
   author: authorName,
   credentials: credentials,
   reviewedBy: "Dr. Zoya Arshad",
@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Pump cleansing oil and mild gel wash showing double cleansing for acne prone skin",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 8,
+  readMinutes: 7,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "double cleansing for acne prone skin",
@@ -132,6 +132,12 @@ If any of those appear, drop straight back to lukewarm water and **one** gentle,
 - **Myth:** You must double cleanse every morning and night. **Fact:** Never double cleanse in the morning; save it strictly for evenings with heavy sunscreen, makeup, or smog.
 - **Myth:** Squeaky-tight skin means deep cleanliness. **Fact:** Tightness means you stripped protective natural fats; healthy clean skin feels soft and calm.
 - **Myth:** Raw coconut oil makes a safe first cleanse. **Fact:** Pantry oils lack emulsifiers and often trap grime inside clogged pores.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Not sure which first cleanser suits you? Compare [cleansing oil and micellar water](/articles/cleansing-oil-vs-micellar-water), then check the ingredients most likely to block pores in the [comedogenic scale](/articles/acne-cosmetica-pore-clogging-ingredients-comedogenic-scale).
+
+If your skin feels tight after washing, you may be cleanser-damaged rather than clean: see [how often to exfoliate](/articles/how-often-should-you-exfoliate-your-face) and [the best moisturiser for acne-prone skin](/articles/best-moisturizer-for-acne-prone-skin).`
     }
   ],
   faqs: [
@@ -154,6 +160,14 @@ If any of those appear, drop straight back to lukewarm water and **one** gentle,
     {
       question: "Is double cleansing safe with tretinoin or retinol?",
       answer: "Yes, gentle double cleansing works very well with retinoids because it lifts daytime sunscreen cleanly without scrubbing sensitive skin raw. Just pat completely dry before applying your retinoid."
+    },
+    {
+      question: "Do I need to double cleanse if I use a micellar water first?",
+      answer: "It counts, but micellar water is the weakest first cleanse for heavy sunscreen or long-wear makeup. If you rely on it, use a few fresh cotton pads until the last one looks clean and follow with a gentle water-based cleanser. On days when you have worn a lot of makeup, a cleansing oil or balm lifts it more thoroughly."
+    },
+    {
+      question: "What if I only have oily skin and no makeup?",
+      answer: "Then a single gentle cleanser morning and night is usually enough. Double cleansing is a tool for removing stubborn layers, not a daily requirement for oily skin. Over-washing oily skin often backfires by leaving it tight and producing more oil later in the day."
     }
   ],
   references: [
@@ -170,14 +184,28 @@ If any of those appear, drop straight back to lukewarm water and **one** gentle,
       url: "https://dermnetnz.org/topics/cleansers"
     },
     {
-      title: "Acne care basics",
-      journal: "NHS",
-      year: "2024"
+      title: "Acne resource center",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/diseases/acne"
     },
     {
-      title: "Gentle cleansing guidance",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Soaps and cleansers",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/soaps-and-cleansers"
+    },
+    {
+      title: "Novel 2% Salicylic Acid Cleanser With Polymeric Cleansing Technology Treats Acne Without Compromising Skin Barrier",
+      journal: "J Drugs Dermatol",
+      year: "2025",
+      url: "https://pubmed.ncbi.nlm.nih.gov/40465501/"
+    },
+    {
+      title: "Efficacy of the combined use of a facial cleanser and moisturizers for the care of mild acne patients with sensitive skin",
+      journal: "J Dermatol",
+      year: "2015",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25483138/"
     }
   ]
 };

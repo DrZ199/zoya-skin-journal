@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Soft wooden comb and calming glass jar illustrating postpartum hair loss timeline",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "postpartum hair loss timeline",
@@ -134,6 +134,12 @@ For reassuring photo reviews, safe breastfeeding-compatible scalp care, and smar
 - **Myth:** Washing your hair less stops strands from falling out. **Fact:** Resting hairs have already detached quietly weeks earlier; washing simply releases them into the drain instead of tangling on your comb.
 - **Myth:** Cutting hair short changes your hormones or stops shedding. **Fact:** A lighter trim simply makes hair feel fuller and tangles less during busy newborn months.
 - **Myth:** Postpartum hair never grows back fully. **Fact:** Follicles remain completely healthy—nearly all parents see strong baby-hair regrowth by baby's first birthday.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Shedding that goes on longer than expected may have another cause: read [hair loss, ferritin and thyroid deficiencies](/articles/female-pattern-hair-loss-fphl-vs-deficiencies-ferritin-thyroid). If you are considering treatment, weigh [rosemary oil against minoxidil](/articles/rosemary-oil-vs-minoxidil-hair-loss-clinical-evidence) and the [minoxidil dread shed timeline](/articles/minoxidil-dread-shed-timeline-hair-loss).
+
+Scalp care matters too: see [oily scalp and dry ends](/articles/oily-scalp-dry-ends) and [why your nails might be peeling](/articles/why-are-my-nails-peeling), another clue to iron and protein status after pregnancy.`
     }
   ],
   faqs: [
@@ -156,6 +162,14 @@ For reassuring photo reviews, safe breastfeeding-compatible scalp care, and smar
     {
       question: "When should I get blood tests for hair loss after pregnancy?",
       answer: "Ask your doctor for simple iron/ferritin, thyroid, vitamin D, and B12 checks if heavy shedding continues past 9 to 12 months, feels unusually extreme, or comes alongside deep exhaustion or dizziness."
+    },
+    {
+      question: "Does cutting my hair short help postpartum hair loss?",
+      answer: "It does not change shedding, because the follicles are doing their own thing. A shorter cut can make thinning temples look less obvious and reduces the tug of brushing long hair. It is a cosmetic choice, not a treatment, and the shedding will still settle on its own timeline."
+    },
+    {
+      question: "Should I start minoxidil after giving birth?",
+      answer: "Speak to your doctor first, especially if you are breastfeeding. Topical minoxidil is often avoided during breastfeeding because of limited data and the risk of exposure to an infant through skin contact. Many people do well with gentle care, nutrition and time, and start treatment later if shedding persists."
     }
   ],
   references: [
@@ -178,9 +192,16 @@ For reassuring photo reviews, safe breastfeeding-compatible scalp care, and smar
       url: "https://www.nhs.uk/conditions/hair-loss/"
     },
     {
-      title: "Postpartum hair shedding guidance",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "The postpartum telogen effluvium fallacy",
+      journal: "Skin Appendage Disord",
+      year: "2016",
+      url: "https://pubmed.ncbi.nlm.nih.gov/27386466/"
+    },
+    {
+      title: "Postpartum Telogen Effluvium Unmasking Additional Latent Hair Loss Disorders",
+      journal: "J Clin Aesthet Dermatol",
+      year: "2024",
+      url: "https://pubmed.ncbi.nlm.nih.gov/38779373/"
     }
   ]
 };

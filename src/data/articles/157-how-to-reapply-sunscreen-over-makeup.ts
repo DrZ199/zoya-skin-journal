@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Makeup sponge, compact powder, and sunscreen bottle illustrating how to reapply sunscreen over makeup",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 10,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "how to reapply sunscreen over makeup",
@@ -141,6 +141,12 @@ If you struggle with melasma or stubborn post-acne marks and want a custom dayti
 - **Wipe sunscreen sticks after every use:** Swipe the top surface cleanly across a dry tissue before clicking the cap shut so foundation and bacteria do not sit on the balm.
 - **Replace disposable cotton puffs weekly:** Keep a fresh clean pair tucked inside a small zip bag in your handbag.
 - **Wash hands first whenever possible:** Even quick finger taps transfer far less oil and grime when your hands are freshly rinsed.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Not sure how long your morning layer was ever meant to last? Start with [how long sunscreen actually lasts on the skin](/articles/how-long-does-sunscreen-last), then read about [why sunscreen pills under makeup](/articles/why-does-my-sunscreen-pill) if your products keep rolling into little balls.
+
+A sticky, pilling morning routine is often a layering problem, and [how to use vitamin C and niacinamide together](/articles/can-you-use-vitamin-c-and-niacinamide-together) helps you order your actives sensibly. If you remove makeup and sunscreen at night, our comparison of [cleansing oil versus micellar water](/articles/cleansing-oil-vs-micellar-water) keeps your evening cleanse gentle enough for acne-prone skin.`
     }
   ],
   faqs: [
@@ -163,6 +169,14 @@ If you struggle with melasma or stubborn post-acne marks and want a custom dayti
     {
       question: "How do I stop sunscreen from making my makeup look greasy?",
       answer: "Always blot away surface oil with a clean tissue before pressing on fresh sunscreen. Choosing a lightweight gel or fluid formula and finishing with a tiny dusting of translucent powder around the nose and forehead keeps the finish fresh and natural."
+    },
+    {
+      question: "What if I wear a hijab or face covering? Does my sunscreen still need reapplying?",
+      answer: "Cloth protects you far better than any sunscreen, so covered areas rarely need topping up. Think about the skin that actually meets daylight: your cheeks around the edge of a headscarf, your nose and forehead if the fabric shifts, and your hands. When you have been outdoors for a couple of hours, lift the fabric gently and pat product onto exposed skin rather than rubbing it over the whole face."
+    },
+    {
+      question: "Should I reapply over makeup if I am only stepping out for ten minutes?",
+      answer: "For a quick walk to the car or a short errand, a high-factor face sunscreen put on that morning plus a hat or scarf is usually reasonable. Trouble starts with repeated short trips that add up to an hour or more outdoors, especially between 11am and 4pm. Keep a stick or cushion compact in your bag and top up the parts that face the sun most: nose, cheeks and upper lip."
     }
   ],
   references: [
@@ -185,9 +199,22 @@ If you struggle with melasma or stubborn post-acne marks and want a custom dayti
       url: "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/"
     },
     {
-      title: "Patient Guidance on Daily Photoprotection",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "How to use stick and spray sunscreens",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-use-stick-spray-sunscreens"
+    },
+    {
+      title: "When to toss your makeup and sunscreen",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen"
+    },
+    {
+      title: "Assessment of thickness of photoprotective lipsticks and frequency of reapplication: results from a laboratory test and a field experiment",
+      journal: "Br J Dermatol",
+      year: "2003",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12752136/"
     }
   ]
 };
