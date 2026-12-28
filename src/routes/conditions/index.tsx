@@ -20,6 +20,7 @@ import {
   skinConditions,
 } from "@/data/conditions";
 import conditionsCss from "../../conditions.css?url";
+import editorialSystemCss from "../../editorial-system.css?url";
 
 export const Route = createFileRoute("/conditions/")({
   head: () => ({
@@ -39,7 +40,10 @@ export const Route = createFileRoute("/conditions/")({
       },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "stylesheet", href: conditionsCss }],
+    links: [
+      { rel: "stylesheet", href: conditionsCss },
+      { rel: "stylesheet", href: editorialSystemCss },
+    ],
   }),
   component: ConditionsPage,
 });

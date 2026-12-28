@@ -2583,3 +2583,659 @@ body {
     transition: none;
   }
 }
+
+/* ══════════════════════════════════════════════════════════════════════
+   CLINICAL LIBRARIES & TOOLS — treatments, conditions, quiz, checker
+   ══════════════════════════════════════════════════════════════════════ */
+
+/* Shared: segmented section bar used by condition, treatment and tool pages */
+
+.condition-library .v3-guide-nav,
+.checker-page .v3-guide-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  padding: 0.35rem clamp(0.6rem, 1.5vw, 1rem);
+  border: 1px solid var(--ed-hairline);
+  border-radius: 2px;
+  background: #fbf8f0;
+  box-shadow: none;
+}
+
+.condition-library .v3-guide-nav a,
+.checker-page .v3-guide-nav a {
+  padding: 0.65rem clamp(0.7rem, 1.4vw, 1.1rem);
+  border-left: 1px solid var(--ed-hairline);
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ed-forest);
+  text-decoration: none;
+  background: transparent;
+}
+
+.condition-library .v3-guide-nav a:first-child,
+.checker-page .v3-guide-nav a:first-child {
+  border-left: 0;
+}
+
+.condition-library .v3-guide-nav a:hover,
+.checker-page .v3-guide-nav a:hover {
+  color: var(--ed-gold-ink);
+}
+
+/* ── Treatments library ─────────────────────────────────────────────── */
+
+.page-wrap.v3-treatment-library {
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+  padding-bottom: var(--ed-section-space);
+}
+
+.v3-treatment-library .page-intro {
+  padding-bottom: clamp(1.25rem, 2.4vw, 2rem);
+}
+
+.v3-treatment-library > section {
+  padding-block: 0;
+}
+
+.v3-treatment-library > section + section {
+  border-top: 0;
+}
+
+.v3-treatment-library > section + section::before {
+  display: none;
+}
+
+.v3-treatment-library .v3-library-note {
+  max-width: none;
+  margin: 0 0 clamp(2.25rem, 4vw, 3.25rem);
+}
+
+.page-wrap.v3-treatment-library .treatment-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(1.5rem, 2.6vw, 2.25rem);
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.v3-treatment-library .treatments-authorship {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.v3-treatment-library .consultation-cta {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+/* ── Conditions library ─────────────────────────────────────────────── */
+
+.page-wrap.condition-library {
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+  padding-bottom: var(--ed-section-space);
+}
+
+.condition-library .condition-library-cover {
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: clamp(1rem, 2vw, 1.5rem);
+}
+
+.condition-library .condition-featured {
+  margin-top: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.condition-library .condition-featured ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0.85rem 0 0;
+  list-style: none;
+}
+
+.condition-library .condition-featured a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.95rem 1.15rem;
+  border: 1px solid var(--ed-hairline);
+  border-radius: 2px;
+  background: #fffefb;
+  color: var(--ed-ink);
+  font-family: var(--ed-display);
+  font-size: 1.02rem;
+  text-decoration: none;
+  transition: border-color 240ms var(--ed-ease), transform 240ms var(--ed-ease);
+}
+
+.condition-library .condition-featured a:hover {
+  border-color: rgb(201 169 106 / 60%);
+  transform: translateX(4px);
+}
+
+.condition-library .conditions-tools {
+  background: #fbf8f0;
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-top: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  padding: clamp(1.15rem, 2.4vw, 1.75rem);
+  box-shadow: 0 26px 56px -46px rgb(36 63 52 / 60%);
+  margin-top: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+
+.condition-library .library-search input {
+  min-height: 50px;
+  border: 1px solid rgb(36 63 52 / 14%);
+  border-radius: 2px;
+  background: #fffefb;
+  font-size: 0.95rem;
+}
+
+.condition-library .category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1.15rem;
+}
+
+.condition-library .category-tab {
+  padding: 0.5rem 0.95rem;
+  border: 1px solid var(--ed-hairline);
+  border-radius: 999px;
+  background: #fffdf7;
+  color: var(--ed-forest);
+  font-size: 0.64rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.condition-library .category-tab.active {
+  background: var(--ed-forest);
+  border-color: var(--ed-forest);
+  color: #fdfcf7;
+}
+
+.condition-library .alphabet-bar-interactive {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 1.15rem;
+}
+
+.condition-library .alpha-letter {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--ed-hairline);
+  border-radius: 2px;
+  background: #fffdf7;
+  color: var(--ed-forest);
+  font-size: 0.74rem;
+}
+
+.condition-library .alpha-letter.selected {
+  background: var(--ed-forest);
+  border-color: var(--ed-forest);
+  color: #fdfcf7;
+}
+
+.condition-library .alpha-letter.disabled {
+  opacity: 0.32;
+}
+
+.condition-library .conditions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.15rem;
+  width: 100%;
+  max-width: none;
+  margin-top: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.condition-library .condition-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 0;
+  padding: clamp(1.2rem, 2vw, 1.65rem);
+  border: 1px solid rgb(36 63 52 / 9%);
+  border-radius: 2px;
+  background: #fffefb;
+  transition: transform 300ms var(--ed-ease), box-shadow 300ms var(--ed-ease),
+    border-color 300ms var(--ed-ease);
+}
+
+.condition-library .condition-card:hover {
+  transform: translateY(-4px);
+  border-color: rgb(201 169 106 / 55%);
+  box-shadow: var(--ed-shadow-lift);
+}
+
+.condition-library .condition-category-line {
+  margin: 0;
+  color: var(--ed-gold-ink);
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.condition-library .condition-card-title {
+  margin: 0.15rem 0 0;
+  font: 400 clamp(1.25rem, 1.8vw, 1.5rem) / 1.2 var(--ed-display);
+  color: var(--ed-ink);
+}
+
+.condition-library .condition-card-actions {
+  margin-top: auto;
+  padding-top: 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.condition-library .condition-open-btn,
+.condition-library .condition-consult-btn {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--ed-hairline);
+  border-radius: 999px;
+  background: #fffdf7;
+  color: var(--ed-forest);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.condition-library .condition-open-btn:hover,
+.condition-library .condition-consult-btn:hover {
+  border-color: var(--ed-forest);
+}
+
+.condition-library .conditions-authorship {
+  margin-top: clamp(2.25rem, 4vw, 3.25rem);
+  padding: clamp(1.35rem, 2.4vw, 2rem);
+  border: 1px solid var(--ed-hairline);
+  border-top: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  background: #fbf8f0;
+}
+
+.condition-dialog-inner {
+  border-radius: 2px;
+  border-top: 2px solid var(--ed-gold);
+}
+
+/* ── Skin quiz ──────────────────────────────────────────────────────── */
+
+.quiz-wrap .quiz-intro,
+.quiz-wrap .quiz-step,
+.quiz-wrap .quiz-results {
+  max-width: 860px;
+  margin-inline: auto;
+  padding: clamp(1.75rem, 3.4vw, 2.75rem);
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-top: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  background: #fbf8f0;
+  box-shadow: 0 30px 64px -48px rgb(36 63 52 / 60%);
+}
+
+.quiz-wrap .quiz-intro {
+  margin-top: clamp(2rem, 4.5vw, 3.25rem);
+  margin-bottom: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.quiz-wrap .quiz-step,
+.quiz-wrap .quiz-results {
+  margin-top: clamp(1.75rem, 4vw, 3rem);
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.quiz-wrap .quiz-intro__title,
+.quiz-wrap .quiz-results__title,
+.quiz-wrap .quiz-question__title {
+  font-family: var(--ed-display);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  color: var(--ed-ink);
+}
+
+.quiz-wrap .quiz-question__title {
+  font-size: clamp(1.5rem, 2.4vw, 1.95rem);
+  line-height: 1.2;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.quiz-wrap .quiz-progress {
+  display: grid;
+  gap: 0.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.quiz-wrap .quiz-progress__track {
+  height: 3px;
+  border-radius: 999px;
+  background: rgb(36 63 52 / 12%);
+  overflow: hidden;
+}
+
+.quiz-wrap .quiz-progress__fill {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--ed-gold), #e2cfa4);
+  transition: width 420ms var(--ed-ease);
+}
+
+.quiz-wrap .quiz-progress__count {
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ed-gold-ink);
+}
+
+.quiz-wrap .quiz-options {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.quiz-wrap .quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid rgb(36 63 52 / 12%);
+  border-radius: 2px;
+  background: #fffefb;
+  cursor: pointer;
+  transition: border-color 220ms var(--ed-ease), transform 220ms var(--ed-ease),
+    background-color 220ms var(--ed-ease);
+}
+
+.quiz-wrap .quiz-option:hover {
+  border-color: rgb(201 169 106 / 70%);
+  transform: translateX(3px);
+}
+
+.quiz-wrap .quiz-option.is-selected {
+  border-color: var(--ed-forest);
+  background: #f5f8f4;
+  box-shadow: inset 3px 0 0 var(--ed-gold);
+}
+
+.quiz-wrap .quiz-option__label {
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--ed-ink);
+}
+
+.quiz-wrap .quiz-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.6rem;
+}
+
+.quiz-wrap .quiz-step__hint,
+.quiz-wrap .quiz-disclaimer,
+.quiz-wrap .quiz-intro__note {
+  font-size: 0.84rem;
+  color: var(--ed-ink-muted);
+}
+
+.quiz-wrap .quiz-risk-badge {
+  border-radius: 2px;
+  border: 1px solid var(--ed-hairline);
+  background: #fffdf7;
+}
+
+.quiz-wrap .quiz-recommendations__list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+/* ── Ingredient checker ─────────────────────────────────────────────── */
+
+.checker-page .checker-tool,
+.checker-page .checker-legend,
+.checker-page .checker-ingredients {
+  width: 100%;
+  max-width: none;
+}
+
+.checker-page .checker-selectors {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: end;
+  gap: 1rem;
+  padding: clamp(1.25rem, 2.4vw, 1.9rem);
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-top: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  background: #fbf8f0;
+  box-shadow: 0 26px 56px -46px rgb(36 63 52 / 60%);
+}
+
+.checker-page .checker-field {
+  display: grid;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.checker-page .checker-field-label {
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ed-gold-ink);
+}
+
+.checker-page .checker-field select {
+  width: 100%;
+  min-height: 52px;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgb(36 63 52 / 14%);
+  border-radius: 2px;
+  background: #fffefb;
+  color: var(--ed-ink);
+  font-size: 0.95rem;
+}
+
+.checker-page .checker-plus {
+  align-self: center;
+  color: var(--ed-gold-ink);
+  font-size: 1.15rem;
+}
+
+.checker-page .checker-legend,
+.checker-page .checker-ingredients {
+  padding: clamp(1.35rem, 2.6vw, 2rem);
+  border: 1px solid var(--ed-hairline);
+  border-top: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  background: #fbf8f0;
+}
+
+.checker-page .legend-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.checker-page .legend-grid > * {
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--ed-hairline);
+  border-radius: 2px;
+  background: #fffefb;
+}
+
+.checker-page .ingredient-glossary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.checker-page .ingredient-card {
+  padding: 1.15rem 1.25rem;
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-radius: 2px;
+  background: #fffefb;
+  transition: border-color 220ms var(--ed-ease), box-shadow 220ms var(--ed-ease);
+}
+
+.checker-page .ingredient-card:hover {
+  border-color: rgb(201 169 106 / 60%);
+  box-shadow: var(--ed-shadow-soft);
+}
+
+.checker-page .checker-result {
+  border-radius: 2px;
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-top: 2px solid var(--ed-gold);
+}
+
+.checker-page .checker-result--safe {
+  border-top-color: #4b7a5c;
+  background: #f2f7f1;
+}
+
+.checker-page .checker-result--caution {
+  border-top-color: var(--ed-gold);
+  background: #fbf6ec;
+}
+
+.checker-page .checker-result--avoid {
+  border-top-color: #a95a49;
+  background: #fbf1ee;
+}
+
+@media (max-width: 760px) {
+  .checker-page .checker-selectors {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .checker-page .checker-plus {
+    justify-self: center;
+  }
+
+  .quiz-wrap .quiz-nav {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .quiz-wrap .quiz-nav .quiz-button {
+    width: 100%;
+  }
+}
+
+/* Specificity pass: route-level stylesheets load after the design layer,
+   so library overrides are scoped to the page wrapper. */
+
+.page-wrap.condition-library {
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+.page-wrap.condition-library .condition-card {
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-radius: 2px;
+  background: #fffefb;
+  transition: transform 300ms var(--ed-ease), box-shadow 300ms var(--ed-ease),
+    border-color 300ms var(--ed-ease);
+}
+
+.page-wrap.condition-library .condition-card:hover {
+  transform: translateY(-4px);
+  border-color: rgb(201 169 106 / 55%);
+  box-shadow: var(--ed-shadow-lift);
+}
+
+.page-wrap.condition-library .condition-category-line {
+  color: var(--ed-gold-ink);
+  font-family: var(--ed-sans);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.page-wrap.condition-library .condition-card-title {
+  font-family: var(--ed-display);
+  font-weight: 400;
+  color: var(--ed-ink);
+}
+
+.page-wrap.condition-library .conditions-tools {
+  background: #fbf8f0;
+  border: 1px solid rgb(36 63 52 / 10%);
+  border-top: 2px solid var(--ed-gold);
+  border-radius: 2px;
+  padding: clamp(1.15rem, 2.4vw, 1.75rem);
+}
+
+.page-wrap.condition-library .conditions-grid {
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  width: 100%;
+  max-width: none;
+}
+
+.page-wrap.condition-library .category-tab {
+  border-radius: 999px;
+  font-size: 0.64rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.page-wrap.condition-library .alpha-letter {
+  width: 30px;
+  height: 30px;
+  border-radius: 2px;
+}
+
+.page-wrap.condition-library .condition-featured a {
+  border-radius: 2px;
+  background: #fffefb;
+}
+
+.checker-page .checker-tool {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.checker-page .checker-result {
+  margin-top: 0;
+}
+
+/* Quiz result tones */
+
+.quiz-wrap .quiz-risk-badge--low {
+  border-color: rgb(75 122 92 / 45%);
+  background: #f2f7f1;
+}
+
+.quiz-wrap .quiz-risk-badge--moderate {
+  border-color: rgb(201 169 106 / 65%);
+  background: #fbf6ec;
+}
+
+.quiz-wrap .quiz-risk-badge--high {
+  border-color: rgb(169 90 73 / 45%);
+  background: #fbf1ee;
+}
+
+.quiz-wrap .quiz-recommendations__list > * {
+  border: 1px solid var(--ed-hairline);
+  border-radius: 2px;
+  background: #fffefb;
+}
