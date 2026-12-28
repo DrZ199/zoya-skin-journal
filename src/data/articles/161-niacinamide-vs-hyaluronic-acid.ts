@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Two minimalist dropper bottles comparing niacinamide vs hyaluronic acid for everyday skin",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "niacinamide vs hyaluronic acid",
@@ -133,6 +133,12 @@ If you want help simplifying a crowded bathroom shelf down to the exact two or t
 **Check the rest of the bottle:** If you break out easily, look for simple fragrance-free formulas. Sometimes the stinging people blame on hyaluronic acid or niacinamide is actually added floral perfume, essential oil, or drying alcohol sitting lower on the ingredient list.
 
 **Budget tip:** Neither ingredient needs to cost a fortune. Plain, well-formulated pharmacy moisturisers containing low-dose niacinamide and glycerin/hyaluronic acid perform just as well as luxury glass dropper bottles.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `If niacinamide at ten percent made you sting or break out, you are not imagining it: [niacinamide causing breakouts and how concentration matters](/articles/niacinamide-causing-breakouts-concentration-purging-guide) explains why a lower strength often suits better.
+
+For the full moisture picture, compare [ceramides versus hyaluronic acid](/articles/ceramides-vs-hyaluronic-acid) and read about [hyaluronic acid in dry winter air](/articles/hyaluronic-acid-in-winter-dry-air-paradox), a climate problem many people in heated rooms recognise. Pairing your serum with vitamin C? See [using vitamin C and niacinamide together](/articles/can-you-use-vitamin-c-and-niacinamide-together).`
     }
   ],
   faqs: [
@@ -155,6 +161,14 @@ If you want help simplifying a crowded bathroom shelf down to the exact two or t
     {
       question: "How long does it take to see results from niacinamide?",
       answer: "Expect calmer feel within two to three weeks, steadier oil balance around four to six weeks, and softer uneven marks after eight to twelve weeks of faithful daily use paired with sunscreen."
+    },
+    {
+      question: "Can I use niacinamide and hyaluronic acid if I am pregnant or breastfeeding?",
+      answer: "Both are generally considered suitable during pregnancy and while breastfeeding, which is why they are often the actives recommended when retinoids are off the table. As always, tell your doctor or midwife about anything you are using, keep to simple fragrance-free products, and test anything new on a small patch of skin first."
+    },
+    {
+      question: "Which one should I buy if my budget only stretches to one serum?",
+      answer: "If your skin feels tight, plump, and looks dull after washing, choose hyaluronic acid. If it looks shiny by mid-afternoon, has visible pores and marks that linger, choose niacinamide. A plain fragrance-free moisturiser does most of the heavy lifting either way, so put your money into a moisturiser you like using twice a day rather than a long list of serums."
     }
   ],
   references: [
@@ -171,14 +185,28 @@ If you want help simplifying a crowded bathroom shelf down to the exact two or t
       url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
     },
     {
-      title: "Skin care basics for everyday hydration",
-      journal: "NHS",
-      year: "2024"
+      title: "Dry skin: Overview",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/diseases/a-z/dry-skin-overview"
     },
     {
-      title: "Topical vitamin B3 and skin barrier function",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Skin barrier function",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/skin-barrier-function"
+    },
+    {
+      title: "Niacinamide-containing facial moisturizer improves skin barrier and benefits subjects with rosacea",
+      journal: "Cutis",
+      year: "2005",
+      url: "https://pubmed.ncbi.nlm.nih.gov/16209160/"
+    },
+    {
+      title: "Niacinamide and its impact on stratum corneum hydration and structure",
+      journal: "Sci Rep",
+      year: "2025",
+      url: "https://pubmed.ncbi.nlm.nih.gov/39929949/"
     }
   ]
 };

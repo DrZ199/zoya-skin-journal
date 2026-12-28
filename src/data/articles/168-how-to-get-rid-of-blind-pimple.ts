@@ -123,6 +123,12 @@ For recurring deep jawline bumps, Dr. Zoya Arshad offers calm online skin review
 - **Unwashed phone screens and dirty pillowcases** pressing everyday oil straight back into jawline pores.
 - **Heavy thick night creams or beard/hair oils** migrating onto lower cheeks while you sleep.
 - **Predictable hormonal monthly flares:** If deep cysts arrive reliably before every period, ask a doctor about gentle preventive skincare (like steady nightly adapalene or azelaic acid) so pores stay clear before flares start.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `A blind pimple and a whitehead want opposite treatment, so read [should you pop a whitehead](/articles/should-i-pop-a-whitehead) next. If the same deep lumps keep returning on your chin or jawline, our guide to [hormonal acne and PCOS on the jawline](/articles/pcos-acne-treatment-hormonal-jawline-guide) may explain why.
+
+Stressful weeks genuinely change your skin: see [does stress cause acne](/articles/does-stress-cause-acne). And if antibiotics stopped helping, read about [clindamycin resistance and benzoyl peroxide pairing](/articles/clindamycin-resistance-acne-benzoyl-peroxide-pairing).`
     }
   ],
   faqs: [
@@ -145,6 +151,14 @@ For recurring deep jawline bumps, Dr. Zoya Arshad offers calm online skin review
     {
       question: "Why do I keep getting blind pimples on my chin?",
       answer: "Deep chin and jawline bumps are very often driven by normal hormonal shifts (like periods or high stress), heavy moisturisers, resting your chin on your hand, or friction from phone screens. Consistent gentle acne care helps reduce them over time."
+    },
+    {
+      question: "Can I wear makeup over a blind pimple?",
+      answer: "Yes, if the skin is not broken. Use clean fingers or a fresh sponge, pat rather than rub, and avoid heavy layers directly on the bump. Choose a non-comedogenic product and remove it gently at night. If the spot is very tender or swollen, cover it with a hydrocolloid patch instead and let makeup stay away for a day."
+    },
+    {
+      question: "Will a blind pimple leave a mark if I do not squeeze it?",
+      answer: "It may leave temporary redness or a brown mark, because deep inflammation itself can trigger pigment. Squeezing makes that far more likely and can leave a dented scar. Hands-off care, sunscreen and a steady acne routine give the mark its best chance of fading without lasting damage."
     }
   ],
   references: [
@@ -167,9 +181,22 @@ For recurring deep jawline bumps, Dr. Zoya Arshad offers calm online skin review
       url: "https://www.nhs.uk/conditions/acne/treatment/"
     },
     {
-      title: "Safe management of inflammatory acne",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "What can clear severe acne?",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/diseases/acne/derm-treat/severe-acne"
+    },
+    {
+      title: "Tips to treat a deep, painful pimple",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/diseases/acne/diy/treat-deep-painful-pimple"
+    },
+    {
+      title: "Therapeutic considerations for severe nodular acne",
+      journal: "Am J Clin Dermatol",
+      year: "2011",
+      url: "https://pubmed.ncbi.nlm.nih.gov/21062102/"
     }
   ]
 };

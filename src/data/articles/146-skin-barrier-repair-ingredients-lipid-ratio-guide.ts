@@ -171,6 +171,10 @@ Always verify that fragrance, denatured alcohol, and volatile essential oils sta
       content: `- [Winter Rash on Face: Causes, Barrier Repair & Doctor's Healing Protocol (2026)](/articles/winter-rash-on-face-barrier-repair-guide)
 - [Winter Smog & Skin Barrier Collapse (2026) — PM2.5 Defense & Repair Protocol](/articles/winter-smog-particulate-matter-barrier-collapse-defense)`,
     },
+    {
+      heading: "Where to Read Next",
+      content: `For a practical shopping comparison, read [ceramides versus hyaluronic acid](/articles/ceramides-vs-hyaluronic-acid) and [niacinamide versus hyaluronic acid](/articles/niacinamide-vs-hyaluronic-acid). If your skin already stings when you apply moisturiser, start with [why does my moisturiser burn](/articles/why-does-my-moisturizer-burn) before adding anything new.`
+    }
   ],
   faqs: [
     {

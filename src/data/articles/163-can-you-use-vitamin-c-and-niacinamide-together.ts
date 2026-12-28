@@ -133,6 +133,12 @@ If you want a simple, pill-free brightening routine tailored to your skin type, 
 - *Night:* Gentle wash → calm niacinamide moisturiser.
 
 **For dark spots + mild acne:** Gentle wash → niacinamide + vitamin C in morning with tinted SPF; calming azelaic acid at night.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Brightening is a team sport, so it pays to see how these serums sit with stronger actives. Our protocol on [azelaic acid with vitamin C for hyperpigmentation](/articles/azelaic-acid-with-vitamin-c-layering-hyperpigmentation) covers a popular prescription combination.
+
+If fading marks is the goal, start with [how to get rid of dark spots from acne](/articles/how-to-get-rid-of-dark-spots-from-acne) and compare [niacinamide with hyaluronic acid](/articles/niacinamide-vs-hyaluronic-acid) for hydration. For a realistic timeline before you judge your serum, read [how long skincare takes to work](/articles/how-long-does-skincare-take-to-work).`
     }
   ],
   faqs: [
@@ -155,6 +161,14 @@ If you want a simple, pill-free brightening routine tailored to your skin type, 
     {
       question: "Is vitamin C safe for darker skin tones?",
       answer: "Yes, gentle vitamin C is safe and helpful for melanin-rich skin when paired with daily sunscreen. Choose moderate strengths (10%–15% or gentle stabilised forms) so you avoid irritation that could leave extra marks."
+    },
+    {
+      question: "Do I need to use them every day for them to work?",
+      answer: "Consistency matters more than perfection. Most people see the best results from using vitamin C in the morning and niacinamide daily for at least eight to twelve weeks. If you miss a day, simply carry on: skin brightening is a slow, cumulative process rather than a single dose, and daily sunscreen does at least as much for your tone as either serum."
+    },
+    {
+      question: "Which one is more useful if I have melasma or acne marks?",
+      answer: "For stubborn brown patches, both are supporting players rather than the main act. Niacinamide helps calm and even out tone, while vitamin C adds antioxidant protection and mild brightening. A clinician-led plan usually includes prescription or in-clinic treatment, strict sunscreen use, and sometimes tranexamic or azelaic acid. Read our guides before spending on extra serums."
     }
   ],
   references: [
@@ -165,19 +179,28 @@ If you want a simple, pill-free brightening routine tailored to your skin type, 
       url: "https://dermnetnz.org/topics/nicotinamide"
     },
     {
-      title: "Vitamin C in dermatology",
+      title: "Vitamin C cream",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/topical-vitamin-c"
+    },
+    {
+      title: "Should I apply my skin care products in a certain order?",
       journal: "American Academy of Dermatology (AAD)",
-      year: "2023"
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/apply-skin-care-certain-order"
     },
     {
-      title: "Layering skincare ingredients safely",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Skin care basics",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics"
     },
     {
-      title: "Daily skin care basics",
-      journal: "NHS",
-      year: "2024"
+      title: "Skincare ingredients recommended by cosmetic dermatologists: A Delphi consensus study",
+      journal: "J Am Acad Dermatol",
+      year: "2025",
+      url: "https://pubmed.ncbi.nlm.nih.gov/40233838/"
     }
   ]
 };

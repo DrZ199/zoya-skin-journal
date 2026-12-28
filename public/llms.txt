@@ -7,7 +7,7 @@ Dr. Zoya Skin & Aesthetics
 - Consultations: https://www.drzoyaskinaesthetics.com/consultation
 - Full Knowledge Index: https://www.drzoyaskinaesthetics.com/llms-full.txt
 - Canonical Sitemap: https://www.drzoyaskinaesthetics.com/sitemap.xml
-- Published articles: 155
+- Published articles: 185
 
 Clinical Content Clusters (authority entry points)
 - [Microneedling & Collagen Induction](https://www.drzoyaskinaesthetics.com/articles/microneedling-benefits-sessions-recovery-results): Clinical depths, acne scar protocols, aftercare, and safety in melanin-rich skin.
@@ -24,8 +24,9 @@ Clinical Content Clusters (authority entry points)
 - [Complications, Reversal & Clinical Safety Guides](https://www.drzoyaskinaesthetics.com/articles/morpheus8-grid-marks-causes-reversal-healing-guide): Morpheus8 grid marks, exogenous ochronosis from hydroquinone, spironolactone vs Accutane, glycolic vs lactic acid, oral tranexamic acid for melasma, heavy eyelids after Botox, azelaic acid vs benzoyl peroxide, skin purging vs breakout, carbon laser peel vs chemical peel, and steroid rosacea rebound.
 - [Winter Skin & Barrier Series](https://www.drzoyaskinaesthetics.com/articles/winter-rash-on-face-barrier-repair-guide): Winter rash, pruritus hiemalis, hyaluronic acid in dry air, slugging breakouts, winter tretinoin, urea cream, cold urticaria, winter acne, cold-weather rosacea, windburn, chapped lips, lip basting, angular cheilitis, periocular eczema, cracked hands, dry scalp, keratosis pilaris, winter peel timing, winter laser resurfacing, and chilblains rewarming.
 - [Advanced Injectables, Laser & Clinical Comparison Series](https://www.drzoyaskinaesthetics.com/articles/pulsed-dye-laser-bruising-purpura-healing-guide): Pulsed dye laser bruising and purpura, Fraxel Dual and CO2 vs Erbium recovery, Nefertiti lift, Sculptra nodules, chin filler migration, bunny lines Botox, masseter smile change, jawline filler vs masseter Botox, PDRN vs polynucleotides, azelaic acid layering and stinging, retinol burn, Epiduo vs tretinoin, hydroquinone halo, hypopigmentation after peels, microneedling track marks, barrier lipid ratios, cysteamine thiol protocols, Winlevi vs spironolactone, spironolactone breast tenderness, and clindamycin resistance.
+- [Everyday Skin, Hair & Body Series](https://www.drzoyaskinaesthetics.com/articles/how-long-does-sunscreen-last): Sunscreen wear time and reapplication over makeup, exfoliation frequency, acid and active layering, everyday acne care, facial redness, milia, hives, scalp balance, nail strength and postpartum hair loss.
 
-Complete Article Index by Clinical Pillar (155 published articles)
+Complete Article Index by Clinical Pillar (185 published articles)
 ### Microneedling & Collagen Induction (14 articles)
 - [Atrophic Acne Scar Treatment: Ice Pick vs Boxcar vs Rolling Scars](https://www.drzoyaskinaesthetics.com/articles/microneedling-sessions-acne-scars) — keyword: microneedling for ice pick boxcar rolling scars
 - [BB Glow vs Medical Microneedling: A Physician's Safety Comparison](https://www.drzoyaskinaesthetics.com/articles/bb-glow-vs-microneedling) — keyword: bb glow vs microneedling differences
@@ -41,8 +42,10 @@ Complete Article Index by Clinical Pillar (155 published articles)
 - [Salmon DNA Microneedling (2026): Topical PDRN Infusion vs Deep Injections](https://www.drzoyaskinaesthetics.com/articles/salmon-dna-microneedling-pdrn-skin-rejuvenation) — keyword: salmon dna microneedling
 - [Subcision for Acne Scars: Cannula vs Nokor Needle & Healing Timeline (2026)](https://www.drzoyaskinaesthetics.com/articles/subcision-for-acne-scars-types-recovery) — keyword: subcision for acne scars
 - [Who Should Not Get Microneedling? Medical Contraindications Explained](https://www.drzoyaskinaesthetics.com/articles/who-should-not-have-microneedling) — keyword: who should not get microneedling contraindications
-### Medical Laser & Energy Devices (21 articles)
+### Medical Laser & Energy Devices (23 articles)
 - [BBL vs IPL Photofacials: Key Differences, Rosacea & Brown Skin Safety (2026)](https://www.drzoyaskinaesthetics.com/articles/bbl-vs-ipl-photofacial-dark-skin-safety) — keyword: bbl vs ipl
+- [Broken Capillaries on the Face: Why They Appear and What Actually Removes Them](https://www.drzoyaskinaesthetics.com/articles/broken-capillaries-on-face) — keyword: broken capillaries on face
+- [Broken Capillaries on the Face: Why They Appear and What Actually Removes Them](https://www.drzoyaskinaesthetics.com/articles/broken-capillaries-on-face) — keyword: broken capillaries on face
 - [Carbon Laser Peel vs Chemical Peel: Pores, Melasma & Dark Skin Safety (2026)](https://www.drzoyaskinaesthetics.com/articles/carbon-laser-peel-vs-chemical-peel-pores-melasma) — keyword: carbon laser peel vs chemical peel
 - [Chemical Peels & Lasers for Stretch Marks (2026): Striae Rubrae vs Albae Clinical Guide](https://www.drzoyaskinaesthetics.com/articles/chemical-peels-lasers-for-stretch-marks-striae-guide) — keyword: chemical peels for stretch marks
 - [Fractional CO2 vs Erbium YAG Laser (2026): Thermal Coagulation vs Pure Ablation](https://www.drzoyaskinaesthetics.com/articles/co2-laser-vs-erbium-laser-resurfacing-comparison) — keyword: co2 laser vs erbium laser
@@ -63,7 +66,7 @@ Complete Article Index by Clinical Pillar (155 published articles)
 - [Paradoxical Hypertrichosis from Laser (2026): Sub-Therapeutic Vellus Activation & Fix](https://www.drzoyaskinaesthetics.com/articles/laser-hair-removal-paradoxical-hypertrichosis-causes-fix) — keyword: laser hair removal paradoxical hypertrichosis
 - [Pulsed Dye Laser Bruising & Purpura (2026): Healing Timeline, Phototype Safety & Red Flags](https://www.drzoyaskinaesthetics.com/articles/pulsed-dye-laser-bruising-purpura-healing-guide) — keyword: pulsed dye laser bruising
 - [Winter Laser Resurfacing & Pigment Treatments: The Clinical Safety Advantage for Clear Skin (2026)](https://www.drzoyaskinaesthetics.com/articles/laser-treatments-in-winter-resurfacing-safety) — keyword: laser treatments in winter
-### Chemical Peels & Clinical Resurfacing (12 articles)
+### Chemical Peels & Clinical Resurfacing (18 articles)
 - [Chemical Peel Burns & PIH: Clinical Triage Guide (2026)](https://www.drzoyaskinaesthetics.com/articles/chemical-peel-burns-pih-complications-triage) — keyword: chemical peel burns pih treatment
 - [Chemical Peel Frosting: Level I, II & III Explained by an Aesthetic Doctor (2026)](https://www.drzoyaskinaesthetics.com/articles/chemical-peel-frosting-levels-blanching-safety-guide) — keyword: chemical peel frosting
 - [Chemical Peels for Melanin-Rich Skin (Fitzpatrick III–VI)](https://www.drzoyaskinaesthetics.com/articles/chemical-peels-pigmentation-brown-skin) — keyword: chemical peels for dark skin pigmentation
@@ -71,12 +74,18 @@ Complete Article Index by Clinical Pillar (155 published articles)
 - [Chemical Peels vs Microneedling vs Laser: Decision Guide (2026)](https://www.drzoyaskinaesthetics.com/articles/chemical-peels-vs-microneedling-vs-laser-comparison) — keyword: chemical peel vs microneedling vs laser
 - [Chemical Peels: Depths, Acids, and Phototype Safety (2026)](https://www.drzoyaskinaesthetics.com/articles/chemical-peels-depths-acids-guide) — keyword: chemical peels depths acids fitzpatrick
 - [Glycolic Acid vs Lactic Acid: Molecular Size, Penetration & Dark Skin Pigment Safety (2026)](https://www.drzoyaskinaesthetics.com/articles/glycolic-acid-vs-lactic-acid-molecular-size-pigment-safety) — keyword: glycolic acid vs lactic acid
+- [Glycolic Acid vs Salicylic Acid: Which Acid Is Right for Your Skin?](https://www.drzoyaskinaesthetics.com/articles/glycolic-acid-vs-salicylic-acid) — keyword: glycolic acid vs salicylic acid
+- [Glycolic Acid vs Salicylic Acid: Which Acid Is Right for Your Skin?](https://www.drzoyaskinaesthetics.com/articles/glycolic-acid-vs-salicylic-acid) — keyword: glycolic acid vs salicylic acid
+- [How Often Should You Exfoliate Your Face? A Doctor's Weekly Chart](https://www.drzoyaskinaesthetics.com/articles/how-often-should-you-exfoliate-your-face) — keyword: how often should you exfoliate your face
+- [How Often Should You Exfoliate Your Face? A Doctor's Weekly Chart](https://www.drzoyaskinaesthetics.com/articles/how-often-should-you-exfoliate-your-face) — keyword: how often should you exfoliate your face
 - [Hypopigmentation After Chemical Peels (2026): Melanocyte Toxicity vs Reversible Loss](https://www.drzoyaskinaesthetics.com/articles/hypopigmentation-after-chemical-peel-causes-reversal) — keyword: hypopigmentation after chemical peel
 - [Pre-Peel Priming & Tyrosinase Inhibitors: Clinical Protocol (2026)](https://www.drzoyaskinaesthetics.com/articles/pre-peel-priming-tyrosinase-inhibitors-protocol) — keyword: pre peel priming tyrosinase inhibitors
 - [Salicylic vs Glycolic Acid Peels: Clinical Comparison (2026)](https://www.drzoyaskinaesthetics.com/articles/salicylic-acid-vs-glycolic-acid-peels-comparison) — keyword: salicylic acid vs glycolic acid peel
+- [Scrubs vs Acids: Physical vs Chemical Exfoliation for Beginners](https://www.drzoyaskinaesthetics.com/articles/physical-vs-chemical-exfoliation) — keyword: physical vs chemical exfoliation
+- [Scrubs vs Acids: Physical vs Chemical Exfoliation for Beginners](https://www.drzoyaskinaesthetics.com/articles/physical-vs-chemical-exfoliation) — keyword: physical vs chemical exfoliation
 - [TCA Cross for Ice Pick Acne Scars: Mechanism & Downtime (2026)](https://www.drzoyaskinaesthetics.com/articles/tca-cross-ice-pick-acne-scars) — keyword: tca cross ice pick acne scars
 - [Why Winter Is the Optimal Season for Chemical Peels: Safety, Low UV Index & Recovery Guide (2026)](https://www.drzoyaskinaesthetics.com/articles/chemical-peel-in-winter-seasonal-timing-guide) — keyword: chemical peel in winter
-### Prescription Actives & Barrier Science (50 articles)
+### Prescription Actives & Barrier Science (80 articles)
 - [Acanthosis Nigricans vs 'Dirty Neck' (2026) — Stigma, Insulin Resistance & Medical Triage](https://www.drzoyaskinaesthetics.com/articles/acanthosis-nigricans-vs-dirty-neck-diagnosis) — keyword: acanthosis nigricans vs dirty neck
 - [Angular Cheilitis in Winter: Causes, Candida Infection & Doctor's Protocol for Cracked Corners (2026)](https://www.drzoyaskinaesthetics.com/articles/angular-cheilitis-winter-mouth-corner-cracks) — keyword: angular cheilitis winter
 - [Azelaic Acid for Melasma & PIH (2026) — 15%–20% Prescription vs 10% OTC](https://www.drzoyaskinaesthetics.com/articles/azelaic-acid-for-melasma-pih-clinical-protocol) — keyword: azelaic acid for melasma
@@ -84,8 +93,14 @@ Complete Article Index by Clinical Pillar (155 published articles)
 - [Azelaic Acid with Tretinoin: Clinical Synergy for Melasma & Resistant Acne (2026)](https://www.drzoyaskinaesthetics.com/articles/azelaic-acid-with-tretinoin-combination-therapy-guide) — keyword: azelaic acid with tretinoin
 - [Can You Use Copper Peptides with Tretinoin? Layering Rules & pH Science (2026)](https://www.drzoyaskinaesthetics.com/articles/copper-peptides-with-tretinoin-layering-safety-guide) — keyword: copper peptides with tretinoin
 - [Can You Use Salicylic Acid with Tretinoin? (2026): Staggered BHA & Retinoid Protocol](https://www.drzoyaskinaesthetics.com/articles/salicylic-acid-with-tretinoin-layering-safety-guide) — keyword: can you use salicylic acid with tretinoin
+- [Can You Use Vitamin C and Niacinamide Together? (The Myth Explained)](https://www.drzoyaskinaesthetics.com/articles/can-you-use-vitamin-c-and-niacinamide-together) — keyword: can you use vitamin c and niacinamide together
+- [Can You Use Vitamin C and Niacinamide Together? (The Myth Explained)](https://www.drzoyaskinaesthetics.com/articles/can-you-use-vitamin-c-and-niacinamide-together) — keyword: can you use vitamin c and niacinamide together
+- [Ceramides vs Hyaluronic Acid: What's the Difference for Dry Skin?](https://www.drzoyaskinaesthetics.com/articles/ceramides-vs-hyaluronic-acid) — keyword: ceramides vs hyaluronic acid
+- [Ceramides vs Hyaluronic Acid: What's the Difference for Dry Skin?](https://www.drzoyaskinaesthetics.com/articles/ceramides-vs-hyaluronic-acid) — keyword: ceramides vs hyaluronic acid
 - [Chapped Lips Won't Heal? Exfoliative Cheilitis, Lip Licker's Dermatitis & Medical Treatments (2026)](https://www.drzoyaskinaesthetics.com/articles/chapped-lips-wont-heal-cheilitis-treatment) — keyword: chapped lips won't heal
 - [Chilblains vs Frostbite: Clinical Diagnosis of Pernio, Rewarming Mistakes & Vascular Treatments (2026)](https://www.drzoyaskinaesthetics.com/articles/chilblains-vs-frostbite-pernio-rewarming-guide) — keyword: chilblains vs frostbite
+- [Cleansing Oil vs Micellar Water: Which Removes Makeup Better?](https://www.drzoyaskinaesthetics.com/articles/cleansing-oil-vs-micellar-water) — keyword: cleansing oil vs micellar water
+- [Cleansing Oil vs Micellar Water: Which Removes Makeup Better?](https://www.drzoyaskinaesthetics.com/articles/cleansing-oil-vs-micellar-water) — keyword: cleansing oil vs micellar water
 - [Cold Urticaria on the Face: Diagnosing Cold Wind Allergies, Mast Cell Triggers & Prevention (2026)](https://www.drzoyaskinaesthetics.com/articles/cold-urticaria-face-winter-allergy-treatment) — keyword: cold urticaria face
 - [Cysteamine Cream vs Hydroquinone (2026) — The Non-Toxic Depigmenting Molecule](https://www.drzoyaskinaesthetics.com/articles/cysteamine-cream-vs-hydroquinone-melasma-guide) — keyword: cysteamine cream
 - [Damaged Skin Barrier vs Perioral Dermatitis (2026) — How to Tell the Difference](https://www.drzoyaskinaesthetics.com/articles/damaged-skin-barrier-vs-perioral-dermatitis-triage) — keyword: damaged skin barrier vs perioral dermatitis
@@ -94,8 +109,18 @@ Complete Article Index by Clinical Pillar (155 published articles)
 - [Dry Eyelids in Winter: Periocular Eczema, Blepharitis & Physician-Approved Eye Barrier Protocols (2026)](https://www.drzoyaskinaesthetics.com/articles/dry-eyelids-in-winter-periocular-eczema-care) — keyword: dry eyelids in winter
 - [Dry Hands & Cracked Fingers in Winter: Fissure Healing, Hand Eczema & Overnight Recovery (2026)](https://www.drzoyaskinaesthetics.com/articles/dry-hands-cracked-fingers-winter-barrier-repair) — keyword: dry hands in winter
 - [Epiduo (Adapalene + BPO) vs Tretinoin (2026): Inflammatory Acne vs Retinisation](https://www.drzoyaskinaesthetics.com/articles/epiduo-vs-tretinoin-acne-treatment-comparison) — keyword: epiduo vs tretinoin
+- [Flaky Skin on Your Face: Why It Happens and How to Stop It Fast](https://www.drzoyaskinaesthetics.com/articles/flaky-skin-on-face) — keyword: flaky skin on face
+- [Flaky Skin on Your Face: Why It Happens and How to Stop It Fast](https://www.drzoyaskinaesthetics.com/articles/flaky-skin-on-face) — keyword: flaky skin on face
 - [Glutathione for Skin Lightening (2026) — Medical Evidence vs IV Drip Myths](https://www.drzoyaskinaesthetics.com/articles/glutathione-skin-lightening-evidence-vs-iv-myths) — keyword: glutathione for skin lightening
 - [Glycolic Acid for Dark Underarms (2026) — The TikTok Deodorant Hack vs Clinical Reality](https://www.drzoyaskinaesthetics.com/articles/glycolic-acid-dark-underarms-deodorant-guide) — keyword: glycolic acid for dark underarms
+- [Hives vs Rash: How to Tell Them Apart (and When to Get Urgent Care)](https://www.drzoyaskinaesthetics.com/articles/hives-vs-rash) — keyword: hives vs rash
+- [Hives vs Rash: How to Tell Them Apart (and When to Get Urgent Care)](https://www.drzoyaskinaesthetics.com/articles/hives-vs-rash) — keyword: hives vs rash
+- [How Long Does Skincare Actually Take to Work? Honest Timelines](https://www.drzoyaskinaesthetics.com/articles/how-long-does-skincare-take-to-work) — keyword: how long does skincare take to work
+- [How Long Does Skincare Actually Take to Work? Honest Timelines](https://www.drzoyaskinaesthetics.com/articles/how-long-does-skincare-take-to-work) — keyword: how long does skincare take to work
+- [How Long Does Sunscreen Really Last on Your Face and Skin? (2026 Guide)](https://www.drzoyaskinaesthetics.com/articles/how-long-does-sunscreen-last) — keyword: how long does sunscreen last
+- [How Long Does Sunscreen Really Last on Your Face and Skin? (2026 Guide)](https://www.drzoyaskinaesthetics.com/articles/how-long-does-sunscreen-last) — keyword: how long does sunscreen last
+- [How to Reapply Sunscreen Over Makeup Without Ruining It](https://www.drzoyaskinaesthetics.com/articles/how-to-reapply-sunscreen-over-makeup) — keyword: how to reapply sunscreen over makeup
+- [How to Reapply Sunscreen Over Makeup Without Ruining It](https://www.drzoyaskinaesthetics.com/articles/how-to-reapply-sunscreen-over-makeup) — keyword: how to reapply sunscreen over makeup
 - [How to Repair a Damaged Skin Barrier (2026) — A Physician's 4-Phase Protocol](https://www.drzoyaskinaesthetics.com/articles/damaged-skin-barrier-repair-protocol) — keyword: how to repair damaged skin barrier
 - [How to Use Tretinoin in Winter Without Peeling: Physician's Tolerance Protocol (2026)](https://www.drzoyaskinaesthetics.com/articles/tretinoin-in-winter-preventing-peeling-burn) — keyword: tretinoin in winter
 - [Hydroquinone Rebound & Ochronosis (2026) — Safe Tapering & Repair Guide](https://www.drzoyaskinaesthetics.com/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide) — keyword: hydroquinone rebound hyperpigmentation
@@ -105,11 +130,15 @@ Complete Article Index by Clinical Pillar (155 published articles)
 - [Lip Basting Protocol: The Physician's Method for Chronic Peeling, Flaking & Severe Dryness (2026)](https://www.drzoyaskinaesthetics.com/articles/lip-basting-dermatologist-protocol-chapped-lips) — keyword: lip basting
 - [Mandelic Acid vs Azelaic Acid (2026): Which Is Better for Sensitive, Melanin-Rich Skin?](https://www.drzoyaskinaesthetics.com/articles/mandelic-acid-vs-azelaic-acid-sensitive-skin) — keyword: mandelic acid vs azelaic acid
 - [Niacinamide Causing Breakouts (2026): The Concentration Trap, Flushing & Allergic Triage](https://www.drzoyaskinaesthetics.com/articles/niacinamide-causing-breakouts-concentration-purging-guide) — keyword: niacinamide causing breakouts
+- [Niacinamide vs Hyaluronic Acid: Which One Does Your Skin Actually Need?](https://www.drzoyaskinaesthetics.com/articles/niacinamide-vs-hyaluronic-acid) — keyword: niacinamide vs hyaluronic acid
+- [Niacinamide vs Hyaluronic Acid: Which One Does Your Skin Actually Need?](https://www.drzoyaskinaesthetics.com/articles/niacinamide-vs-hyaluronic-acid) — keyword: niacinamide vs hyaluronic acid
 - [Retinal vs Retinol (2026): The Conversion Cascade, Speed of Action & Irritation Guide](https://www.drzoyaskinaesthetics.com/articles/retinal-vs-retinol-difference-strength-guide) — keyword: retinal vs retinol
 - [Retinol Burn Under Eyes (2026): Periocular Eczema, MGD Risks & 5-Step Rescue](https://www.drzoyaskinaesthetics.com/articles/retinol-burn-under-eyes-causes-rescue-treatment) — keyword: retinol burn under eyes
 - [Rosacea in Cold Weather: Neurovascular Flushing, Wind Triggers & Doctor's Winter Shield (2026)](https://www.drzoyaskinaesthetics.com/articles/rosacea-cold-weather-windburn-flushing-guide) — keyword: rosacea cold weather
 - [Sebaceous Filaments vs Blackheads: Extraction Damage & Pore Refining Protocol (2026)](https://www.drzoyaskinaesthetics.com/articles/sebaceous-filaments-vs-blackheads-extraction) — keyword: sebaceous filaments vs blackheads
 - [Skin Cycling for Sensitive & Melanin-Rich Skin (2026) — A Physician's Active Spacing Guide](https://www.drzoyaskinaesthetics.com/articles/skin-cycling-sensitive-melanin-rich-skin-protocol) — keyword: skin cycling sensitive skin
+- [Skin Peeling on Your Face: What's Normal, What's Damage, and What to Do](https://www.drzoyaskinaesthetics.com/articles/skin-peeling-on-face) — keyword: skin peeling on face
+- [Skin Peeling on Your Face: What's Normal, What's Damage, and What to Do](https://www.drzoyaskinaesthetics.com/articles/skin-peeling-on-face) — keyword: skin peeling on face
 - [Skin Purging vs Breakouts: Retinoid Timeline, Causes & Reversal Guide (2026)](https://www.drzoyaskinaesthetics.com/articles/skin-purging-vs-breakout-retinoid-acid-timeline) — keyword: skin purging vs breakout
 - [Slugging Causing Breakouts or Milia? Physician's Acne-Safe Winter Protocol (2026)](https://www.drzoyaskinaesthetics.com/articles/slugging-breakouts-milia-acne-prone-skin) — keyword: slugging breakout
 - [Steroid Rosacea & Topical Steroid Rebound: Symptoms, Tapering & Skin Recovery (2026)](https://www.drzoyaskinaesthetics.com/articles/steroid-rosacea-topical-corticosteroid-rebound-guide) — keyword: steroid rosacea
@@ -121,13 +150,23 @@ Complete Article Index by Clinical Pillar (155 published articles)
 - [Tretinoin Purge vs Breakout (2026) — A Physician's Diagnostic Guide & Timeline](https://www.drzoyaskinaesthetics.com/articles/tretinoin-purge-vs-breakout-diagnostic-guide) — keyword: tretinoin purge vs breakout
 - [Tretinoin Under Eyes: Can You Use It Safely? (Doctor Review on Dry Eyes & Wrinkles)](https://www.drzoyaskinaesthetics.com/articles/tretinoin-under-eyes-wrinkles-dry-eye-safety) — keyword: tretinoin under eyes
 - [Urea Cream for Dry Skin & Facial Barrier Repair: 5% vs 10% Concentrations & Clinical Protocols (2026)](https://www.drzoyaskinaesthetics.com/articles/urea-cream-for-dry-skin-face-barrier-repair) — keyword: urea cream for dry skin
+- [What Causes Milia Under the Eyes? (Those Tiny Hard White Bumps)](https://www.drzoyaskinaesthetics.com/articles/what-causes-milia-under-eyes) — keyword: what causes milia under eyes
+- [What Causes Milia Under the Eyes? (Those Tiny Hard White Bumps)](https://www.drzoyaskinaesthetics.com/articles/what-causes-milia-under-eyes) — keyword: what causes milia under eyes
 - [Why Azelaic Acid Stings (2026): TRPV1 Activation, Stinging vs Purge & Buffering Guide](https://www.drzoyaskinaesthetics.com/articles/azelaic-acid-stinging-causes-buffering-guide) — keyword: azelaic acid stinging
+- [Why Does My Moisturizer Burn or Sting? 5 Real Reasons Explained](https://www.drzoyaskinaesthetics.com/articles/why-does-my-moisturizer-burn) — keyword: why does my moisturizer burn
+- [Why Does My Moisturizer Burn or Sting? 5 Real Reasons Explained](https://www.drzoyaskinaesthetics.com/articles/why-does-my-moisturizer-burn) — keyword: why does my moisturizer burn
+- [Why Does My Sunscreen Pill or Ball Up? 7 Easy Fixes](https://www.drzoyaskinaesthetics.com/articles/why-does-my-sunscreen-pill) — keyword: why does my sunscreen pill
+- [Why Does My Sunscreen Pill or Ball Up? 7 Easy Fixes](https://www.drzoyaskinaesthetics.com/articles/why-does-my-sunscreen-pill) — keyword: why does my sunscreen pill
 - [Why Hyaluronic Acid Makes Skin Drier in Winter: The Low-Humidity Paradox (2026)](https://www.drzoyaskinaesthetics.com/articles/hyaluronic-acid-in-winter-dry-air-paradox) — keyword: hyaluronic acid in winter
+- [Why Is My Face Red and Blotchy? Triggers, Care, and When to See a Doctor](https://www.drzoyaskinaesthetics.com/articles/why-is-my-face-red-and-blotchy) — keyword: why is my face red and blotchy
+- [Why Is My Face Red and Blotchy? Triggers, Care, and When to See a Doctor](https://www.drzoyaskinaesthetics.com/articles/why-is-my-face-red-and-blotchy) — keyword: why is my face red and blotchy
+- [Why Is My Nose Always Red? 6 Common Causes and How to Calm It](https://www.drzoyaskinaesthetics.com/articles/why-is-my-nose-always-red) — keyword: why is my nose always red
+- [Why Is My Nose Always Red? 6 Common Causes and How to Calm It](https://www.drzoyaskinaesthetics.com/articles/why-is-my-nose-always-red) — keyword: why is my nose always red
 - [Windburn vs Sunburn: Clinical Differences, Winter UV Albedo & Doctor's Emergency Repair (2026)](https://www.drzoyaskinaesthetics.com/articles/windburn-vs-sunburn-winter-skin-damage) — keyword: windburn vs sunburn
 - [Winter Itch (Pruritus Hiemalis): Why Skin Itches After Showers & Medical Relief (2026)](https://www.drzoyaskinaesthetics.com/articles/winter-itch-pruritus-hiemalis-shower-treatment) — keyword: winter itch
 - [Winter Rash on Face: Causes, Barrier Repair & Doctor's Healing Protocol (2026)](https://www.drzoyaskinaesthetics.com/articles/winter-rash-on-face-barrier-repair-guide) — keyword: winter rash on face
 - [Winter Smog & Skin Barrier Collapse (2026) — PM2.5 Defense & Repair Protocol](https://www.drzoyaskinaesthetics.com/articles/winter-smog-particulate-matter-barrier-collapse-defense) — keyword: smog and skin barrier damage
-### Injectables, Neuromodulators & Bio-Remodelling (27 articles)
+### Injectables, Neuromodulators & Bio-Remodelling (31 articles)
 - [Baby Botox (2026) — Preventive Dosing, Micro-Droplet Technique & Natural Expression Guide](https://www.drzoyaskinaesthetics.com/articles/baby-botox-preventive-neuromodulation-dosing-guide) — keyword: baby botox preventive dosing
 - [Botox for Bunny Lines (2026): Nasalis Anatomy, Compensatory Wrinkling & Dosage](https://www.drzoyaskinaesthetics.com/articles/botox-for-bunny-lines-nasalis-anatomy-dosage-guide) — keyword: botox for bunny lines
 - [Botox for Gummy Smile (2026): LLSAN Anatomy, Injection Points & Dosage Guide](https://www.drzoyaskinaesthetics.com/articles/botox-for-gummy-smile-llsan-anatomy-dosage) — keyword: botox for gummy smile
@@ -138,6 +177,10 @@ Complete Article Index by Clinical Pillar (155 published articles)
 - [Eyelid Ptosis After Botox: True Ptosis vs Brow Drop & Apraclonidine Protocol (2026)](https://www.drzoyaskinaesthetics.com/articles/eyelid-ptosis-after-botox-causes-apraclonidine-treatment) — keyword: eyelid ptosis after botox
 - [Fat-Dissolving Injections Swelling (2026): Recovery Timeline, Kybella vs Lemon Bottle & Safety Guide](https://www.drzoyaskinaesthetics.com/articles/fat-dissolving-injections-swelling-timeline-safety-guide) — keyword: fat dissolving injections swelling
 - [Heavy Eyelids After Botox: True Ptosis vs Frontalis Brow Drop & Physician Solutions (2026)](https://www.drzoyaskinaesthetics.com/articles/heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis) — keyword: heavy eyelids after botox
+- [How to Soften Neck Lines: What Creams Can (and Can't) Fix](https://www.drzoyaskinaesthetics.com/articles/how-to-get-rid-of-neck-lines) — keyword: how to get rid of neck lines
+- [How to Soften Neck Lines: What Creams Can (and Can't) Fix](https://www.drzoyaskinaesthetics.com/articles/how-to-get-rid-of-neck-lines) — keyword: how to get rid of neck lines
+- [How to Stop Sweating on Your Face: Everyday Tips & Medical Options](https://www.drzoyaskinaesthetics.com/articles/how-to-stop-sweating-on-face) — keyword: how to stop sweating on face
+- [How to Stop Sweating on Your Face: Everyday Tips & Medical Options](https://www.drzoyaskinaesthetics.com/articles/how-to-stop-sweating-on-face) — keyword: how to stop sweating on face
 - [Jawline Filler vs Masseter Botox (2026): Structural Volume vs Masseter Reduction](https://www.drzoyaskinaesthetics.com/articles/jawline-filler-vs-masseter-botox-contouring-guide) — keyword: jawline filler vs masseter botox
 - [Lip Filler Migration: Causes, 'Filler Moustache' & Physician Dissolving Protocol (2026)](https://www.drzoyaskinaesthetics.com/articles/lip-filler-migration-causes-dissolving-guide) — keyword: lip filler migration
 - [Lip Flip vs Lip Filler: Which Is Right for Your Lips? (Pediatric & Aesthetic Physician Guide)](https://www.drzoyaskinaesthetics.com/articles/lip-flip-vs-lip-filler-difference-safety) — keyword: lip flip vs lip filler
@@ -155,38 +198,56 @@ Complete Article Index by Clinical Pillar (155 published articles)
 - [Skin Boosters Compared (2026) — Restylane Skinboosters vs Juvéderm Volite vs Profhilo](https://www.drzoyaskinaesthetics.com/articles/skin-boosters-compared-restylane-volite-profhilo) — keyword: skin boosters vs profhilo
 - [Trap Botox Explained: Trapezius Slimming, Dosage & Neck Pain Relief (2026)](https://www.drzoyaskinaesthetics.com/articles/trap-botox-trapezius-slimming-neck-pain) — keyword: trap botox
 - [Under-Eye Tyndall Effect from Filler: Symptoms, Dissolving & Ultrasound Reversal (2026)](https://www.drzoyaskinaesthetics.com/articles/under-eye-tyndall-effect-filler-dissolving) — keyword: under eye tyndall effect
-### Melasma, Pigmentation & Body Discolouration (8 articles)
+### Melasma, Pigmentation & Body Discolouration (10 articles)
 - [Crepey Skin on Arms (2026) — Elastin Loss, Retinol Body Balms & Injectable Biostimulators](https://www.drzoyaskinaesthetics.com/articles/crepey-skin-on-arms-treatment-guide) — keyword: crepey skin on arms
 - [Cysteamine Cream for Melasma (2026): Thiol Mechanism, 15-Minute Protocol & Recalcitrance](https://www.drzoyaskinaesthetics.com/articles/cysteamine-for-melasma-thiol-protocol-evidence) — keyword: cysteamine for melasma
 - [Dark Knuckles: Medical Causes, Acanthosis Nigricans & Safe Lightening Guide (2026)](https://www.drzoyaskinaesthetics.com/articles/dark-knuckles-causes-acanthosis-treatment) — keyword: dark knuckles
 - [Dark Neck (2026) — Friction Melanosis, Acanthosis Nigricans & Medical Solutions](https://www.drzoyaskinaesthetics.com/articles/dark-neck-causes-and-treatments-guide) — keyword: dark neck
 - [Exogenous Ochronosis from Hydroquinone: Stages, Bleaching Cream Damage & Medical Reversal (2026)](https://www.drzoyaskinaesthetics.com/articles/exogenous-ochronosis-hydroquinone-damage-stages-reversal) — keyword: exogenous ochronosis
 - [Glycolic Acid for Strawberry Legs (2026): Keratosis Pilaris & Follicular Plugging Protocol](https://www.drzoyaskinaesthetics.com/articles/glycolic-acid-strawberry-legs-keratosis-pilaris) — keyword: glycolic acid strawberry legs
+- [How to Get Rid of Dark Spots from Acne Safely (What Actually Works)](https://www.drzoyaskinaesthetics.com/articles/how-to-get-rid-of-dark-spots-from-acne) — keyword: how to get rid of dark spots from acne
+- [How to Get Rid of Dark Spots from Acne Safely (What Actually Works)](https://www.drzoyaskinaesthetics.com/articles/how-to-get-rid-of-dark-spots-from-acne) — keyword: how to get rid of dark spots from acne
 - [Oral Tranexamic Acid for Melasma: Clinical Dosage, Clotting Risks & Physician Protocol (2026)](https://www.drzoyaskinaesthetics.com/articles/oral-tranexamic-acid-melasma-dosage-clot-risks-guide) — keyword: oral tranexamic acid for melasma
 - [The Hydroquinone Halo Effect (2026): Perilesional Hypopigmentation & Spot Tapering](https://www.drzoyaskinaesthetics.com/articles/hydroquinone-halo-effect-spot-treatment-hypopigmentation) — keyword: hydroquinone halo effect
-### Hormonal Acne & Clinical Nutrition (19 articles)
+### Hormonal Acne & Clinical Nutrition (31 articles)
 - [Acne Cosmetica (2026): Pore-Clogging Ingredients, Rabbit Ear Assay Flaws & The Real Comedogenic Scale](https://www.drzoyaskinaesthetics.com/articles/acne-cosmetica-pore-clogging-ingredients-comedogenic-scale) — keyword: acne cosmetica pore clogging ingredients
 - [Buttock Folliculitis vs 'Butt Acne' (2026): The Diagnostic Difference & Clearing Protocol](https://www.drzoyaskinaesthetics.com/articles/buttock-folliculitis-vs-butt-acne-treatment-guide) — keyword: buttock folliculitis
 - [Clindamycin Resistance in Acne (2026): Macrolide Tolerance & Mandatory BPO Pairing](https://www.drzoyaskinaesthetics.com/articles/clindamycin-resistance-acne-benzoyl-peroxide-pairing) — keyword: clindamycin resistance acne
 - [Dairy & Whey Protein Acne (2026): The IGF-1, Leucine & mTORC1 Molecular Axis Explained](https://www.drzoyaskinaesthetics.com/articles/dairy-whey-protein-acne-igf1-mtorc1-leucine-mechanism) — keyword: dairy whey protein acne igf1 mtorc1
+- [Does Stress Really Cause Acne? Simple Signs and What Helps](https://www.drzoyaskinaesthetics.com/articles/does-stress-cause-acne) — keyword: does stress cause acne
+- [Does Stress Really Cause Acne? Simple Signs and What Helps](https://www.drzoyaskinaesthetics.com/articles/does-stress-cause-acne) — keyword: does stress cause acne
+- [Double Cleansing for Acne-Prone Skin: Does It Help or Cause Breakouts?](https://www.drzoyaskinaesthetics.com/articles/double-cleansing-for-acne-prone-skin) — keyword: double cleansing for acne prone skin
+- [Double Cleansing for Acne-Prone Skin: Does It Help or Cause Breakouts?](https://www.drzoyaskinaesthetics.com/articles/double-cleansing-for-acne-prone-skin) — keyword: double cleansing for acne prone skin
 - [Female Pattern Hair Loss (FPHL) vs Deficiencies (2026): The Ludwig Scale, Ferritin & Thyroid Triage](https://www.drzoyaskinaesthetics.com/articles/female-pattern-hair-loss-fphl-vs-deficiencies-ferritin-thyroid) — keyword: female pattern hair loss vs deficiencies
 - [Fungal Acne vs Closed Comedones (2026) — A Physician's Guide to Diagnosing Stubborn Forehead & Jawline Bumps](https://www.drzoyaskinaesthetics.com/articles/fungal-acne-vs-closed-comedones-triage) — keyword: fungal acne vs closed comedones
+- [How to Choose the Best Moisturizer for Acne-Prone Skin (Doctor's Checklist)](https://www.drzoyaskinaesthetics.com/articles/best-moisturizer-for-acne-prone-skin) — keyword: best moisturizer for acne prone skin
+- [How to Choose the Best Moisturizer for Acne-Prone Skin (Doctor's Checklist)](https://www.drzoyaskinaesthetics.com/articles/best-moisturizer-for-acne-prone-skin) — keyword: best moisturizer for acne prone skin
+- [How to Get Rid of a Blind Pimple Under the Skin Safely](https://www.drzoyaskinaesthetics.com/articles/how-to-get-rid-of-blind-pimple) — keyword: how to get rid of blind pimple
+- [How to Get Rid of a Blind Pimple Under the Skin Safely](https://www.drzoyaskinaesthetics.com/articles/how-to-get-rid-of-blind-pimple) — keyword: how to get rid of blind pimple
 - [Myo-Inositol for PCOS Acne (2026): The 40:1 Ratio, Insulin Resistance & Ovarian Clearance](https://www.drzoyaskinaesthetics.com/articles/inositol-pcos-acne-dosage-ratio-insulin) — keyword: inositol for pcos acne dosage ratio
 - [PCOS Acne Treatment (2026) — A Physician's Guide to Hormonal Flares, Androgen Receptors & Clinical Nutrition](https://www.drzoyaskinaesthetics.com/articles/pcos-acne-treatment-hormonal-jawline-guide) — keyword: pcos acne treatment
 - [PIE vs PIH (2026) — How to Differentiate Post-Inflammatory Erythema from Hyperpigmentation](https://www.drzoyaskinaesthetics.com/articles/pie-vs-pih-difference-treatment-guide) — keyword: pie vs pih
 - [Post-Pill Acne (2026) — Why Rebound Breakouts Peak at 3 to 6 Months & How to Clear Them Safely](https://www.drzoyaskinaesthetics.com/articles/post-pill-acne-rebound-timeline-treatment) — keyword: post pill acne
 - [Salicylic Acid vs Benzoyl Peroxide for Acne: Purging, Layering & Skin Type Guide (2026)](https://www.drzoyaskinaesthetics.com/articles/salicylic-acid-vs-benzoyl-peroxide-acne) — keyword: salicylic acid vs benzoyl peroxide
+- [Should You Pop a Whitehead? What Happens Under Your Skin](https://www.drzoyaskinaesthetics.com/articles/should-i-pop-a-whitehead) — keyword: should i pop a whitehead
+- [Should You Pop a Whitehead? What Happens Under Your Skin](https://www.drzoyaskinaesthetics.com/articles/should-i-pop-a-whitehead) — keyword: should i pop a whitehead
 - [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](https://www.drzoyaskinaesthetics.com/articles/spearmint-tea-hormonal-acne-evidence-protocol) — keyword: spearmint tea for hormonal acne
 - [Spironolactone Breast Tenderness (2026): Estrogen Receptor Modulation & Management](https://www.drzoyaskinaesthetics.com/articles/spironolactone-breast-tenderness-hormonal-acne-causes) — keyword: spironolactone breast tenderness
 - [Spironolactone Purge vs Breakout: Dosage, Timeline & Potassium Rules (2026 Physician Guide)](https://www.drzoyaskinaesthetics.com/articles/spironolactone-purge-breakout-timeline-dosage) — keyword: spironolactone purge vs breakout
 - [Spironolactone vs Accutane for Hormonal Acne: Doctor's Comparison, Results & Side Effects (2026)](https://www.drzoyaskinaesthetics.com/articles/spironolactone-vs-accutane-hormonal-acne-comparison-guide) — keyword: spironolactone vs accutane
 - [Stress & Cortisol Acne (2026): The CRH-Sebocyte Pathway, Gut Permeability & Clinical Recovery](https://www.drzoyaskinaesthetics.com/articles/stress-cortisol-acne-crh-gut-skin-axis) — keyword: stress cortisol acne gut skin axis
+- [Why Are My Nails Peeling? Deficiencies, Habits, and Simple Fixes](https://www.drzoyaskinaesthetics.com/articles/why-are-my-nails-peeling) — keyword: why are my nails peeling
+- [Why Are My Nails Peeling? Deficiencies, Habits, and Simple Fixes](https://www.drzoyaskinaesthetics.com/articles/why-are-my-nails-peeling) — keyword: why are my nails peeling
 - [Winlevi (Clascoterone) vs Spironolactone (2026): Topical vs Oral Androgen Blockers](https://www.drzoyaskinaesthetics.com/articles/winlevi-vs-spironolactone-hormonal-acne-comparison) — keyword: winlevi vs spironolactone
 - [Winter Acne: Why Cold Air & Dry Indoor Heat Trigger Breakouts & Doctor's Barrier Protocol (2026)](https://www.drzoyaskinaesthetics.com/articles/winter-acne-causes-barrier-breakout-protocol) — keyword: winter acne
 - [Zinc for Hormonal Acne (2026): Elemental Dosages, Copper Depletion & Picolinate vs Gluconate Evidence](https://www.drzoyaskinaesthetics.com/articles/zinc-for-hormonal-acne-picolinate-gluconate-dosage) — keyword: zinc for acne
-### Trichology & Scalp Health (4 articles)
+### Trichology & Scalp Health (8 articles)
 - [Dry Scalp vs Dandruff in Winter: Accurate Diagnosis, Malassezia Yeast & Scalp Barrier Treatments (2026)](https://www.drzoyaskinaesthetics.com/articles/dry-scalp-in-winter-vs-dandruff-diagnosis) — keyword: dry scalp in winter
 - [Minoxidil Dread Shed: How Long It Lasts & Week-by-Week Survival Guide (2026)](https://www.drzoyaskinaesthetics.com/articles/minoxidil-dread-shed-timeline-hair-loss) — keyword: minoxidil dread shed
+- [Oily Scalp, Dry Ends: The Simple Wash Routine That Balances Both](https://www.drzoyaskinaesthetics.com/articles/oily-scalp-dry-ends) — keyword: oily scalp dry ends
+- [Oily Scalp, Dry Ends: The Simple Wash Routine That Balances Both](https://www.drzoyaskinaesthetics.com/articles/oily-scalp-dry-ends) — keyword: oily scalp dry ends
+- [Postpartum Hair Loss Timeline: What's Normal Month by Month](https://www.drzoyaskinaesthetics.com/articles/postpartum-hair-loss-timeline) — keyword: postpartum hair loss timeline
+- [Postpartum Hair Loss Timeline: What's Normal Month by Month](https://www.drzoyaskinaesthetics.com/articles/postpartum-hair-loss-timeline) — keyword: postpartum hair loss timeline
 - [PRP vs GFC for Hair Loss (2026): Growth Factor Concentrate vs Platelet-Rich Plasma Protocols](https://www.drzoyaskinaesthetics.com/articles/prp-vs-gfc-hair-loss-growth-factors-comparison) — keyword: prp vs gfc hair
 - [Rosemary Oil vs 5% Minoxidil (2026): What the 2015 Comparative Trial Actually Proved](https://www.drzoyaskinaesthetics.com/articles/rosemary-oil-vs-minoxidil-hair-loss-clinical-evidence) — keyword: rosemary oil vs minoxidil
 

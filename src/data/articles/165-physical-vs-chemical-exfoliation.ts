@@ -5,7 +5,7 @@ export const article: Article = {
   slug: "physical-vs-chemical-exfoliation",
   title: "Scrubs vs Acids: Physical vs Chemical Exfoliation for Beginners",
   seoTitle: "Physical vs Chemical Exfoliation | Dr. Zoya Arshad",
-  excerpt: "Comparing physical vs chemical exfoliation? Learn why harsh face scrubs irritate skin, when a soft cloth is fine, and the safest gentle acids for beginners.",
+  excerpt: "Comparing physical vs chemical exfoliation? Learn why harsh scrubs irritate skin, when a soft cloth is fine, and the safest gentle acids for beginners.",
   author: authorName,
   credentials: credentials,
   reviewedBy: "Dr. Zoya Arshad",
@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Soft cotton washcloth beside gentle skincare serum showing physical vs chemical exfoliation",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "physical vs chemical exfoliation",
@@ -134,6 +134,12 @@ Stick to a clean soft cotton washcloth or gentle mild liquid acids formulated fo
 **On your face:** Keep it gentle—mild lactic, PHA, or low salicylic acid once or twice a week, or a light swipe with a soft damp washcloth.
 
 **On rough knees, heels, or dry arms:** Mild body scrubs or gentle urea/lactic body lotions work nicely without the sensitivity risks of thin facial skin—just moisturise generously right after stepping out of the shower and protect exposed arms with daily sunscreen.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Frequency is half the battle: read [how often you should exfoliate your face](/articles/how-often-should-you-exfoliate-your-face) before you buy anything new. If you are choosing an acid, compare [glycolic and salicylic acid](/articles/glycolic-acid-vs-salicylic-acid), and if your skin is reactive, look at [mandelic acid versus azelaic acid](/articles/mandelic-acid-vs-azelaic-acid-sensitive-skin).
+
+When scrubbing has gone too far, our guide to [repairing a damaged skin barrier](/articles/damaged-skin-barrier-repair-protocol) and [urea cream for dry facial skin](/articles/urea-cream-for-dry-skin-face-barrier-repair) will get you back on track.`
     }
   ],
   faqs: [
@@ -156,6 +162,14 @@ Stick to a clean soft cotton washcloth or gentle mild liquid acids formulated fo
     {
       question: "How do I know if I scrubbed too hard?",
       answer: "Your cheeks will feel hot, tight, glossy, or tender right after washing, and plain moisturiser may sting. Pause all exfoliants for two full weeks and stick to gentle cleansing, ceramide cream, and sunscreen."
+    },
+    {
+      question: "Is a konjac sponge or muslin cloth a physical exfoliant?",
+      answer: "Yes, just a very gentle one. A soft cloth or sponge used with lukewarm water and light pressure is fine for most people a few times a week. Keep it clean and dry between uses, replace it regularly, and skip it if your skin is already using a chemical exfoliant or a retinoid on those days."
+    },
+    {
+      question: "How can I tell if my scrub is too harsh?",
+      answer: "If the particles feel like sand or ground shells, or the product stings while you use it, it is too harsh for your face. After-use warning signs include tightness, redness that lasts more than a few minutes, stinging when you apply moisturiser, and flakiness in the following days. Stop for a week and let the skin settle."
     }
   ],
   references: [
@@ -166,20 +180,28 @@ Stick to a clean soft cotton washcloth or gentle mild liquid acids formulated fo
       url: "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home"
     },
     {
-      title: "Alpha hydroxy acids and gentle resurfacing",
+      title: "Alpha hydroxy acid facial treatments",
       journal: "DermNet NZ",
-      year: "2023",
-      url: "https://dermnetnz.org/topics/alpha-hydroxy-acids"
+      year: "2024",
+      url: "https://dermnetnz.org/topics/alpha-hydroxy-acid-facial-treatments"
     },
     {
-      title: "Skin barrier care and irritant dermatitis",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Skin barrier function",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/skin-barrier-function"
     },
     {
-      title: "Daily skin care basics",
-      journal: "NHS",
-      year: "2024"
+      title: "Skin care basics",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics"
+    },
+    {
+      title: "Treatment of inflammatory facial acne with the 1,450 nm diode laser alone versus microdermabrasion plus the 1,450 nm laser: a randomized, split-face trial",
+      journal: "Dermatol Surg",
+      year: "2006",
+      url: "https://pubmed.ncbi.nlm.nih.gov/16442046/"
     }
   ]
 };

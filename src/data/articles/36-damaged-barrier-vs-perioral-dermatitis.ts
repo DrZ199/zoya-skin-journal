@@ -145,6 +145,13 @@ const article: Article = {
         "Facial dermatoses can overlap. It is entirely possible to suffer from a damaged skin barrier across the upper cheeks while simultaneously developing perioral dermatitis around the mouth due to improper product migration or occlusive slugging.",
         "Attempting to self-diagnose and cycle through multiple over-the-counter acne washes will cause deeper tissue irritation. For definitive dermascopic evaluation, differential diagnosis against demodicosis, rosacea, or contact dermatitis, and a medically tailored prescription, book an [Online Consultation with Dr. Zoya Arshad](/consultation)."
       ]
+    },
+    {
+      id: "where-to-read-next",
+      title: "Where to Read Next",
+      paragraphs: [
+        `If your redness is spread across the cheeks and nose rather than clustered around the mouth, read [why your face is red and blotchy](/articles/why-is-my-face-red-and-blotchy). When the main complaint is dry, flaky patches with tightness, our guide to [flaky skin on the face](/articles/flaky-skin-on-face) covers the everyday reset.`
+      ]
     }
   ],
   references: [

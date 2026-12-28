@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Light gel moisturiser and clean blotting paper showing how to stop sweating on face",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 7,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "how to stop sweating on face",
@@ -125,6 +125,12 @@ Keeping light breathable textures helps *both* stay fresh far longer in hot clim
 - **Myth:** Thick matte primer keeps facial sweat locked inside. **Fact:** Heavy silicone layers trap heat underneath and make sweat roll in larger beads minutes later.
 - **Myth:** Rubbing with a dry towel keeps your face fresher. **Fact:** Rubbing removes sunscreen and triggers extra flushing—blot softly instead.
 - **Myth:** Underarm roll-ons are totally safe on eyelids and forehead. **Fact:** Strong body antiperspirants frequently burn thin facial skin.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `If you are considering injectables for sweating, read how botulinum toxin is used on the face in our guide to [bunny lines and nasalis anatomy](/articles/botox-for-bunny-lines-nasalis-anatomy-dosage-guide) and [masseter botox for jawline slimming](/articles/masseter-botox-jawline-slimming-bruxism-protocol). Nefertiti and neck botox is covered in [platysmal band treatment](/articles/nefertiti-lift-botox-platysma-neck-jawline-contouring).
+
+An unexpectedly red, flushed face with sweating can also be rosacea: compare [rosacea in cold weather](/articles/rosacea-cold-weather-windburn-flushing-guide) and [why your face is red and blotchy](/articles/why-is-my-face-red-and-blotchy).`
     }
   ],
   faqs: [
@@ -147,6 +153,14 @@ Keeping light breathable textures helps *both* stay fresh far longer in hot clim
     {
       question: "When should I worry about excessive sweating on my face?",
       answer: "Book a medical check if heavy sweating starts suddenly, drenches your pillow at night, or comes with unexplained weight loss, racing heartbeat, fever, dizziness, or fatigue."
+    },
+    {
+      question: "Does having a sweaty face mean I am unhealthy?",
+      answer: "Not usually. Most facial sweating is an exaggerated normal response to heat, emotion or spicy food, and it can run in families. It becomes a medical question when it starts suddenly in adulthood, drenches you while asleep, or comes with weight loss, palpitations, fever or trembling, because that needs a doctor's review."
+    },
+    {
+      question: "Is a face sunscreen that claims sweat resistance enough in hot weather?",
+      answer: "It helps, but sweat dissolves most films more quickly than labels suggest. Choose a water-resistant, broad-spectrum SPF 50+ and reapply every 40 to 80 minutes during outdoor activity. Blot gently rather than wiping, and use a setting spray or powder only as a top-up, not a replacement."
     }
   ],
   references: [
@@ -169,9 +183,22 @@ Keeping light breathable textures helps *both* stay fresh far longer in hot clim
       url: "https://dermnetnz.org/topics/hyperhidrosis"
     },
     {
-      title: "Patient guidance on hyperhidrosis management",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Hyperhidrosis: 6 tips dermatologists give their patients",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/diseases/a-z/hyperhidrosis-self-care"
+    },
+    {
+      title: "Hyperhidrosis: Diagnosis and treatment",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/diseases/a-z/hyperhidrosis-treatment"
+    },
+    {
+      title: "Intradermal Botulinum Toxin A Injection Versus Topical 2% Glycopyrrolate for the Treatment of Primary Facial Hyperhidrosis: A Pilot Study and Review of Literature",
+      journal: "Dermatol Surg",
+      year: "2022",
+      url: "https://pubmed.ncbi.nlm.nih.gov/35917265/"
     }
   ]
 };

@@ -117,6 +117,15 @@ const article: Article = {
         "Choosing between alpha and beta hydroxy acid modalities begins with an accurate assessment of your skin's sebum profile and barrier health. Read our [chemical peel depths and safety](/articles/chemical-peels-depths-acids-guide), our protocol on [treating melasma with superficial peels](/articles/chemical-peels-for-melasma-pigment-protocol), and our guide to [TCA Cross for atrophic acne scars](/articles/tca-cross-ice-pick-acne-scars).",
         "Explore our index of [acne, texture, and pigmentation conditions](/conditions) or learn more about [Dr. Zoya Arshad's clinical dermatology credentials](/about)."
       ]
+    },
+    {
+      id: "where-to-read-next",
+      title: "Where to Read Next",
+      paragraphs: [
+        `If you are deciding between the two acids for home use rather than a clinic peel, start with the plain-English comparison of [glycolic acid versus salicylic acid](/articles/glycolic-acid-vs-salicylic-acid). It covers strength, skin type and how often to use each without guessing.
+
+Then set your schedule with [how often you should exfoliate your face](/articles/how-often-should-you-exfoliate-your-face), and check whether a scrub belongs in your routine at all in [physical versus chemical exfoliation](/articles/physical-vs-chemical-exfoliation).`
+      ]
     }
   ],
   faqs: [

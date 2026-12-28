@@ -166,6 +166,38 @@ import paradoxicalHypertrichosisFix from "@/data/articles/153-laser-hair-removal
 import pdrnVsPolynucleotides from "@/data/articles/154-pdrn-vs-polynucleotides-differences-biostimulation-guide";
 import clindamycinResistance from "@/data/articles/155-clindamycin-resistance-acne-benzoyl-peroxide-pairing";
 
+// ── Cluster 14 — Everyday Skin, Hair & Body Series (156–185) ──
+import sunscreenLasting from "@/data/articles/156-how-long-does-sunscreen-last";
+import reapplySunscreenMakeup from "@/data/articles/157-how-to-reapply-sunscreen-over-makeup";
+import sunscreenPilling from "@/data/articles/158-why-does-my-sunscreen-pill";
+import exfoliationFrequency from "@/data/articles/159-how-often-should-you-exfoliate-your-face";
+import skincareTimeline from "@/data/articles/160-how-long-does-skincare-take-to-work";
+import niacinamideVsHyaluronic from "@/data/articles/161-niacinamide-vs-hyaluronic-acid";
+import glycolicVsSalicylic from "@/data/articles/162-glycolic-acid-vs-salicylic-acid";
+import vitaminCNiacinamide from "@/data/articles/163-can-you-use-vitamin-c-and-niacinamide-together";
+import ceramidesVsHyaluronic from "@/data/articles/164-ceramides-vs-hyaluronic-acid";
+import physicalVsChemicalExfoliation from "@/data/articles/165-physical-vs-chemical-exfoliation";
+import cleansingOilVsMicellar from "@/data/articles/166-cleansing-oil-vs-micellar-water";
+import darkSpotsFromAcne from "@/data/articles/167-how-to-get-rid-of-dark-spots-from-acne";
+import blindPimple from "@/data/articles/168-how-to-get-rid-of-blind-pimple";
+import popWhitehead from "@/data/articles/169-should-i-pop-a-whitehead";
+import moisturizerAcne from "@/data/articles/170-best-moisturizer-for-acne-prone-skin";
+import stressAcne from "@/data/articles/171-does-stress-cause-acne";
+import doubleCleansingAcne from "@/data/articles/172-double-cleansing-for-acne-prone-skin";
+import redNose from "@/data/articles/173-why-is-my-nose-always-red";
+import redBlotchyFace from "@/data/articles/174-why-is-my-face-red-and-blotchy";
+import flakyFace from "@/data/articles/175-flaky-skin-on-face";
+import skinPeelingFace from "@/data/articles/176-skin-peeling-on-face";
+import moisturizerBurns from "@/data/articles/177-why-does-my-moisturizer-burn";
+import miliaUnderEyes from "@/data/articles/178-what-causes-milia-under-eyes";
+import brokenCapillaries from "@/data/articles/179-broken-capillaries-on-face";
+import neckLines from "@/data/articles/180-how-to-get-rid-of-neck-lines";
+import facialSweating from "@/data/articles/181-how-to-stop-sweating-on-face";
+import peelingNails from "@/data/articles/182-why-are-my-nails-peeling";
+import hivesVsRash from "@/data/articles/183-hives-vs-rash";
+import oilyScalpDryEnds from "@/data/articles/184-oily-scalp-dry-ends";
+import postpartumHairLoss from "@/data/articles/185-postpartum-hair-loss-timeline";
+
 import { credentials, instagramUrl } from "@/data/article-shared";
 
 export type ArticleFigure = {
@@ -391,6 +423,45 @@ const articlePillarBySlug: Record<string, number> = {
   "winlevi-vs-spironolactone-hormonal-acne-comparison": 6,
   "spironolactone-breast-tenderness-hormonal-acne-causes": 6,
   "clindamycin-resistance-acne-benzoyl-peroxide-pairing": 6,
+
+  // Cluster 14 — Everyday Skin, Hair & Body Series (156–185)
+  // Medical Laser & Energy Devices
+  "broken-capillaries-on-face": 1,
+  // Chemical Peels & Clinical Resurfacing
+  "how-often-should-you-exfoliate-your-face": 2,
+  "glycolic-acid-vs-salicylic-acid": 2,
+  "physical-vs-chemical-exfoliation": 2,
+  // Prescription Actives & Barrier Science
+  "how-long-does-sunscreen-last": 3,
+  "how-to-reapply-sunscreen-over-makeup": 3,
+  "why-does-my-sunscreen-pill": 3,
+  "how-long-does-skincare-take-to-work": 3,
+  "niacinamide-vs-hyaluronic-acid": 3,
+  "can-you-use-vitamin-c-and-niacinamide-together": 3,
+  "ceramides-vs-hyaluronic-acid": 3,
+  "cleansing-oil-vs-micellar-water": 3,
+  "why-is-my-nose-always-red": 3,
+  "why-is-my-face-red-and-blotchy": 3,
+  "flaky-skin-on-face": 3,
+  "skin-peeling-on-face": 3,
+  "why-does-my-moisturizer-burn": 3,
+  "what-causes-milia-under-eyes": 3,
+  "hives-vs-rash": 3,
+  // Injectables, Neuromodulators & Bio-Remodelling
+  "how-to-get-rid-of-neck-lines": 4,
+  "how-to-stop-sweating-on-face": 4,
+  // Melasma, Pigmentation & Body Discolouration
+  "how-to-get-rid-of-dark-spots-from-acne": 5,
+  // Hormonal Acne & Clinical Nutrition
+  "how-to-get-rid-of-blind-pimple": 6,
+  "should-i-pop-a-whitehead": 6,
+  "best-moisturizer-for-acne-prone-skin": 6,
+  "does-stress-cause-acne": 6,
+  "double-cleansing-for-acne-prone-skin": 6,
+  "why-are-my-nails-peeling": 6,
+  // Trichology & Scalp Health
+  "oily-scalp-dry-ends": 7,
+  "postpartum-hair-loss-timeline": 7,
 };
 
 function pillarForSlug(slug: string): string | undefined {
@@ -640,6 +711,36 @@ export const articles: Article[] = ([
   paradoxicalHypertrichosisFix,
   pdrnVsPolynucleotides,
   clindamycinResistance,
+  sunscreenLasting,
+  reapplySunscreenMakeup,
+  sunscreenPilling,
+  exfoliationFrequency,
+  skincareTimeline,
+  niacinamideVsHyaluronic,
+  glycolicVsSalicylic,
+  vitaminCNiacinamide,
+  ceramidesVsHyaluronic,
+  physicalVsChemicalExfoliation,
+  cleansingOilVsMicellar,
+  darkSpotsFromAcne,
+  blindPimple,
+  popWhitehead,
+  moisturizerAcne,
+  stressAcne,
+  doubleCleansingAcne,
+  redNose,
+  redBlotchyFace,
+  flakyFace,
+  skinPeelingFace,
+  moisturizerBurns,
+  miliaUnderEyes,
+  brokenCapillaries,
+  neckLines,
+  facialSweating,
+  peelingNails,
+  hivesVsRash,
+  oilyScalpDryEnds,
+  postpartumHairLoss,
 ] as ArticleInput[]).map((article) => {
   // Normalize non-standard fields (warning, warningSign, warningSigns, heading/content sections) from batch-generated articles
   const raw = article as Record<string, unknown>;

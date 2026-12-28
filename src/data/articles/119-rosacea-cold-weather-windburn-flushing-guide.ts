@@ -134,6 +134,10 @@ Equally essential in winter clinical triage is ruling out non-rosacea causes of 
 
 When persistent burning or bumpy winter flares prove resistant to meticulous barrier care, explore our comprehensive [winter rash on face barrier repair guide](/articles/winter-rash-on-face-barrier-repair-guide) or [book an online consultation](/consultation) to discuss prescription anti-inflammatory options.`,
     },
+    {
+      heading: "Where to Read Next",
+      content: `If the redness centers on one area of your face, start with [why your nose is always red](/articles/why-is-my-nose-always-red). When visible thread vessels are the main concern, our guide to [broken capillaries on the face](/articles/broken-capillaries-on-face) covers what helps and what does not.`
+    }
   ],
   faqs: [
     {

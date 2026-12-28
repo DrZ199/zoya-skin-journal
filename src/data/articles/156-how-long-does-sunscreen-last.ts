@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Everyday sunscreen tube beside a clean glass of water illustrating how long does sunscreen last on skin",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 11,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "how long does sunscreen last",
@@ -142,6 +142,12 @@ If you are unsure which broad-spectrum texture fits your skin tone and climate b
 - **Look at the open-jar symbol:** That tiny icon reading "6M" or "12M" tells you how many months it stays safe after breaking the foil seal.
 - **Squeeze a pea onto your wrist:** Fresh sunscreen should look smooth and even. Toss it if clear oil drips out first, white clumps appear, the colour turned yellow-brown, or it smells sharp or sour.
 - **Think about where it lived:** Any tube left in a hot parked car, sunny bathroom windowsill, or beach bag for weeks should be replaced early—heat quietly breaks down UV filters even before the printed date.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `If your sun protection plan involves makeup, our step-by-step guide on [how to reapply sunscreen over makeup](/articles/how-to-reapply-sunscreen-over-makeup) covers sponges, sticks, mists and powders. When your SPF keeps balling up under foundation, the fix is usually in the layers rather than the sunscreen itself, and [why your sunscreen pills](/articles/why-does-my-sunscreen-pill) explains that in plain English.
+
+Dusty summer air and winter smog change how your skin barrier copes with daily UV, which we unpack in [smog, particulate matter and barrier collapse](/articles/winter-smog-particulate-matter-barrier-collapse-defense). If your real concern is uneven pigment rather than sunburn, read about [tranexamic acid for melasma and dark spots](/articles/tranexamic-acid-melasma-dark-spots-protocol) and about how [windburn differs from sunburn](/articles/windburn-vs-sunburn-winter-skin-damage).`
     }
   ],
   faqs: [
@@ -164,6 +170,14 @@ If you are unsure which broad-spectrum texture fits your skin tone and climate b
     {
       question: "Does sweat make sunscreen stop working faster?",
       answer: "Yes. Sweat loosens the thin film sitting on top of your skin and carries it away, especially around your forehead, upper lip, and nose. In hot or humid weather, choose a water-resistant formula and reapply every 40 to 80 minutes if you stay outdoors sweating."
+    },
+    {
+      question: "Can I use last summer's sunscreen if it was kept in a cool cupboard?",
+      answer: "Possibly, yes. An unopened bottle stored away from heat is usually fine until its printed expiry date, and most opened sunscreens stay good for around twelve months. Squeeze a little out first: if it separates, turns watery or grainy, goes yellow, or smells sour, replace it. A bottle that spent months in a hot car or on a sunny bathroom windowsill is better thrown away early."
+    },
+    {
+      question: "Does the SPF in my moisturiser or foundation count towards the two hours?",
+      answer: "Only if you apply enough of it, which rarely happens with makeup. A foundation or moisturiser with SPF is a helpful bonus layer, but most people use far less than the two finger-lengths of product needed to reach the label's SPF. Treat dedicated sunscreen as your main protection and let SPF in makeup be extra insurance, especially around your nose, cheeks and forehead."
     }
   ],
   references: [
@@ -186,9 +200,22 @@ If you are unsure which broad-spectrum texture fits your skin tone and climate b
       url: "https://dermnetnz.org/topics/topical-sunscreen-agents"
     },
     {
-      title: "Fact Sheet on Sunscreen Use and Expiration",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "How to apply sunscreen",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen"
+    },
+    {
+      title: "Patient Knowledge of Sunscreen Guidelines and Frequency of Physician Counseling: A Cross-sectional Study",
+      journal: "J Clin Aesthet Dermatol",
+      year: "2018",
+      url: "https://pubmed.ncbi.nlm.nih.gov/29410729/"
+    },
+    {
+      title: "Sunscreen application to the face persists beyond 2 hours in indoor workers: an open-label trial",
+      journal: "J Dermatolog Treat",
+      year: "2019",
+      url: "https://pubmed.ncbi.nlm.nih.gov/30273065/"
     }
   ]
 };

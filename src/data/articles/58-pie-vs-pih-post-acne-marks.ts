@@ -109,6 +109,13 @@ const article: Article = {
         "- [Hydroquinone Rebound & Ochronosis (2026) — Safe Tapering & Repair Guide](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide)\n- [Laser Hair Removal Burns & Hyperpigmentation: Triage (2026)](/articles/laser-hair-removal-burns-hyperpigmentation-treatment)\n- [Layering Azelaic Acid with Vitamin C (2026): Dermatologist Stacking Protocol](/articles/azelaic-acid-with-vitamin-c-layering-hyperpigmentation)",
       ],
     },
+    {
+      id: "where-to-read-next",
+      title: "Where to Read Next",
+      paragraphs: [
+        `If you want the plain-English version to share with someone else, read [how to get rid of dark spots from acne](/articles/how-to-get-rid-of-dark-spots-from-acne). It explains why not squeezing matters so much, and how to treat marks without risking new ones. Our guide to [should you pop a whitehead](/articles/should-i-pop-a-whitehead) shows what happens to the follicle when a spot is squeezed.`
+      ]
+    }
   ],
   clinicalWarning: "Never attempt to bleach red acne marks (PIE) with unregulated over-the-counter hydroquinone or high-strength peeling acids. Applying harsh keratolytics to fragile, dilated microvessels risks inducing chemical burns, barrier breakdown, and irreversible dermal pigmentary incontinence.",
   keyTakeaways: [

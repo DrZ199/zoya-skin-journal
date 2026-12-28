@@ -133,6 +133,10 @@ Crucially, underlying scalp inflammation rarely appears bright pink against deep
 
 If chronic winter scalp scaling is paired with severe diffuse shedding or patchy thinning, consult our guide on [PRP vs PRF for hair loss](/articles/prp-vs-prf-under-eyes-hair-loss-difference) or explore broader lipid care in [winter itch (pruritus hiemalis)](/articles/winter-itch-pruritus-hiemalis-shower-treatment). For stubborn crusts or scarring alopecia screening, [book an online consultation](/consultation).`,
     },
+    {
+      heading: "Where to Read Next",
+      content: `If your scalp is greasy at the roots while your ends feel dry and brittle, read [oily scalp and dry ends](/articles/oily-scalp-dry-ends). If you are also shedding more hair than usual, compare notes with [the postpartum hair loss timeline](/articles/postpartum-hair-loss-timeline).`
+    }
   ],
   faqs: [
     {

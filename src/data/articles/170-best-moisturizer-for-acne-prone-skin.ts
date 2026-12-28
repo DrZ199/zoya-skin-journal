@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Lightweight gel-cream jar illustrating best moisturizer for acne prone skin",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "best moisturizer for acne prone skin",
@@ -129,6 +129,12 @@ For a simple moisturiser-and-treatment match tailored to your skin type and clim
 - **Myth:** Thick luxury jars moisturise acne skin better. **Fact:** Simple, fragrance-free pharmacy gel-creams hydrate cleanly without heavy waxes or perfumes.
 - **Myth:** You should skip moisturiser in humid summer weather. **Fact:** Switching to a feather-light water-gel keeps pores calm under sunscreen and sweat without heaviness.
 - **Myth:** Tingly cooling menthol moisturisers soothe acne. **Fact:** Menthol and peppermint sting active pimples and increase redness.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Choosing between hydrators? Compare [niacinamide and hyaluronic acid](/articles/niacinamide-vs-hyaluronic-acid) and [ceramides versus hyaluronic acid](/articles/ceramides-vs-hyaluronic-acid) to see which knees your skin complains about.
+
+Purge versus breakout confusion is common once a new product goes on: read [the retinoid and acid purge timeline](/articles/skin-purging-vs-breakout-retinoid-acid-timeline). If you suspect your moisturiser is causing closed bumps, the [comedogenic ingredient scale](/articles/acne-cosmetica-pore-clogging-ingredients-comedogenic-scale) helps you spot the usual suspects.`
     }
   ],
   faqs: [
@@ -151,6 +157,14 @@ For a simple moisturiser-and-treatment match tailored to your skin type and clim
     {
       question: "When should I apply moisturiser if I use acne cream?",
       answer: "Apply a gentle moisturiser first if your acne cream tends to sting or dry you out ('buffering'), or layer acne cream onto dry skin first and seal with light moisturiser 10 minutes later once your skin is used to it."
+    },
+    {
+      question: "Is a moisturiser with SPF enough in the morning?",
+      answer: "It can be, as long as you use enough: about two finger-lengths for your face and neck. Most people apply far less of a combined moisturiser, so the protection in real life is lower than the bottle suggests. If piling on that much feels greasy, use a plain gel-cream for hydration and a separate lightweight sunscreen on top."
+    },
+    {
+      question: "Do I still need a moisturiser if I am using isotretinoin or a strong retinoid?",
+      answer: "Definitely. Prescription treatment without a moisturiser is one of the most common reasons people stop early. Choose a fragrance-free cream with ceramides or glycerin, apply it after your medication has absorbed, and use a similar gentle cleanser. Ask your prescriber about any persistent scaling or stinging."
     }
   ],
   references: [
@@ -173,9 +187,22 @@ For a simple moisturiser-and-treatment match tailored to your skin type and clim
       url: "https://dermnetnz.org/topics/emollients-and-moisturisers"
     },
     {
-      title: "Non-comedogenic skin care guidance",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "How to pick the right moisturizer for your skin",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer"
+    },
+    {
+      title: "Insights into acne and the skin barrier: Optimizing treatment regimens with ceramide-containing skincare",
+      journal: "J Cosmet Dermatol",
+      year: "2023",
+      url: "https://pubmed.ncbi.nlm.nih.gov/37605504/"
+    },
+    {
+      title: "Combination of benzoyl peroxide 5% gel with liquid cleanser and moisturizer SPF 30 in acne treatment results in high levels of subject satisfaction, good adherence and favorable tolerability",
+      journal: "J Dermatolog Treat",
+      year: "2018",
+      url: "https://pubmed.ncbi.nlm.nih.gov/28678647/"
     }
   ]
 };

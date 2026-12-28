@@ -5,7 +5,7 @@ export const article: Article = {
   slug: "how-to-get-rid-of-dark-spots-from-acne",
   title: "How to Get Rid of Dark Spots from Acne Safely (What Actually Works)",
   seoTitle: "Get Rid of Dark Spots from Acne | Dr. Zoya Arshad",
-  excerpt: "Learn how to get rid of dark spots from acne safely. Spot red marks vs brown spots, use proven gentle faders plus daily SPF, and avoid risky whitening creams.",
+  excerpt: "Learn how to get rid of dark spots from acne safely. Spot red marks vs brown spots, use gentle faders plus daily SPF, and avoid risky whitening creams.",
   author: authorName,
   credentials: credentials,
   reviewedBy: "Dr. Zoya Arshad",
@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Gentle serum bottles and sunscreen showing how to get rid of dark spots from acne safely",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "how to get rid of dark spots from acne",
@@ -61,7 +61,7 @@ export const article: Article = {
 
 **Red, pink, or purplish flat marks** show up most often on lighter skin tones. They are tiny healing surface blood vessels left open after swelling.
 
-**Brown, tan, or dark greyish flat marks** show up very commonly on **melanin-rich skin** and medium-to-deep skin tones. When a pimple hurts or gets squeezed, your pigment cells (melanocytes) panic and drop extra melanin (natural skin colour) right onto that spot like a tiny shield. For a deeper comparison, read [PIE vs PIH post-acne marks](/articles/pie-vs-pih-post-acne-marks).`
+**Brown, tan, or dark greyish flat marks** show up very commonly on **melanin-rich skin** and medium-to-deep skin tones. When a pimple hurts or gets squeezed, your pigment cells (melanocytes) panic and drop extra melanin (natural skin colour) right onto that spot like a tiny shield. For a deeper comparison, read [PIE vs PIH post-acne marks](/articles/pie-vs-pih-difference-treatment-guide).`
     },
     {
       heading: "2. The Golden Rule: Calm New Breakouts & Stop Picking",
@@ -128,6 +128,12 @@ For stubborn brown marks or melasma, stronger prescription options (like monitor
       content: `- **Keep fingernails off every bump:** Even light squeezing stretches inflammation deeper and doubles pigment time.
 - **Protect healing spots under sunglasses & caps:** Shade cuts direct UV heat right across cheekbones where acne marks sit longest.
 - **Track progress in natural light every 4 weeks:** Slow steady fading is easy to miss day-to-day; monthly daylight photos show the real wins clearly.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Telling a red mark from a brown one changes the treatment, and our guide to [PIE versus PIH marks](/articles/pie-vs-pih-difference-treatment-guide) walks through that difference step by step. For stubborn brown patches, read [tranexamic acid for melasma and dark spots](/articles/tranexamic-acid-melasma-dark-spots-protocol) and the [azelaic acid protocol for melasma and PIH](/articles/azelaic-acid-for-melasma-pih-clinical-protocol).
+
+If you are shopping, compare [kojic acid, alpha arbutin and glabridin](/articles/kojic-acid-alpha-arbutin-glabridin-tyrosinase-inhibitors), and protect your progress with our guide to [how long sunscreen lasts](/articles/how-long-does-sunscreen-last).`
     }
   ],
   faqs: [
@@ -150,6 +156,14 @@ For stubborn brown marks or melasma, stronger prescription options (like monitor
     {
       question: "Should I pop a pimple if it is going to leave a mark anyway?",
       answer: "Definitely not. Leaving a pimple alone or covering it with a sterile hydrocolloid patch keeps inflammation shallow so any mark fades much faster. Squeezing forces swelling deeper and dramatically raises the chance of long-lasting dark spots and indented scars."
+    },
+    {
+      question: "Can I fade acne marks while I am still getting new pimples?",
+      answer: "You can, but treat the breakouts first. New inflammation keeps topping up the pigment, so calming active acne makes fading far faster. A simple plan is one acne treatment on most nights, a gentle brightening ingredient in the morning, and sunscreen every single day. Once breakouts settle, the marks already present clear more predictably."
+    },
+    {
+      question: "Are marks on my back or shoulders treated the same way?",
+      answer: "Broadly yes: the same principles of calming inflammation, staying consistent, and protecting the area from sun apply. Body skin is thicker, so fading tends to be slower and needs patience over months. A salicylic or glycolic body wash, a benzoyl peroxide wash if needed, and lightweight clothing that does not rub help more than stacking several creams."
     }
   ],
   references: [
@@ -166,14 +180,34 @@ For stubborn brown marks or melasma, stronger prescription options (like monitor
       url: "https://dermnetnz.org/topics/postinflammatory-hyperpigmentation"
     },
     {
-      title: "Azelaic acid in dermatology",
-      journal: "NHS",
-      year: "2024"
+      title: "Azelaic acid: Uses, application and more",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/azelaic-acid"
     },
     {
-      title: "Guidance on steroid whitening cream safety",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Topical steroids (corticosteroid creams)",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/topical-steroid"
+    },
+    {
+      title: "How to fade dark spots in darker skin tones",
+      journal: "American Academy of Dermatology (AAD)",
+      year: "2024",
+      url: "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/fade-dark-spots"
+    },
+    {
+      title: "Treatment of Post-Inflammatory Hyperpigmentation in Skin of Colour: A Systematic Review",
+      journal: "J Cutan Med Surg",
+      year: "2024",
+      url: "https://pubmed.ncbi.nlm.nih.gov/39075672/"
+    },
+    {
+      title: "Postinflammatory hyperpigmentation: a review of the epidemiology, clinical features, and treatment options in skin of color",
+      journal: "J Clin Aesthet Dermatol",
+      year: "2010",
+      url: "https://pubmed.ncbi.nlm.nih.gov/20725554/"
     }
   ]
 };

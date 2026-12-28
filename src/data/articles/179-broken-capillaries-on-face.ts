@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Clean minimalist skincare bottles and gentle mineral SPF for broken capillaries on face",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 7,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "broken capillaries on face",
@@ -122,6 +122,12 @@ Many unlabelled jar creams secretly contain strong **prescription-grade steroids
 - **Myth:** Facial vessels actually burst and bleed under your skin. **Fact:** They are harmless permanently widened tiny veins, not shattered bleeding ones.
 - **Myth:** Only older people develop facial spider veins. **Fact:** Intense sun exposure, rosacea, hard nose squeezing, and steroid fairness creams cause them even in your twenties.
 - **Myth:** Hot towel steam facials improve facial veins. **Fact:** Heat stretches delicate vessels wider over time—stick to lukewarm water.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `If the veins come with flushing and redness, start with [why your nose is always red](/articles/why-is-my-nose-always-red) and [why your face is red and blotchy](/articles/why-is-my-face-red-and-blotchy). Then read about [rosacea and cold-weather flushing](/articles/rosacea-cold-weather-windburn-flushing-guide).
+
+Considering energy-based treatment? Compare [BBL and IPL safety for darker skin](/articles/bbl-vs-ipl-photofacial-dark-skin-safety) before booking. If bruising or purpura follows a treatment, our guide to [pulsed dye laser bruising and healing](/articles/pulsed-dye-laser-bruising-purpura-healing-guide) explains the timeline.`
     }
   ],
   faqs: [
@@ -144,6 +150,14 @@ Many unlabelled jar creams secretly contain strong **prescription-grade steroids
     {
       question: "How many laser sessions take away facial spider veins?",
       answer: "Tiny single vessels around the nose sometimes fade dramatically in just 1 to 2 quick sessions, while fuller networks or rosacea-related redness often benefit from 2 to 4 gentle visits spaced weeks apart."
+    },
+    {
+      question: "Do I need to avoid exercise or hot showers after laser treatment?",
+      answer: "For a few days, yes. Heat, intense exercise, saunas and hot showers increase blood flow and can make treated areas redder or more tender. Follow the aftercare your clinic gives you, keep the skin moist, and use sunscreen daily. Most people are back to normal activities within two to three days."
+    },
+    {
+      question: "Are these vessels a sign of something medically wrong?",
+      answer: "Usually no. Most facial telangiectasias are related to sun, genetics, rosacea or topical steroids. In some people, however, abnormal vessels can be a sign of a systemic condition or a rare skin cancer. Any spot that bleeds, grows, or has several odd vessels around it should be examined by a doctor."
     }
   ],
   references: [
@@ -160,14 +174,22 @@ Many unlabelled jar creams secretly contain strong **prescription-grade steroids
       url: "https://www.aad.org/public/diseases/rosacea/what-is/symptoms"
     },
     {
-      title: "Laser treatment for facial thread veins",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Treatment of facial telangiectasia with sclerotherapy, laser surgery, and/or electrodesiccation: a review",
+      journal: "J Dermatol Surg Oncol",
+      year: "1993",
+      url: "https://pubmed.ncbi.nlm.nih.gov/8408908/"
     },
     {
-      title: "Thread veins overview",
-      journal: "NHS",
-      year: "2024"
+      title: "Spider telangiectasis",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/spider-telangiectasis"
+    },
+    {
+      title: "Laser treatment of facial vascular lesions",
+      journal: "Facial Plast Surg",
+      year: "2001",
+      url: "https://pubmed.ncbi.nlm.nih.gov/11673809/"
     }
   ]
 };

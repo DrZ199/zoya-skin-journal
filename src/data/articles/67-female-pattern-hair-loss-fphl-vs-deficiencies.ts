@@ -126,6 +126,13 @@ const article: Article = {
         "- [Exosomes vs PRP (2026): Regenerative Efficacy, Growth Factors & Safety Guide](/articles/exosomes-vs-prp-skin-rejuvenation-hair-loss)\n- [Laser Hair Removal Burns & Hyperpigmentation: Triage (2026)](/articles/laser-hair-removal-burns-hyperpigmentation-treatment)\n- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)",
       ],
     },
+    {
+      id: "where-to-read-next",
+      title: "Where to Read Next",
+      paragraphs: [
+        `Shedding after childbirth has its own pattern and timing: read [the postpartum hair loss timeline](/articles/postpartum-hair-loss-timeline). If your nails are also peeling or splitting, our guide to [why your nails peel](/articles/why-are-my-nails-peeling) explains why iron, thyroid and protein checks overlap. For everyday scalp care, see [oily scalp and dry ends](/articles/oily-scalp-dry-ends).`
+      ]
+    }
   ],
   clinicalWarning: "Never rely on over-the-counter 'hair, skin, and nails' gummy supplements containing random low-dose vitamins to treat widening scalp parts. FPHL is a progressive, irreversible genetic miniaturisation disorder. Delaying evidence-based medical therapy (minoxidil and anti-androgens) while waiting for cosmetic vitamins to work leads to permanent loss of follicular stem cells and irreversible dermal fibrosis.",
   keyTakeaways: [

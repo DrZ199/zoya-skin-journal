@@ -17,7 +17,7 @@ export const article: Article = {
   imageAlt: "Minimalist soothing lotion bottle beside cool glass illustrating why is my face red and blotchy",
   imageWidth: 1376,
   imageHeight: 768,
-  readMinutes: 9,
+  readMinutes: 8,
   date: "December 28, 2026",
   reviewedDate: "December 28, 2026",
   primaryKeyword: "why is my face red and blotchy",
@@ -131,6 +131,12 @@ Bring those notes plus two clear daylight photos to your doctor—it cuts guessw
 - **Myth:** Ice pressed bare onto hot cheeks cures flushing. **Fact:** Always wrap ice in a soft cloth; bare ice can frost-burn fragile capillaries.
 - **Myth:** Natural herbal masks are automatically gentle on blotchy skin. **Fact:** Raw citrus, turmeric, and essential oils often sting damaged skin barriers sharply.
 - **Myth:** Borrowing a family steroid tube fixes blotches safely. **Fact:** Unmonitored facial steroids thin skin and cause worse rebound redness later.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `Narrowed redness down to a specific spot? Start with [why your nose is always red](/articles/why-is-my-nose-always-red). If you flush with heat, weather or stress, our guide to [rosacea and cold-weather flushing](/articles/rosacea-cold-weather-windburn-flushing-guide) is a good read.
+
+Trying to rebuild a sore, reactive face? Compare [how to repair a damaged skin barrier](/articles/damaged-skin-barrier-repair-protocol) with [barrier damage versus perioral dermatitis](/articles/damaged-skin-barrier-vs-perioral-dermatitis-triage) when there are bumps around the mouth or nose.`
     }
   ],
   faqs: [
@@ -153,6 +159,14 @@ Bring those notes plus two clear daylight photos to your doctor—it cuts guessw
     {
       question: "Does blotchy redness mean my skin barrier is damaged?",
       answer: "Often yes—especially if it comes with dryness, tightness, flaking, and stinging when applying plain cream. Pausing all acids and retinoids for 10 to 14 days allows your outer barrier to rebuild."
+    },
+    {
+      question: "Why is my face red only in the morning or after washing?",
+      answer: "Hot water, friction and an overnight bar-pressed against a pillow can all produce temporary blotchiness. Wash with lukewarm water, pat dry with a soft towel, and wait a few minutes before judging anything. If it fades within an hour and you feel fine, it is usually harmless."
+    },
+    {
+      question: "Can a barrier-friendly routine still cause blotchiness?",
+      answer: "Yes, if too many products go on in one sitting. Even gentle options can irritate if you apply acid, retinoid, vitamin C and a rich cream together. Strip back to cleanser, moisturiser and sunscreen for a week, then add one product at a time so the cause becomes obvious."
     }
   ],
   references: [
@@ -169,14 +183,22 @@ Bring those notes plus two clear daylight photos to your doctor—it cuts guessw
       url: "https://www.nhs.uk/conditions/rashes-babies-and-children/"
     },
     {
-      title: "Facial erythema and flushing",
+      title: "Flushing",
       journal: "DermNet NZ",
-      year: "2023"
+      year: "2024",
+      url: "https://dermnetnz.org/topics/flushing"
     },
     {
-      title: "Topical steroid withdrawal and safe facial care",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Steroid rosacea",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/steroid-rosacea"
+    },
+    {
+      title: "Clinical and in vitro evaluation of new anti-redness cosmetic products in subjects with winter xerosis and sensitive skin",
+      journal: "Int J Cosmet Sci",
+      year: "2019",
+      url: "https://pubmed.ncbi.nlm.nih.gov/31309600/"
     }
   ]
 };

@@ -126,6 +126,12 @@ For safe guidance restarting retinoids or healing a stubborn peel burn, Dr. Zoya
 - **Myth:** Pulling loose skin gently speeds healing. **Fact:** Even light tugging rips living cells underneath and invites dark spots on melanin-rich skin.
 - **Myth:** Applying aloe gel straight from a scented jar fixes peeling overnight. **Fact:** Many dyed store gels contain drying alcohol; plain ceramide cream and cool water soothe much better.
 - **Myth:** You can skip sunscreen while staying home healing. **Fact:** Daylight through sunny windows still darkens fragile new skin underneath peeling patches.`
+    },
+    {
+      heading: "Where to Read Next",
+      content: `If the peeling is small, dry and flaky rather than sheet-like, our guide to [flaky skin on the face](/articles/flaky-skin-on-face) is the closer match. Peeling that followed a clinic peel or a laser session needs a different eye: read [hypopigmentation after a chemical peel](/articles/hypopigmentation-after-chemical-peel-causes-reversal).
+
+For the barrier basics, start with [repairing a damaged skin barrier](/articles/damaged-skin-barrier-repair-protocol). If the peeling began after restarting a retinoid in cold weather, see [tretinoin in winter](/articles/tretinoin-in-winter-preventing-peeling-burn) and [the 3:1:1 lipid ratio](/articles/skin-barrier-repair-ingredients-lipid-ratio-guide).`
     }
   ],
   faqs: [
@@ -148,6 +154,14 @@ For safe guidance restarting retinoids or healing a stubborn peel burn, Dr. Zoya
     {
       question: "When is peeling skin a sign of something serious?",
       answer: "See a doctor urgently if peeling comes with blisters, fever, chills, painful eye redness, sores inside your mouth or nose, or spreading yellow crust and intense pain."
+    },
+    {
+      question: "Should I stop using my acid or retinoid completely, or just cut back?",
+      answer: "Stop until the skin is smooth, calm and no longer stinging, which usually takes one to two weeks. Then restart at half your previous frequency, once or twice a week, buffered with moisturiser. If peeling returns with the first few uses, ask a clinician whether the strength or the product itself is the problem."
+    },
+    {
+      question: "Is honey or aloe vera helpful on peeling skin?",
+      answer: "They can feel cooling, but they are not reliable barrier treatments. Plain petroleum jelly, a fragrance-free ointment or a ceramide cream protects the surface far better. Skip any home remedy that stings, contains citrus, or is applied to broken or weeping skin."
     }
   ],
   references: [
@@ -170,9 +184,16 @@ For safe guidance restarting retinoids or healing a stubborn peel burn, Dr. Zoya
       url: "https://dermnetnz.org/topics/topical-retinoids"
     },
     {
-      title: "Safe post-peel recovery",
-      journal: "British Association of Dermatologists (BAD)",
-      year: "2023"
+      title: "Chemical peels (face peels)",
+      journal: "DermNet NZ",
+      year: "2024",
+      url: "https://dermnetnz.org/topics/chemical-peels"
+    },
+    {
+      title: "All‑trans retinoic acid alters the expression of the tight junction proteins Claudin‑1 and ‑4 and epidermal barrier function‑associated genes in the epidermis",
+      journal: "Int J Mol Med",
+      year: "2019",
+      url: "https://pubmed.ncbi.nlm.nih.gov/30816426/"
     }
   ]
 };
