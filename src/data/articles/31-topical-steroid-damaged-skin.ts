@@ -9,7 +9,7 @@ const article: Article = {
   slug: "topical-steroid-damaged-skin-recovery-protocol",
   title: "Topical Steroid Damaged Skin: Healing Epidermal Atrophy and Rebound PIH (2026)",
   seoTitle: "Topical Steroid Damaged Skin: Atrophy & Recovery | Dr. Zoya",
-  excerpt: "A compassionate physician protocol for recovering from topical corticosteroid misuse, OTC whitening cream damage, and steroid-induced rosacea. Understand epidermal thinning, telangiectasia, and safe barrier restoration.",
+  excerpt: "A compassionate physician protocol for recovering from topical corticosteroid misuse, OTC whitening cream damage, and steroid-induced rosacea.",
   topic: "Steroid Barrier Damage",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/IMG_6298.jpeg",

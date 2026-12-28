@@ -8,8 +8,8 @@ const article: Article = {
   authorCredentials: credentials,
   slug: "dermal-filler-complications-vascular-occlusion-triage",
   title: "Dermal Filler Complications (2026) — Vascular Occlusion Triage, High-Risk Danger Zones & Emergency Protocol",
-  seoTitle: "Vascular Occlusion Filler Guide: Symptoms, Danger Zones & Triage (2026)",
-  excerpt: "An essential patient and clinical safety guide on dermal filler vascular compromise. Identify early signs of ischemia, high-risk arterial zones, capillary refill testing, and the DeLorenzi high-dose hyaluronidase reversal protocol.",
+  seoTitle: "Vascular Occlusion After Filler: Triage Guide (2026)",
+  excerpt: "An essential patient and clinical safety guide on dermal filler vascular compromise. Identify early signs of ischemia, high-risk arterial zones, capillary…",
   topic: "Safety, Complications & Reversal",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6304.jpeg",
@@ -20,7 +20,7 @@ const article: Article = {
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
   primaryKeyword: "vascular occlusion filler triage",
-  directAnswer: "A vascular occlusion (VO) occurs when dermal filler is accidentally injected into an artery (intra-arterial embolization) or compresses it externally, halting blood supply to downstream cutaneous tissue. Classic symptoms include immediate or delayed pale blanching, disproportionate severe throbbing pain, delayed capillary refill time (>2 to 3 seconds), and a purplish reticulated pattern (livedo reticularis). Immediate intervention with high-dose pulsed hyaluronidase (1,500+ IU) is critical to prevent permanent skin necrosis or vision loss.",
+  directAnswer: "Vascular occlusion happens when filler enters an artery or compresses it, cutting blood supply to downstream skin. Signs include immediate or delayed blanching, severe disproportionate pain, capillary refill over 2–3 seconds, and a purple net-like (livedo reticularis) pattern. High-dose pulsed hyaluronidase, 1,500+ IU, is an emergency to prevent necrosis or vision loss.",
   decisionRows: [
     {
       concern: "Immediate blanching of skin during injection accompanied by severe, out-of-proportion sharp pain",
@@ -100,6 +100,14 @@ const article: Article = {
     ]
   },
 {"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Profhilo vs dermal fillers](/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide) · [Radiesse vs Sculptra](/articles/radiesse-vs-sculptra-biostimulator-collagen-guide)"]}
+,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Chin Filler Migration (2026): Mentalis Muscle Displacement & Dissolving Guide](/articles/chin-filler-migration-mentalis-displacement-dissolving)\n- [Lip Filler Migration: Causes, 'Filler Moustache' & Physician Dissolving Protocol (2026)](/articles/lip-filler-migration-causes-dissolving-guide)",
+      ],
+    },
 ],
   faqs: [
     {
@@ -120,10 +128,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. DeLorenzi, C. (2014). 'Complications of Injectable Fillers, Part 2: Vascular Complications.' Aesthetic Surgery Journal, 34(4), 584–600.",
-    "2. DeLorenzi, C. (2017). 'New High Dose Pulsed Hyaluronidase Protocol for Hyaluronic Acid Filler Vascular Adverse Events.' Aesthetic Surgery Journal, 37(7), 814–825.",
-    "3. Beleznay, K., Carruthers, J. D., Humphrey, S., & Jones, D. (2015). 'Avoiding and Treating Blindness from Periocular Injectable Fillers: A Systematic Review of the World Literature.' Dermatologic Surgery, 41(10), 1097–1117.",
-    "4. King, M., Convery, C., & Davies, E. (2018). 'This Month's Guideline: The Use of Hyaluronidase in Aesthetic Practice (ACE Group Guidelines).' Journal of Clinical and Aesthetic Dermatology, 11(6), E61–E68."
+    "1. DeLorenzi, C. (2014). 'Complications of Injectable Fillers, Part 2: Vascular Complications.' Aesthetic Surgery Journal, 34(4), 584–600 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20DeLorenzi%2C%20C.%20(2014).%20Complications%20of%20Injectable%20Fillers%2C%20Part%202%3A%20Vascular%20Complications.%20Aesthetic%20Surgery%20Journal%2C%2034(4)%2C%20584%E2%80%93600.",
+    "2. DeLorenzi, C. (2017). 'New High Dose Pulsed Hyaluronidase Protocol for Hyaluronic Acid Filler Vascular Adverse Events.' Aesthetic Surgery Journal, 37(7), 814–825 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20DeLorenzi%2C%20C.%20(2017).%20New%20High%20Dose%20Pulsed%20Hyaluronidase%20Protocol%20for%20Hyaluronic%20Acid%20Filler%20Vascular%20Adverse%20Events.%20Aesthetic%20Surgery%20Journal%2C%2037(7)%2C%20814%E2%80%93825.",
+    "3. Beleznay, K., Carruthers, J. D., Humphrey, S., & Jones, D. (2015). 'Avoiding and Treating Blindness from Periocular Injectable Fillers: A Systematic Review of the World Literature.' Dermatologic Surgery, 41(10), 1097–1117 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Beleznay%2C%20K.%2C%20Carruthers%2C%20J.%20D.%2C%20Humphrey%2C%20S.%2C%20%26%20Jones%2C%20D.%20(2015).%20Avoiding%20and%20Treating%20Blindness%20from%20Periocular%20Injectable%20Fillers%3A%20A%20Systematic%20Review%20of%20the%20World%20Literature.%20Dermatologic%20Surg",
+    "4. King, M., Convery, C., & Davies, E. (2018). 'This Month's Guideline: The Use of Hyaluronidase in Aesthetic Practice (ACE Group Guidelines).' Journal of Clinical and Aesthetic Dermatology, 11(6), E61–E68 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20King%2C%20M.%2C%20Convery%2C%20C.%2C%20%26%20Davies%2C%20E.%20(2018).%20This%20Months%20Guideline%3A%20The%20Use%20of%20Hyaluronidase%20in%20Aesthetic%20Practice%20(ACE%20Group%20Guidelines).%20Journal%20of%20Clinical%20and%20Aesthetic%20Dermatology%2C%2011(6)%2C%20E61%E2%80%93E"
   ]
 };
 

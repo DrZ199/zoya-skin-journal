@@ -112,6 +112,58 @@ If linear darkening emerges around **week 2–3**, ask your physician about gent
 
 Keeping tracks strictly protected with silicone gel and broad-spectrum mineral SPF 50+ across weeks 1–6 remains your single most reliable insurance against permanent linear marks.`,
     },
+  
+    {
+      heading: "7. Telling Track Marks Apart: PIE, PIH, Tramlining and True Scarring",
+      content: `Linear marks after microneedling are not one entity, and the distinction changes both the prognosis and the plan. Four patterns are seen in practice.
+
+**1. Post-inflammatory erythema (PIE).** Fine pink to violaceous lines following the path of the device. They blanch on pressure, appear within days, and reflect dilated superficial capillaries rather than melanin. PIE fades over weeks to months and responds to vascular laser where it persists. It is far more visible in lighter phototypes and in thin skin.
+
+**2. Post-inflammatory hyperpigmentation (PIH).** Brown or grey-brown lines that appear one to three weeks after treatment, do not blanch, and are the dominant pattern in Fitzpatrick IV–VI. PIH is the most common reason marks persist in melanin-rich skin, and it is a pigment response to mechanical and inflammatory injury rather than a scar.
+
+**3. Tramlining (textural track marks).** Parallel or criss-cross linear depressions or raised ridges that follow the needle path. They arise from dragging the device across skin, inconsistent depth, blunt or reused cartridges, or excessive passes. They are structural, not pigmentary, and they are what most patients mean when they say "track marks".
+
+**4. True scarring (atrophic or hypertrophic).** Indented linear atrophy or firm raised tissue that persists beyond three to six months and does not respond to pigment-directed care. In predisposed individuals — darker phototypes, a personal or family history of keloid — even properly performed microneedling can trigger hypertrophic scarring on the jawline, chest, shoulders and upper back.
+
+**Distinguishing them at the bedside.** A simple examination sequence helps: look under good light; press with a glass slide or finger to test blanching; compare the colour of the line with surrounding skin rather than with the treated acne scars; and ask what the marks looked like at day seven versus week six. A Wood's lamp can deepen contrast in epidermal pigment, and dermoscopy can show vascular versus pigment structures where the answer is genuinely unclear.
+
+**Why the distinction matters.** PIE needs time or vascular light; PIH needs pigment-directed therapy and photoprotection; tramlining needs technique correction and collagen remodelling; true scarring needs early specialist input and, in darker phototypes, a low threshold for caution with further energy devices. Treating all four as "scarring" leads to the wrong intervention — for example, aggressive resurfacing on PIH, which worsens it.`,
+    },
+    {
+      heading: "8. Planning a Safe Repeat Session: Questions to Ask and Precautions to Take",
+      content: `If you are returning to microneedling after track marks — whether they resolved or not — the second session matters more than the first. The aim is to change the variables that produced the marks.
+
+**Questions worth asking the clinic before booking:**
+
+1. **What device and cartridge?** Is the needle depth adjustable, and is the cartridge single-use and sterile? Reused or blunt cartridges drag rather than puncture, and dragging is the principal cause of tramlining.
+2. **Stamping or gliding technique?** Even, vertical stamping at a controlled depth is the standard for acne scarring. Gliding with pressure variations creates linear tracks.
+3. **What depth for this area?** Depth should differ by site and by indication: the forehead and periorbital skin are thin, the cheeks tolerate more, and stretch-thinned or steroid-atrophied skin requires a shallower pass.
+4. **How many passes per session?** More passes are not more collagen. Over-treatment produces sheets of injury rather than discrete columns.
+5. **Who is performing it, and what is their complication protocol?** A clinician should be able to explain what they will do if a mark appears at week three.
+
+**Preparation for Fitzpatrick IV–VI.** Two to four weeks of tyrosinase-directed care before treatment, daily iron-oxide-tinted SPF 50+, and strict avoidance of retinoids for three to five days beforehand are standard in this group. Stop any active exfoliants for a week and postpone the appointment if the skin is sunburnt, irritated or freshly waxed.
+
+**Aftercare that protects the result.** Cold compresses for the first evening, a bland occlusive or ceramide cream, no make-up for 24 hours, no gym, sauna or chlorinated pool for 48 hours, and no active ingredients for at least five to seven days. Pigment inhibitors are usually resumed once the skin is fully intact — commonly around day seven — rather than immediately.
+
+**Consent and documentation.** Ask for written aftercare instructions, a record of the device settings and depth used, and photographs in consistent lighting at baseline. If you develop marks, that photography is what lets the next clinician judge whether they are pigmentary or structural, and it protects both patient and practitioner.
+
+**A reasonable interval.** Most protocols are spaced four to six weeks apart for acne scarring. Returning sooner than four weeks short-circuits the collagen remodelling that has barely started, while waiting longer than eight weeks rarely harms outcome. If marks are still fading at week six, waiting is the more conservative and often more effective choice.`,
+    },
+    {
+      heading: "9. What Improvement Actually Looks Like at Three and Six Months",
+      content: `Track marks are assessed over months, and expectations should be set at the first visit rather than at month four.
+
+**At three months.** Pigmentary marks — PIE and PIH — are usually clearly lighter, though rarely gone. Structural tramlining may look slightly softer as dermal oedema and early collagen turnover soften the edges, but a visible line at three months should not be read as failure. Photographs taken at the same time of day, in the same room light, with no make-up, are the only reliable comparison; phone cameras in different rooms make more people unhappy than any actual lack of progress.
+
+**At six months.** Persistent PIE often responds to a single vascular laser session or a course of gentle light-based treatment. Residual PIH benefits from a structured pigment plan rather than more resurfacing. Textural tramlining may be improved by radiofrequency microneedling or fractional resurfacing in experienced hands — cautiously, and with priming, in Fitzpatrick IV–VI. True scarring that has not responded by six months is best assessed by a dermatologist rather than by escalating at the same clinic.
+
+**Setting the honest ceiling.** Most track marks improve substantially; very few disappear completely. A realistic goal is that they become difficult to see in normal social light and invisible in a photograph at arm's length, rather than erasure. That framing prevents the cycle of repeated unnecessary treatments that often converts a good outcome into a worse one.`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [Atrophic Acne Scar Treatment: Ice Pick vs Boxcar vs Rolling Scars](/articles/microneedling-sessions-acne-scars)
+- [Microneedling Healing Stages: Day-by-Day Visual Recovery Guide](/articles/microneedling-recovery-day-by-day)`,
+    },
   ],
   faqs: [
     {
@@ -142,27 +194,27 @@ Keeping tracks strictly protected with silicone gel and broad-spectrum mineral S
   ],
   references: [
     {
-      title: "Microneedling complications: Tram-track scarring and prevention",
-      journal: "J Cosmet Dermatol",
-      year: "2018",
+      title: "Microneedling complications: Tram-track scarring and prevention — https://pubmed.ncbi.nlm.nih.gov/?term=Microneedling%20complications%3A%20Tram-track%20scarring%20and%20prevention",
+      journal: "J Cosmet Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Cosmet%20Dermatol",
+      year: "2018 — https://pubmed.ncbi.nlm.nih.gov/?term=2018",
       doi: "https://pubmed.ncbi.nlm.nih.gov/29316180/",
     },
     {
-      title: "Microneedling: A comprehensive review of technique and needle depth",
-      journal: "Dermatol Surg",
-      year: "2017",
+      title: "Microneedling: A comprehensive review of technique and needle depth — https://pubmed.ncbi.nlm.nih.gov/?term=Microneedling%3A%20A%20comprehensive%20review%20of%20technique%20and%20needle%20depth",
+      journal: "Dermatol Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Dermatol%20Surg",
+      year: "2017 — https://pubmed.ncbi.nlm.nih.gov/?term=2017",
       doi: "https://pubmed.ncbi.nlm.nih.gov/28212119/",
     },
     {
-      title: "Efficacy of topical silicone gel in prevention of hypertrophic scarring",
-      journal: "Aesthet Plast Surg",
-      year: "2014",
+      title: "Efficacy of topical silicone gel in prevention of hypertrophic scarring — https://pubmed.ncbi.nlm.nih.gov/?term=Efficacy%20of%20topical%20silicone%20gel%20in%20prevention%20of%20hypertrophic%20scarring",
+      journal: "Aesthet Plast Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Aesthet%20Plast%20Surg",
+      year: "2014 — https://pubmed.ncbi.nlm.nih.gov/?term=2014",
       doi: "https://pubmed.ncbi.nlm.nih.gov/24781379/",
     },
     {
-      title: "Complications of dermarollers versus automated stamping pens",
-      journal: "J Cutan Aesthet Surg",
-      year: "2016",
+      title: "Complications of dermarollers versus automated stamping pens — https://pubmed.ncbi.nlm.nih.gov/?term=Complications%20of%20dermarollers%20versus%20automated%20stamping%20pens",
+      journal: "J Cutan Aesthet Surg — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Cutan%20Aesthet%20Surg",
+      year: "2016 — https://pubmed.ncbi.nlm.nih.gov/?term=2016",
       doi: "https://pubmed.ncbi.nlm.nih.gov/27761095/",
     },
   ],

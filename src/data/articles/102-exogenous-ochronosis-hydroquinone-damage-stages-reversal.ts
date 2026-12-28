@@ -10,7 +10,7 @@ const article: Article = {
   slug: "exogenous-ochronosis-hydroquinone-damage-stages-reversal",
   title: "Exogenous Ochronosis from Hydroquinone: Stages, Bleaching Cream Damage & Medical Reversal (2026)",
   seoTitle: "Exogenous Ochronosis: Signs, Hydroquinone Damage & Treatment",
-  excerpt: "A dermatologist's authoritative guide to exogenous ochronosis—the paradoxical, irreversible skin darkening caused by prolonged, unsupervised hydroquinone and bleaching cream use. Discover histopathology, clinical staging, dermoscopy signs, and physician laser protocols.",
+  excerpt: "A dermatologist's authoritative guide to exogenous ochronosis—the paradoxical, irreversible skin darkening caused by prolonged, unsupervised hydroquinone…",
   topic: "Pigmentary Disorders & Complication Management",
   category: "Melasma, Pigmentation & Body Discolouration",
   image: "/images/journal/102-exogenous-ochronosis-hydroquinone-damage-stages-reversal.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 18, 2026",
   reviewedDate: "December 18, 2026",
   primaryKeyword: "exogenous ochronosis",
-  directAnswer: "Exogenous ochronosis is a severe, paradoxical dermatological condition characterized by progressive blue-black or sooty hyperpigmentation of the skin, caused by long-term, unsupervised topical use of hydroquinone (or unregulated skin-lightening creams containing mercury or resorcinol). Topically absorbed hydroquinone locally inhibits the enzyme homogentisic acid oxidase in the dermis, causing polymerized homogentisic acid complexes to deposit inside dermal elastic fibres. Treatment requires immediate hydroquinone cessation, strict mineral UV shielding, Q-switched or picosecond 1064 nm Nd:YAG laser therapy, and barrier repair.",
+  directAnswer: "Exogenous ochronosis is a paradoxical blue-black or sooty darkening caused by long-term, unsupervised hydroquinone use or unregulated lightening creams. Hydroquinone inhibits homogentisic acid oxidase in the dermis, so polymerised pigment deposits in elastic fibres. Management requires immediate cessation, strict mineral sun protection, Q-switched or picosecond 1064 nm Nd:YAG laser, and barrier repair.",
   clinicalWarning: "If skin begins darkening, developing sooty grey speckles, or forming a rough, caviar-like texture while using hydroquinone or skin-whitening creams, STOP immediately. Continuing hydroquinone under the mistaken belief that the dark patches are 'stubborn melasma' accelerates dermal elastic fibre destruction and locks in irreversible pigmentation.",
   keyTakeaways: [
     "Exogenous ochronosis is the paradoxical darkening of skin caused by chronic topical hydroquinone use—converting treatable melasma into deep, slate-grey dermal pigment deposits.",
@@ -166,10 +166,10 @@ To understand safer pigment and rebound management, read our guides to [hydroqui
     }
   ],
   references: [
-    "Dogliotti, M., & Leibowitz, M. (1979). Granulomatous Ochronosis: A Unique Pigmentary Anomaly in African Skin. Dermatologica, 158(5), 312–318. PMID: 446736; DOI: 10.1159/000250774.",
-    "Hardwick, N., Van Gelder, L. W., Van der Merwe, C. A., & Botes, M. (1989). Exogenous Ochronosis: An Epidemiological Study. British Journal of Dermatology, 120(2), 229–238. PMID: 2923793; DOI: 10.1111/j.1365-2133.1989.tb07787.x.",
-    "Kramer, K. E., Lopez, A., & Stefanato, C. M. (2014). Exogenous Ochronosis: A Clinical and Histopathological Review. Clinical and Experimental Dermatology, 39(8), 857–864. PMID: 25381845; DOI: 10.1111/ced.12423.",
-    "Ribas, J., Schettini, A. P., & Cavalcante, M. S. (2010). Exogenous Ochronosis: Clinical and Dermoscopic Features. Anais Brasileiros de Dermatologia, 85(5), 698–701. PMID: 21152802."
+    "Dogliotti, M., & Leibowitz, M. (1979). Granulomatous Ochronosis: A Unique Pigmentary Anomaly in African Skin. Dermatologica, 158(5), 312–318. PMID: 446736; DOI: 10.1159/000250774 — https://doi.org/10.1159/000250774",
+    "Hardwick, N., Van Gelder, L. W., Van der Merwe, C. A., & Botes, M. (1989). Exogenous Ochronosis: An Epidemiological Study. British Journal of Dermatology, 120(2), 229–238. PMID: 2923793; DOI: 10.1111/j.1365-2133.1989.tb07787.x — https://doi.org/10.1111/j.1365-2133.1989.tb07787.x",
+    "Kramer, K. E., Lopez, A., & Stefanato, C. M. (2014). Exogenous Ochronosis: A Clinical and Histopathological Review. Clinical and Experimental Dermatology, 39(8), 857–864. PMID: 25381845; DOI: 10.1111/ced.12423 — https://doi.org/10.1111/ced.12423",
+    "Ribas, J., Schettini, A. P., & Cavalcante, M. S. (2010). Exogenous Ochronosis: Clinical and Dermoscopic Features. Anais Brasileiros de Dermatologia, 85(5), 698–701. PMID: 21152802 — https://pubmed.ncbi.nlm.nih.gov/21152802/"
   ]
 };
 

@@ -10,7 +10,7 @@ const article: Article = {
   slug: "skin-purging-vs-breakout-retinoid-acid-timeline",
   title: "Skin Purging vs Breakouts: Retinoid Timeline, Causes & Reversal Guide (2026)",
   seoTitle: "Skin Purging vs Breakouts: Retinoid Timeline, Differences & Fixes",
-  excerpt: "An aesthetic physician's definitive clinical diagnostic guide to distinguishing between retinoid or acid skin purging and an inflammatory barrier breakout. Understand the cellular turnover mechanism, anatomical localization, recovery timelines, and dark skin hyperpigmentation prevention.",
+  excerpt: "An aesthetic physician's definitive clinical diagnostic guide to distinguishing between retinoid or acid skin purging and an inflammatory barrier breakout.",
   topic: "Prescription Actives & Cellular Turnover",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/108-skin-purging-vs-breakout-retinoid-acid-timeline.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 20, 2026",
   reviewedDate: "December 20, 2026",
   primaryKeyword: "skin purging vs breakout",
-  directAnswer: "Skin purging is an accelerated cellular turnover reaction triggered exclusively by active exfoliants (such as prescription retinoids, salicylic acid, glycolic acid, or azelaic acid) that rapidly brings pre-existing microscopic subclinical comedones (microcomedones) to the skin's surface. Unlike a true breakout or allergic reaction—which represents de novo follicle irritation or pore occlusion caused by comedogenic oils or barrier failure—a true purge occurs strictly in areas where you habitually break out, resolves within 4 to 6 weeks (one full epidermal cycle), and does not cause diffuse allergic burning or eczema-like flaking.",
+  directAnswer: "Skin purging is an accelerated cell-turnover reaction triggered only by active exfoliants such as retinoids, salicylic or glycolic acid, bringing pre-existing microcomedones to the surface. Unlike a true breakout from pore clogging or irritation, a purge stays in your usual breakout zones, settles within 4–6 weeks, and does not cause diffuse burning or eczema-like flaking.",
   clinicalWarning: "Hydrating serums, moisturizers, barrier balms, and face oils do not increase cellular mitosis and therefore cannot biologically cause 'purging'. If a hydrating or barrier product produces papules, pustules, or diffuse micro-bumps, it is an irritant flare, contact allergy, or follicular occlusion (comedogenesis)—not a purge. Discontinue the offending product immediately.",
   keyTakeaways: [
     "Biological purging only occurs with ingredients that accelerate epidermal desquamation: prescription retinoids (tretinoin, tazarotene, adapalene), chemical peels, AHAs, BHAs, and high-potency L-ascorbic acid.",
@@ -134,10 +134,10 @@ For related active and barrier guidance, read our guides to [retinal vs retinol]
     }
   ],
   references: [
-    "Callender, V. D., Baldwin, H., Cook-Bolden, F. E., et al. (2022). Effects of Topical Retinoids on Acne and Post-inflammatory Hyperpigmentation in Patients with Skin of Color. The Journal of Clinical and Aesthetic Dermatology, 15(7), 41–48. PMID: 35911021; PMCID: PMC9304911.",
-    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585142; DOI: 10.1007/s13555-017-0185-2.",
-    "Tan, J., Bissonnette, R., Laroche, B., et al. (2019). Clinical Efficacy and Safety of Tretinoin in Acne Vulgaris: A Systematic Review. Journal of Cutaneous Medicine and Surgery, 23(4), 395–404. PMID: 30971146; DOI: 10.1177/1203475419842416.",
-    "Zaenglein, A. L., Pathy, A. L., Schlosser, B. J., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973.e33. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029."
+    "Callender, V. D., Baldwin, H., Cook-Bolden, F. E., et al. (2022). Effects of Topical Retinoids on Acne and Post-inflammatory Hyperpigmentation in Patients with Skin of Color. The Journal of Clinical and Aesthetic Dermatology, 15(7), 41–48. PMID: 35911021; PMCID: PMC9304911 — https://pubmed.ncbi.nlm.nih.gov/35911021/",
+    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585142; DOI: 10.1007/s13555-017-0185-2 — https://doi.org/10.1007/s13555-017-0185-2",
+    "Tan, J., Bissonnette, R., Laroche, B., et al. (2019). Clinical Efficacy and Safety of Tretinoin in Acne Vulgaris: A Systematic Review. Journal of Cutaneous Medicine and Surgery, 23(4), 395–404. PMID: 30971146; DOI: 10.1177/1203475419842416 — https://doi.org/10.1177/1203475419842416",
+    "Zaenglein, A. L., Pathy, A. L., Schlosser, B. J., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973.e33. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029 — https://doi.org/10.1016/j.jaad.2015.12.029"
   ]
 };
 

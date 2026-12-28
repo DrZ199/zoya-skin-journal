@@ -125,6 +125,30 @@ If you are researching recovery expectations around needle-based energy devices 
 
 To combine winter lasers harmoniously with gentle in-clinic priming, explore our [medical facials and peels treatments](/treatments/medical-facials-peels) or [book an online consultation](/consultation) to design your personalised November–February treatment calendar.`,
     },
+    {
+      heading: "6. Building a Winter Treatment Calendar Around Holidays, Travel and Skincare Changes",
+      content: `Winter is the best window for resurfacing, but it is also the season of weddings, festive holidays, long-haul travel and heating-filled rooms. Planning around those realities prevents most of the avoidable complications.
+
+**Two rules that organise everything.** First, no resurfacing in the two weeks before a major event — healing is not negotiable, and the peak of erythema and flaking rarely respects a diary. Second, no direct sun holiday within six weeks after a resurfacing session. A December trip to a warm destination after a November CO2 session is a recipe for post-inflammatory hyperpigmentation, particularly in Fitzpatrick IV–VI.
+
+**A workable calendar for a three-session course**
+
+| Month | What happens | Why it fits |
+| :--- | :--- | :--- |
+| Late October | Assessment, priming (tyrosinase inhibitor, SPF 50+), baseline photographs | Clears residual summer tan before the first session |
+| November | Session 1, then two weeks of barrier-only care | Low UV index, comfortable indoor recovery |
+| Mid-December | Session 2 (if the calendar allows) | Enough interval since session 1, avoid the festive week itself |
+| February | Session 3, and a review at four weeks | Cool, low-humidity months, most indoor time |
+| March onward | Maintenance: photoprotection, retinoid, pigment care | UV rising; no resurfacing until the following autumn |
+
+**Around travel.** Flying the week after a resurfacing treatment is permissible once re-epithelialisation is complete, typically from day seven for fractional work, but cabin air is desiccating: plan for frequent bland emollient and a mineral stick sunscreen. Avoid planning surgery, vaccination or dental work in the same fortnight, since the combination of two inflammatory events is harder to interpret if something goes wrong.
+
+**Around the indoor environment.** Central heating drops relative humidity well below 40%, which is precisely when the freshly treated barrier struggles. A humidifier in the room where you sleep, frequent thin coats of barrier balm and avoidance of long hot showers make a measurable difference in the first ten days. For patients also managing winter barrier issues, it is worth reviewing the [winter skin barrier guidance](/articles/skin-barrier-repair-ingredients-lipid-ratio-guide) before booking.
+
+**Around your existing routine.** Stop retinoids, AHAs and BHAs for the interval your clinician specifies — usually three to seven days before and ten to fourteen afterwards — and do not restart simply because the flaking has stopped if the skin still stings. Use daily mineral SPF 50+ with iron oxides throughout, not just on sunny days.
+
+**One sensible sequence for readers of this journal.** If you are considering both a vascular or pigment laser and resurfacing, ask your clinician to plan the order rather than to combine them: for example, a pulsed dye session for erythema first, then review at four to six weeks; resurfacing afterwards if scars or texture remain. The recovery timelines differ enough that mixing them the same week makes both harder to judge.`,
+    },
   ],
   faqs: [
     {
@@ -154,10 +178,10 @@ To combine winter lasers harmoniously with gentle in-clinic priming, explore our
     },
   ],
   references: [
-    "Anderson RR, Parrish JA. (1983). Selective photothermolysis: Precise microsurgery by selective absorption of pulsed radiation. Science. PMID: 6836297 | DOI: 10.1126/science.6836297.",
-    "Preissig J, Hamilton K, Markus R. (2012). Current laser resurfacing technologies: A review that delves beneath the surface. Seminars in Plastic Surgery. PMCID: PMC2884835.",
-    "Alexis AF. (2013). Lasers and light-based therapies in ethnic skin: Treatment options and recommendations for Fitzpatrick skin types V and VI. British Journal of Dermatology. PMID: 24102344 | DOI: 10.1111/bjd.12526.",
-    "Grimes PE, Callender VD. (2006). Tazarotene cream for postinflammatory hyperpigmentation and acne vulgaris in darker skin: A double-blind, randomized, vehicle-controlled study. Cutis. PMID: 16566290."
+    "Anderson RR, Parrish JA. (1983). Selective photothermolysis: Precise microsurgery by selective absorption of pulsed radiation. Science. PMID: 6836297 | DOI: 10.1126/science.6836297 — https://doi.org/10.1126/science.6836297",
+    "Preissig J, Hamilton K, Markus R. (2012). Current laser resurfacing technologies: A review that delves beneath the surface. Seminars in Plastic Surgery. PMCID: PMC2884835 — https://pubmed.ncbi.nlm.nih.gov/?term=Preissig%20J%2C%20Hamilton%20K%2C%20Markus%20R.%20(2012).%20Current%20laser%20resurfacing%20technologies%3A%20A%20review%20that%20delves%20beneath%20the%20surface.%20Seminars%20in%20Plastic%20Surgery.%20PMCID%3A%20PMC2884835.",
+    "Alexis AF. (2013). Lasers and light-based therapies in ethnic skin: Treatment options and recommendations for Fitzpatrick skin types V and VI. British Journal of Dermatology. PMID: 24102344 | DOI: 10.1111/bjd.12526 — https://doi.org/10.1111/bjd.12526",
+    "Grimes PE, Callender VD. (2006). Tazarotene cream for postinflammatory hyperpigmentation and acne vulgaris in darker skin: A double-blind, randomized, vehicle-controlled study. Cutis. PMID: 16566290 — https://pubmed.ncbi.nlm.nih.gov/16566290/"
   ],
 };
 

@@ -157,10 +157,10 @@ In **Fitzpatrick phototypes IV–VI**, focus doubly on **texture first, pigment 
     },
   ],
   references: [
-    "Dampa E, et al. (2025). The effectiveness of topical keratolytics (alpha hydroxy acids/beta hydroxy acids/urea) in treating keratosis pilaris: A review of the literature. Cureus / PMC. PMCID: PMC12860576.",
-    "Kootiratrakarn T, Kampirapap K, Chunhasewee C. (2015). Epidermal permeability barrier in the treatment of keratosis pilaris. Dermatology Research and Practice. PMID: 25838820 | PMCID: PMC4354723.",
-    "Tian Y, Li XX, Zhang JJ, et al. (2021). Clinical outcomes and 5-year follow-up results of keratosis pilaris treated by a high concentration of glycolic acid. World Journal of Clinical Cases. PMID: 34222434 | DOI: 10.12998/wjcc.v9.i18.4681.",
-    "Wang JF, Orlow SJ. (2018). Keratosis pilaris and its subtypes: Associations, new molecular and pharmacologic etiologies, and therapeutic options. American Journal of Clinical Dermatology. PMID: 29971705 | DOI: 10.1007/s40257-018-0368-3."
+    "Dampa E, et al. (2025). The effectiveness of topical keratolytics (alpha hydroxy acids/beta hydroxy acids/urea) in treating keratosis pilaris: A review of the literature. Cureus / PMC. PMCID: PMC12860576 — https://pubmed.ncbi.nlm.nih.gov/?term=Dampa%20E%2C%20et%20al.%20(2025).%20The%20effectiveness%20of%20topical%20keratolytics%20(alpha%20hydroxy%20acids%2Fbeta%20hydroxy%20acids%2Furea)%20in%20treating%20keratosis%20pilaris%3A%20A%20review%20of%20the%20literature.%20Cureus%20%2F%20PMC.%20PMCID%3A%20PMC12860",
+    "Kootiratrakarn T, Kampirapap K, Chunhasewee C. (2015). Epidermal permeability barrier in the treatment of keratosis pilaris. Dermatology Research and Practice. PMID: 25838820 | PMCID: PMC4354723 — https://pubmed.ncbi.nlm.nih.gov/25838820/",
+    "Tian Y, Li XX, Zhang JJ, et al. (2021). Clinical outcomes and 5-year follow-up results of keratosis pilaris treated by a high concentration of glycolic acid. World Journal of Clinical Cases. PMID: 34222434 | DOI: 10.12998/wjcc.v9.i18.4681 — https://doi.org/10.12998/wjcc.v9.i18.4681",
+    "Wang JF, Orlow SJ. (2018). Keratosis pilaris and its subtypes: Associations, new molecular and pharmacologic etiologies, and therapeutic options. American Journal of Clinical Dermatology. PMID: 29971705 | DOI: 10.1007/s40257-018-0368-3 — https://doi.org/10.1007/s40257-018-0368-3"
   ],
 };
 

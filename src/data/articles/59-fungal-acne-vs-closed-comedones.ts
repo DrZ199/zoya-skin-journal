@@ -9,7 +9,7 @@ const article: Article = {
   slug: "fungal-acne-vs-closed-comedones-triage",
   title: "Fungal Acne vs Closed Comedones (2026) — A Physician's Guide to Diagnosing Stubborn Forehead & Jawline Bumps",
   seoTitle: "Fungal Acne vs Closed Comedones: Doctor Diagnosis Guide (2026)",
-  excerpt: "A definitive medical guide to differentiating Malassezia folliculitis from non-inflammatory closed comedones. Learn cellular lipid dependence, the Wood's lamp test, and targeted antifungal versus retinoid protocols.",
+  excerpt: "A definitive medical guide to differentiating Malassezia folliculitis from non-inflammatory closed comedones. Learn cellular lipid dependence, the Wood's…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/59-fungal-acne-vs-closed-comedones.jpeg",
@@ -112,6 +112,14 @@ const article: Article = {
         "Clinical Extractions & Peels: Stubborn, closed whiteheads that resist topical keratolytics can be evacuated by an experienced aesthetic physician using an 18-gauge lancet and a comedone extractor, followed by a superficial 30% salicylic acid or 40% mandelic acid peel. Never attempt manual extraction at home; crushing the follicular wall forces keratin and bacteria into the dermis, transforming a benign closed comedone into an inflammatory, scar-prone nodule."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [PCOS Acne Treatment (2026) — A Physician's Guide to Hormonal Flares, Androgen Receptors & Clinical Nutrition](/articles/pcos-acne-treatment-hormonal-jawline-guide)\n- [Slugging Causing Breakouts or Milia? Physician's Acne-Safe Winter Protocol (2026)](/articles/slugging-breakouts-milia-acne-prone-skin)\n- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)",
+      ],
+    },
   ],
   clinicalWarning: "Never treat suspected fungal acne with oral tetracycline antibiotics (doxycycline, minocycline) or oral steroids. Broad-spectrum antibiotics eradicate commensal Cutibacterium acnes and Staphylococcus epidermidis, removing the biological competition that keeps Malassezia yeast in check, which inevitably triggers an explosive, catastrophic fungal folliculitis outbreak.",
   keyTakeaways: [
@@ -139,10 +147,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Rubenstein, R. M., & Malerich, S. A. (2014). 'Malassezia (Pityrosporum) Folliculitis.' The Journal of Clinical and Aesthetic Dermatology, 7(3), 37-41.",
-    "2. Cohen, P. R., et al. (2020). 'Malassezia (Pityrosporum) folliculitis masquerading as recalcitrant acne vulgaris.' Cureus, 12(4), e7848.",
-    "3. Gaitanis, G., et al. (2012). 'The Malassezia genus in skin and systemic diseases.' Clinical Microbiology Reviews, 25(1), 106-141.",
-    "4. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033."
+    "1. Rubenstein, R. M., & Malerich, S. A. (2014). 'Malassezia (Pityrosporum) Folliculitis.' The Journal of Clinical and Aesthetic Dermatology, 7(3), 37-41 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Rubenstein%2C%20R.%20M.%2C%20%26%20Malerich%2C%20S.%20A.%20(2014).%20Malassezia%20(Pityrosporum)%20Folliculitis.%20The%20Journal%20of%20Clinical%20and%20Aesthetic%20Dermatology%2C%207(3)%2C%2037-41.",
+    "2. Cohen, P. R., et al. (2020). 'Malassezia (Pityrosporum) folliculitis masquerading as recalcitrant acne vulgaris.' Cureus, 12(4), e7848 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Cohen%2C%20P.%20R.%2C%20et%20al.%20(2020).%20Malassezia%20(Pityrosporum)%20folliculitis%20masquerading%20as%20recalcitrant%20acne%20vulgaris.%20Cureus%2C%2012(4)%2C%20e7848.",
+    "3. Gaitanis, G., et al. (2012). 'The Malassezia genus in skin and systemic diseases.' Clinical Microbiology Reviews, 25(1), 106-141 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Gaitanis%2C%20G.%2C%20et%20al.%20(2012).%20The%20Malassezia%20genus%20in%20skin%20and%20systemic%20diseases.%20Clinical%20Microbiology%20Reviews%2C%2025(1)%2C%20106-141.",
+    "4. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Zaenglein%2C%20A.%20L.%2C%20et%20al.%20(2024).%20Guidelines%20of%20care%20for%20the%20management%20of%20acne%20vulgaris.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2090(5)%2C%201006-1033."
   ]
 };
 

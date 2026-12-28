@@ -9,7 +9,7 @@ const article: Article = {
   slug: "under-eye-tyndall-effect-filler-dissolving",
   title: "Under-Eye Tyndall Effect from Filler: Symptoms, Dissolving & Ultrasound Reversal (2026)",
   seoTitle: "Under-Eye Tyndall Effect: Tear Trough Filler Dissolving",
-  excerpt: "An aesthetic physician's clinical protocol for identifying and reversing the Tyndall effect from tear trough hyaluronic acid filler. Master Rayleigh-Tyndall optical physics, ultrasound-guided hyaluronidase micro-titration, and safe revision timelines.",
+  excerpt: "An aesthetic physician's clinical protocol for identifying and reversing the Tyndall effect from tear trough hyaluronic acid filler. Master Rayleigh-Tyndall…",
   topic: "Injectable Complications & Ultrasound Reversal",
   category: "Hyaluronic Acid Reversal & Tear Trough Safety",
   image: "/images/journal/96-under-eye-tyndall-effect-filler-dissolving.jpeg",
@@ -176,6 +176,13 @@ Once a patient has experienced the Tyndall effect, re-injecting hyaluronic acid 
 * **Platelet-Rich Fibrin (PRF):** 100% autologous biostimulator delivering sustained growth factors that promote neocollagenesis and tissue elasticity.
 * **Surgical Lower Blepharoplasty:** If the underlying issue was prominent orbital fat prolapse (true genetic eye bags) rather than volume loss, surgical transconjunctival fat transposition is the definitive, permanent medical solution.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Chin Filler Migration (2026): Mentalis Muscle Displacement & Dissolving Guide](/articles/chin-filler-migration-mentalis-displacement-dissolving)
+- [Lip Filler Migration: Causes, 'Filler Moustache' & Physician Dissolving Protocol (2026)](/articles/lip-filler-migration-causes-dissolving-guide)
+- [Tretinoin Under Eyes: Can You Use It Safely? (Doctor Review on Dry Eyes & Wrinkles)](/articles/tretinoin-under-eyes-wrinkles-dry-eye-safety)`,
+    },
   ],
   faqs: [
     {
@@ -196,10 +203,10 @@ Once a patient has experienced the Tyndall effect, re-injecting hyaluronic acid 
     }
   ],
   references: [
-    "Deli, W., & Lambros, V. (2018). Hyaluronidase for the Treatment of Complications of Hyaluronic Acid Fillers: A Review. Dermatologic Surgery, 44(8), 1089–1097. PMID: 29742602; DOI: 10.1097/DSS.0000000000001552.",
-    "King, M., Convery, C., & Davies, E. (2018). This Month's Guideline: The Use of Hyaluronidase in Aesthetic Practice (ACE Group). Journal of Clinical and Aesthetic Dermatology, 11(6), E61–E68. PMID: 29942426; PMCID: PMC6011868.",
-    "Wortsman, X. (2015). Identification and Complications of Cosmetic Facial Fillers: The Role of Ultrasound. Journal of Ultrasound in Medicine, 34(7), 1163–1172. PMID: 26112618; DOI: 10.7863/ultra.34.7.1163.",
-    "Stephan, P. L., & Kenkel, J. M. (2010). Updates in Tear Trough and Infraorbital Rejuvenation. Aesthetic Surgery Journal, 30(2), 244–249. PMID: 20442100; DOI: 10.1177/1090820X10368565."
+    "Deli, W., & Lambros, V. (2018). Hyaluronidase for the Treatment of Complications of Hyaluronic Acid Fillers: A Review. Dermatologic Surgery, 44(8), 1089–1097. PMID: 29742602; DOI: 10.1097/DSS.0000000000001552 — https://doi.org/10.1097/DSS.0000000000001552",
+    "King, M., Convery, C., & Davies, E. (2018). This Month's Guideline: The Use of Hyaluronidase in Aesthetic Practice (ACE Group). Journal of Clinical and Aesthetic Dermatology, 11(6), E61–E68. PMID: 29942426; PMCID: PMC6011868 — https://pubmed.ncbi.nlm.nih.gov/29942426/",
+    "Wortsman, X. (2015). Identification and Complications of Cosmetic Facial Fillers: The Role of Ultrasound. Journal of Ultrasound in Medicine, 34(7), 1163–1172. PMID: 26112618; DOI: 10.7863/ultra.34.7.1163 — https://doi.org/10.7863/ultra.34.7.1163",
+    "Stephan, P. L., & Kenkel, J. M. (2010). Updates in Tear Trough and Infraorbital Rejuvenation. Aesthetic Surgery Journal, 30(2), 244–249. PMID: 20442100; DOI: 10.1177/1090820X10368565 — https://doi.org/10.1177/1090820X10368565"
   ]
 };
 

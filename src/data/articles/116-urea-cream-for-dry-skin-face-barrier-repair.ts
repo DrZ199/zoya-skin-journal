@@ -175,10 +175,10 @@ Finally, recognise when dryness represents a mimic rather than simple xerosis. P
     },
   ],
   references: [
-    "Grether-Beck S, Felsner I, Brenden H, Kohne Z, Majora M, Marini A, et al. (2012). Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression. Journal of Investigative Dermatology. PMID: 22418868 | DOI: 10.1038/jid.2012.42.",
-    "Celleno L, Tamburi F, Falcone M, et al. (2022). The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp. Clinical, Cosmetic and Investigational Dermatology. PMID: 36387960 | DOI: 10.2147/CCID.S377718.",
-    "Piquero-Casals J, Morgado-Carrasco D, Granger C, Trullàs C, Jesús-Silva A, Krutmann J. (2021). Urea in dermatology: A review of its emollient, moisturizing, keratolytic, skin barrier enhancing and antimicrobial properties. Dermatology and Therapy. DOI: 10.1007/s13555-021-00611-y.",
-    "Pan M, Heinecke G, Bernardo S, Tsui C, Levitt J. (2013). Urea: A comprehensive review of the clinical literature. Dermatology Online Journal. PMID: 24314769."
+    "Grether-Beck S, Felsner I, Brenden H, Kohne Z, Majora M, Marini A, et al. (2012). Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression. Journal of Investigative Dermatology. PMID: 22418868 | DOI: 10.1038/jid.2012.42 — https://doi.org/10.1038/jid.2012.42",
+    "Celleno L, Tamburi F, Falcone M, et al. (2022). The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp. Clinical, Cosmetic and Investigational Dermatology. PMID: 36387960 | DOI: 10.2147/CCID.S377718 — https://doi.org/10.2147/CCID.S377718",
+    "Piquero-Casals J, Morgado-Carrasco D, Granger C, Trullàs C, Jesús-Silva A, Krutmann J. (2021). Urea in dermatology: A review of its emollient, moisturizing, keratolytic, skin barrier enhancing and antimicrobial properties. Dermatology and Therapy. DOI: 10.1007/s13555-021-00611-y — https://doi.org/10.1007/s13555-021-00611-y",
+    "Pan M, Heinecke G, Bernardo S, Tsui C, Levitt J. (2013). Urea: A comprehensive review of the clinical literature. Dermatology Online Journal. PMID: 24314769 — https://pubmed.ncbi.nlm.nih.gov/24314769/"
   ],
 };
 

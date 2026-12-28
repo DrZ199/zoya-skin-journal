@@ -9,7 +9,7 @@ const article: Article = {
   slug: "copper-peptides-with-tretinoin-layering-safety-guide",
   title: "Can You Use Copper Peptides with Tretinoin? Layering Rules & pH Science (2026)",
   seoTitle: "Copper Peptides with Tretinoin: Layering & Routine Guide",
-  excerpt: "An aesthetic physician's molecular analysis on pairing copper tripeptide-1 (GHK-Cu) with prescription tretinoin. Understand chelation risks, optimal skin pH environments, retinoid oxidation, and how to structure morning versus evening routines for barrier repair and collagen induction.",
+  excerpt: "An aesthetic physician's molecular analysis on pairing copper tripeptide-1 (GHK-Cu) with prescription tretinoin. Understand chelation risks, optimal skin pH…",
   topic: "Medical Topicals & Barrier Science",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/99-copper-peptides-with-tretinoin-layering-safety-guide.jpeg",
@@ -122,6 +122,13 @@ If you prefer using copper peptides at night, apply your products in order of mo
 * **Alpha & Beta Hydroxy Acids (AHA/BHA):** High-strength glycolic, lactic, and salicylic acid solutions disrupt peptide stability. Use AHAs/BHAs on alternate days or in entirely separate routines.
 * **Benzoyl Peroxide:** A potent, unstable organic peroxide that causes severe oxidation of copper peptides and instantly inactivates all-trans retinoic acid.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Can You Use Salicylic Acid with Tretinoin? (2026): Staggered BHA & Retinoid Protocol](/articles/salicylic-acid-with-tretinoin-layering-safety-guide)
+- [How to Use Tretinoin in Winter Without Peeling: Physician's Tolerance Protocol (2026)](/articles/tretinoin-in-winter-preventing-peeling-burn)
+- [Tretinoin Under Eyes: Can You Use It Safely? (Doctor Review on Dry Eyes & Wrinkles)](/articles/tretinoin-under-eyes-wrinkles-dry-eye-safety)`,
+    },
   ],
   faqs: [
     {
@@ -142,10 +149,10 @@ If you prefer using copper peptides at night, apply your products in order of mo
     }
   ],
   references: [
-    "Pickart, L., & Margolina, A. (2018). Regenerative and Protective Actions of the GHK-Cu Peptide in the Light of the New Gene Data. International Journal of Molecular Sciences, 19(7), 1987. PMID: 30018442; PMCID: PMC6073405.",
-    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585125; PMCID: PMC5574737.",
-    "Badenhorst, T., Svirskis, D., & Merrilees, M. (2014). Effects of GHK-Cu on Matrix Metalloproteinases and Extracellular Matrix Remodeling in Human Fibroblasts. Journal of Dermatological Science, 76(2), 121–128. PMID: 25175412; DOI: 10.1016/j.jdermsci.2014.08.003.",
-    "Mukherjee, S., Date, A., Patravale, V., et al. (2006). Retinoids in the Treatment of Skin Aging: An Overview of Clinical Efficacy and Safety. Clinical Interventions in Aging, 1(4), 327–348. PMID: 18046911; PMCID: PMC2699641."
+    "Pickart, L., & Margolina, A. (2018). Regenerative and Protective Actions of the GHK-Cu Peptide in the Light of the New Gene Data. International Journal of Molecular Sciences, 19(7), 1987. PMID: 30018442; PMCID: PMC6073405 — https://pubmed.ncbi.nlm.nih.gov/30018442/",
+    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585125; PMCID: PMC5574737 — https://pubmed.ncbi.nlm.nih.gov/28585125/",
+    "Badenhorst, T., Svirskis, D., & Merrilees, M. (2014). Effects of GHK-Cu on Matrix Metalloproteinases and Extracellular Matrix Remodeling in Human Fibroblasts. Journal of Dermatological Science, 76(2), 121–128. PMID: 25175412; DOI: 10.1016/j.jdermsci.2014.08.003 — https://doi.org/10.1016/j.jdermsci.2014.08.003",
+    "Mukherjee, S., Date, A., Patravale, V., et al. (2006). Retinoids in the Treatment of Skin Aging: An Overview of Clinical Efficacy and Safety. Clinical Interventions in Aging, 1(4), 327–348. PMID: 18046911; PMCID: PMC2699641 — https://pubmed.ncbi.nlm.nih.gov/18046911/"
   ]
 };
 

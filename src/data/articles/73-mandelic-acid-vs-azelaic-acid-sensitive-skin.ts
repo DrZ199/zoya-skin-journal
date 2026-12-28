@@ -9,7 +9,7 @@ const article: Article = {
   slug: "mandelic-acid-vs-azelaic-acid-sensitive-skin",
   title: "Mandelic Acid vs Azelaic Acid (2026): Which Is Better for Sensitive, Melanin-Rich Skin?",
   seoTitle: "Mandelic Acid vs Azelaic Acid: Doctor Guide for Sensitive Skin",
-  excerpt: "A clinical comparative analysis of mandelic acid versus azelaic acid. Learn how molecular weight, tyrosinase inhibition kinetics, and anti-inflammatory pathways dictate the ideal choice for rosacea, adult acne, melasma, and post-inflammatory hyperpigmentation.",
+  excerpt: "A clinical comparative analysis of mandelic acid versus azelaic acid. Learn how molecular weight, tyrosinase inhibition kinetics, and anti-inflammatory…",
   topic: "Chemical Peels & Melasma",
   category: "Active Ingredients & Exfoliation",
   image: "/images/journal/73-mandelic-acid-vs-azelaic-acid-sensitive-skin.jpeg",
@@ -119,6 +119,14 @@ const article: Article = {
         "Clinical Results: This alternating schedule prevents the chronic subclinical barrier irritation that occurs when multiple strong actives are applied concurrently, while simultaneously harnessing azelaic acid's deep biological tyrosinase inhibition and mandelic acid's targeted follicular desquamation."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Azelaic Acid for Melasma & PIH (2026) — 15%–20% Prescription vs 10% OTC](/articles/azelaic-acid-for-melasma-pih-clinical-protocol)\n- [Azelaic Acid with Tretinoin: Clinical Synergy for Melasma & Resistant Acne (2026)](/articles/azelaic-acid-with-tretinoin-combination-therapy-guide)\n- [Why Azelaic Acid Stings (2026): TRPV1 Activation, Stinging vs Purge & Buffering Guide](/articles/azelaic-acid-stinging-causes-buffering-guide)",
+      ],
+    },
   ],
   faqs: [
     {
@@ -139,10 +147,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Fitton, A., & Goa, K. L. (1991). 'Azelaic acid. A review of its pharmacological and dermatological properties, and its therapeutic efficacy in acne and hyperpigmentary skin disorders.' Drugs, 41(5), 780–798. PMID: 1712709; DOI: 10.2165/00003495-199141050-00007.",
-    "Taylor, M. B. (1999). 'Summary of mandelic acid for the improvement of skin conditions.' Cosmetic Dermatology, 12(6), 26–28.",
-    "Sieber, M. A., & Hegel, J. K. (2014). 'Azelaic acid: Properties and mode of action in dermatology.' Skin Pharmacology and Physiology, 27(Suppl 1), 9–17. PMID: 24714536; DOI: 10.1159/000362452.",
-    "Garg, V. K., et al. (2009). 'Comparative evaluation of 35% glycolic acid, 20% salicylic-10% mandelic acid, and phytic acid peels in the treatment of melasma.' Journal of Cutaneous and Aesthetic Surgery, 2(1), 22–27. PMID: 20300486; PMCID: PMC2840924."
+    "Fitton, A., & Goa, K. L. (1991). 'Azelaic acid. A review of its pharmacological and dermatological properties, and its therapeutic efficacy in acne and hyperpigmentary skin disorders.' Drugs, 41(5), 780–798. PMID: 1712709; DOI: 10.2165/00003495-199141050-00007 — https://doi.org/10.2165/00003495-199141050-00007",
+    "Taylor, M. B. (1999). 'Summary of mandelic acid for the improvement of skin conditions.' Cosmetic Dermatology, 12(6), 26–28 — https://pubmed.ncbi.nlm.nih.gov/?term=Taylor%2C%20M.%20B.%20(1999).%20Summary%20of%20mandelic%20acid%20for%20the%20improvement%20of%20skin%20conditions.%20Cosmetic%20Dermatology%2C%2012(6)%2C%2026%E2%80%9328.",
+    "Sieber, M. A., & Hegel, J. K. (2014). 'Azelaic acid: Properties and mode of action in dermatology.' Skin Pharmacology and Physiology, 27(Suppl 1), 9–17. PMID: 24714536; DOI: 10.1159/000362452 — https://doi.org/10.1159/000362452",
+    "Garg, V. K., et al. (2009). 'Comparative evaluation of 35% glycolic acid, 20% salicylic-10% mandelic acid, and phytic acid peels in the treatment of melasma.' Journal of Cutaneous and Aesthetic Surgery, 2(1), 22–27. PMID: 20300486; PMCID: PMC2840924 — https://pubmed.ncbi.nlm.nih.gov/20300486/"
   ]
 };
 

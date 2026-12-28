@@ -9,7 +9,7 @@ const article: Article = {
   slug: "dermal-melasma-vs-epidermal-pigment-woods-lamp-dermoscopy",
   title: "Dermal Melasma vs Epidermal Pigment (2026) — Wood's Lamp & Dermoscopic Triage",
   seoTitle: "Dermal vs Epidermal Melasma: Wood's Lamp & Dermoscopy (2026)",
-  excerpt: "A clinical guide to diagnosing the anatomical depth of facial hyperpigmentation. Master Wood's lamp examination, polarized dermoscopy, and depth-targeted treatment protocols.",
+  excerpt: "A clinical guide to diagnosing the anatomical depth of facial hyperpigmentation. Master Wood's lamp examination, polarized dermoscopy, and depth-targeted…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/Code_Generated_Image (6).webp",
@@ -116,10 +116,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Kang, H. Y., & Ortonne, J. P. (2010). 'What should be considered in treatment of melasma.' Annals of Dermatology, 22(4), 373-378.",
-    "2. Sonthalia, S., Jha, A. K., & Langar, S. (2017). 'Dermoscopy of Melasma.' Indian Dermatology Online Journal, 8(6), 525-526.",
-    "3. Gilchrest, B. A., Fitzpatrick, T. B., Anderson, R. R., & Parrish, J. A. (1977). 'Localization of melanin pigmentation in the skin with Wood's lamp.' British Journal of Dermatology, 96(3), 245-248.",
-    "4. Kim, E. H., Kim, Y. C., Lee, E. S., & Kang, H. Y. (2007). 'The vascular characteristics of melasma in a Korean population: cutaneous characteristics with emphasis on the vascular component.' Journal of the American Academy of Dermatology, 56(5), 785-790."
+    "1. Kang, H. Y., & Ortonne, J. P. (2010). 'What should be considered in treatment of melasma.' Annals of Dermatology, 22(4), 373-378 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Kang%2C%20H.%20Y.%2C%20%26%20Ortonne%2C%20J.%20P.%20(2010).%20What%20should%20be%20considered%20in%20treatment%20of%20melasma.%20Annals%20of%20Dermatology%2C%2022(4)%2C%20373-378.",
+    "2. Sonthalia, S., Jha, A. K., & Langar, S. (2017). 'Dermoscopy of Melasma.' Indian Dermatology Online Journal, 8(6), 525-526 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Sonthalia%2C%20S.%2C%20Jha%2C%20A.%20K.%2C%20%26%20Langar%2C%20S.%20(2017).%20Dermoscopy%20of%20Melasma.%20Indian%20Dermatology%20Online%20Journal%2C%208(6)%2C%20525-526.",
+    "3. Gilchrest, B. A., Fitzpatrick, T. B., Anderson, R. R., & Parrish, J. A. (1977). 'Localization of melanin pigmentation in the skin with Wood's lamp.' British Journal of Dermatology, 96(3), 245-248 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Gilchrest%2C%20B.%20A.%2C%20Fitzpatrick%2C%20T.%20B.%2C%20Anderson%2C%20R.%20R.%2C%20%26%20Parrish%2C%20J.%20A.%20(1977).%20Localization%20of%20melanin%20pigmentation%20in%20the%20skin%20with%20Woods%20lamp.%20British%20Journal%20of%20Dermatology%2C%2096(3)%2C%20245-248.",
+    "4. Kim, E. H., Kim, Y. C., Lee, E. S., & Kang, H. Y. (2007). 'The vascular characteristics of melasma in a Korean population: cutaneous characteristics with emphasis on the vascular component.' Journal of the American Academy of Dermatology, 56(5), 785-790 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Kim%2C%20E.%20H.%2C%20Kim%2C%20Y.%20C.%2C%20Lee%2C%20E.%20S.%2C%20%26%20Kang%2C%20H.%20Y.%20(2007).%20The%20vascular%20characteristics%20of%20melasma%20in%20a%20Korean%20population%3A%20cutaneous%20characteristics%20with%20emphasis%20on%20the%20vascular%20component.%20Journal%20"
   ]
 };
 

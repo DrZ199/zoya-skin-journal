@@ -3,6 +3,7 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  seoTitle: "How to Prepare for Laser Hair Removal (2026)",
   reviewedBy: "Dr. Zoya Arshad",
   reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
@@ -117,6 +118,14 @@ const article: Article = {
         "For an overview of device choice, session planning and recovery, read the [complete laser hair removal guide](/articles/laser-hair-removal-guide-sessions-safety-results)."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [How Many Sessions for Laser Hair Removal? (2026 Guide)](/articles/how-many-sessions-laser-hair-removal)\n- [IPL vs Medical Laser for Hair Removal: Physician Comparison (2026)](/articles/ipl-vs-medical-laser-hair-removal)",
+      ],
+    },
   ],
   "references": [
     "Mayo Clinic. Laser hair removal: preparation and recovery — https://www.mayoclinic.org/tests-procedures/laser-hair-removal/about/pac-20394555",

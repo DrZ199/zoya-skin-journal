@@ -9,7 +9,7 @@ const article: Article = {
   slug: "subcision-for-acne-scars-types-recovery",
   title: "Subcision for Acne Scars: Cannula vs Nokor Needle & Healing Timeline (2026)",
   seoTitle: "Subcision for Acne Scars: Cannula, Needle & Healing Guide",
-  excerpt: "An aesthetic physician's surgical guide to acne scar subcision. Learn how horizontal sub-dermal band division releases tethered rolling scars, the clinical differences between blunt cannula and Nokor needle techniques, and why pairing with PRP or biostimulators prevents re-tethering.",
+  excerpt: "An aesthetic physician's surgical guide to acne scar subcision. Learn how horizontal sub-dermal band division releases tethered rolling scars, the clinical…",
   topic: "Acne Scars & Clinical Dermatology",
   category: "Procedural Dermatology & Scar Revision",
   image: "/images/journal/85-subcision-for-acne-scars-types-recovery.jpeg",
@@ -116,6 +116,14 @@ const article: Article = {
         "The Complete Multimodal Protocol: Subcision does not operate in isolation. In comprehensive acne scar revision, subcision is step one (releasing horizontal tethers). Step two involves TCA CROSS for vertical ice-pick scars. Step three, performed 4 to 6 weeks later, utilizes insulated radiofrequency microneedling or fractional non-ablative laser to refine surface epidermal texture and tighten pore architecture."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Atrophic Acne Scar Treatment: Ice Pick vs Boxcar vs Rolling Scars](/articles/microneedling-sessions-acne-scars)\n- [Microneedling for Acne Scars: How Many Sessions Do You Need?](/articles/microneedling-for-acne-scars-how-many-sessions)\n- [TCA Cross for Ice Pick Acne Scars: Mechanism & Downtime (2026)](/articles/tca-cross-ice-pick-acne-scars)",
+      ],
+    },
   ],
   faqs: [
     {
@@ -136,10 +144,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Orentreich, D. S., & Orentreich, N. (1995). 'Subcutaneous incisionless (subcision) surgery for the correction of depressed scars and wrinkles.' Dermatologic Surgery, 21(6), 543–549. PMID: 7773602; DOI: 10.1111/j.1524-4725.1995.tb00259.x.",
-    "Al-Dhalimi, M. A., & Jaber, A. A. (2012). 'Treatment of atrophic facial acne scars with subcision: Evaluation of safety and efficacy in various scar types.' Journal of Cosmetic and Laser Therapy, 14(4), 187–192. PMID: 22808945; DOI: 10.3109/14764172.2012.710022.",
-    "Nilforoushzadeh, M. A., et al. (2021). 'Cannula subcision with and without autologous platelet-rich plasma injection for rolling acne scars: A split-face randomized clinical trial.' Aesthetic Plastic Surgery, 45(4), 1735–1743. PMID: 33496815; DOI: 10.1007/s00266-020-02081-z.",
-    "Garg, S., & Baveja, S. (2014). 'Combination therapy in the management of atrophic acne scars: Subcision, microneedling, and fractional lasers.' Journal of Cutaneous and Aesthetic Surgery, 7(1), 18–23. PMID: 24761095; PMCID: PMC3996784."
+    "Orentreich, D. S., & Orentreich, N. (1995). 'Subcutaneous incisionless (subcision) surgery for the correction of depressed scars and wrinkles.' Dermatologic Surgery, 21(6), 543–549. PMID: 7773602; DOI: 10.1111/j.1524-4725.1995.tb00259.x — https://doi.org/10.1111/j.1524-4725.1995.tb00259.x",
+    "Al-Dhalimi, M. A., & Jaber, A. A. (2012). 'Treatment of atrophic facial acne scars with subcision: Evaluation of safety and efficacy in various scar types.' Journal of Cosmetic and Laser Therapy, 14(4), 187–192. PMID: 22808945; DOI: 10.3109/14764172.2012.710022 — https://doi.org/10.3109/14764172.2012.710022",
+    "Nilforoushzadeh, M. A., et al. (2021). 'Cannula subcision with and without autologous platelet-rich plasma injection for rolling acne scars: A split-face randomized clinical trial.' Aesthetic Plastic Surgery, 45(4), 1735–1743. PMID: 33496815; DOI: 10.1007/s00266-020-02081-z — https://doi.org/10.1007/s00266-020-02081-z",
+    "Garg, S., & Baveja, S. (2014). 'Combination therapy in the management of atrophic acne scars: Subcision, microneedling, and fractional lasers.' Journal of Cutaneous and Aesthetic Surgery, 7(1), 18–23. PMID: 24761095; PMCID: PMC3996784 — https://pubmed.ncbi.nlm.nih.gov/24761095/"
   ]
 };
 

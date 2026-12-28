@@ -8,8 +8,8 @@ const article: Article = {
   authorCredentials: credentials,
   slug: "cysteamine-cream-vs-hydroquinone-melasma-guide",
   title: "Cysteamine Cream vs Hydroquinone (2026) — The Non-Toxic Depigmenting Molecule",
-  seoTitle: "Cysteamine Cream vs Hydroquinone for Melasma: Clinical Guide (2026)",
-  excerpt: "A clinical comparison of cysteamine 5% cream versus 4% hydroquinone. Discover the biochemical mechanism, the 15-minute short-contact protocol, and ochronosis prevention.",
+  seoTitle: "Cysteamine vs Hydroquinone for Melasma (2026)",
+  excerpt: "A clinical comparison of cysteamine 5% cream versus 4% hydroquinone. Discover the biochemical mechanism, the 15-minute short-contact protocol, and…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/Code_Generated_Image (1).webp",
@@ -118,10 +118,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Mansouri, P., Farshi, S., Hashemi, Z., & Mansouri, Z. (2015). 'Evaluation of the efficacy of cysteamine 5% cream in the treatment of epidermal melasma: a randomized double-blind placebo-controlled trial.' British Journal of Dermatology, 173(1), 209-217.",
-    "2. Karrabi, M., David, J., & Mansouri, P. (2021). 'Comparative study of efficacy of cysteamine 5% cream versus hydroquinone 4% cream in the treatment of melasma: a randomized, double-blind trial.' Journal of Cosmetic Dermatology, 20(3), 828-838.",
-    "3. Farshi, S., Mansouri, P., & Hanjani, F. Z. (2018). 'Efficacy of cysteamine cream in the treatment of epidermal melasma, evaluating by Dermacatch: a randomized, double-blind, placebo-controlled trial.' Journal of Dermatological Treatment, 29(2), 182-189.",
-    "4. Desai, S., Alexis, A., & Callender, V. (2020). 'Cysteamine for the treatment of hyperpigmentation disorders: Evidence-based clinical applications.' Journal of Clinical and Aesthetic Dermatology, 13(9), 24-28."
+    "1. Mansouri, P., Farshi, S., Hashemi, Z., & Mansouri, Z. (2015). 'Evaluation of the efficacy of cysteamine 5% cream in the treatment of epidermal melasma: a randomized double-blind placebo-controlled trial.' British Journal of Dermatology, 173(1), 209-217 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Mansouri%2C%20P.%2C%20Farshi%2C%20S.%2C%20Hashemi%2C%20Z.%2C%20%26%20Mansouri%2C%20Z.%20(2015).%20Evaluation%20of%20the%20efficacy%20of%20cysteamine%205%25%20cream%20in%20the%20treatment%20of%20epidermal%20melasma%3A%20a%20randomized%20double-blind%20placebo-controlled%20t",
+    "2. Karrabi, M., David, J., & Mansouri, P. (2021). 'Comparative study of efficacy of cysteamine 5% cream versus hydroquinone 4% cream in the treatment of melasma: a randomized, double-blind trial.' Journal of Cosmetic Dermatology, 20(3), 828-838 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Karrabi%2C%20M.%2C%20David%2C%20J.%2C%20%26%20Mansouri%2C%20P.%20(2021).%20Comparative%20study%20of%20efficacy%20of%20cysteamine%205%25%20cream%20versus%20hydroquinone%204%25%20cream%20in%20the%20treatment%20of%20melasma%3A%20a%20randomized%2C%20double-blind%20trial.%20Journ",
+    "3. Farshi, S., Mansouri, P., & Hanjani, F. Z. (2018). 'Efficacy of cysteamine cream in the treatment of epidermal melasma, evaluating by Dermacatch: a randomized, double-blind, placebo-controlled trial.' Journal of Dermatological Treatment, 29(2), 182-189 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Farshi%2C%20S.%2C%20Mansouri%2C%20P.%2C%20%26%20Hanjani%2C%20F.%20Z.%20(2018).%20Efficacy%20of%20cysteamine%20cream%20in%20the%20treatment%20of%20epidermal%20melasma%2C%20evaluating%20by%20Dermacatch%3A%20a%20randomized%2C%20double-blind%2C%20placebo-controlled%20trial",
+    "4. Desai, S., Alexis, A., & Callender, V. (2020). 'Cysteamine for the treatment of hyperpigmentation disorders: Evidence-based clinical applications.' Journal of Clinical and Aesthetic Dermatology, 13(9), 24-28 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Desai%2C%20S.%2C%20Alexis%2C%20A.%2C%20%26%20Callender%2C%20V.%20(2020).%20Cysteamine%20for%20the%20treatment%20of%20hyperpigmentation%20disorders%3A%20Evidence-based%20clinical%20applications.%20Journal%20of%20Clinical%20and%20Aesthetic%20Dermatology%2C%2013(9"
   ]
 };
 

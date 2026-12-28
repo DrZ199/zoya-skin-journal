@@ -9,7 +9,7 @@ const article: Article = {
   slug: "botox-for-gummy-smile-llsan-anatomy-dosage",
   title: "Botox for Gummy Smile (2026): LLSAN Anatomy, Injection Points & Dosage Guide",
   seoTitle: "Botox for Gummy Smile: LLSAN Anatomy & Doctor Dose Guide",
-  excerpt: "An aesthetic physician's anatomical guide to treating excessive gingival display with botulinum toxin. Master the facial musculature (LLSAN, LLS, Zygomaticus minor), the Yonsei landmark injection point, micro-dosing safety rules, and how to avoid smile asymmetry or lip ptosis.",
+  excerpt: "An aesthetic physician's anatomical guide to treating excessive gingival display with botulinum toxin. Master the facial musculature (LLSAN, LLS…",
   topic: "Injectables & Neuromodulators",
   category: "Neuromodulators & Facial Aesthetics",
   image: "/images/journal/77-botox-for-gummy-smile-llsan-anatomy-dosage.jpeg",
@@ -129,6 +129,14 @@ const article: Article = {
         "Surgical and Periodontal Referrals: Aesthetic physicians must maintain the clinical discipline to say 'no' when toxin is contraindicated. If a patient presents with Altered Passive Eruption (short, square teeth covered by excess fibrous gum tissue), they require referral to a periodontist for surgical crown lengthening or gingivectomy. If the etiology is severe Vertical Maxillary Excess, orthognathic surgery (maxillary impaction) is the definitive anatomical solution."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Botox for Bunny Lines (2026): Nasalis Anatomy, Compensatory Wrinkling & Dosage](/articles/botox-for-bunny-lines-nasalis-anatomy-dosage-guide)\n- [Masseter Botox (2026) — Jawline Slimming, Dosing & Preventing Smile Asymmetry](/articles/masseter-botox-jawline-slimming-bruxism-protocol)\n- [Masseter Botox Smile Change (2026): Risorius Diffusion, Asymmetry & Recovery Timeline](/articles/masseter-botox-smile-change-risorius-diffusion-recovery)",
+      ],
+    },
   ],
   faqs: [
     {
@@ -149,10 +157,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Hwang, W. S., et al. (2014). 'Surface anatomy of the lip elevator muscles for the treatment of gummy smile using botulinum toxin.' The Angle Orthodontist, 84(1), 70–74. PMID: 23805820; DOI: 10.2319/022813-170.1.",
-    "Mazzuco, R., & Hexsel, D. (2010). 'Gummy smile and botulinum toxin: A new approach based on the gingival exposure area.' Journal of the American Academy of Dermatology, 63(6), 1042–1051. PMID: 20864216; DOI: 10.1016/j.jaad.2010.02.053.",
-    "Polo, M. (2005). 'Botulinum toxin type A in the treatment of excessive gingival display.' American Journal of Orthodontics and Dentofacial Orthopedics, 127(2), 214–218. PMID: 15750541; DOI: 10.1016/j.ajodo.2004.09.013.",
-    "Dinker, S., et al. (2014). 'Botulinum toxin type A for the treatment of excessive gingival display: a systematic review.' Journal of Clinical and Diagnostic Research, 8(10), ZE11–ZE14. PMID: 25478465; PMCID: PMC4253488."
+    "Hwang, W. S., et al. (2014). 'Surface anatomy of the lip elevator muscles for the treatment of gummy smile using botulinum toxin.' The Angle Orthodontist, 84(1), 70–74. PMID: 23805820; DOI: 10.2319/022813-170.1 — https://doi.org/10.2319/022813-170.1",
+    "Mazzuco, R., & Hexsel, D. (2010). 'Gummy smile and botulinum toxin: A new approach based on the gingival exposure area.' Journal of the American Academy of Dermatology, 63(6), 1042–1051. PMID: 20864216; DOI: 10.1016/j.jaad.2010.02.053 — https://doi.org/10.1016/j.jaad.2010.02.053",
+    "Polo, M. (2005). 'Botulinum toxin type A in the treatment of excessive gingival display.' American Journal of Orthodontics and Dentofacial Orthopedics, 127(2), 214–218. PMID: 15750541; DOI: 10.1016/j.ajodo.2004.09.013 — https://doi.org/10.1016/j.ajodo.2004.09.013",
+    "Dinker, S., et al. (2014). 'Botulinum toxin type A for the treatment of excessive gingival display: a systematic review.' Journal of Clinical and Diagnostic Research, 8(10), ZE11–ZE14. PMID: 25478465; PMCID: PMC4253488 — https://pubmed.ncbi.nlm.nih.gov/25478465/"
   ]
 };
 

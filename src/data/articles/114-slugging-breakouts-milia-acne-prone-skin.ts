@@ -10,7 +10,7 @@ const article: Article = {
   slug: "slugging-breakouts-milia-acne-prone-skin",
   title: "Slugging Causing Breakouts or Milia? Physician's Acne-Safe Winter Protocol (2026)",
   seoTitle: "Slugging Breakouts & Milia: Causes & Physician's Safe Protocol",
-  excerpt: "An aesthetic physician's clinical guide to the complications of facial slugging with petroleum jelly. Learn why 98% occlusion triggers acne flare-ups, perioral dermatitis, and keratin milia cysts, with non-comedogenic winter barrier alternatives.",
+  excerpt: "An aesthetic physician's clinical guide to the complications of facial slugging with petroleum jelly. Learn why 98% occlusion triggers acne flare-ups…",
   topic: "Acne Complications & Occlusive Skincare",
   category: "Prescription Actives & Barrier Science",
   image: "/images/journal/114-slugging-breakouts-milia-acne-prone-skin.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 26, 2026",
   reviewedDate: "December 26, 2026",
   primaryKeyword: "slugging breakout",
-  directAnswer: "Slugging—the viral trend of coating the entire face in a thick layer of petroleum jelly (Vaseline or Aquaphor) overnight—frequently causes acute pustular breakouts, fungal folliculitis, and periocular milia in acne-prone, oily, or combination skin types. While pure pharmaceutical petrolatum is chemically non-comedogenic because its high molecular weight prevents it from physically entering the sebaceous follicle, it creates a near-impenetrable 98% occlusive barrier. This semi-airtight seal traps endogenous sebum waxes, shed keratinocytes, sweat, and anaerobic Cutibacterium acnes bacteria directly against the follicular infundibulum. Furthermore, trapping natural heat and sweat under petroleum jelly provides an ideal incubator for Malassezia yeast and can mechanically plug tiny epidermal sweat glands around the thin periocular area, precipitating stubborn keratin-filled milia cysts.",
+  directAnswer: "Slugging means sealing the whole face in petroleum jelly overnight, which frequently causes pustular breakouts, fungal folliculitis and periocular milia in acne-prone or combination skin. Petrolatum is chemically non-comedogenic, but its 98% occlusion traps sebum, sweat and Cutibacterium acnes against the follicle and can plug periocular sweat ducts.",
   clinicalWarning: "Never 'slug' with petroleum jelly on top of active prescription retinoids (tretinoin, tazarotene), alpha-hydroxy acids, or benzoyl peroxide. Occlusion dramatically drives these chemical actives deeper into the viable epidermis through pressurized saturation, exponentially multiplying chemical irritation and frequently inducing severe contact dermatitis or chemical burns.",
   keyTakeaways: [
     "Pure petroleum jelly is biochemically non-comedogenic, but its 98% occlusive rating makes it functionally comedogenic by trapping endogenous sebum, debris, and anaerobic bacteria.",
@@ -123,10 +123,10 @@ For comprehensive clinical guidance on managing breakouts and barrier distress, 
     }
   ],
   references: [
-    "Ghadially, R., Halkier-Sorensen, L., & Elias, P. M. (1992). Effects of Petrolatum on Clinically Normal Versus Chemically Injured Human Skin. Journal of the American Academy of Dermatology, 26(3 Pt 2), 387–396. PMID: 1564142.",
-    "Kligman, A. M. (1970). Petrolatum Is Not Comedogenic in Humans. Journal of the Society of Cosmetic Chemists, 21, 623–630.",
-    "Bolognia, J. L., Schaffer, J. V., & Cerroni, L. (2018). Dermatology (4th ed.). Elsevier. ISBN: 978-0702062759.",
-    "Thielitz, A., Abdel-Naser, M. B., Fluhr, J. W., Zouboulis, C. C., & Gollnick, H. (2008). Topical Retinoids in Acne—An Evidence-Based Overview. Journal of the German Society of Dermatology, 6(12), 1023–1031. PMID: 18842128."
+    "Ghadially, R., Halkier-Sorensen, L., & Elias, P. M. (1992). Effects of Petrolatum on Clinically Normal Versus Chemically Injured Human Skin. Journal of the American Academy of Dermatology, 26(3 Pt 2), 387–396. PMID: 1564142 — https://pubmed.ncbi.nlm.nih.gov/1564142/",
+    "Kligman, A. M. (1970). Petrolatum Is Not Comedogenic in Humans. Journal of the Society of Cosmetic Chemists, 21, 623–630 — https://pubmed.ncbi.nlm.nih.gov/?term=Kligman%2C%20A.%20M.%20(1970).%20Petrolatum%20Is%20Not%20Comedogenic%20in%20Humans.%20Journal%20of%20the%20Society%20of%20Cosmetic%20Chemists%2C%2021%2C%20623%E2%80%93630.",
+    "Bolognia, J. L., Schaffer, J. V., & Cerroni, L. (2018). Dermatology (4th ed.). Elsevier. ISBN: 978-0702062759 — https://pubmed.ncbi.nlm.nih.gov/?term=Bolognia%2C%20J.%20L.%2C%20Schaffer%2C%20J.%20V.%2C%20%26%20Cerroni%2C%20L.%20(2018).%20Dermatology%20(4th%20ed.).%20Elsevier.%20ISBN%3A%20978-0702062759.",
+    "Thielitz, A., Abdel-Naser, M. B., Fluhr, J. W., Zouboulis, C. C., & Gollnick, H. (2008). Topical Retinoids in Acne—An Evidence-Based Overview. Journal of the German Society of Dermatology, 6(12), 1023–1031. PMID: 18842128 — https://pubmed.ncbi.nlm.nih.gov/18842128/"
   ]
 };
 

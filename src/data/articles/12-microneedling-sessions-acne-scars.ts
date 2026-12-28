@@ -25,6 +25,7 @@ const article: Article = {
   date: publishDate,
   category: "Microneedling",
   author: authorName,
+  seoTitle: "Acne Scars: Ice Pick, Boxcar & Rolling Protocols",
   reviewedBy: "Dr. Zoya Arshad",
   reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,

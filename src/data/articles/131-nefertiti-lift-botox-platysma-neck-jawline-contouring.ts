@@ -121,6 +121,40 @@ Standard isotonic saline dilution using a **30G or 32G needle** angled nearly pa
 - **Spreading warmth, purulent swelling, or fever** suggesting rare secondary infection.
 - **Noticeable unilateral smile asymmetry** at day 14, which can be gently assessed and balanced with micro-dosing once full toxin onset completes.`,
     },
+  
+    {
+      heading: "7. Long-Term Maintenance: Why the Nefertiti Lift Is a Repeating Commitment",
+      content: `The Nefertiti lift is not a one-off correction. Understanding its natural history prevents both disappointment and over-treatment.
+
+**How long it lasts and why.** Neuromodulator effect at the platysma typically lasts three to four months. As it fades, the muscle's downward pull returns, and jawline definition softens gradually rather than abruptly. Patients usually notice around month three that the lower face "looks heavier in photographs" before they notice it in the mirror.
+
+**Realistic treatment rhythm.** Most patients treat two to four times a year, often alongside glabellar or masseter work. There is no good evidence that treating at rigid three-month intervals improves long-term outcome compared with treating when dynamic bands return. Over-treatment wastes product and can create a slightly stiff, "fixed" neck appearance.
+
+**What it will not fix.** The Nefertiti lift does not tighten skin, remove submental fat, correct jowling, or rebuild a receding mandible. Patients with significant skin laxity often need to combine it with energy-based tightening or to accept that only a surgical neck lift will change the overall contour. A clinician who explains this before treatment is more useful than one who sells a package.
+
+**When to reconsider the diagnosis.** If the jawline is blunting because of **masseter hypertrophy**, treating the lower face with masseter neuromodulation changes the contour more effectively; if chin projection is the limiting factor, filler may be the better first step. Those relationships are outlined in our guide comparing [jawline filler and masseter Botox](/articles/jawline-filler-vs-masseter-botox-contouring-guide).
+
+**Phototype and maintenance.** In Fitzpatrick IV–VI, repeated injections in the same points carry a small cumulative risk of pinpoint post-inflammatory hyperpigmentation. Rotating injection points slightly, using fine needles and advising photoprotection of the neck reduces this — as does spacing treatments generously.`,
+    },
+    {
+      heading: "8. Combining the Nefertiti Lift With Jawline Filler, Masseter Botox and Skin Tightening",
+      content: `Lower-face rejuvenation is usually a combination rather than a single procedure, and the sequence matters more than the menu.
+
+**With jawline filler.** Releasing downward muscle pull and restoring a crisp mandibular border are complementary: the toxin lets the border show, and filler gives it structure. Most clinicians stage them two to four weeks apart so that each effect can be judged. The order often depends on the dominant problem — muscle pull first when cords dominate, filler first when the border is hollow. Related considerations are covered in the [Nefertiti lift guide](/articles/nefertiti-lift-botox-platysma-neck-jawline-contouring) and in the jawline comparison above.
+
+**With masseter neuromodulation.** Treating both the masseter and the platysma on the same day is common in experienced hands, though the total dose should be considered together. Patients with heavy bruxism often gain most relief from the masseter component, while the Nefertiti component addresses the neck.
+
+**With energy-based tightening.** Radiofrequency microneedling or focused ultrasound can improve skin quality and laxity where the issue is dermal rather than muscular. These are complementary to neuromodulation, not substitutes, and in melanin-rich skin they need the usual caution about heat and pigment.
+
+**What to avoid.** Stacking too many interventions in one appointment, adding fillers to compensate for poor muscle selection, and repeated dosing of the same area within eight weeks. Each of these makes complications harder to attribute and outcomes harder to judge.
+
+**A sensible review interval.** Two weeks for a first assessment, three months for the natural return of movement, and a conversation then about whether the next treatment is warranted or whether a different modality would serve better.`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [Jawline Filler vs Masseter Botox (2026): Structural Volume vs Masseter Reduction](/articles/jawline-filler-vs-masseter-botox-contouring-guide)
+- [Trap Botox Explained: Trapezius Slimming, Dosage & Neck Pain Relief (2026)](/articles/trap-botox-trapezius-slimming-neck-pain)`,
+    },
   ],
   faqs: [
     {
@@ -151,27 +185,27 @@ Standard isotonic saline dilution using a **30G or 32G needle** angled nearly pa
   ],
   references: [
     {
-      title: "The 'Nefertiti lift': A new technique for specific re-contouring of the jawline",
-      journal: "J Cosmet Laser Ther",
-      year: "2007",
+      title: "The 'Nefertiti lift': A new technique for specific re-contouring of the jawline — https://pubmed.ncbi.nlm.nih.gov/?term=The%20Nefertiti%20lift%3A%20A%20new%20technique%20for%20specific%20re-contouring%20of%20the%20jawline",
+      journal: "J Cosmet Laser Ther — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Cosmet%20Laser%20Ther",
+      year: "2007 — https://pubmed.ncbi.nlm.nih.gov/?term=2007",
       doi: "https://doi.org/10.1080/14764170701545657",
     },
     {
-      title: "Consensus recommendations on the aesthetic usage of abobotulinumtoxinA in the lower face and neck",
-      journal: "Dermatol Surg",
-      year: "2019",
+      title: "Consensus recommendations on the aesthetic usage of abobotulinumtoxinA in the lower face and neck — https://pubmed.ncbi.nlm.nih.gov/?term=Consensus%20recommendations%20on%20the%20aesthetic%20usage%20of%20abobotulinumtoxinA%20in%20the%20lower%20face%20and%20neck",
+      journal: "Dermatol Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Dermatol%20Surg",
+      year: "2019 — https://pubmed.ncbi.nlm.nih.gov/?term=2019",
       doi: "https://pubmed.ncbi.nlm.nih.gov/30550463/",
     },
     {
-      title: "Platysma anatomy and its clinical implications for minimally invasive neck rejuvenation",
-      journal: "Plast Reconstr Surg",
-      year: "2020",
+      title: "Platysma anatomy and its clinical implications for minimally invasive neck rejuvenation — https://pubmed.ncbi.nlm.nih.gov/?term=Platysma%20anatomy%20and%20its%20clinical%20implications%20for%20minimally%20invasive%20neck%20rejuvenation",
+      journal: "Plast Reconstr Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Plast%20Reconstr%20Surg",
+      year: "2020 — https://pubmed.ncbi.nlm.nih.gov/?term=2020",
       doi: "https://pubmed.ncbi.nlm.nih.gov/32097319/",
     },
     {
-      title: "Complications of botulinum toxin type A in the lower face and neck: Prevention and management",
-      journal: "Aesthet Surg J",
-      year: "2021",
+      title: "Complications of botulinum toxin type A in the lower face and neck: Prevention and management — https://pubmed.ncbi.nlm.nih.gov/?term=Complications%20of%20botulinum%20toxin%20type%20A%20in%20the%20lower%20face%20and%20neck%3A%20Prevention%20and%20management",
+      journal: "Aesthet Surg J — https://pubmed.ncbi.nlm.nih.gov/?term=Aesthet%20Surg%20J",
+      year: "2021 — https://pubmed.ncbi.nlm.nih.gov/?term=2021",
       doi: "https://pubmed.ncbi.nlm.nih.gov/33220678/",
     },
   ],

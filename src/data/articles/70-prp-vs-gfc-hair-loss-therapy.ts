@@ -9,7 +9,7 @@ const article: Article = {
   slug: "prp-vs-gfc-hair-loss-growth-factors-comparison",
   title: "PRP vs GFC for Hair Loss (2026): Growth Factor Concentrate vs Platelet-Rich Plasma Protocols",
   seoTitle: "PRP vs GFC Hair Loss: Doctor Triage Guide (2026)",
-  excerpt: "A definitive clinical comparison between traditional Platelet-Rich Plasma (PRP) and next-generation Growth Factor Concentrate (GFC). Understand platelet activation biology, leukocyte inflammation, injection pain, and real follicle density gains.",
+  excerpt: "A definitive clinical comparison between traditional Platelet-Rich Plasma (PRP) and next-generation Growth Factor Concentrate (GFC). Understand platelet…",
   topic: "Hair & Scalp",
   category: "Hair Restoration & Scalp Health",
   image: "/images/journal/70-prp-vs-gfc-hair-loss-therapy.jpeg",
@@ -108,6 +108,14 @@ const article: Article = {
         "Furthermore, because many Fitzpatrick IV–VI patients present with high ambient scalp sebum and vulnerability to secondary bacterial folliculitis, eliminating leukocyte-induced tissue inflammation significantly reduces the risk of post-procedural follicular pustules."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Exosomes vs PRP (2026): Regenerative Efficacy, Growth Factors & Safety Guide](/articles/exosomes-vs-prp-skin-rejuvenation-hair-loss)\n- [Nd:YAG vs Diode vs Alexandrite Laser (2026) — Physician Guide](/articles/laser-hair-removal-melanin-rich-skin-ndyag)\n- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)",
+      ],
+    },
   ],
   clinicalWarning: "Never perform PRP or GFC in patients with active systemic thrombocytopenia, acute bacterial scalp infections, active systemic malignancy, or untreated severe iron-deficiency anemia (ferritin <30 ng/mL). Autologous therapy requires healthy donor platelets to manufacture viable growth factors.",
   keyTakeaways: [
@@ -135,10 +143,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Garg, S., et al. (2022). 'Comparative study of efficacy and safety of growth factor concentrate versus platelet-rich plasma in androgenetic alopecia.' Journal of Cosmetic Dermatology, 21(9), 3845-3853.",
-    "2. Stevens, J., & Khetarpal, S. (2019). 'Platelet-rich plasma for androgenetic alopecia: A review of the literature and proposed treatment protocol.' International Journal of Women's Dermatology, 5(1), 46-51.",
-    "3. Gentile, P., et al. (2015). 'The effect of platelet-rich plasma in hair regrowth: a randomized placebo-controlled trial.' Stem Cells Translational Medicine, 4(11), 1317-1323.",
-    "4. Wambier, C. G., et al. (2021). 'Adverse effects of autologous platelet-rich plasma in dermatology: A systematic review.' Dermatologic Surgery, 47(5), 652-658."
+    "1. Garg, S., et al. (2022). 'Comparative study of efficacy and safety of growth factor concentrate versus platelet-rich plasma in androgenetic alopecia.' Journal of Cosmetic Dermatology, 21(9), 3845-3853 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Garg%2C%20S.%2C%20et%20al.%20(2022).%20Comparative%20study%20of%20efficacy%20and%20safety%20of%20growth%20factor%20concentrate%20versus%20platelet-rich%20plasma%20in%20androgenetic%20alopecia.%20Journal%20of%20Cosmetic%20Dermatology%2C%2021(9)%2C%203845-385",
+    "2. Stevens, J., & Khetarpal, S. (2019). 'Platelet-rich plasma for androgenetic alopecia: A review of the literature and proposed treatment protocol.' International Journal of Women's Dermatology, 5(1), 46-51 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Stevens%2C%20J.%2C%20%26%20Khetarpal%2C%20S.%20(2019).%20Platelet-rich%20plasma%20for%20androgenetic%20alopecia%3A%20A%20review%20of%20the%20literature%20and%20proposed%20treatment%20protocol.%20International%20Journal%20of%20Womens%20Dermatology%2C%205(1)%2C%204",
+    "3. Gentile, P., et al. (2015). 'The effect of platelet-rich plasma in hair regrowth: a randomized placebo-controlled trial.' Stem Cells Translational Medicine, 4(11), 1317-1323 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Gentile%2C%20P.%2C%20et%20al.%20(2015).%20The%20effect%20of%20platelet-rich%20plasma%20in%20hair%20regrowth%3A%20a%20randomized%20placebo-controlled%20trial.%20Stem%20Cells%20Translational%20Medicine%2C%204(11)%2C%201317-1323.",
+    "4. Wambier, C. G., et al. (2021). 'Adverse effects of autologous platelet-rich plasma in dermatology: A systematic review.' Dermatologic Surgery, 47(5), 652-658 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Wambier%2C%20C.%20G.%2C%20et%20al.%20(2021).%20Adverse%20effects%20of%20autologous%20platelet-rich%20plasma%20in%20dermatology%3A%20A%20systematic%20review.%20Dermatologic%20Surgery%2C%2047(5)%2C%20652-658."
   ]
 };
 

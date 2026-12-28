@@ -3,6 +3,7 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  seoTitle: "IPL vs Medical Laser Hair Removal: 2026 Guide",
   reviewedBy: "Dr. Zoya Arshad",
   reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
@@ -133,7 +134,9 @@ const article: Article = {
   ],
   "references": [
     "American Academy of Dermatology · Laser hair removal FAQs — https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs",
-    "NHS · Burns and scalds: treatment — https://www.nhs.uk/conditions/burns-and-scalds/treatment/"
+    "NHS · Burns and scalds: treatment — https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+    "Laser therapy in ethnic populations — https://pmc.ncbi.nlm.nih.gov/articles/PMC2884928/",
+    "Anderson RR, Parrish JA. Selective photothermolysis. Science (1983) — https://pubmed.ncbi.nlm.nih.gov/6836297/"
   ]
 };
 

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "acanthosis-nigricans-vs-dirty-neck-diagnosis",
   title: "Acanthosis Nigricans vs 'Dirty Neck' (2026) — Stigma, Insulin Resistance & Medical Triage",
   seoTitle: "Acanthosis Nigricans vs Dirty Neck: Medical Guide (2026)",
-  excerpt: "A compassionate physician's evaluation of acanthosis nigricans. Understand why neck darkening is not poor hygiene, the cellular role of insulin and IGF-1, and clinical treatment pathways.",
+  excerpt: "A compassionate physician's evaluation of acanthosis nigricans. Understand why neck darkening is not poor hygiene, the cellular role of insulin and IGF-1…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/53-acanthosis-nigricans-vs-dirty-neck.jpeg",
@@ -85,6 +85,14 @@ const article: Article = {
         "Topical Keratolytic Regimens: To manage the external hyperkeratotic plaque, physicians prescribe keratolytics that gently dissolve desmosomes without triggering inflammation. Urea creams at 10% to 20% concentration provide potent keratolytic action while hydrating rough plaques. Ammonium lactate (12%) and prescription topical retinoids (such as adapalene 0.1% or tretinoin 0.025% applied two to three nights weekly) normalise keratinisation and flatten velvety papillomatosis over 8 to 12 weeks."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Dark Inner Thighs (2026) — Friction, Insulin Resistance & Physician-Led Treatment Protocols](/articles/dark-inner-thighs-friction-acanthosis-treatment)\n- [Dark Knuckles: Medical Causes, Acanthosis Nigricans & Safe Lightening Guide (2026)](/articles/dark-knuckles-causes-acanthosis-treatment)\n- [Dark Neck (2026) — Friction Melanosis, Acanthosis Nigricans & Medical Solutions](/articles/dark-neck-causes-and-treatments-guide)",
+      ],
+    },
   ],
   clinicalWarning: "Sudden, rapid-onset, or widespread acanthosis nigricans—particularly when presenting on non-flexural areas such as the palms (tripe palms), soles, or lips in individuals without metabolic risk factors—warrants immediate medical evaluation to rule out paraneoplastic acanthosis nigricans associated with internal malignancies, most notably gastric adenocarcinoma.",
   keyTakeaways: [
@@ -112,10 +120,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Higgins, S. P., Freemark, M., & Prose, N. S. (2008). 'Acanthosis nigricans: a practical approach to evaluation and management.' Dermatology Online Journal, 14(9), 2.",
-    "2. Berk, D. R. (2012). 'Terra firma-forme dermatosis: a review of 79 patients.' Pediatric Dermatology, 29(4), 460-463.",
-    "3. Stoddart, M. L., Blevins, K. S., Lee, E. T., et al. (2002). 'Association of acanthosis nigricans with hyperinsulinemia: The Strong Heart Study.' Diabetes Care, 25(6), 1009-1014.",
-    "4. Blobstein, S. H. (1986). 'Topical vitamin A acid in acanthosis nigricans.' Pediatric Dermatology, 3(4), 324-325."
+    "1. Higgins, S. P., Freemark, M., & Prose, N. S. (2008). 'Acanthosis nigricans: a practical approach to evaluation and management.' Dermatology Online Journal, 14(9), 2 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Higgins%2C%20S.%20P.%2C%20Freemark%2C%20M.%2C%20%26%20Prose%2C%20N.%20S.%20(2008).%20Acanthosis%20nigricans%3A%20a%20practical%20approach%20to%20evaluation%20and%20management.%20Dermatology%20Online%20Journal%2C%2014(9)%2C%202.",
+    "2. Berk, D. R. (2012). 'Terra firma-forme dermatosis: a review of 79 patients.' Pediatric Dermatology, 29(4), 460-463 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Berk%2C%20D.%20R.%20(2012).%20Terra%20firma-forme%20dermatosis%3A%20a%20review%20of%2079%20patients.%20Pediatric%20Dermatology%2C%2029(4)%2C%20460-463.",
+    "3. Stoddart, M. L., Blevins, K. S., Lee, E. T., et al. (2002). 'Association of acanthosis nigricans with hyperinsulinemia: The Strong Heart Study.' Diabetes Care, 25(6), 1009-1014 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Stoddart%2C%20M.%20L.%2C%20Blevins%2C%20K.%20S.%2C%20Lee%2C%20E.%20T.%2C%20et%20al.%20(2002).%20Association%20of%20acanthosis%20nigricans%20with%20hyperinsulinemia%3A%20The%20Strong%20Heart%20Study.%20Diabetes%20Care%2C%2025(6)%2C%201009-1014.",
+    "4. Blobstein, S. H. (1986). 'Topical vitamin A acid in acanthosis nigricans.' Pediatric Dermatology, 3(4), 324-325 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Blobstein%2C%20S.%20H.%20(1986).%20Topical%20vitamin%20A%20acid%20in%20acanthosis%20nigricans.%20Pediatric%20Dermatology%2C%203(4)%2C%20324-325."
   ]
 };
 

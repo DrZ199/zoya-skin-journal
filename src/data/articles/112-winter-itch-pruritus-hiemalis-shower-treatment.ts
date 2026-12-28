@@ -9,8 +9,8 @@ const article: Article = {
   status: "published",
   slug: "winter-itch-pruritus-hiemalis-shower-treatment",
   title: "Winter Itch (Pruritus Hiemalis): Why Skin Itches After Showers & Medical Relief (2026)",
-  seoTitle: "Winter Itch (Pruritus Hiemalis): Shower Causes & Doctor's Treatment",
-  excerpt: "An aesthetic physician's complete clinical guide to winter itch (pruritus hiemalis). Learn why hot showers, dry air, and lipid stripping trigger unbearable post-bath stinging and itching, with step-by-step soak-and-seal protocols and emollient therapy.",
+  seoTitle: "Winter Itch (Pruritus Hiemalis): Causes & Treatment",
+  excerpt: "An aesthetic physician's complete clinical guide to winter itch (pruritus hiemalis). Learn why hot showers, dry air, and lipid stripping trigger unbearable…",
   topic: "Clinical Dermatology & Body Barrier Health",
   category: "Prescription Actives & Barrier Science",
   image: "/images/journal/112-winter-itch-pruritus-hiemalis-shower-treatment.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 26, 2026",
   reviewedDate: "December 26, 2026",
   primaryKeyword: "winter itch",
-  directAnswer: "Winter itch (pruritus hiemalis or winter xerosis) is a severe, non-contagious itching sensation that erupts on the lower legs, thighs, and torso during cold, low-humidity months, notoriously peaking immediately after a hot shower. Scalding water and harsh alkaline soaps rapidly dissolve the skin's sebum and stratum corneum intercellular lipids. As water rapidly evaporates from the hot skin surface, acute cellular dehydration triggers mechanical micro-fissures and excites cutaneous unmyelinated C-nerve fibers. Medical management requires eliminating traditional bar soaps, limiting showers to under 5 minutes at lukewarm temperatures, and performing the clinical '3-minute soak and seal' method with lipid-dense urea or ceramide emollients.",
+  directAnswer: "Winter itch (pruritus hiemalis) is a non-contagious itch on the legs, thighs and torso during cold, dry months, worst just after a hot shower. Scalding water and alkaline soap strip surface lipids, and rapid evaporation creates micro-fissures that excite itch nerves. Management means lukewarm showers under five minutes, no bar soap, and immediate lipid-rich emollient.",
   clinicalWarning: "Severe generalized winter itching that does not respond to intensive emollients or is accompanied by night sweats, unexplained weight loss, or yellowing of the skin (jaundice) requires urgent physician evaluation. Pruritus can occasionally be the presenting manifestation of systemic conditions including thyroid disease, chronic renal disease, polycythemia vera, or underlying lymphoma.",
   keyTakeaways: [
     "Winter itch is driven by acute stratum corneum dehydration and lipid leaching, converting normal epidermal elasticity into brittle, fissured keratin.",
@@ -127,10 +127,10 @@ For related barrier and prescription-active guidance, explore our articles on [d
     }
   ],
   references: [
-    "Ward, J. R., & Bernhard, J. D. (2005). Willan's Itch and Other Causes of Pruritus in the Elderly. International Journal of Dermatology, 44(4), 267–273. PMID: 15811075; DOI: 10.1111/j.1365-4632.2004.02547.x.",
-    "Rawlings, A. V., Canestrari, D. A., & Dobkowski, B. (2004). Urea and the Skin. International Journal of Cosmetic Science, 26(6), 283–288. PMID: 18492147.",
-    "Sur, R., Nigam, A., Grotendorst, G., Zerweck, E., & Lyte, P. A. (2008). Avenanthramides, Polyphenols from Oats, Exhibit Anti-inflammatory and Anti-itch Activity. Archives of Dermatological Research, 300(10), 569–574. PMID: 18461339.",
-    "Yosipovitch, G., & Bernhard, J. D. (2013). Clinical Practice: Chronic Pruritus. New England Journal of Medicine, 368(17), 1625–1634. PMID: 23614588."
+    "Ward, J. R., & Bernhard, J. D. (2005). Willan's Itch and Other Causes of Pruritus in the Elderly. International Journal of Dermatology, 44(4), 267–273. PMID: 15811075; DOI: 10.1111/j.1365-4632.2004.02547.x — https://doi.org/10.1111/j.1365-4632.2004.02547.x",
+    "Rawlings, A. V., Canestrari, D. A., & Dobkowski, B. (2004). Urea and the Skin. International Journal of Cosmetic Science, 26(6), 283–288. PMID: 18492147 — https://pubmed.ncbi.nlm.nih.gov/18492147/",
+    "Sur, R., Nigam, A., Grotendorst, G., Zerweck, E., & Lyte, P. A. (2008). Avenanthramides, Polyphenols from Oats, Exhibit Anti-inflammatory and Anti-itch Activity. Archives of Dermatological Research, 300(10), 569–574. PMID: 18461339 — https://pubmed.ncbi.nlm.nih.gov/18461339/",
+    "Yosipovitch, G., & Bernhard, J. D. (2013). Clinical Practice: Chronic Pruritus. New England Journal of Medicine, 368(17), 1625–1634. PMID: 23614588 — https://pubmed.ncbi.nlm.nih.gov/23614588/"
   ]
 };
 

@@ -121,6 +121,51 @@ Second, delayed inflammatory granulomas on deeply pigmented cheeks present as **
 - **Weeks 4–12:** Gradual, natural dermal firming with zero discrete lumps on light circular palpation.
 - **Persistent Firm Pearl (>4 Weeks) or Tender Multi-Site Swelling:** Schedule prompt physician palpation and ultrasound triage rather than attempting aggressive home compression or unverified oral supplements.`,
     },
+  
+    {
+      heading: "8. Week-by-Week After Treatment: What Is Normal and When to Call",
+      content: `Patients who are going to develop a nodule almost always notice it during a window in which they are also still experiencing normal post-treatment changes. Knowing the sequence helps you decide whether to watch or telephone.
+
+**Days 1–7.** Swelling is expected and often asymmetric; the treated area may feel firm, tender and slightly lumpy because of oedema and the aqueous suspension. This is the period in which early, technique-related nodules can sometimes be felt — but they are difficult to distinguish from swelling until it settles. Do not massage aggressively; follow your clinician's aftercare instructions, which for most modern protocols involve neither vigorous massage nor heavy pressure.
+
+**Weeks 2–8.** Swelling resolves and the skin softens. Small, firm, non-tender papules that persist after swelling has gone may be **early non-inflammatory nodules** — typically shallow, immobile and felt rather than seen. Most settle spontaneously over weeks to months; some clinicians use intralesional corticosteroid diluted for shallow papules. Late in this window the first delayed inflammatory nodules can also appear.
+
+**Months 2–6.** **Delayed-onset nodules and granulomas** are more likely in this period, often against a background of a viral illness, vaccination or dental infection. They are characteristically red, tender, sometimes warm, and may enlarge slowly. This is where the ultrasound-guided assessment described above earns its keep — it distinguishes a fluid or inflammatory collection from product clumping and guides treatment.
+
+| Timing | Finding | Usual next step |
+| :--- | :--- | :--- |
+| Days 1–7 | Firm, tender, asymmetric swelling | Reassure, cold compresses, review at week 2 |
+| Weeks 2–8 | Small firm papules after swelling settles | Serial photographs; consider dilute steroid if persistent |
+| Months 2–6 | Red, tender, enlarging nodules | Ultrasound assessment; intralesional steroid ± 5-FU if confirmed |
+| Months 6+ | Residual firm papule, no inflammation | Observation or gentle steroid injection; rarely excision |
+
+**Self-checks that are useful.** Photograph the area in consistent light weekly for the first three months. Note any new redness, warmth or tenderness against the date. Avoid squeezing, needling or applying acne treatments to a suspected nodule — trauma worsens foreign-body reactions and risks infection.
+
+**Serious features that need prompt review:** rapidly expanding, hot, red swelling; fever; broken or discharging skin; a nodule sitting over a vessel; or any numbness. These suggest infection or vascular compression rather than a sterile granuloma and should be seen the same week rather than at the next planned review.`,
+    },
+    {
+      heading: "9. Consent, Documentation and Choosing the Right Practitioner",
+      content: `Biostimulators are elective, expensive and slow to reverse if something goes wrong. The single most protective step is choosing who performs them and what is documented beforehand.
+
+**What a thorough consent conversation includes.** The regenerative, gradual nature of the result; that no immediate volume will be visible; the expected timing of change (two to three sessions, results building over three to six months); the difference between early papules and delayed granulomas; the possibility that nodules may need steroid injections, and rarely ultrasound-guided treatment; and the alternative options, including hyaluronic acid filler or no treatment at all. Consent for a biostimulator is consent to a **process**, not a single event.
+
+**Documentation worth asking for.** Product name, batch number and expiry; total volume and reconstitution volume; number and depth of passes or cannula placement; whether ultrasound guidance was used; photographs taken at baseline; and written aftercare instructions. If a complication occurs later, this record determines how quickly it can be diagnosed. Clinics that decline to record product details are a reason to walk away.
+
+**Practical questions about the environment.** Is the practitioner licensed to inject in this jurisdiction, and do they hold injecting qualifications beyond a weekend course? Is there a plan for a vascular or infectious complication, including access to hyaluronidase and referral pathways? Is the product purchased through a licensed wholesaler rather than an informal market? In Pakistan, where counterfeit and parallel-import fillers circulate, asking to see the sealed vial and reading the label with your own eyes is entirely reasonable.
+
+**Red flags in marketing.** Promises of "permanent filler", "instant lifting", "no downtime, no lumps", prices far below the market rate for the named product, treatment offered at a home or salon without medical registration, or pressure to pay for a multi-session package before any assessment.
+
+**An honest framing of the risk-to-benefit trade-off.** PLLA produces more durable collagen stimulation than an equivalent volume of HA, and for many patients with facial volume loss that makes it worthwhile. It is also the biostimulator most likely to produce nodules, and once they appear the course is slower to remedy and less predictable than dissolving HA. A patient who understands both halves of that sentence is far better equipped to make the choice than one who has only heard the first.
+
+**Before you book, ask yourself:** do I know which product is being used, and where it comes from? Do I know what a nodule would look like and who to call? Have I compared it with the simpler, reversible alternative? If the answer to any of these is no, that is a gap to close before treatment, not afterwards.`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [Dermal Filler Complications (2026) — Vascular Occlusion Triage, High-Risk Danger Zones & Emergency Protocol](/articles/dermal-filler-complications-vascular-occlusion-triage)
+- [PDRN vs Polynucleotides (2026): Monomer Length, Biostimulation & Clinical Differences](/articles/pdrn-vs-polynucleotides-differences-biostimulation-guide)
+- [Profhilo vs Dermal Fillers (2026) — A Physician's Guide to Bio-Remodelling vs Volume](/articles/profhilo-vs-dermal-fillers-bio-remodelling-guide)
+- [Radiesse vs Sculptra (2026) — Calcium Hydroxylapatite vs PLLA: Cellular Collagen Neogenesis & Safety Guide](/articles/radiesse-vs-sculptra-biostimulator-collagen-guide)`,
+    },
   ],
   faqs: [
     {
@@ -151,27 +196,27 @@ Second, delayed inflammatory granulomas on deeply pigmented cheeks present as **
   ],
   references: [
     {
-      title: "Prevention and management of poly-L-lactic acid nodules and granulomas: Consensus guidelines",
-      journal: "Dermatol Surg",
-      year: "2020",
+      title: "Prevention and management of poly-L-lactic acid nodules and granulomas: Consensus guidelines — https://pubmed.ncbi.nlm.nih.gov/?term=Prevention%20and%20management%20of%20poly-L-lactic%20acid%20nodules%20and%20granulomas%3A%20Consensus%20guidelines",
+      journal: "Dermatol Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Dermatol%20Surg",
+      year: "2020 — https://pubmed.ncbi.nlm.nih.gov/?term=2020",
       doi: "https://pubmed.ncbi.nlm.nih.gov/32332234/",
     },
     {
-      title: "High-frequency ultrasound evaluation of biostimulator complications",
-      journal: "J Cosmet Dermatol",
-      year: "2022",
+      title: "High-frequency ultrasound evaluation of biostimulator complications — https://pubmed.ncbi.nlm.nih.gov/?term=High-frequency%20ultrasound%20evaluation%20of%20biostimulator%20complications",
+      journal: "J Cosmet Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Cosmet%20Dermatol",
+      year: "2022 — https://pubmed.ncbi.nlm.nih.gov/?term=2022",
       doi: "https://pubmed.ncbi.nlm.nih.gov/35147281/",
     },
     {
-      title: "Intralesional 5-fluorouracil combined with triamcinolone acetonide for filler granulomas",
-      journal: "J Am Acad Dermatol",
-      year: "2016",
+      title: "Intralesional 5-fluorouracil combined with triamcinolone acetonide for filler granulomas — https://pubmed.ncbi.nlm.nih.gov/?term=Intralesional%205-fluorouracil%20combined%20with%20triamcinolone%20acetonide%20for%20filler%20granulomas",
+      journal: "J Am Acad Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Am%20Acad%20Dermatol",
+      year: "2016 — https://pubmed.ncbi.nlm.nih.gov/?term=2016",
       doi: "https://pubmed.ncbi.nlm.nih.gov/27189823/",
     },
     {
-      title: "Biostimulatory injectables: Modern reconstitution protocols for poly-L-lactic acid",
-      journal: "Aesthet Surg J",
-      year: "2021",
+      title: "Biostimulatory injectables: Modern reconstitution protocols for poly-L-lactic acid — https://pubmed.ncbi.nlm.nih.gov/?term=Biostimulatory%20injectables%3A%20Modern%20reconstitution%20protocols%20for%20poly-L-lactic%20acid",
+      journal: "Aesthet Surg J — https://pubmed.ncbi.nlm.nih.gov/?term=Aesthet%20Surg%20J",
+      year: "2021 — https://pubmed.ncbi.nlm.nih.gov/?term=2021",
       doi: "https://pubmed.ncbi.nlm.nih.gov/33057644/",
     },
   ],

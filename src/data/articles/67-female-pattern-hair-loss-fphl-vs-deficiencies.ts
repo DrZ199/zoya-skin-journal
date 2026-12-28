@@ -9,7 +9,7 @@ const article: Article = {
   slug: "female-pattern-hair-loss-fphl-vs-deficiencies-ferritin-thyroid",
   title: "Female Pattern Hair Loss (FPHL) vs Deficiencies (2026): The Ludwig Scale, Ferritin & Thyroid Triage",
   seoTitle: "Female Pattern Hair Loss vs Deficiencies: Guide (2026)",
-  excerpt: "A comprehensive clinical trichology guide to diagnosing diffuse hair thinning in women. Differentiate androgenetic alopecia from latent iron deficiency and thyroiditis using dermoscopy, the Ludwig grading scale, and optimal trichology laboratory ranges.",
+  excerpt: "A comprehensive clinical trichology guide to diagnosing diffuse hair thinning in women. Differentiate androgenetic alopecia from latent iron deficiency and…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/67-female-pattern-hair-loss-fphl-vs-deficiencies.jpeg",
@@ -118,6 +118,14 @@ const article: Article = {
         "4. In-Clinic Autologous Regenerative Therapy (PRP & Polynucleotides): For accelerated density restoration, in-clinic platelet-rich plasma (PRP) or salmon-derived polymerized polynucleotides (PDRN) deliver concentrated vascular endothelial growth factors (VEGF) and basic fibroblast growth factors (bFGF) directly into the peribulbar follicular vascular plexus."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Exosomes vs PRP (2026): Regenerative Efficacy, Growth Factors & Safety Guide](/articles/exosomes-vs-prp-skin-rejuvenation-hair-loss)\n- [Laser Hair Removal Burns & Hyperpigmentation: Triage (2026)](/articles/laser-hair-removal-burns-hyperpigmentation-treatment)\n- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)",
+      ],
+    },
   ],
   clinicalWarning: "Never rely on over-the-counter 'hair, skin, and nails' gummy supplements containing random low-dose vitamins to treat widening scalp parts. FPHL is a progressive, irreversible genetic miniaturisation disorder. Delaying evidence-based medical therapy (minoxidil and anti-androgens) while waiting for cosmetic vitamins to work leads to permanent loss of follicular stem cells and irreversible dermal fibrosis.",
   keyTakeaways: [
@@ -145,10 +153,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Sinclair, R., et al. (2015). 'Female pattern hair loss: an update on diagnosis and treatment.' Journal of the European Academy of Dermatology and Venereology, 29(11), 2068-2076.",
-    "2. Trost, L. W., et al. (2006). 'The diagnosis and treatment of iron deficiency and its potential relationship to hair loss.' Journal of the American Academy of Dermatology, 54(5), 824-844.",
-    "3. van Zuuren, E. J., et al. (2016). 'Interventions for female pattern hair loss.' Cochrane Database of Systematic Reviews, (5), CD007628.",
-    "4. Zaenglein, A. L., et al. (2024). 'Management of Alopecia and Telogen Effluvium in Clinical Dermatology.' British Journal of Dermatology, 190(2), 178-189."
+    "1. Sinclair, R., et al. (2015). 'Female pattern hair loss: an update on diagnosis and treatment.' Journal of the European Academy of Dermatology and Venereology, 29(11), 2068-2076 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Sinclair%2C%20R.%2C%20et%20al.%20(2015).%20Female%20pattern%20hair%20loss%3A%20an%20update%20on%20diagnosis%20and%20treatment.%20Journal%20of%20the%20European%20Academy%20of%20Dermatology%20and%20Venereology%2C%2029(11)%2C%202068-2076.",
+    "2. Trost, L. W., et al. (2006). 'The diagnosis and treatment of iron deficiency and its potential relationship to hair loss.' Journal of the American Academy of Dermatology, 54(5), 824-844 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Trost%2C%20L.%20W.%2C%20et%20al.%20(2006).%20The%20diagnosis%20and%20treatment%20of%20iron%20deficiency%20and%20its%20potential%20relationship%20to%20hair%20loss.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2054(5)%2C%20824-844.",
+    "3. van Zuuren, E. J., et al. (2016). 'Interventions for female pattern hair loss.' Cochrane Database of Systematic Reviews, (5), CD007628 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20van%20Zuuren%2C%20E.%20J.%2C%20et%20al.%20(2016).%20Interventions%20for%20female%20pattern%20hair%20loss.%20Cochrane%20Database%20of%20Systematic%20Reviews%2C%20(5)%2C%20CD007628.",
+    "4. Zaenglein, A. L., et al. (2024). 'Management of Alopecia and Telogen Effluvium in Clinical Dermatology.' British Journal of Dermatology, 190(2), 178-189 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Zaenglein%2C%20A.%20L.%2C%20et%20al.%20(2024).%20Management%20of%20Alopecia%20and%20Telogen%20Effluvium%20in%20Clinical%20Dermatology.%20British%20Journal%20of%20Dermatology%2C%20190(2)%2C%20178-189."
   ]
 };
 

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "glycolic-acid-strawberry-legs-keratosis-pilaris",
   title: "Glycolic Acid for Strawberry Legs (2026): Keratosis Pilaris & Follicular Plugging Protocol",
   seoTitle: "Glycolic Acid for Strawberry Legs & Keratosis Pilaris Guide",
-  excerpt: "A clinical guide to resolving strawberry legs and keratosis pilaris with glycolic acid. Learn the difference between follicular plugging, open comedones, and razor-induced pseudofolliculitis, why physical scrubs worsen dark pores, and the optimal AHA-plus-urea body protocol.",
+  excerpt: "A clinical guide to resolving strawberry legs and keratosis pilaris with glycolic acid. Learn the difference between follicular plugging, open comedones…",
   topic: "Body Treatments & Resurfacing",
   category: "Body Hyperpigmentation & Keratosis Pilaris",
   image: "/images/journal/74-glycolic-acid-strawberry-legs-keratosis-pilaris.jpeg",
@@ -127,6 +127,14 @@ const article: Article = {
         "Fractional Non-Ablative Resurfacing: For patients left with severe, chronic post-inflammatory hyperpigmentation or pitted follicular scars from years of picking, in-clinic 1550 nm fractional erbium resurfacing or superficial Jessner peels can be combined with maintenance home glycolic protocols to restore complete textural and pigmentary uniformity."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Glycolic Acid vs Lactic Acid: Molecular Size, Penetration & Dark Skin Pigment Safety (2026)](/articles/glycolic-acid-vs-lactic-acid-molecular-size-pigment-safety)\n- [Keratosis Pilaris Winter Flare-Ups: Why 'Strawberry Skin' Worsens & Doctor's Keratolytic Protocol (2026)](/articles/keratosis-pilaris-winter-flare-up-treatment)\n- [Salicylic vs Glycolic Acid Peels: Clinical Comparison (2026)](/articles/salicylic-acid-vs-glycolic-acid-peels-comparison)",
+      ],
+    },
   ],
   faqs: [
     {
@@ -147,10 +155,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Thomas, M., & Khopkar, U. S. (2012). 'Keratosis pilaris revisited: is it more than just a follicular keratosis?' International Journal of Trichology, 4(4), 255–258. PMID: 23766609; DOI: 10.4103/0974-7753.111201.",
-    "Babilas, P., et al. (2012). 'Cosmetic and dermatologic use of alpha hydroxy acids.' Journal of the German Society of Dermatology (JDDG), 10(7), 488–491. PMID: 22515570; DOI: 10.1111/j.1610-0387.2012.07937.x.",
-    "Celleno, L. (2018). 'Topical urea in skincare: A review of its physiological mechanisms and clinical efficacy.' Dermatologic Therapy, 31(6), e12690. PMID: 30378206; DOI: 10.1111/dth.12690.",
-    "Briden, M. E. (2004). 'Alpha-hydroxyacid chemical peeling agents.' Clinics in Dermatology, 22(6), 464–471. PMID: 15596316; DOI: 10.1016/j.clindermatol.2004.07.003."
+    "Thomas, M., & Khopkar, U. S. (2012). 'Keratosis pilaris revisited: is it more than just a follicular keratosis?' International Journal of Trichology, 4(4), 255–258. PMID: 23766609; DOI: 10.4103/0974-7753.111201 — https://doi.org/10.4103/0974-7753.111201",
+    "Babilas, P., et al. (2012). 'Cosmetic and dermatologic use of alpha hydroxy acids.' Journal of the German Society of Dermatology (JDDG), 10(7), 488–491. PMID: 22515570; DOI: 10.1111/j.1610-0387.2012.07937.x — https://doi.org/10.1111/j.1610-0387.2012.07937.x",
+    "Celleno, L. (2018). 'Topical urea in skincare: A review of its physiological mechanisms and clinical efficacy.' Dermatologic Therapy, 31(6), e12690. PMID: 30378206; DOI: 10.1111/dth.12690 — https://doi.org/10.1111/dth.12690",
+    "Briden, M. E. (2004). 'Alpha-hydroxyacid chemical peeling agents.' Clinics in Dermatology, 22(6), 464–471. PMID: 15596316; DOI: 10.1016/j.clindermatol.2004.07.003 — https://doi.org/10.1016/j.clindermatol.2004.07.003"
   ]
 };
 

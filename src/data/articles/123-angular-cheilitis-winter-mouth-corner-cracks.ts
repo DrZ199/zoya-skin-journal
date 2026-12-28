@@ -165,10 +165,10 @@ For overlapping broad facial irritation during cold months, review our [winter r
     },
   ],
   references: [
-    "Federico JR, Basehore BM, Zito PM. (2025). Angular Cheilitis. StatPearls [Internet], National Library of Medicine. NBK536929.",
-    "Ohman SC, Dahlén G, Möller A, Ohman A. (1986). Angular cheilitis: A clinical and microbial study. Journal of Oral Pathology. PMID: 3088236.",
-    "Warnakulasuriya S, Samaranayake LP, Peiris JS. (1991). Angular cheilitis in a group of Sri Lankan adults: A clinical and microbiologic study. Journal of Oral Pathology & Medicine. PMID: 1903445.",
-    "Tosti A, Pazzaglia M, Corazza M, Virgili A. (2021). Art of prevention: Practical interventions in lip-licking dermatitis. International Journal of Women's Dermatology. PMCID: PMC8060673 | DOI: 10.1016/j.ijwd.2020.09.007."
+    "Federico JR, Basehore BM, Zito PM. (2025). Angular Cheilitis. StatPearls [Internet], National Library of Medicine. NBK536929 — https://pubmed.ncbi.nlm.nih.gov/?term=Federico%20JR%2C%20Basehore%20BM%2C%20Zito%20PM.%20(2025).%20Angular%20Cheilitis.%20StatPearls%20%5BInternet%5D%2C%20National%20Library%20of%20Medicine.%20NBK536929.",
+    "Ohman SC, Dahlén G, Möller A, Ohman A. (1986). Angular cheilitis: A clinical and microbial study. Journal of Oral Pathology. PMID: 3088236 — https://pubmed.ncbi.nlm.nih.gov/3088236/",
+    "Warnakulasuriya S, Samaranayake LP, Peiris JS. (1991). Angular cheilitis in a group of Sri Lankan adults: A clinical and microbiologic study. Journal of Oral Pathology & Medicine. PMID: 1903445 — https://pubmed.ncbi.nlm.nih.gov/1903445/",
+    "Tosti A, Pazzaglia M, Corazza M, Virgili A. (2021). Art of prevention: Practical interventions in lip-licking dermatitis. International Journal of Women's Dermatology. PMCID: PMC8060673 | DOI: 10.1016/j.ijwd.2020.09.007 — https://doi.org/10.1016/j.ijwd.2020.09.007"
   ],
 };
 

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "morpheus8-vs-microneedling-difference-fat-loss",
   title: "Morpheus8 vs Traditional Microneedling: Results, Cost & Facial Fat Loss Risks (2026)",
   seoTitle: "Morpheus8 vs Microneedling: Results, Fat Loss & Safety",
-  excerpt: "An aesthetic physician's clinical comparison between mechanical collagen induction (SkinPen) and fractional radiofrequency microneedling (Morpheus8). Triage depth limits, adipose thermal injury risks, recovery timelines, and skin-of-colour safety.",
+  excerpt: "An aesthetic physician's clinical comparison between mechanical collagen induction (SkinPen) and fractional radiofrequency microneedling (Morpheus8).",
   topic: "Energy Devices & Collagen Stimulation",
   category: "Clinical Technology & Skin Remodelling",
   image: "/images/journal/90-morpheus8-vs-microneedling-difference-fat-loss.jpeg",
@@ -153,6 +153,13 @@ With Morpheus8, however, two technical vulnerabilities exist:
 * You have adequate or full facial fat volume and desire contouring alongside textural tightening.
 * You are treated by an experienced medical physician who can explain their exact depth and energy settings for each quadrant of your face.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [BB Glow vs Medical Microneedling: A Physician's Safety Comparison](/articles/bb-glow-vs-microneedling)
+- [Microneedling Benefits, Sessions and Downtime: 2026 Clinical Guide](/articles/microneedling-benefits-sessions-recovery-results)
+- [Microneedling Results Week-by-Week: Before and After Timeline](/articles/microneedling-before-and-after-week-by-week)`,
+    },
   ],
   faqs: [
     {
@@ -173,10 +180,10 @@ With Morpheus8, however, two technical vulnerabilities exist:
     }
   ],
   references: [
-    "Dayan, E., Chia, C., Burns, A. J., & Theodorou, S. (2019). Adjustable Depth Fractional Radiofrequency Combined With Bipolar Radiofrequency: A Minimally Invasive Combination Treatment for Skin Laxity. Aesthetic Surgery Journal, 39(Suppl_3), S112–S119. PMID: 30869752; DOI: 10.1093/asj/sjz055.",
-    "Alster, T. S., & Graham, P. M. (2018). Microneedling: A Review and Practical Guide. Dermatologic Surgery, 44(3), 397–404. PMID: 29194159; DOI: 10.1097/DSS.0000000000001411.",
-    "Weiner, S. F. (2019). Radiofrequency Microneedling: Overview of Technology, Advantages, and Applications. Facial Plastic Surgery Clinics of North America, 27(3), 291–303. PMID: 31280842; DOI: 10.1016/j.fsc.2019.03.002.",
-    "Tan, M. G., Sheehan, C., & Rao, B. (2021). A Systematic Review of Fractional Radiofrequency for the Treatment of Facial Skin Laxity and Rhytids. Journal of Clinical and Aesthetic Dermatology, 14(11), 32–38. PMID: 34980968; PMCID: PMC8675344."
+    "Dayan, E., Chia, C., Burns, A. J., & Theodorou, S. (2019). Adjustable Depth Fractional Radiofrequency Combined With Bipolar Radiofrequency: A Minimally Invasive Combination Treatment for Skin Laxity. Aesthetic Surgery Journal, 39(Suppl_3), S112–S119. PMID: 30869752; DOI: 10.1093/asj/sjz055 — https://doi.org/10.1093/asj/sjz055",
+    "Alster, T. S., & Graham, P. M. (2018). Microneedling: A Review and Practical Guide. Dermatologic Surgery, 44(3), 397–404. PMID: 29194159; DOI: 10.1097/DSS.0000000000001411 — https://doi.org/10.1097/DSS.0000000000001411",
+    "Weiner, S. F. (2019). Radiofrequency Microneedling: Overview of Technology, Advantages, and Applications. Facial Plastic Surgery Clinics of North America, 27(3), 291–303. PMID: 31280842; DOI: 10.1016/j.fsc.2019.03.002 — https://doi.org/10.1016/j.fsc.2019.03.002",
+    "Tan, M. G., Sheehan, C., & Rao, B. (2021). A Systematic Review of Fractional Radiofrequency for the Treatment of Facial Skin Laxity and Rhytids. Journal of Clinical and Aesthetic Dermatology, 14(11), 32–38. PMID: 34980968; PMCID: PMC8675344 — https://pubmed.ncbi.nlm.nih.gov/34980968/"
   ]
 };
 

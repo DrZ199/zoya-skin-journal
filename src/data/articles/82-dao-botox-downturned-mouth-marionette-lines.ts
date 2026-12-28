@@ -9,7 +9,7 @@ const article: Article = {
   slug: "dao-botox-downturned-mouth-marionette-lines",
   title: "DAO Botox for Downturned Mouth Corners: Aesthetic Physician’s Dosage & Safety Guide (2026)",
   seoTitle: "DAO Botox for Downturned Mouth Corners: Dose & Safety Guide",
-  excerpt: "An aesthetic physician's anatomical guide to treating downturned oral commissures and early marionette shadows with botulinum toxin. Learn the Depressor Anguli Oris (DAO) injection technique, micro-dosing safety rules, and how to avoid Depressor Labii Inferioris mistargeting.",
+  excerpt: "An aesthetic physician's anatomical guide to treating downturned oral commissures and early marionette shadows with botulinum toxin. Learn the Depressor…",
   topic: "Injectables & Neuromodulators",
   category: "Neuromodulators & Facial Aesthetics",
   image: "/images/journal/82-dao-botox-downturned-mouth-marionette-lines.jpeg",
@@ -114,6 +114,14 @@ const article: Article = {
         "Managing Accidental DLI Paresis: If an injector inadvertently breaches the DLI boundary, the patient will present with an asymmetric smile at day 7. Because botulinum neurotoxin cannot be enzymatically dissolved (unlike hyaluronic acid, which responds to hyaluronidase), the patient must be managed with reassurance, clinical photography, and speech-pathology mouth exercises. In select cases, injecting an ultra-micro dose (0.5 to 1.0 unit) into the contralateral normal DLI can temporarily restore smile symmetry until both sides metabolise over 8 to 10 weeks."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Botox for Bunny Lines (2026): Nasalis Anatomy, Compensatory Wrinkling & Dosage](/articles/botox-for-bunny-lines-nasalis-anatomy-dosage-guide)\n- [Botox for Gummy Smile (2026): LLSAN Anatomy, Injection Points & Dosage Guide](/articles/botox-for-gummy-smile-llsan-anatomy-dosage)\n- [Heavy Eyelids After Botox: True Ptosis vs Frontalis Brow Drop & Physician Solutions (2026)](/articles/heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis)",
+      ],
+    },
   ],
   faqs: [
     {
@@ -134,10 +142,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Choi, Y. J., et al. (2014). 'Anatomy of the depressor anguli oris muscle for botulinum toxin injection.' Dermatologic Surgery, 40(10), 1107–1112. PMID: 25192176; DOI: 10.1097/DSS.0000000000000128.",
-    "Almeida, A. R., et al. (2013). 'Botulinum toxin type A in the treatment of the lower face: a prospective, randomized study.' Dermatologic Surgery, 39(1 Pt 2), 125–133. PMID: 23216892; DOI: 10.1111/dsu.12028.",
-    "Carruthers, J., & Carruthers, A. (2007). 'Botulinum toxin A in the mid and lower face and neck.' Dermatologic Clinics, 25(3), 381–391. PMID: 17658210; DOI: 10.1016/j.det.2007.04.004.",
-    "Braz, A. V., & Sakuma, T. H. (2010). 'Lower face rejuvenation with botulinum toxin.' Surgical & Cosmetic Dermatology, 2(4), 282–288."
+    "Choi, Y. J., et al. (2014). 'Anatomy of the depressor anguli oris muscle for botulinum toxin injection.' Dermatologic Surgery, 40(10), 1107–1112. PMID: 25192176; DOI: 10.1097/DSS.0000000000000128 — https://doi.org/10.1097/DSS.0000000000000128",
+    "Almeida, A. R., et al. (2013). 'Botulinum toxin type A in the treatment of the lower face: a prospective, randomized study.' Dermatologic Surgery, 39(1 Pt 2), 125–133. PMID: 23216892; DOI: 10.1111/dsu.12028 — https://doi.org/10.1111/dsu.12028",
+    "Carruthers, J., & Carruthers, A. (2007). 'Botulinum toxin A in the mid and lower face and neck.' Dermatologic Clinics, 25(3), 381–391. PMID: 17658210; DOI: 10.1016/j.det.2007.04.004 — https://doi.org/10.1016/j.det.2007.04.004",
+    "Braz, A. V., & Sakuma, T. H. (2010). 'Lower face rejuvenation with botulinum toxin.' Surgical & Cosmetic Dermatology, 2(4), 282–288 — https://pubmed.ncbi.nlm.nih.gov/?term=Braz%2C%20A.%20V.%2C%20%26%20Sakuma%2C%20T.%20H.%20(2010).%20Lower%20face%20rejuvenation%20with%20botulinum%20toxin.%20Surgical%20%26%20Cosmetic%20Dermatology%2C%202(4)%2C%20282%E2%80%93288."
   ]
 };
 

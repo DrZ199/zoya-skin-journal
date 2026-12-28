@@ -114,6 +114,55 @@ For complete pigment-clearing strategies alongside buffering, review our [azelai
 - **Cool Fan Trick:** Directing gentle cool room air across cheeks for 60 seconds right after application calms superficial TRPV1 firing without rubbing or adding cold-shock ice.
 - **Keep Away From Damp Creases:** Apply a thin fingertip barrier of plain white soft paraffin neatly around lateral nostril grooves and mouth corners before pressing on azelaic acid.`,
     },
+  
+    {
+      heading: "7. Building Tolerance in Practice: A Four-Week Acclimation Schedule",
+      content: `Tolerance to azelaic acid is built, not assured. The aim of the first month is to reach a frequency your skin accepts without daily neurosensory protest.
+
+| Week | Frequency | Application style | What to expect |
+| :--- | :--- | :--- | :--- |
+| 1 | Twice weekly | Moisturiser first, pea-sized amount over the whole area | Brief tingling lasting 5–10 minutes |
+| 2 | Alternate nights | Same buffering, pat skin dry first | Tingling shorter; less flushing |
+| 3 | Four to five nights | Buffering optional if comfortable | Occasional stinging on damp or irritated skin |
+| 4+ | Nightly if tolerated | Can move to bare skin if no reaction | Minimal sensation; benefits begin to show |
+
+**Three habits that make the difference.**
+
+First, **apply to completely dry skin**. Damp skin increases penetration sharply and is the single most common cause of unnecessary stinging. Second, **use a pea-sized amount for the whole face** rather than dotting lesions — azelaic acid works as a field treatment and concentrated application on one spot invites a local reaction. Third, **do not stack it with other acids on the same evening**. Alternate nights with retinoids or BHAs rather than layering them; the combination multiplies irritation without multiplying benefit.
+
+**What to do on a stinging night.** If the sensation is brief and settles within ten minutes, carry on with the schedule. If it persists beyond twenty minutes, becomes burning, or is followed by redness and flaking, wash off with cool water, apply a plain ceramide moisturiser, and drop back one step on the schedule rather than abandoning the product. Restarting from the previous tolerated frequency usually works, and persistence at the right pace matters more than speed.
+
+**Look at the vehicle as well as the strength.** Gels sting more than creams because of penetration enhancers and alcohol content; the 15% gel is often more irritating than a 20% cream despite the lower number. If one formulation is intolerable, switching vehicle is more sensible than abandoning the molecule. In Fitzpatrick IV–VI, a cream vehicle is generally gentler on pigment-prone skin and less likely to produce the transient irritation that ends in post-inflammatory hyperpigmentation.
+
+**The 8–12 week verdict.** Azelaic acid is slow: expect early changes in texture and inflammation at four weeks and meaningful pigment improvement around weeks eight to twelve. Judging it at week two — the moment stinging is most noticeable — is the most common reason patients stop a product that would have worked.`,
+    },
+    {
+      heading: "8. When Stinging Means Something Else: Rosacea, Barrier Damage and Perioral Dermatitis",
+      content: `Azelaic acid is often prescribed for a skin that is already inflamed, which makes interpretation of stinging harder. Four patterns are worth separating.
+
+**Rosacea and neurovascular reactivity.** Azelaic acid is a licensed treatment for papulopustular rosacea, but rosacea skin is also hyper-reactive. Patients frequently describe transient stinging with flushing and warmth in the first fortnight, which settles as the inflammatory component improves. The distinction is whether the reaction is **brief and followed by improvement** rather than progressively worse.
+
+**A damaged barrier.** If plain water, plain moisturiser or lukewarm water also stings, the barrier is the problem rather than the acid. In this situation azelaic acid should pause for one to two weeks while the barrier is rebuilt — ceramide moisturiser, gentle syndet cleansing, no exfoliants, strict photoprotection — and then be restarted at the beginning of the acclimation schedule. Continuing to apply an acid to a barrier that stings at water is the frequent cause of a slow spiral into dermatitis.
+
+**Perioral dermatitis.** Small grouped papules around the mouth, nasolabial folds or eyes, with relative sparing of the lip border, suggest perioral dermatitis. Azelaic acid is used by some clinicians in this setting, but the reaction pattern is different: sting plus new small bumps rather than sting alone. It also requires stopping occlusive balms, fluorinated toothpaste and any topical steroid — and steroids are the most common cause.
+
+**Allergic contact dermatitis.** Rare, but recognisable: itchy rather than stinging, spreading beyond the application area, with redness and swelling appearing hours later and persisting for days. Stop the product and seek review; patch testing can confirm the culprit, and it is often a vehicle preservative rather than the acid.
+
+**Practical triage questions:**
+
+1. Does the sensation settle within ten minutes, or build over hours?
+2. Is the skin worse the morning after, or better?
+3. Do plain water and moisturiser also sting?
+4. Are new bumps appearing where there were none?
+5. Have I added anything else in the past two weeks?
+
+A "yes" to questions 2, 3 or 4 is a signal to pause and rebuild rather than to push through. Azelaic acid is a long-game treatment, and no amount of urgency justifies an inflamed barrier.`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [Azelaic Acid with Tretinoin: Clinical Synergy for Melasma & Resistant Acne (2026)](/articles/azelaic-acid-with-tretinoin-combination-therapy-guide)
+- [Mandelic Acid vs Azelaic Acid (2026): Which Is Better for Sensitive, Melanin-Rich Skin?](/articles/mandelic-acid-vs-azelaic-acid-sensitive-skin)`,
+    },
   ],
   faqs: [
     {
@@ -144,27 +193,27 @@ For complete pigment-clearing strategies alongside buffering, review our [azelai
   ],
   references: [
     {
-      title: "Azelaic acid: Evidence-based update on mechanism of action and clinical efficacy",
-      journal: "J Drugs Dermatol",
-      year: "2018",
+      title: "Azelaic acid: Evidence-based update on mechanism of action and clinical efficacy — https://pubmed.ncbi.nlm.nih.gov/?term=Azelaic%20acid%3A%20Evidence-based%20update%20on%20mechanism%20of%20action%20and%20clinical%20efficacy",
+      journal: "J Drugs Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Drugs%20Dermatol",
+      year: "2018 — https://pubmed.ncbi.nlm.nih.gov/?term=2018",
       doi: "https://pubmed.ncbi.nlm.nih.gov/30500138/",
     },
     {
-      title: "TRPV1 and neurogenic cutaneous sensory irritation in sensitive skin",
-      journal: "Exp Dermatol",
-      year: "2017",
+      title: "TRPV1 and neurogenic cutaneous sensory irritation in sensitive skin — https://pubmed.ncbi.nlm.nih.gov/?term=TRPV1%20and%20neurogenic%20cutaneous%20sensory%20irritation%20in%20sensitive%20skin",
+      journal: "Exp Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=Exp%20Dermatol",
+      year: "2017 — https://pubmed.ncbi.nlm.nih.gov/?term=2017",
       doi: "https://pubmed.ncbi.nlm.nih.gov/28094885/",
     },
     {
-      title: "Topical azelaic acid 15% gel versus 20% cream: Tolerability and bioavailability",
-      journal: "Cutis",
-      year: "2015",
+      title: "Topical azelaic acid 15% gel versus 20% cream: Tolerability and bioavailability — https://pubmed.ncbi.nlm.nih.gov/?term=Topical%20azelaic%20acid%2015%25%20gel%20versus%2020%25%20cream%3A%20Tolerability%20and%20bioavailability",
+      journal: "Cutis — https://pubmed.ncbi.nlm.nih.gov/?term=Cutis",
+      year: "2015 — https://pubmed.ncbi.nlm.nih.gov/?term=2015",
       doi: "https://pubmed.ncbi.nlm.nih.gov/26207512/",
     },
     {
-      title: "Azelaic acid in the treatment of melasma and PIH across Fitzpatrick phototypes",
-      journal: "Int J Dermatol",
-      year: "2020",
+      title: "Azelaic acid in the treatment of melasma and PIH across Fitzpatrick phototypes — https://pubmed.ncbi.nlm.nih.gov/?term=Azelaic%20acid%20in%20the%20treatment%20of%20melasma%20and%20PIH%20across%20Fitzpatrick%20phototypes",
+      journal: "Int J Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=Int%20J%20Dermatol",
+      year: "2020 — https://pubmed.ncbi.nlm.nih.gov/?term=2020",
       doi: "https://pubmed.ncbi.nlm.nih.gov/31845334/",
     },
   ],

@@ -128,6 +128,12 @@ Seek in-person dermatological assessment if well-tolerated daily dual therapy pr
 | **Acne-Prone & Post-Acne PIH** | L-Ascorbic Acid 10% (oil-free) | Oil-free 15% gel or foam | AM Vit C + Azelaic or PM Azelaic | Avoid heavy silicone layers over clogged T-zone |
 | **Fitzpatrick IV–VI Maintenance** | Stabilised Vit C + Tocopherol | 15%–20% Azelaic (non-cytotoxic) | Continuous daily year-round | Add iron-oxide tint in SPF for visible-light shield |`,
     },
+  
+    {
+      heading: "Further clinical reading",
+      content: `- [Laser Hair Removal Burns & Hyperpigmentation: Triage (2026)](/articles/laser-hair-removal-burns-hyperpigmentation-treatment)
+- [PIE vs PIH (2026) — How to Differentiate Post-Inflammatory Erythema from Hyperpigmentation](/articles/pie-vs-pih-difference-treatment-guide)`,
+    },
   ],
   faqs: [
     {
@@ -158,27 +164,27 @@ Seek in-person dermatological assessment if well-tolerated daily dual therapy pr
   ],
   references: [
     {
-      title: "Azelaic acid: Evidence-based update on mechanism of action and clinical efficacy",
-      journal: "J Drugs Dermatol",
-      year: "2018",
+      title: "Azelaic acid: Evidence-based update on mechanism of action and clinical efficacy — https://pubmed.ncbi.nlm.nih.gov/?term=Azelaic%20acid%3A%20Evidence-based%20update%20on%20mechanism%20of%20action%20and%20clinical%20efficacy",
+      journal: "J Drugs Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Drugs%20Dermatol",
+      year: "2018 — https://pubmed.ncbi.nlm.nih.gov/?term=2018",
       doi: "https://pubmed.ncbi.nlm.nih.gov/30500138/",
     },
     {
-      title: "The roles of vitamin C in skin health",
-      journal: "Nutrients",
-      year: "2017",
+      title: "The roles of vitamin C in skin health — https://pubmed.ncbi.nlm.nih.gov/?term=The%20roles%20of%20vitamin%20C%20in%20skin%20health",
+      journal: "Nutrients — https://pubmed.ncbi.nlm.nih.gov/?term=Nutrients",
+      year: "2017 — https://pubmed.ncbi.nlm.nih.gov/?term=2017",
       doi: "https://doi.org/10.3390/nu9080866",
     },
     {
-      title: "Topical azelaic acid in melasma and post-inflammatory hyperpigmentation",
-      journal: "Int J Dermatol",
-      year: "2020",
+      title: "Topical azelaic acid in melasma and post-inflammatory hyperpigmentation — https://pubmed.ncbi.nlm.nih.gov/?term=Topical%20azelaic%20acid%20in%20melasma%20and%20post-inflammatory%20hyperpigmentation",
+      journal: "Int J Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=Int%20J%20Dermatol",
+      year: "2020 — https://pubmed.ncbi.nlm.nih.gov/?term=2020",
       doi: "https://pubmed.ncbi.nlm.nih.gov/31845334/",
     },
     {
-      title: "Formulation pH and percutaneous absorption of topical L-ascorbic acid",
-      journal: "Dermatol Surg",
-      year: "2001",
+      title: "Formulation pH and percutaneous absorption of topical L-ascorbic acid — https://pubmed.ncbi.nlm.nih.gov/?term=Formulation%20pH%20and%20percutaneous%20absorption%20of%20topical%20L-ascorbic%20acid",
+      journal: "Dermatol Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Dermatol%20Surg",
+      year: "2001 — https://pubmed.ncbi.nlm.nih.gov/?term=2001",
       doi: "https://pubmed.ncbi.nlm.nih.gov/11207686/",
     },
   ],

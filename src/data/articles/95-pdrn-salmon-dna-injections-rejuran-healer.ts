@@ -9,7 +9,7 @@ const article: Article = {
   slug: "pdrn-salmon-dna-injections-rejuran-healer",
   title: "PDRN Salmon DNA Injections (Rejuran Healer): Protocol, Downtime & Clinical Results (2026)",
   seoTitle: "PDRN Salmon DNA Injections: Rejuran Healer Guide",
-  excerpt: "An aesthetic physician's clinical deep dive into Polydeoxyribonucleotide (PDRN) and Polynucleotide (PN) biostimulators. Triage the Adenosine A2A cellular repair pathway, micro-papular downtime, periorbital safety, and long-term dermal remodelling.",
+  excerpt: "An aesthetic physician's clinical deep dive into Polydeoxyribonucleotide (PDRN) and Polynucleotide (PN) biostimulators. Triage the Adenosine A2A cellular…",
   topic: "Regenerative Aesthetics & Biostimulators",
   category: "Polynucleotides & Cellular Repair",
   image: "/images/journal/95-pdrn-salmon-dna-injections-rejuran-healer.jpeg",
@@ -172,6 +172,13 @@ In patients of Fitzpatrick phototypes IV, V, and VI, any aesthetic needle interv
 * Because polynucleotides actively suppress NF-κB and downstream inflammatory prostaglandins, they exert an **anti-melanogenic, calming influence** on the dermis.
 * In Fitzpatrick IV–VI skin, Rejuran Healer is widely used to treat refractory post-acne erythema (PAE), steroid-induced barrier thinning, and melasma without triggering hyperactive melanocyte firing.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [PDRN vs Polynucleotides (2026): Monomer Length, Biostimulation & Clinical Differences](/articles/pdrn-vs-polynucleotides-differences-biostimulation-guide)
+- [Polynucleotides Under the Eyes (2026) — PDRN for Tear Troughs, Crepiness & Dark Circles](/articles/polynucleotides-under-eyes-pdrn-dark-circles-guide)
+- [Salmon DNA Microneedling (2026): Topical PDRN Infusion vs Deep Injections](/articles/salmon-dna-microneedling-pdrn-skin-rejuvenation)`,
+    },
   ],
   faqs: [
     {
@@ -192,10 +199,10 @@ In patients of Fitzpatrick phototypes IV, V, and VI, any aesthetic needle interv
     }
   ],
   references: [
-    "Squadrito, F., Bitto, A., Altavilla, D., et al. (2017). Polydeoxyribonucleotide (PDRN) Promotes Human Wound Healing Through the Activation of Adenosine A2A Receptors. Frontiers in Pharmacology, 8, 224. PMID: 28503146; DOI: 10.3389/fphar.2017.00224.",
-    "Pak, C. S., Lee, J., Lee, H., et al. (2014). A Phase III, Randomized, Double-Blind, Controlled Clinical Trial to Evaluate the Efficacy and Safety of Polydeoxyribonucleotide in the Improvement of Skin Wrinkles. Clinical and Experimental Dermatology, 39(8), 921–927. PMID: 25424756.",
-    "Araco, A., & Araco, F. (2021). Preliminary Prospective and Randomized Study of Highly Purified Polynucleotide vs Hyaluronic Acid for Rejuvenation of the Periorbital Area. Aesthetic Surgery Journal, 41(7), NP866–NP874. PMID: 33454763; DOI: 10.1093/asj/sjab016.",
-    "Galeano, M., Bitto, A., Altavilla, D., et al. (2008). Polydeoxyribonucleotide Stimulates Angiogenesis and Wound Healing in the Genetically Diabetic Mouse. Wound Repair and Regeneration, 16(2), 208–217. PMID: 18284534; DOI: 10.1111/j.1524-475X.2008.00361.x."
+    "Squadrito, F., Bitto, A., Altavilla, D., et al. (2017). Polydeoxyribonucleotide (PDRN) Promotes Human Wound Healing Through the Activation of Adenosine A2A Receptors. Frontiers in Pharmacology, 8, 224. PMID: 28503146; DOI: 10.3389/fphar.2017.00224 — https://doi.org/10.3389/fphar.2017.00224",
+    "Pak, C. S., Lee, J., Lee, H., et al. (2014). A Phase III, Randomized, Double-Blind, Controlled Clinical Trial to Evaluate the Efficacy and Safety of Polydeoxyribonucleotide in the Improvement of Skin Wrinkles. Clinical and Experimental Dermatology, 39(8), 921–927. PMID: 25424756 — https://pubmed.ncbi.nlm.nih.gov/25424756/",
+    "Araco, A., & Araco, F. (2021). Preliminary Prospective and Randomized Study of Highly Purified Polynucleotide vs Hyaluronic Acid for Rejuvenation of the Periorbital Area. Aesthetic Surgery Journal, 41(7), NP866–NP874. PMID: 33454763; DOI: 10.1093/asj/sjab016 — https://doi.org/10.1093/asj/sjab016",
+    "Galeano, M., Bitto, A., Altavilla, D., et al. (2008). Polydeoxyribonucleotide Stimulates Angiogenesis and Wound Healing in the Genetically Diabetic Mouse. Wound Repair and Regeneration, 16(2), 208–217. PMID: 18284534; DOI: 10.1111/j.1524-475X.2008.00361.x — https://doi.org/10.1111/j.1524-475X.2008.00361.x"
   ]
 };
 

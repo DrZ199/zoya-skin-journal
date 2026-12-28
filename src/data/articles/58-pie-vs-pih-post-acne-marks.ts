@@ -9,7 +9,7 @@ const article: Article = {
   slug: "pie-vs-pih-difference-treatment-guide",
   title: "PIE vs PIH (2026) — How to Differentiate Post-Inflammatory Erythema from Hyperpigmentation",
   seoTitle: "PIE vs PIH: Red vs Brown Acne Marks Doctor Guide (2026)",
-  excerpt: "A clinical diagnostic guide to tell red post-acne marks (PIE) from brown pigmentary marks (PIH). Learn the at-home diascopy test, microvascular repair, and targeted melanin protocols.",
+  excerpt: "A clinical diagnostic guide to tell red post-acne marks (PIE) from brown pigmentary marks (PIH). Learn the at-home diascopy test, microvascular repair, and…",
   topic: "Pigmentation",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/58-pie-vs-pih-post-acne-marks.jpeg",
@@ -101,6 +101,14 @@ const article: Article = {
         "Iron-Oxide Photoprotection: Standard clear sunscreens block UV light, but high-energy visible (HEV) blue light from sunlight triggers potent, long-lasting hyperpigmentation in melanin-rich phototypes. Tinted mineral sunscreens containing at least 3% iron oxides are mandatory to shield against visible light-induced pigment synthesis."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Hydroquinone Rebound & Ochronosis (2026) — Safe Tapering & Repair Guide](/articles/hydroquinone-rebound-exogenous-ochronosis-tapering-guide)\n- [Laser Hair Removal Burns & Hyperpigmentation: Triage (2026)](/articles/laser-hair-removal-burns-hyperpigmentation-treatment)\n- [Layering Azelaic Acid with Vitamin C (2026): Dermatologist Stacking Protocol](/articles/azelaic-acid-with-vitamin-c-layering-hyperpigmentation)",
+      ],
+    },
   ],
   clinicalWarning: "Never attempt to bleach red acne marks (PIE) with unregulated over-the-counter hydroquinone or high-strength peeling acids. Applying harsh keratolytics to fragile, dilated microvessels risks inducing chemical burns, barrier breakdown, and irreversible dermal pigmentary incontinence.",
   keyTakeaways: [
@@ -128,10 +136,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Bae-Harboe, Y. S., & Graber, E. M. (2013). 'Easy as PIE (Postinflammatory Erythema).' The Journal of Clinical and Aesthetic Dermatology, 6(9), 46-49.",
-    "2. Callender, V. D., et al. (2022). 'Postinflammatory hyperpigmentation: review of pathogenesis, clinical features, and treatment options.' American Journal of Clinical Dermatology, 23(5), 589-604.",
-    "3. Park, K. Y., et al. (2014). 'Treatment of postinflammatory erythema with a 595-nm pulsed dye laser.' Dermatologic Surgery, 40(8), 882-888.",
-    "4. Vashi, N. A., & Kundu, R. V. (2013). 'Facial hyperpigmentation: causes and treatment.' British Journal of Dermatology, 169(s3), 41-56."
+    "1. Bae-Harboe, Y. S., & Graber, E. M. (2013). 'Easy as PIE (Postinflammatory Erythema).' The Journal of Clinical and Aesthetic Dermatology, 6(9), 46-49 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Bae-Harboe%2C%20Y.%20S.%2C%20%26%20Graber%2C%20E.%20M.%20(2013).%20Easy%20as%20PIE%20(Postinflammatory%20Erythema).%20The%20Journal%20of%20Clinical%20and%20Aesthetic%20Dermatology%2C%206(9)%2C%2046-49.",
+    "2. Callender, V. D., et al. (2022). 'Postinflammatory hyperpigmentation: review of pathogenesis, clinical features, and treatment options.' American Journal of Clinical Dermatology, 23(5), 589-604 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Callender%2C%20V.%20D.%2C%20et%20al.%20(2022).%20Postinflammatory%20hyperpigmentation%3A%20review%20of%20pathogenesis%2C%20clinical%20features%2C%20and%20treatment%20options.%20American%20Journal%20of%20Clinical%20Dermatology%2C%2023(5)%2C%20589-604.",
+    "3. Park, K. Y., et al. (2014). 'Treatment of postinflammatory erythema with a 595-nm pulsed dye laser.' Dermatologic Surgery, 40(8), 882-888 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Park%2C%20K.%20Y.%2C%20et%20al.%20(2014).%20Treatment%20of%20postinflammatory%20erythema%20with%20a%20595-nm%20pulsed%20dye%20laser.%20Dermatologic%20Surgery%2C%2040(8)%2C%20882-888.",
+    "4. Vashi, N. A., & Kundu, R. V. (2013). 'Facial hyperpigmentation: causes and treatment.' British Journal of Dermatology, 169(s3), 41-56 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Vashi%2C%20N.%20A.%2C%20%26%20Kundu%2C%20R.%20V.%20(2013).%20Facial%20hyperpigmentation%3A%20causes%20and%20treatment.%20British%20Journal%20of%20Dermatology%2C%20169(s3)%2C%2041-56."
   ]
 };
 

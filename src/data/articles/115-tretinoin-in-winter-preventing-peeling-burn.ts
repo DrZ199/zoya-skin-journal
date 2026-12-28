@@ -10,7 +10,7 @@ const article: Article = {
   slug: "tretinoin-in-winter-preventing-peeling-burn",
   title: "How to Use Tretinoin in Winter Without Peeling: Physician's Tolerance Protocol (2026)",
   seoTitle: "Tretinoin in Winter: How to Stop Peeling & Doctor's Protocol",
-  excerpt: "An aesthetic physician's clinical protocol for maintaining prescription tretinoin in winter without retinoid dermatitis, flaking, or stinging. Master seasonal down-titration, short-contact therapy, physiological lipid sandwiching, and barrier recovery.",
+  excerpt: "An aesthetic physician's clinical protocol for maintaining prescription tretinoin in winter without retinoid dermatitis, flaking, or stinging.",
   topic: "Prescription Retinoids & Climate-Adapted Dermatology",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/115-tretinoin-in-winter-preventing-peeling-burn.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 26, 2026",
   reviewedDate: "December 26, 2026",
   primaryKeyword: "tretinoin in winter",
-  directAnswer: "Using tretinoin in winter requires adjusting application technique because low outdoor temperatures and central indoor heating deplete the stratum corneum's natural ceramides and cholesterol. Tretinoin accelerates epidermal cell turnover and downregulates sebocyte lipid synthesis. When combined with sub-zero winds and dry air, this dual lipid deficit precipitates acute retinoid dermatitis—characterized by diffuse flaking, perioral peeling, and allodynia where even plain water stings. To maintain retinoid tolerance through winter without losing anti-aging or anti-acne benefits, patients must apply tretinoin exclusively onto completely dry skin, utilize the physiological 'sandwich buffering method' with a 3:1:1 ceramide-cholesterol cream, temporarily down-titrate frequency or strength (e.g., from 0.05% to 0.025%), or implement 30-minute Short-Contact Therapy (SCT).",
+  directAnswer: "Tretinoin in winter needs adjusted technique because cold air and indoor heating deplete stratum corneum ceramides and cholesterol, while the retinoid accelerates turnover and lowers sebum lipids. The combined deficit causes flaking, perioral peeling and stinging. Apply to fully dry skin, buffer with a 3:1:1 ceramide cream, reduce frequency or strength, or use short-contact therapy.",
   clinicalWarning: "If your facial skin develops severe redness, swelling, burning, or cracking that weeps fluid, you are experiencing acute retinoid dermatitis with stratum corneum barrier collapse. Cease all tretinoin use immediately for 7 to 10 days. Do not attempt to 'power through' the peeling; forcing retinoid use on raw skin can induce permanent post-inflammatory hyperpigmentation (PIH), particularly in Fitzpatrick skin phototypes IV–VI.",
   keyTakeaways: [
     "Winter air depletes intercellular lipids, lowering the threshold for tretinoin-induced neurosensory irritation and micro-fissuring.",
@@ -136,10 +136,10 @@ For related retinoid and barrier science, explore our guides on the [tretinoin s
     }
   ],
   references: [
-    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585191; PMCID: PMC5574737.",
-    "Mukherjee, S., Date, A., Patravale, V., Korting, H. C., Roeder, A., & Weindl, G. (2006). Retinoids in the Treatment of Skin Aging: An Overview of Clinical Efficacy and Safety. Clinical Interventions in Aging, 1(4), 327–348. PMID: 18047609; PMCID: PMC2699641.",
-    "Vender, R., & Vender, R. (2012). Double-Blind, Randomized, Controlled Trial of Short-Contact Tazarotene Therapy for Facial Acne. Journal of Cutaneous Medicine and Surgery, 16(4), 237–242. PMID: 22784514.",
-    "Kim, B. H., Lee, Y. S., & Kang, K. S. (2003). The Mechanism of Retinol-Induced Irritation and Its Modulation by Anti-Irritants. Toxicology Letters, 146(1), 65–73. PMID: 14615068."
+    "Leyden, J., Stein-Gold, L., & Weiss, J. (2017). Why Topical Retinoids Are Mainstay of Therapy for Acne. Dermatology and Therapy, 7(3), 293–304. PMID: 28585191; PMCID: PMC5574737 — https://pubmed.ncbi.nlm.nih.gov/28585191/",
+    "Mukherjee, S., Date, A., Patravale, V., Korting, H. C., Roeder, A., & Weindl, G. (2006). Retinoids in the Treatment of Skin Aging: An Overview of Clinical Efficacy and Safety. Clinical Interventions in Aging, 1(4), 327–348. PMID: 18047609; PMCID: PMC2699641 — https://pubmed.ncbi.nlm.nih.gov/18047609/",
+    "Vender, R., & Vender, R. (2012). Double-Blind, Randomized, Controlled Trial of Short-Contact Tazarotene Therapy for Facial Acne. Journal of Cutaneous Medicine and Surgery, 16(4), 237–242. PMID: 22784514 — https://pubmed.ncbi.nlm.nih.gov/22784514/",
+    "Kim, B. H., Lee, Y. S., & Kang, K. S. (2003). The Mechanism of Retinol-Induced Irritation and Its Modulation by Anti-Irritants. Toxicology Letters, 146(1), 65–73. PMID: 14615068 — https://pubmed.ncbi.nlm.nih.gov/14615068/"
   ]
 };
 

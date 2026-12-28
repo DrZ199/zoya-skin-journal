@@ -9,7 +9,7 @@ const article: Article = {
   slug: "masseter-botox-jawline-slimming-bruxism-protocol",
   title: "Masseter Botox (2026) — Jawline Slimming, Dosing & Preventing Smile Asymmetry",
   seoTitle: "Masseter Botox: Jaw Slimming, Dosing & Safety Guide (2026)",
-  excerpt: "A clinical guide to masseter neuromodulation for jawline narrowing, clenching, and TMJ relief. Understand dosing, anatomical boundaries, risorius protection, and paradoxical bulging management.",
+  excerpt: "A clinical guide to masseter neuromodulation for jawline narrowing, clenching, and TMJ relief. Understand dosing, anatomical boundaries, risorius…",
   topic: "Neuromodulators & Facial Contouring",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6306.jpeg",
@@ -123,10 +123,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Al-Ahmad, H. T., Al-Qudah, M. A., & Al-Hussaini, T. S. (2018). 'Efficacy and Safety of Botulinum Toxin Type A for the Treatment of Masseteric Hypertrophy and Bruxism: A Systematic Review.' Journal of Cranio-Maxillo-Facial Surgery, 46(9), 1536–1543.",
-    "2. Bae, J. H., Choi, D. Y., Lee, J. G., et al. (2014). 'The Risorius Muscle: Anatomic Considerations with Regard to Botulinum Toxin Injection for Masseteric Hypertrophy.' Dermatologic Surgery, 40(12), 1334–1339.",
-    "3. Liew, S., & Dart, A. (2008). 'Nonsurgical Reshaping of the Lower Face: Dosing, Injection Technique, and Clinical Results with OnabotulinumtoxinA.' Aesthetic Plastic Surgery, 32(4), 589–597.",
-    "4. Xie, Y., Zhou, J., Li, H., et al. (2014). 'Classification of Masseteric Hypertrophy and Treatment Strategies with Botulinum Toxin A.' Plastic and Reconstructive Surgery, 134(4S-1), 60–61."
+    "1. Al-Ahmad, H. T., Al-Qudah, M. A., & Al-Hussaini, T. S. (2018). 'Efficacy and Safety of Botulinum Toxin Type A for the Treatment of Masseteric Hypertrophy and Bruxism: A Systematic Review.' Journal of Cranio-Maxillo-Facial Surgery, 46(9), 1536–1543 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Al-Ahmad%2C%20H.%20T.%2C%20Al-Qudah%2C%20M.%20A.%2C%20%26%20Al-Hussaini%2C%20T.%20S.%20(2018).%20Efficacy%20and%20Safety%20of%20Botulinum%20Toxin%20Type%20A%20for%20the%20Treatment%20of%20Masseteric%20Hypertrophy%20and%20Bruxism%3A%20A%20Systematic%20Review.%20Journal%20of",
+    "2. Bae, J. H., Choi, D. Y., Lee, J. G., et al. (2014). 'The Risorius Muscle: Anatomic Considerations with Regard to Botulinum Toxin Injection for Masseteric Hypertrophy.' Dermatologic Surgery, 40(12), 1334–1339 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Bae%2C%20J.%20H.%2C%20Choi%2C%20D.%20Y.%2C%20Lee%2C%20J.%20G.%2C%20et%20al.%20(2014).%20The%20Risorius%20Muscle%3A%20Anatomic%20Considerations%20with%20Regard%20to%20Botulinum%20Toxin%20Injection%20for%20Masseteric%20Hypertrophy.%20Dermatologic%20Surgery%2C%2040(12)%2C%201",
+    "3. Liew, S., & Dart, A. (2008). 'Nonsurgical Reshaping of the Lower Face: Dosing, Injection Technique, and Clinical Results with OnabotulinumtoxinA.' Aesthetic Plastic Surgery, 32(4), 589–597 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Liew%2C%20S.%2C%20%26%20Dart%2C%20A.%20(2008).%20Nonsurgical%20Reshaping%20of%20the%20Lower%20Face%3A%20Dosing%2C%20Injection%20Technique%2C%20and%20Clinical%20Results%20with%20OnabotulinumtoxinA.%20Aesthetic%20Plastic%20Surgery%2C%2032(4)%2C%20589%E2%80%93597.",
+    "4. Xie, Y., Zhou, J., Li, H., et al. (2014). 'Classification of Masseteric Hypertrophy and Treatment Strategies with Botulinum Toxin A.' Plastic and Reconstructive Surgery, 134(4S-1), 60–61 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Xie%2C%20Y.%2C%20Zhou%2C%20J.%2C%20Li%2C%20H.%2C%20et%20al.%20(2014).%20Classification%20of%20Masseteric%20Hypertrophy%20and%20Treatment%20Strategies%20with%20Botulinum%20Toxin%20A.%20Plastic%20and%20Reconstructive%20Surgery%2C%20134(4S-1)%2C%2060%E2%80%9361."
   ]
 };
 

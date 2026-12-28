@@ -9,7 +9,7 @@ const article: Article = {
   slug: "exosomes-vs-prp-skin-rejuvenation-hair-loss",
   title: "Exosomes vs PRP (2026): Regenerative Efficacy, Growth Factors & Safety Guide",
   seoTitle: "Exosomes vs PRP: Doctor Comparison for Skin & Hair",
-  excerpt: "An aesthetic physician's comparative breakdown of stem-cell-derived exosomes versus autologous Platelet-Rich Plasma (PRP). Explore nanovesicle cellular signaling, microRNA payloads, biological consistency, regulatory frameworks, and clinical protocols for skin rejuvenation and androgenetic alopecia.",
+  excerpt: "An aesthetic physician's comparative breakdown of stem-cell-derived exosomes versus autologous Platelet-Rich Plasma (PRP). Explore nanovesicle cellular…",
   topic: "Injectables & Biostimulators",
   category: "Regenerative Aesthetics & Hair Restoration",
   image: "/images/journal/78-exosomes-vs-prp-skin-rejuvenation-hair-loss.jpeg",
@@ -125,6 +125,14 @@ const article: Article = {
         "4. Advanced androgenetic alopecia cases where previous rounds of standard PRP failed to produce meaningful hair density improvements."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Minoxidil Dread Shed: How Long It Lasts & Week-by-Week Survival Guide (2026)](/articles/minoxidil-dread-shed-timeline-hair-loss)\n- [PRP vs GFC for Hair Loss (2026): Growth Factor Concentrate vs Platelet-Rich Plasma Protocols](/articles/prp-vs-gfc-hair-loss-growth-factors-comparison)\n- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)",
+      ],
+    },
   ],
   faqs: [
     {
@@ -145,10 +153,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Kalluri, R., & LeBleu, V. S. (2020). 'The biology, function, and biomedical applications of exosomes.' Science, 367(6478), eaau6977. PMID: 32029601; DOI: 10.1126/science.aau6977.",
-    "Zhang, Y., et al. (2021). 'Exosomes derived from human umbilical cord mesenchymal stem cells promote hair follicle growth through activating Wnt/beta-catenin signaling.' Stem Cell Research & Therapy, 12(1), 184. PMID: 33731175; DOI: 10.1186/s13287-021-02251-5.",
-    "Alves, R., & Grimalt, R. (2018). 'A review of platelet-rich plasma: history, biology, mechanism of action, and classification.' Skin Appendage Disorders, 4(1), 18–24. PMID: 29457008; PMCID: PMC5806188.",
-    "Hu, S., et al. (2019). 'Needle-free injection of exosomes derived from human dermal fibroblasts accelerates skin regeneration.' ACS Nano, 13(10), 11273–11282. PMID: 31566373; DOI: 10.1021/acsnano.9b04384."
+    "Kalluri, R., & LeBleu, V. S. (2020). 'The biology, function, and biomedical applications of exosomes.' Science, 367(6478), eaau6977. PMID: 32029601; DOI: 10.1126/science.aau6977 — https://doi.org/10.1126/science.aau6977",
+    "Zhang, Y., et al. (2021). 'Exosomes derived from human umbilical cord mesenchymal stem cells promote hair follicle growth through activating Wnt/beta-catenin signaling.' Stem Cell Research & Therapy, 12(1), 184. PMID: 33731175; DOI: 10.1186/s13287-021-02251-5 — https://doi.org/10.1186/s13287-021-02251-5",
+    "Alves, R., & Grimalt, R. (2018). 'A review of platelet-rich plasma: history, biology, mechanism of action, and classification.' Skin Appendage Disorders, 4(1), 18–24. PMID: 29457008; PMCID: PMC5806188 — https://pubmed.ncbi.nlm.nih.gov/29457008/",
+    "Hu, S., et al. (2019). 'Needle-free injection of exosomes derived from human dermal fibroblasts accelerates skin regeneration.' ACS Nano, 13(10), 11273–11282. PMID: 31566373; DOI: 10.1021/acsnano.9b04384 — https://doi.org/10.1021/acsnano.9b04384"
   ]
 };
 

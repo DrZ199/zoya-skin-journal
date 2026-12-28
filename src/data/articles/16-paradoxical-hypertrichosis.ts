@@ -3,6 +3,7 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  seoTitle: "Paradoxical Hypertrichosis After Laser: 2026 Guide",
   reviewedBy: "Dr. Zoya Arshad",
   reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
@@ -111,6 +112,14 @@ const article: Article = {
         "For an overview of device choice, session planning and recovery, read the [complete laser hair removal guide](/articles/laser-hair-removal-guide-sessions-safety-results)."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [How Many Sessions for Laser Hair Removal? (2026 Guide)](/articles/how-many-sessions-laser-hair-removal)\n- [Paradoxical Hypertrichosis from Laser (2026): Sub-Therapeutic Vellus Activation & Fix](/articles/laser-hair-removal-paradoxical-hypertrichosis-causes-fix)",
+      ],
+    },
   ],
   "references": [
     "Snast et al. Paradoxical hypertrichosis associated with laser and light therapy: systematic review and meta-analysis — https://pubmed.ncbi.nlm.nih.gov/34057666/",

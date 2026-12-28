@@ -10,7 +10,7 @@ const article: Article = {
   title: "Chemical Peels for Melasma: Protocol, Depth & Safety (2026)",
   seoTitle: "Chemical Peels for Melasma: Protocol (2026) | Dr. Zoya",
   primaryKeyword: "chemical peels for melasma",
-  excerpt: "A physician-authored guide to treating melasma with superficial chemical peels: pigment pathway modulation, depth selection, mandatory priming, and rebound prevention.",
+  excerpt: "A physician-authored guide to treating melasma with superficial chemical peels: pigment pathway modulation, depth selection, mandatory priming, and rebound…",
   topic: "Chemical Peels & Resurfacing",
   category: "Treatments",
   image: "/images/journal/chemical-peels-for-melasma-pigment-protocol-hero.webp",

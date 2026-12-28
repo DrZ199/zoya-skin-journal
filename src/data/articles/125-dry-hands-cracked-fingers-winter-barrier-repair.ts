@@ -151,10 +151,10 @@ For broader full-body lipid reconstruction strategies complementary to hand care
     },
   ],
   references: [
-    "Celleno L, Tamburi F, Falcone M, et al. (2022). The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp. Clinical, Cosmetic and Investigational Dermatology. PMID: 36387960 | DOI: 10.2147/CCID.S377718.",
-    "Thyssen JP, Schuttelaar MLA, Alfonso JH, et al. (2022). Guidelines for diagnosis, prevention, and treatment of hand eczema. Contact Dermatitis. PMID: 35048406 | DOI: 10.1111/cod.14035.",
-    "Grether-Beck S, Felsner I, Brenden H, et al. (2012). Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression. Journal of Investigative Dermatology. PMID: 22418868 | DOI: 10.1038/jid.2012.42.",
-    "Engebretsen KA, Johansen JD, Kezic S, Linneberg A, Thyssen JP. (2016). The effect of environmental humidity and temperature on skin barrier function and dermatitis. Journal of the European Academy of Dermatology and Venereology. PMID: 26449379 | DOI: 10.1111/jdv.13301."
+    "Celleno L, Tamburi F, Falcone M, et al. (2022). The use of urea cream for hand eczema and urea foam for seborrheic dermatitis and psoriasiform dermatoses of the scalp. Clinical, Cosmetic and Investigational Dermatology. PMID: 36387960 | DOI: 10.2147/CCID.S377718 — https://doi.org/10.2147/CCID.S377718",
+    "Thyssen JP, Schuttelaar MLA, Alfonso JH, et al. (2022). Guidelines for diagnosis, prevention, and treatment of hand eczema. Contact Dermatitis. PMID: 35048406 | DOI: 10.1111/cod.14035 — https://doi.org/10.1111/cod.14035",
+    "Grether-Beck S, Felsner I, Brenden H, et al. (2012). Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression. Journal of Investigative Dermatology. PMID: 22418868 | DOI: 10.1038/jid.2012.42 — https://doi.org/10.1038/jid.2012.42",
+    "Engebretsen KA, Johansen JD, Kezic S, Linneberg A, Thyssen JP. (2016). The effect of environmental humidity and temperature on skin barrier function and dermatitis. Journal of the European Academy of Dermatology and Venereology. PMID: 26449379 | DOI: 10.1111/jdv.13301 — https://doi.org/10.1111/jdv.13301"
   ],
 };
 

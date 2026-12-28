@@ -9,7 +9,7 @@ const article: Article = {
   slug: "retinal-vs-retinol-difference-strength-guide",
   title: "Retinal vs Retinol (2026): The Conversion Cascade, Speed of Action & Irritation Guide",
   seoTitle: "Retinal vs Retinol: Doctor Guide to Strengths & Efficacy",
-  excerpt: "An aesthetic physician's comparative breakdown of retinaldehyde (retinal) versus retinol. Discover the molecular conversion cascade, why retinal works 11 times faster with direct antibacterial activity, how to prevent retinoid dermatitis, and ideal strength progressions.",
+  excerpt: "An aesthetic physician's comparative breakdown of retinaldehyde (retinal) versus retinol. Discover the molecular conversion cascade, why retinal works 11…",
   topic: "Anti-Aging & Rejuvenation",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/72-retinal-vs-retinol-difference-strength-guide.jpeg",
@@ -122,6 +122,14 @@ const article: Article = {
         "Phase 4 — Maintenance: Continuous use 4 to 5 nights weekly, alternating with non-acid restorative barrier nights featuring ectoin, bifida ferment lysate, or copper peptides."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Crepey Skin on Arms (2026) — Elastin Loss, Retinol Body Balms & Injectable Biostimulators](/articles/crepey-skin-on-arms-treatment-guide)\n- [Retinol Burn Under Eyes (2026): Periocular Eczema, MGD Risks & 5-Step Rescue](/articles/retinol-burn-under-eyes-causes-rescue-treatment)",
+      ],
+    },
   ],
   faqs: [
     {
@@ -142,10 +150,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Sorg, O., et al. (2006). 'Topical retinoids in skin aging: A focused review of retinaldehyde, retinol, and retinoic acid.' Clinical Interventions in Aging, 1(4), 327–348. PMID: 18046911; DOI: 10.2147/ciia.2006.1.4.327.",
-    "Pechère, M., et al. (2002). 'The antibacterial activity of topical retinoids: the case of retinaldehyde.' Dermatology, 205(2), 153–158. PMID: 12218233; DOI: 10.1159/000063903.",
-    "Creidi, P., et al. (1998). 'Comparison of the clinical efficacy and tolerability of retinaldehyde and all-trans-retinoic acid in the treatment of photoaged skin.' Dermatology, 199(Suppl 1), 49–52. PMID: 10580744; DOI: 10.1159/000051381.",
-    "Mukherjee, S., et al. (2006). 'Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety.' Clinical Interventions in Aging, 1(4), 327–348. PMCID: PMC2699641."
+    "Sorg, O., et al. (2006). 'Topical retinoids in skin aging: A focused review of retinaldehyde, retinol, and retinoic acid.' Clinical Interventions in Aging, 1(4), 327–348. PMID: 18046911; DOI: 10.2147/ciia.2006.1.4.327 — https://doi.org/10.2147/ciia.2006.1.4.327",
+    "Pechère, M., et al. (2002). 'The antibacterial activity of topical retinoids: the case of retinaldehyde.' Dermatology, 205(2), 153–158. PMID: 12218233; DOI: 10.1159/000063903 — https://doi.org/10.1159/000063903",
+    "Creidi, P., et al. (1998). 'Comparison of the clinical efficacy and tolerability of retinaldehyde and all-trans-retinoic acid in the treatment of photoaged skin.' Dermatology, 199(Suppl 1), 49–52. PMID: 10580744; DOI: 10.1159/000051381 — https://doi.org/10.1159/000051381",
+    "Mukherjee, S., et al. (2006). 'Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety.' Clinical Interventions in Aging, 1(4), 327–348. PMCID: PMC2699641 — https://pubmed.ncbi.nlm.nih.gov/?term=Mukherjee%2C%20S.%2C%20et%20al.%20(2006).%20Retinoids%20in%20the%20treatment%20of%20skin%20aging%3A%20an%20overview%20of%20clinical%20efficacy%20and%20safety.%20Clinical%20Interventions%20in%20Aging%2C%201(4)%2C%20327%E2%80%93348.%20PMCID%3A%20PMC2699641."
   ]
 };
 

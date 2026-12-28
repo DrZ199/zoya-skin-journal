@@ -19,6 +19,7 @@ const article: Article = {
     date: publishDate,
     category: microneedlingTopic,
     author: authorName,
+  seoTitle: "Microneedling Benefits, Sessions & Recovery (2026)",
     reviewedBy: "Dr. Zoya Arshad",
     reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
     authorCredentials: credentials,

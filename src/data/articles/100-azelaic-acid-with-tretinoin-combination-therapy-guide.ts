@@ -9,7 +9,7 @@ const article: Article = {
   slug: "azelaic-acid-with-tretinoin-combination-therapy-guide",
   title: "Azelaic Acid with Tretinoin: Clinical Synergy for Melasma & Resistant Acne (2026)",
   seoTitle: "Azelaic Acid with Tretinoin: Results, Synergy & How to Use",
-  excerpt: "A physician's protocol for combining 15%–20% azelaic acid with topical tretinoin. Discover how dual follicular keratolysis and competitive tyrosinase inhibition clear stubborn post-inflammatory erythema (PIE), melasma, and adult hormonal acne without destroying the epidermal barrier.",
+  excerpt: "A physician's protocol for combining 15%–20% azelaic acid with topical tretinoin. Discover how dual follicular keratolysis and competitive tyrosinase…",
   topic: "Medical Topicals & Barrier Science",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/100-azelaic-acid-with-tretinoin-combination-therapy-guide.jpeg",
@@ -125,6 +125,13 @@ Once your skin exhibits zero flaking, erythema, or stinging, transition to activ
 1. **The Azelaic Acid 'Tingle' or Pruritus:** Within 2 to 5 minutes of applying azelaic acid, up to 70% of patients experience an intense, prickling, crawling sensation across the cheeks. This is a neuro-sensory reaction, not an allergic response. It is caused by the sudden acidic shift inside the stratum corneum and resolves spontaneously within 15 to 20 minutes. After 10 to 14 days of consistent use, the skin adapts and the sensation vanishes.
 2. **The Tretinoin Acceleration Phase (Purging):** Between weeks 2 and 6, tretinoin speeds up the life cycle of micro-comedones lurking beneath the surface, pushing them into active whiteheads. Adding azelaic acid actually **attenuates the severity of the purge** due to its potent anti-inflammatory and antibacterial properties, preventing non-inflamed comedones from converting into painful cystic nodules.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Azelaic Acid for Melasma & PIH (2026) — 15%–20% Prescription vs 10% OTC](/articles/azelaic-acid-for-melasma-pih-clinical-protocol)
+- [Azelaic Acid vs Benzoyl Peroxide for Acne: Purging, Redness & Skin Type Guide (2026)](/articles/azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide)
+- [Epiduo (Adapalene + BPO) vs Tretinoin (2026): Inflammatory Acne vs Retinisation](/articles/epiduo-vs-tretinoin-acne-treatment-comparison)`,
+    },
   ],
   faqs: [
     {
@@ -145,10 +152,10 @@ Once your skin exhibits zero flaking, erythema, or stinging, transition to activ
     }
   ],
   references: [
-    "Kligman, A. M. (1993). Topical Treatments for Melasma: The Superiority of Azelaic Acid and Tretinoin Combinations. Journal of Dermatological Treatment, 4(sup1), S15–S18. DOI: 10.3109/09546639309082218.",
-    "Fitton, A., & Goa, K. L. (1991). Azelaic Acid: A Review of its Pharmacological Properties and Clinical Efficacy in Acne and Hyperpigmentary Skin Disorders. Drugs, 41(5), 780–798. PMID: 1712709; DOI: 10.2165/00003495-199141050-00007.",
-    "Bandyopadhyay, D. (2009). Topical Anti-Bacterial and Anti-Inflammatory Agents in Acne Vulgaris: Focus on Azelaic Acid. Indian Journal of Dermatology, 54(1), 23–28. PMID: 20101328; PMCID: PMC2807702.",
-    "Sarkar, R., Garg, V., Bansal, S., et al. (2014). Comparative Evaluation of Efficacy and Tolerability of Glycolic Acid, Salicylic Acid, and Azelaic Acid in Combination with Tretinoin in Melasma. Dermatologic Surgery, 40(7), 772–780. PMID: 24949823; DOI: 10.1111/dsu.0000000000000028."
+    "Kligman, A. M. (1993). Topical Treatments for Melasma: The Superiority of Azelaic Acid and Tretinoin Combinations. Journal of Dermatological Treatment, 4(sup1), S15–S18. DOI: 10.3109/09546639309082218 — https://doi.org/10.3109/09546639309082218",
+    "Fitton, A., & Goa, K. L. (1991). Azelaic Acid: A Review of its Pharmacological Properties and Clinical Efficacy in Acne and Hyperpigmentary Skin Disorders. Drugs, 41(5), 780–798. PMID: 1712709; DOI: 10.2165/00003495-199141050-00007 — https://doi.org/10.2165/00003495-199141050-00007",
+    "Bandyopadhyay, D. (2009). Topical Anti-Bacterial and Anti-Inflammatory Agents in Acne Vulgaris: Focus on Azelaic Acid. Indian Journal of Dermatology, 54(1), 23–28. PMID: 20101328; PMCID: PMC2807702 — https://pubmed.ncbi.nlm.nih.gov/20101328/",
+    "Sarkar, R., Garg, V., Bansal, S., et al. (2014). Comparative Evaluation of Efficacy and Tolerability of Glycolic Acid, Salicylic Acid, and Azelaic Acid in Combination with Tretinoin in Melasma. Dermatologic Surgery, 40(7), 772–780. PMID: 24949823; DOI: 10.1111/dsu.0000000000000028 — https://doi.org/10.1111/dsu.0000000000000028"
   ]
 };
 

@@ -14,7 +14,7 @@ const article: Article = {
   referencesHeading: "Clinical & Environmental Dermatology References",
   primaryKeyword: "smog and skin barrier damage",
   excerpt:
-    "A clinical analysis of how seasonal winter smog, airborne PM2.5, polycyclic aromatic hydrocarbons (PAHs), and arid atmospheric conditions trigger acute barrier collapse, squalene peroxidation, and rebound pigmentation.",
+    "A clinical analysis of how seasonal winter smog, airborne PM2.5, polycyclic aromatic hydrocarbons (PAHs), and arid atmospheric conditions trigger acute…",
   topic: "Environmental Dermatology & Barrier Defense",
   image: "/images/journal/IMG_6293.jpeg",
   imageAlt: "Amber serum bottle and moisturizer beside a window overlooking a hazy city",

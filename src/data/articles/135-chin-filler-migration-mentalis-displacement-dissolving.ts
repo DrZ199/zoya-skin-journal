@@ -120,6 +120,54 @@ For patients comparing lower-face migration mechanics across nearby dynamic zone
 
 Patients planning future chin restoration after dissolving benefit tremendously from documenting clean baseline profile photographs at week 3 post-dissolving before re-injecting conservatively.`,
     },
+  
+    {
+      heading: "8. Week by Week After Dissolving: Integration, Timing and When to Refill",
+      content: `Dissolving a displaced chin filler is straightforward; the weeks that follow are where patients need guidance.
+
+| Week | What to expect | What to do |
+| :--- | :--- | :--- |
+| Days 1–3 | Swelling, occasional bruising, tenderness | Cold compresses, no massage, avoid dental work and heat |
+| Week 1 | Volume reduced, contour softer or slightly hollow | Gentle cleansing; no make-up over sore points |
+| Weeks 2–4 | Own hyaluronic acid begins to re-accumulate | Photograph weekly; resist booking a refill |
+| Weeks 4–6 | Tissue settled; shape stable enough to assess | Review with clinician; decide about refill or alternative |
+| Weeks 6–12 | Final assessment of mentalis tone and contour | Consider neuromodulation or refill if indicated |
+
+**Why the first two weeks can look worse than expected.** After dissolving, the chin often looks flatter than before treatment started, because the original shape collapsed beneath the filler rather than being restored. This is temporary and improves as endogenous hyaluronan returns, usually over two to four weeks.
+
+**Do not refill in the first month.** Refilling an unsettled space tends to repeat the original error. Clinicians usually wait four to six weeks, and some prefer longer where the mentalis remains hyperdynamic.
+
+**The mentalis question.** If the muscle that pushed the filler out is still contracting strongly, dissolving without addressing the muscle simply resets the problem. A small dose of neuromodulator to the mentalis is often used before or alongside a refill to reduce the displacing force; this is a clinical decision made at the review.
+
+**Phototype-specific aftercare (Fitzpatrick IV–VI).** Bruising in darker skin carries a risk of post-inflammatory hyperpigmentation. Fine needles, careful haemostasis, daily SPF on exposed chin and a week of avoidance of heat and exercise reduce visible darkening.`,
+    },
+    {
+      heading: "9. When the Chin Contour Is Skeletal: Alternatives and Limits",
+      content: `Filler migration is sometimes the secondary problem; the primary one is the underlying anatomy, and honest assessment avoids repeating treatment.
+
+**Microgenia and retrognathia.** A short or recessed chin is a bony limitation. Filler can project the soft tissue envelope modestly and improve the profile, but it cannot change bone. Patients seeking substantial projection, or those whose lower facial third is structurally short with dental malocclusion, are better served by a maxillofacial or orthodontic assessment than by another syringe.
+
+**Hyperdynamic mentalis at rest.** A chin that shows "orange peel" dimpling at rest is a muscular rather than a structural problem. Neuromodulation often improves both appearance and the stability of any filler used.
+
+**Pre-jowl sulcus and marionette lines.** These adjacent areas can mimic chin deficiency. Treating them as chin problems often ends in product placed in the wrong plane — a common precursor to migration.
+
+**Phototype-consideration.** In darker phototypes, deep filler placement is generally less pigmentogenic than repeated superficial needling, but bruising and post-inflammatory hyperpigmentation still occur. Conservative volumes, a cannula where suitable and photoprotection remain the practical safeguards.
+
+**A reasonable framework for a consultation:**
+
+1. Is the deficiency bony, soft tissue, or muscular?
+2. If bony, what would definitive treatment involve, and is filler a temporary measure?
+3. What volume is realistically required, and what is the risk of migration at that volume?
+4. Would neuromodulation alone or with filler give a better long-term result?
+5. What is the plan if displacement recurs?
+
+**When to stop rather than persist.** If the same product has migrated twice, or if the clinic cannot explain why — change the approach rather than the brand. Persistent asymmetry, nodules or pain after dissolving warrants examination, sometimes ultrasound, rather than further injections.`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [Jawline Filler vs Masseter Botox (2026): Structural Volume vs Masseter Reduction](/articles/jawline-filler-vs-masseter-botox-contouring-guide)
+- [Under-Eye Tyndall Effect from Filler: Symptoms, Dissolving & Ultrasound Reversal (2026)](/articles/under-eye-tyndall-effect-filler-dissolving)`,
+    },
   ],
   faqs: [
     {
@@ -150,27 +198,27 @@ Patients planning future chin restoration after dissolving benefit tremendously 
   ],
   references: [
     {
-      title: "High-frequency ultrasound in the evaluation of hyaluronic acid filler migration",
-      journal: "Dermatol Surg",
-      year: "2021",
+      title: "High-frequency ultrasound in the evaluation of hyaluronic acid filler migration — https://pubmed.ncbi.nlm.nih.gov/?term=High-frequency%20ultrasound%20in%20the%20evaluation%20of%20hyaluronic%20acid%20filler%20migration",
+      journal: "Dermatol Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Dermatol%20Surg",
+      year: "2021 — https://pubmed.ncbi.nlm.nih.gov/?term=2021",
       doi: "https://pubmed.ncbi.nlm.nih.gov/33560004/",
     },
     {
-      title: "Anatomy of the mentalis muscle and implications for chin augmentation",
-      journal: "Aesthet Surg J",
-      year: "2019",
+      title: "Anatomy of the mentalis muscle and implications for chin augmentation — https://pubmed.ncbi.nlm.nih.gov/?term=Anatomy%20of%20the%20mentalis%20muscle%20and%20implications%20for%20chin%20augmentation",
+      journal: "Aesthet Surg J — https://pubmed.ncbi.nlm.nih.gov/?term=Aesthet%20Surg%20J",
+      year: "2019 — https://pubmed.ncbi.nlm.nih.gov/?term=2019",
       doi: "https://pubmed.ncbi.nlm.nih.gov/30445448/",
     },
     {
-      title: "Hyaluronidase in aesthetic dermatology: Best-practice dosing and ultrasound guidance",
-      journal: "J Clin Aesthet Dermatol",
-      year: "2020",
+      title: "Hyaluronidase in aesthetic dermatology: Best-practice dosing and ultrasound guidance — https://pubmed.ncbi.nlm.nih.gov/?term=Hyaluronidase%20in%20aesthetic%20dermatology%3A%20Best-practice%20dosing%20and%20ultrasound%20guidance",
+      journal: "J Clin Aesthet Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Clin%20Aesthet%20Dermatol",
+      year: "2020 — https://pubmed.ncbi.nlm.nih.gov/?term=2020",
       doi: "https://pubmed.ncbi.nlm.nih.gov/32802255/",
     },
     {
-      title: "Rheological properties of hyaluronic acid fillers and clinical plane selection",
-      journal: "Plast Reconstr Surg",
-      year: "2019",
+      title: "Rheological properties of hyaluronic acid fillers and clinical plane selection — https://pubmed.ncbi.nlm.nih.gov/?term=Rheological%20properties%20of%20hyaluronic%20acid%20fillers%20and%20clinical%20plane%20selection",
+      journal: "Plast Reconstr Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Plast%20Reconstr%20Surg",
+      year: "2019 — https://pubmed.ncbi.nlm.nih.gov/?term=2019",
       doi: "https://pubmed.ncbi.nlm.nih.gov/30688894/",
     },
   ],

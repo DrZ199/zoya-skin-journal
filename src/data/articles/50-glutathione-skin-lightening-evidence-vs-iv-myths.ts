@@ -8,8 +8,8 @@ const article: Article = {
   authorCredentials: credentials,
   slug: "glutathione-skin-lightening-evidence-vs-iv-myths",
   title: "Glutathione for Skin Lightening (2026) — Medical Evidence vs IV Drip Myths",
-  seoTitle: "Glutathione for Skin Lightening: Medical Evidence vs IV Myths (2026)",
-  excerpt: "A clinical investigation into glutathione for cutaneous depigmentation. Contrast the physiological pheomelanin shift against the grave medical risks of commercial IV drips.",
+  seoTitle: "Glutathione for Skin Lightening: Evidence vs Myths",
+  excerpt: "A clinical investigation into glutathione for cutaneous depigmentation. Contrast the physiological pheomelanin shift against the grave medical risks of…",
   topic: "Pigmentation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/Code_Generated_Image (5).webp",
@@ -121,11 +121,11 @@ const article: Article = {
     }
   ],
   references: [
-    "Dilokthornsakul et al. The clinical effect of glutathione on skin color and other related skin conditions: a systematic review. PMID: 30895708.",
-    "1. Sonthalia, S., Daulatabad, D., & Sarkar, R. (2016). 'Glutathione as a skin whitening agent: Facts, myths, evidence and controversies.' Indian Journal of Dermatology, Venereology and Leprology, 82(3), 262-272.",
-    "2. Weschawalit, S., Thongthip, S., Phutrakool, P., & Kulthanan, K. (2017). 'Glutathione and its antiaging and antimelanogenic effects.' Clinical, Cosmetic and Investigational Dermatology, 10, 147-153.",
-    "3. Malathi, M., & Thappa, D. M. (2013). 'Systemic skin whitening agents: What is the evidence?' Indian Journal of Dermatology, Venereology and Leprology, 79(6), 842-846.",
-    "4. US Food and Drug Administration (FDA). (2015). 'FDA Safety Alert: Injectable Skin Lightening Products Are Potentially Harmful.' FDA Consumer Health Information."
+    "Dilokthornsakul et al. The clinical effect of glutathione on skin color and other related skin conditions: a systematic review. PMID: 30895708 — https://pubmed.ncbi.nlm.nih.gov/30895708/",
+    "1. Sonthalia, S., Daulatabad, D., & Sarkar, R. (2016). 'Glutathione as a skin whitening agent: Facts, myths, evidence and controversies.' Indian Journal of Dermatology, Venereology and Leprology, 82(3), 262-272 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Sonthalia%2C%20S.%2C%20Daulatabad%2C%20D.%2C%20%26%20Sarkar%2C%20R.%20(2016).%20Glutathione%20as%20a%20skin%20whitening%20agent%3A%20Facts%2C%20myths%2C%20evidence%20and%20controversies.%20Indian%20Journal%20of%20Dermatology%2C%20Venereology%20and%20Leprology%2C%2082(3)%2C",
+    "2. Weschawalit, S., Thongthip, S., Phutrakool, P., & Kulthanan, K. (2017). 'Glutathione and its antiaging and antimelanogenic effects.' Clinical, Cosmetic and Investigational Dermatology, 10, 147-153 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Weschawalit%2C%20S.%2C%20Thongthip%2C%20S.%2C%20Phutrakool%2C%20P.%2C%20%26%20Kulthanan%2C%20K.%20(2017).%20Glutathione%20and%20its%20antiaging%20and%20antimelanogenic%20effects.%20Clinical%2C%20Cosmetic%20and%20Investigational%20Dermatology%2C%2010%2C%20147-153.",
+    "3. Malathi, M., & Thappa, D. M. (2013). 'Systemic skin whitening agents: What is the evidence?' Indian Journal of Dermatology, Venereology and Leprology, 79(6), 842-846 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Malathi%2C%20M.%2C%20%26%20Thappa%2C%20D.%20M.%20(2013).%20Systemic%20skin%20whitening%20agents%3A%20What%20is%20the%20evidence%3F%20Indian%20Journal%20of%20Dermatology%2C%20Venereology%20and%20Leprology%2C%2079(6)%2C%20842-846.",
+    "4. US Food and Drug Administration (FDA). (2015). 'FDA Safety Alert: Injectable Skin Lightening Products Are Potentially Harmful.' FDA Consumer Health Information — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20US%20Food%20and%20Drug%20Administration%20(FDA).%20(2015).%20FDA%20Safety%20Alert%3A%20Injectable%20Skin%20Lightening%20Products%20Are%20Potentially%20Harmful.%20FDA%20Consumer%20Health%20Information."
   ]
 };
 

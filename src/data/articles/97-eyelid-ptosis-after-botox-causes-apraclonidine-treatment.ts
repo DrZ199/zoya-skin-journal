@@ -9,7 +9,7 @@ const article: Article = {
   slug: "eyelid-ptosis-after-botox-causes-apraclonidine-treatment",
   title: "Eyelid Ptosis After Botox: True Ptosis vs Brow Drop & Apraclonidine Protocol (2026)",
   seoTitle: "Eyelid Ptosis After Botox: Causes, Reversal & Eye Drops",
-  excerpt: "An aesthetic physician's clinical guide to post-botulinum toxin eyelid ptosis (blepharoptosis) versus brow ptosis. Understand levator palpebrae superioris diffusion kinetics, orbital septum anatomy, and the exact apraclonidine 0.5% ophthalmic management protocol.",
+  excerpt: "An aesthetic physician's clinical guide to post-botulinum toxin eyelid ptosis (blepharoptosis) versus brow ptosis. Understand levator palpebrae superioris…",
   topic: "Injectable Safety & Complication Management",
   category: "Injectables & Dermal Fillers",
   image: "/images/journal/97-eyelid-ptosis-after-botox-causes-apraclonidine-treatment.jpeg",
@@ -20,7 +20,7 @@ const article: Article = {
   date: "December 14, 2026",
   reviewedDate: "December 14, 2026",
   primaryKeyword: "eyelid ptosis after botox",
-  directAnswer: "Eyelid ptosis after Botox occurs when neurotoxin diffuses through the orbital septum into the levator palpebrae superioris muscle, causing the upper lid margin to droop over the pupil by 2 to 4 mm. It appears 3 to 14 days post-injection. While temporary and resolving over 4 to 8 weeks, prescription apraclonidine 0.5% eye drops contract Müller's sympathetic muscle to lift the lid by 1 to 2 mm.",
+  directAnswer: "Eyelid ptosis after Botox occurs when toxin diffuses through the orbital septum into the levator palpebrae superioris, letting the upper lid droop 2–4 mm over the pupil. It appears 3–14 days after injection and resolves over 4–8 weeks. Prescription apraclonidine 0.5% drops stimulate Müller's muscle and can lift the lid 1–2 mm.",
   keyTakeaways: [
     "True blepharoptosis (eyelid droop) involves paralysis of the levator palpebrae superioris, whereas brow ptosis (brow drop) stems from over-relaxation of the frontalis muscle pushing heavy brow skin over the eye.",
     "The clinical hallmark of true ptosis is a reduction in the Marginal Reflex Distance 1 (MRD-1), causing visual field obstruction, eye fatigue, and asymmetric aperture.",
@@ -115,6 +115,13 @@ Because Müller's muscle is smooth muscle innervated by the sympathetic nervous 
 3. **Weeks 5 to 8 (The Axonal Sprouting Phase):** Presynaptic nerve terminals begin forming new accessory axon sprouts to bypass cleaved SNAP-25 complexes. Voluntary eyelid excursion noticeably improves.
 4. **Weeks 8 to 12 (Complete Functional Resolution):** Full vesicle recycling and original nerve terminal function are restored. Zero residual tissue weakness, scarring, or permanent nerve deficit remains.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Botox for Bunny Lines (2026): Nasalis Anatomy, Compensatory Wrinkling & Dosage](/articles/botox-for-bunny-lines-nasalis-anatomy-dosage-guide)
+- [Botox for Gummy Smile (2026): LLSAN Anatomy, Injection Points & Dosage Guide](/articles/botox-for-gummy-smile-llsan-anatomy-dosage)
+- [Heavy Eyelids After Botox: True Ptosis vs Frontalis Brow Drop & Physician Solutions (2026)](/articles/heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis)`,
+    },
   ],
   faqs: [
     {
@@ -135,10 +142,10 @@ Because Müller's muscle is smooth muscle innervated by the sympathetic nervous 
     }
   ],
   references: [
-    "King, M. (2016). Management of Ptosis After Botulinum Toxin Injections. Journal of Clinical and Aesthetic Dermatology, 9(3), E1–E4. PMID: 27386049; PMCID: PMC4928424.",
-    "Steinsapir, K. D., & Woodward, J. A. (2017). Chloroprocaine as a Diagnostic and Therapeutic Tool for Ptosis Induced by Botulinum Toxin. Ophthalmic Plastic and Reconstructive Surgery, 33(3S), S120–S123. PMID: 27124372; DOI: 10.1097/IOP.0000000000000685.",
-    "Scheinfeld, N. (2005). The Use of Apraclonidine Eyedrops to Treat Ptosis After the Administration of Botulinum Toxin to the Upper Face. Dermatology Online Journal, 11(1), 9. PMID: 15748550.",
-    "Carruthers, J., & Carruthers, A. (2007). Complications of Botulinum Toxin Type A in Facial Rejuvenation. Facial Plastic Surgery Clinics of North America, 15(1), 51–54. PMID: 17317556; DOI: 10.1016/j.fsc.2006.10.002."
+    "King, M. (2016). Management of Ptosis After Botulinum Toxin Injections. Journal of Clinical and Aesthetic Dermatology, 9(3), E1–E4. PMID: 27386049; PMCID: PMC4928424 — https://pubmed.ncbi.nlm.nih.gov/27386049/",
+    "Steinsapir, K. D., & Woodward, J. A. (2017). Chloroprocaine as a Diagnostic and Therapeutic Tool for Ptosis Induced by Botulinum Toxin. Ophthalmic Plastic and Reconstructive Surgery, 33(3S), S120–S123. PMID: 27124372; DOI: 10.1097/IOP.0000000000000685 — https://doi.org/10.1097/IOP.0000000000000685",
+    "Scheinfeld, N. (2005). The Use of Apraclonidine Eyedrops to Treat Ptosis After the Administration of Botulinum Toxin to the Upper Face. Dermatology Online Journal, 11(1), 9. PMID: 15748550 — https://pubmed.ncbi.nlm.nih.gov/15748550/",
+    "Carruthers, J., & Carruthers, A. (2007). Complications of Botulinum Toxin Type A in Facial Rejuvenation. Facial Plastic Surgery Clinics of North America, 15(1), 51–54. PMID: 17317556; DOI: 10.1016/j.fsc.2006.10.002 — https://doi.org/10.1016/j.fsc.2006.10.002"
   ]
 };
 

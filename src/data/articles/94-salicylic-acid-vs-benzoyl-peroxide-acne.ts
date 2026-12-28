@@ -9,7 +9,7 @@ const article: Article = {
   slug: "salicylic-acid-vs-benzoyl-peroxide-acne",
   title: "Salicylic Acid vs Benzoyl Peroxide for Acne: Purging, Layering & Skin Type Guide (2026)",
   seoTitle: "Salicylic Acid vs Benzoyl Peroxide: Acne Guide & Layering",
-  excerpt: "A clinical comparison between lipophilic beta-hydroxy acid (Salicylic Acid) and bactericidal oxidizing agent (Benzoyl Peroxide). Master the biological mechanisms, purge timelines, contact therapy protocols, and dark skin safety.",
+  excerpt: "A clinical comparison between lipophilic beta-hydroxy acid (Salicylic Acid) and bactericidal oxidizing agent (Benzoyl Peroxide). Master the biological…",
   topic: "Active Ingredients & Acne Formulations",
   category: "Topical Therapeutics & Acne Management",
   image: "/images/journal/94-salicylic-acid-vs-benzoyl-peroxide-acne.jpeg",
@@ -179,6 +179,13 @@ Salicylic acid possesses intrinsic anti-inflammatory properties due to its close
 * By suppressing localized inflammatory prostaglandins during a breakout, BHA actually **protects melanocytes from over-firing**.
 * It safely exfoliates surface hyperpigmented corneocytes, speeding up the clearance of existing dark marks while simultaneously preventing new pore blockages.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Azelaic Acid vs Benzoyl Peroxide for Acne: Purging, Redness & Skin Type Guide (2026)](/articles/azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide)
+- [Can You Use Salicylic Acid with Tretinoin? (2026): Staggered BHA & Retinoid Protocol](/articles/salicylic-acid-with-tretinoin-layering-safety-guide)
+- [Clindamycin Resistance in Acne (2026): Macrolide Tolerance & Mandatory BPO Pairing](/articles/clindamycin-resistance-acne-benzoyl-peroxide-pairing)`,
+    },
   ],
   faqs: [
     {
@@ -199,10 +206,10 @@ Salicylic acid possesses intrinsic anti-inflammatory properties due to its close
     }
   ],
   references: [
-    "Mills, O. H., Kligman, A. M., Pochi, P., & Strauss, H. (1986). Comparing 2.5%, 5%, and 10% Benzoyl Peroxide on Inflammatory Acne Vulgaris. International Journal of Dermatology, 25(10), 664–667. PMID: 2948929; DOI: 10.1111/j.1365-4362.1986.tb04534.x.",
-    "Bowe, W. P., & Shalita, A. R. (2008). Effective Over-the-Counter Acne Treatments. Seminars in Cutaneous Medicine and Surgery, 27(3), 170–176. PMID: 18786494; DOI: 10.1016/j.sder.2008.07.001.",
-    "Del Rosso, J. Q. (2008). What is the Role of Benzoyl Peroxide in Acne Management? The Journal of Clinical and Aesthetic Dermatology, 1(3), 48–51. PMID: 21103328; PMCID: PMC3016935.",
-    "Davis, E. C., & Callender, V. D. (2010). A Review of Acne in Ethnic Skin: Pathogenesis, Clinical Manifestations, and Management Strategies. The Journal of Clinical and Aesthetic Dermatology, 3(4), 24–38. PMID: 20725569; PMCID: PMC2921758."
+    "Mills, O. H., Kligman, A. M., Pochi, P., & Strauss, H. (1986). Comparing 2.5%, 5%, and 10% Benzoyl Peroxide on Inflammatory Acne Vulgaris. International Journal of Dermatology, 25(10), 664–667. PMID: 2948929; DOI: 10.1111/j.1365-4362.1986.tb04534.x — https://doi.org/10.1111/j.1365-4362.1986.tb04534.x",
+    "Bowe, W. P., & Shalita, A. R. (2008). Effective Over-the-Counter Acne Treatments. Seminars in Cutaneous Medicine and Surgery, 27(3), 170–176. PMID: 18786494; DOI: 10.1016/j.sder.2008.07.001 — https://doi.org/10.1016/j.sder.2008.07.001",
+    "Del Rosso, J. Q. (2008). What is the Role of Benzoyl Peroxide in Acne Management? The Journal of Clinical and Aesthetic Dermatology, 1(3), 48–51. PMID: 21103328; PMCID: PMC3016935 — https://pubmed.ncbi.nlm.nih.gov/21103328/",
+    "Davis, E. C., & Callender, V. D. (2010). A Review of Acne in Ethnic Skin: Pathogenesis, Clinical Manifestations, and Management Strategies. The Journal of Clinical and Aesthetic Dermatology, 3(4), 24–38. PMID: 20725569; PMCID: PMC2921758 — https://pubmed.ncbi.nlm.nih.gov/20725569/"
   ]
 };
 

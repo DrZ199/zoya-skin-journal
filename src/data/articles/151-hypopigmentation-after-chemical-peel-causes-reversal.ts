@@ -106,6 +106,70 @@ For broader acute chemical burn triage right after a peel goes wrong, see our [c
 
 Never rush healing crusts with manual peeling—early traumatic exposure multiplies both dark hyperpigmentation and pale scarring risks simultaneously.`,
     },
+  
+    {
+      heading: "7. Treating Post-Peel Hypopigmentation: Light Therapy, Topicals and What to Avoid",
+      content: `Treatment of post-peel pallor depends on which mechanism is operating, and the practical options sit on a spectrum from patience to supervised phototherapy.
+
+**Patience is a treatment.** Where pigment has been temporarily suppressed rather than permanently lost — the commonest scenario after a medium-depth peel — repigmentation proceeds from the follicular reservoir and the lesion margins over **three to twelve months**. Cosmetic camouflage, strict photoprotection and time will manage many cases entirely.
+
+**Phototherapy, applied selectively.** Narrowband UVB and the 308 nm excimer laser stimulate melanocyte migration and melanin synthesis, and both have published support in vitiligo and some post-inflammatory hypopigmentation. Two cautions matter in melanin-rich skin: the surrounding skin will darken, potentially recreating the contrast you are trying to remove, and repeated treatment can produce a blotchy pattern. Excimer laser is the more targeted option because the beam treats only the pale patch. Both belong with a clinician familiar with darker phototypes.
+
+**Topicals with a plausible role.** Niacinamide and ceramides support barrier recovery but do not repigment. Calcineurin inhibitors are used in vitiligo to suppress local autoimmunity rather than to "restart pigment", and are usually reserved for suspected post-peel vitiligo under supervision. Caffeine, piperine, peptides and various "melanogenesis stimulators" have thin evidence; some irritate the skin, which is counterproductive. **Do not restart hydroquinone or add exfoliating acids** — those maintain the pallor.
+
+**Micropigmentation and medical tattooing.** For persistent, well-demarcated pale spots after a year of conservative care, medical camouflage tattooing is an option in selected patients. It needs a practitioner with experience in skin of colour, a test patch, and a realistic understanding that the blended pigment may need adjustment.
+
+**What to avoid:**
+
+- Sunbed or "UV booth" use as a DIY repigmenter — uncontrolled dosing, uneven darkening, and skin cancer risk.
+- Strong chemical peels repeated on the affected area.
+- Self-prescribed high-potency topical steroids, which suppress pigment further and can trigger atrophy.
+- Unregulated "darkening creams" from social media, which sometimes contain mercury or high-dose irritants.
+
+**Monitoring.** Photograph monthly in consistent light, and have a clinician review at three, six and twelve months. If the pale area is spreading rather than filling, or if the texture has changed, the diagnosis should be revisited rather than the treatment escalated.`,
+    },
+    {
+      heading: "8. Prevention by Design: Peel Depth, Priming and Informed Consent",
+      content: `Almost every case of significant post-peel hypopigmentation was preventable at the planning stage. Three decisions carry most of the risk.
+
+**Depth and agent selection.** Superficial peels — mandelic, lactic, low-strength glycolic, modified Jessner — do not reach the dermal melanocyte pool and rarely cause persistent pallor. Medium-depth TCA and phenol formulations can. In melanin-rich skin the safer strategy is **a series of superficial peels rather than a single aggressive one**, using larger-molecule acids with slower diffusion. Trichloroacetic acid concentration should be chosen deliberately: frosting is not a virtue, and a physician's willingness to use a lower strength on darker skin is a sign of experience rather than caution.
+
+**Priming before the peel.** Two to four weeks of a tyrosinase inhibitor — azelaic acid, alpha-arbutin, kojic acid or topical tranexamic acid — with strict daily photoprotection and cessation of retinoids five to seven days beforehand. Priming reduces both hyperpigmentation and uneven pigment response. A clinic that will peel a Fitzpatrick IV–VI patient the same day as a consultation, without priming, is skipping a step that matters.
+
+**Technique at the edge of the field.** Feathering the peel at the hairline and jawline, avoiding pooling at the nasolabial folds and under the chin, and neutralising or cooling promptly all reduce the chance of a demarcated pale patch.
+
+**Consent that tells the truth.** A proper conversation names the risks specifically: post-inflammatory hyperpigmentation (common and usually temporary), infection, and **post-peel hypopigmentation (uncommon, but potentially prolonged or permanent)**. Patients should know that a second peel should not be booked to "even out" an area that has gone pale, and that the clinic's aftercare is part of the treatment.
+
+**A checklist to use before any peel:**
+
+1. Is the acid and concentration chosen for *my* phototype rather than the clinic's standard protocol?
+2. Have I primed for at least two weeks, and stopped exfoliants and retinoids?
+3. Is there a written plan for days 1–14, including sun protection and what to avoid?
+4. Do I know what normal frosting and peeling should look like, and what would be abnormal?
+5. Who will see me if something goes wrong, and how quickly?
+6. Has persistent hypopigmentation been discussed as a possible outcome?
+
+A well-planned peel is still an excellent treatment for pigment and texture in darker skin — the difference between benefit and harm lies almost entirely in those six answers.`,
+    },
+    {
+      heading: "9. What Usually Happens Next: Reassurance Grounded in Mechanism",
+      content: `Most post-peel pallor is not permanent, and the reason is anatomical rather than optimistic.
+
+**The reservoir argument.** Melanocytes sit not only along the dermo-epidermal junction but within the bulge region of hair follicles. After a superficial or medium peel, the epidermis renews from that follicular reservoir, and pigment-producing cells migrate outwards along the newly formed epidermis. That is why hair-bearing skin repigments more reliably than glabrous skin, and why the pattern of recovery usually moves from the edges and from follicular openings inwards.
+
+**What the first twelve weeks look like.** Early pallor is often brightest around week two to four, as the freshly denuded epidermis is thin and translucent. Over the following weeks the tone typically deepens gradually. Comparing at two-week intervals is misleading; photograph at four to six weeks, in the same light, and judge trends rather than single images.
+
+**When not to intervene.** The temptation to add a lightening agent, an exfoliant or a stimulating cream in the first month is the main cause of a worse outcome. A freshly peeled area should be left to do what follicles do — repigment — while the surrounding skin is protected from further contrast-inducing sun exposure.
+
+**What to take heart from.** Even in cases that need light therapy, pigment recovery in melanin-rich skin is generally better than in lighter phototypes, because the melanocyte unit remains capable of substantial melanin output. The practical corollary is straightforward: protect it, wait, photograph patiently, and let a clinician decide whether phototherapy is needed at the three- or six-month mark rather than at week three.
+
+**And a final note on permission to pause.** If the peel was your first, and the experience has left you anxious about pigment, it is entirely reasonable to stop procedural work, return to barrier care, retinoid-free topicals and sunscreen, and revisit the plan a year later. Skin remembers inflammation; there is no prize for finishing a series.`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [Chemical Peels for Melanin-Rich Skin (Fitzpatrick III–VI)](/articles/chemical-peels-pigmentation-brown-skin)
+- [Chemical Peels vs Microneedling vs Laser: Decision Guide (2026)](/articles/chemical-peels-vs-microneedling-vs-laser-comparison)`,
+    },
   ],
   faqs: [
     {
@@ -136,27 +200,27 @@ Never rush healing crusts with manual peeling—early traumatic exposure multipl
   ],
   references: [
     {
-      title: "Management of post-peel hypopigmentation and leukoderma: Clinical review",
-      journal: "Dermatol Surg",
-      year: "2018",
+      title: "Management of post-peel hypopigmentation and leukoderma: Clinical review — https://pubmed.ncbi.nlm.nih.gov/?term=Management%20of%20post-peel%20hypopigmentation%20and%20leukoderma%3A%20Clinical%20review",
+      journal: "Dermatol Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Dermatol%20Surg",
+      year: "2018 — https://pubmed.ncbi.nlm.nih.gov/?term=2018",
       doi: "https://pubmed.ncbi.nlm.nih.gov/29677045/",
     },
     {
-      title: "Topical bimatoprost and 308-nm excimer laser for hypopigmented scars",
-      journal: "J Am Acad Dermatol",
-      year: "2015",
+      title: "Topical bimatoprost and 308-nm excimer laser for hypopigmented scars — https://pubmed.ncbi.nlm.nih.gov/?term=Topical%20bimatoprost%20and%20308-nm%20excimer%20laser%20for%20hypopigmented%20scars",
+      journal: "J Am Acad Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Am%20Acad%20Dermatol",
+      year: "2015 — https://pubmed.ncbi.nlm.nih.gov/?term=2015",
       doi: "https://pubmed.ncbi.nlm.nih.gov/25748297/",
     },
     {
-      title: "Tacrolimus ointment in post-inflammatory hypopigmentation",
-      journal: "J Cosmet Dermatol",
-      year: "2019",
+      title: "Tacrolimus ointment in post-inflammatory hypopigmentation — https://pubmed.ncbi.nlm.nih.gov/?term=Tacrolimus%20ointment%20in%20post-inflammatory%20hypopigmentation",
+      journal: "J Cosmet Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Cosmet%20Dermatol",
+      year: "2019 — https://pubmed.ncbi.nlm.nih.gov/?term=2019",
       doi: "https://pubmed.ncbi.nlm.nih.gov/30315628/",
     },
     {
-      title: "Chemical peels in darker skin types: Complications and prevention",
-      journal: "J Cutan Aesthet Surg",
-      year: "2012",
+      title: "Chemical peels in darker skin types: Complications and prevention — https://pubmed.ncbi.nlm.nih.gov/?term=Chemical%20peels%20in%20darker%20skin%20types%3A%20Complications%20and%20prevention",
+      journal: "J Cutan Aesthet Surg — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Cutan%20Aesthet%20Surg",
+      year: "2012 — https://pubmed.ncbi.nlm.nih.gov/?term=2012",
       doi: "https://pubmed.ncbi.nlm.nih.gov/23378706/",
     },
   ],

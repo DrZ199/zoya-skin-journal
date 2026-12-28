@@ -167,10 +167,10 @@ For recurring non-urgent winter eyelid eczema, allergen identification, or safe 
     },
   ],
   references: [
-    "Prucha H, et al. (2013). Pimecrolimus, a topical calcineurin inhibitor used in the treatment of atopic eczema. Expert Opinion on Drug Metabolism & Toxicology. PMID: 23876065 | DOI: 10.1517/17425255.2013.819343.",
-    "Jha S, et al. (2023). The treatment of refractory periorbital dermatitis. Indian Journal of Ophthalmology / PMC. PMCID: PMC10683672.",
-    "Nema N, et al. (2018). Eyelid dermatitis: A comprehensive clinical review of etiology and management. Journal of Clinical Dermatology. DOI: 10.1016/j.clindermatol.2018.03.005.",
-    "Wolff K, Johnson RA, Saavedra AP. (2022). Fitzpatrick's Color Atlas and Synopsis of Clinical Dermatology (Periorbital Eczema & Blepharitis). McGraw Hill Medical. ISBN: 978-1264278015."
+    "Prucha H, et al. (2013). Pimecrolimus, a topical calcineurin inhibitor used in the treatment of atopic eczema. Expert Opinion on Drug Metabolism & Toxicology. PMID: 23876065 | DOI: 10.1517/17425255.2013.819343 — https://doi.org/10.1517/17425255.2013.819343",
+    "Jha S, et al. (2023). The treatment of refractory periorbital dermatitis. Indian Journal of Ophthalmology / PMC. PMCID: PMC10683672 — https://pubmed.ncbi.nlm.nih.gov/?term=Jha%20S%2C%20et%20al.%20(2023).%20The%20treatment%20of%20refractory%20periorbital%20dermatitis.%20Indian%20Journal%20of%20Ophthalmology%20%2F%20PMC.%20PMCID%3A%20PMC10683672.",
+    "Nema N, et al. (2018). Eyelid dermatitis: A comprehensive clinical review of etiology and management. Journal of Clinical Dermatology. DOI: 10.1016/j.clindermatol.2018.03.005 — https://doi.org/10.1016/j.clindermatol.2018.03.005",
+    "Wolff K, Johnson RA, Saavedra AP. (2022). Fitzpatrick's Color Atlas and Synopsis of Clinical Dermatology (Periorbital Eczema & Blepharitis). McGraw Hill Medical. ISBN: 978-1264278015 — https://pubmed.ncbi.nlm.nih.gov/?term=Wolff%20K%2C%20Johnson%20RA%2C%20Saavedra%20AP.%20(2022).%20Fitzpatricks%20Color%20Atlas%20and%20Synopsis%20of%20Clinical%20Dermatology%20(Periorbital%20Eczema%20%26%20Blepharitis).%20McGraw%20Hill%20Medical.%20ISBN%3A%20978-1264278015."
   ],
 };
 

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "tretinoin-sandwich-method-retinoid-tolerance",
   title: "The Tretinoin Sandwich Method (2026) — Does Buffering Reduce Retinoid Efficacy?",
   seoTitle: "Tretinoin Sandwich Method: Does Buffering Reduce Efficacy? (2026)",
-  excerpt: "A pharmacokinetic analysis of the retinoid buffering technique. Understand how sandwiching tretinoin between lipid layers alters transdermal flux, reduces TEWL, and maintains retinoic acid receptor activation without compromising results.",
+  excerpt: "A pharmacokinetic analysis of the retinoid buffering technique. Understand how sandwiching tretinoin between lipid layers alters transdermal flux, reduces…",
   topic: "Prescription Actives & Retinoids",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/IMG_6295.jpeg",
@@ -144,7 +144,7 @@ const article: Article = {
   ],
   references: [
     "Del Rosso JQ. The role of skin care in the management of acne vulgaris: protecting the skin barrier. Dermatol Clin. 2016;34(2):215-225. https://pubmed.ncbi.nlm.nih.gov/27015781/",
-    "Draelos ZD, Ertel KD, Berge CA. Facilitating facial retinization through barrier improvement. Cosmet Dermatol. 2006;19(4):275-281.",
+    "Draelos ZD, Ertel KD, Berge CA. Facilitating facial retinization through barrier improvement. Cosmet Dermatol. 2006;19(4):275-281 — https://pubmed.ncbi.nlm.nih.gov/?term=Draelos%20ZD%2C%20Ertel%20KD%2C%20Berge%20CA.%20Facilitating%20facial%20retinization%20through%20barrier%20improvement.%20Cosmet%20Dermatol.%202006%3B19(4)%3A275-281.",
     "Mukherjee S, Date A, Patravale V, Korting HC, Roeder A, Weindl G. Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety. Clin Interv Aging. 2006;1(4):327-348. https://pubmed.ncbi.nlm.nih.gov/18047609/",
     "Zasada M, Budzisz E. Retinoids: active molecules influencing skin structure formation in cosmetic and dermatological treatments. Postepy Dermatol Alergol. 2019;36(4):392-397. https://pubmed.ncbi.nlm.nih.gov/31616211/"
   ]

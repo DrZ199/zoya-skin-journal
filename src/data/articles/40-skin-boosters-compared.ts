@@ -9,7 +9,7 @@ const article: Article = {
   slug: "skin-boosters-compared-restylane-volite-profhilo",
   title: "Skin Boosters Compared (2026) — Restylane Skinboosters vs Juvéderm Volite vs Profhilo",
   seoTitle: "Skin Boosters Compared: Restylane vs Volite vs Profhilo (2026)",
-  excerpt: "A clinical comparative audit of micro-crosslinked hyaluronic acid skin boosters versus hybrid bio-remodellers. Compare NASHA, VYCROSS, and NAHYCO technologies for hydration, elasticity, and dermal density.",
+  excerpt: "A clinical comparative audit of micro-crosslinked hyaluronic acid skin boosters versus hybrid bio-remodellers. Compare NASHA, VYCROSS, and NAHYCO…",
   topic: "Skin Boosters & Dermal Hydration",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6307.jpeg",
@@ -125,10 +125,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Kerscher, M., Bayrhammer, J., & Reuther, T. (2008). 'Rejuvenating Influence of a Stabilized Hyaluronic Acid-Based Gel of Nonanimal Origin on Facial Skin Aging: A Randomized, Controlled, Split-Face Study.' Dermatologic Surgery, 34(5), 720–726.",
-    "2. Ogilvie, P., Sattler, G., Gaymans, F., et al. (2020). 'Safe, Effective Dermal Hydration and Fine-Line Improvement with a Micro-Crosslinked Hyaluronic Acid Injectable (VYC-12L): A 9-Month Prospective Multicenter Study.' Aesthetic Surgery Journal, 40(7), 785–794.",
-    "3. Sparavigna, A., & Tenconi, B. (2016). 'Efficacy and Tolerance of an Injectable Medical Device Containing Stable Hybrid Cooperative Complexes of High- and Low-Molecular-Weight Hyaluronic Acid.' Clinical, Cosmetic and Investigational Dermatology, 9, 297–305.",
-    "4. Distante, F., Pagani, V., & Bonfigli, A. (2009). 'Stabilized Hyaluronic Acid of Non-Animal Origin (NASHA) for Facial Cutaneous Revitalization: An Objective Evaluation of Dermal Hydration and Viscoelasticity.' Journal of Applied Cosmetology, 27(4), 161–172."
+    "1. Kerscher, M., Bayrhammer, J., & Reuther, T. (2008). 'Rejuvenating Influence of a Stabilized Hyaluronic Acid-Based Gel of Nonanimal Origin on Facial Skin Aging: A Randomized, Controlled, Split-Face Study.' Dermatologic Surgery, 34(5), 720–726 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Kerscher%2C%20M.%2C%20Bayrhammer%2C%20J.%2C%20%26%20Reuther%2C%20T.%20(2008).%20Rejuvenating%20Influence%20of%20a%20Stabilized%20Hyaluronic%20Acid-Based%20Gel%20of%20Nonanimal%20Origin%20on%20Facial%20Skin%20Aging%3A%20A%20Randomized%2C%20Controlled%2C%20Split-Face%20S",
+    "2. Ogilvie, P., Sattler, G., Gaymans, F., et al. (2020). 'Safe, Effective Dermal Hydration and Fine-Line Improvement with a Micro-Crosslinked Hyaluronic Acid Injectable (VYC-12L): A 9-Month Prospective Multicenter Study.' Aesthetic Surgery Journal, 40(7), 785–794 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Ogilvie%2C%20P.%2C%20Sattler%2C%20G.%2C%20Gaymans%2C%20F.%2C%20et%20al.%20(2020).%20Safe%2C%20Effective%20Dermal%20Hydration%20and%20Fine-Line%20Improvement%20with%20a%20Micro-Crosslinked%20Hyaluronic%20Acid%20Injectable%20(VYC-12L)%3A%20A%209-Month%20Prospective",
+    "3. Sparavigna, A., & Tenconi, B. (2016). 'Efficacy and Tolerance of an Injectable Medical Device Containing Stable Hybrid Cooperative Complexes of High- and Low-Molecular-Weight Hyaluronic Acid.' Clinical, Cosmetic and Investigational Dermatology, 9, 297–305 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Sparavigna%2C%20A.%2C%20%26%20Tenconi%2C%20B.%20(2016).%20Efficacy%20and%20Tolerance%20of%20an%20Injectable%20Medical%20Device%20Containing%20Stable%20Hybrid%20Cooperative%20Complexes%20of%20High-%20and%20Low-Molecular-Weight%20Hyaluronic%20Acid.%20Clinic",
+    "4. Distante, F., Pagani, V., & Bonfigli, A. (2009). 'Stabilized Hyaluronic Acid of Non-Animal Origin (NASHA) for Facial Cutaneous Revitalization: An Objective Evaluation of Dermal Hydration and Viscoelasticity.' Journal of Applied Cosmetology, 27(4), 161–172 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Distante%2C%20F.%2C%20Pagani%2C%20V.%2C%20%26%20Bonfigli%2C%20A.%20(2009).%20Stabilized%20Hyaluronic%20Acid%20of%20Non-Animal%20Origin%20(NASHA)%20for%20Facial%20Cutaneous%20Revitalization%3A%20An%20Objective%20Evaluation%20of%20Dermal%20Hydration%20and%20Viscoel"
   ]
 };
 

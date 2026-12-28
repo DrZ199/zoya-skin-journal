@@ -103,6 +103,70 @@ Interestingly, many patients never notice bunny lines until *after* their first 
 
 Always review neutral and maximal-smile baseline photographs at day 14 before considering any micro-adjustment.`,
     },
+  
+    {
+      heading: "7. Dose, Downtime and What to Expect Week by Week",
+      content: `Bunny lines are usually treated with small, superficial doses — among the smallest in facial neuromodulation — which is precisely why technique and product placement matter more than volume.
+
+**What the appointment feels like.** A few pinpoint injections across the upper lateral nose and nasalis, using a fine needle. Anaesthetic cream is optional and often unnecessary. Total time in the chair is under fifteen minutes, with no meaningful downtime; most patients return to work the same day with no visible marks.
+
+**The timeline**
+
+| Time | What patients notice | What to do |
+| :--- | :--- | :--- |
+| Day 0 | Tiny pink pinpoints; mild stinging | Avoid rubbing, make-up after 6–12 hours |
+| Days 2–3 | Often no change at all | Wait; do not request a top-up |
+| Days 4–7 | Scrunching softens; some notice slightly weaker sneezing | Resume normal activity |
+| Day 14 | Peak effect, the correct point to judge | Attend review if symmetry is a question |
+| Week 8–12 | Steady plateau | Nothing needed |
+| Month 3–4 | Movement gradually returns | Plan next session individually, not by schedule |
+
+**Why "wait until day fourteen" is not evasion.** Neuromodulator takes effect over several days, and a small asymmetry at day five frequently resolves as the weaker side catches up. Early topping up is the most common way a well-intentioned treatment becomes over-treated, and reversal of nasal-side effects is slower than reversal elsewhere.
+
+**Sensation and function.** Patients sometimes report reduced sneezing force, a slightly "light" nose or mild awareness of nasal movement for a few weeks. These are usually subtle and transient. Genuine nasal obstruction is uncommon and is a reason for review rather than reassurance.
+
+**Combining with other areas on the same day.** Many patients have glabellar lines or crow's feet treated at the same visit. That is standard practice, but the clinician should sequence the areas so that diffusion cannot compromise the lip elevators: nasal-side treatment stays superficial and inferior to the LLSAN plane, and glabellar treatment is done separately with clean needle changes and mapped injection points.`,
+    },
+    {
+      heading: "8. Preventing and Managing Complications: Asymmetry, Nasal Flare and Smile Changes",
+      content: `Complications after bunny-line treatment are uncommon but predictable, and each has a characteristic presentation.
+
+**Asymmetry.** The most frequent complaint. Usually reflects slightly uneven dose or diffusion rather than nerve injury, becomes apparent at day seven to ten, and is corrected with a small top-up at day fourteen if it persists. Patients with an asymmetric baseline scrunch — often from decades of habitual expression, or from a previous scar or palsy — should be photographed at rest and on animation *before* treatment so the baseline is documented.
+
+**Smile changes.** If product drifts inferiorly or laterally toward the lip elevators, the upper lip can lift less on one side, creating a crooked smile or a "heavy" upper lip. It is rare with superficial placement, usually mild, and settles over six to twelve weeks. It responds poorly to anything except time — which is why the safe zone matters: injections sit high on the nasal sidewall, remain superficial, and stay well above the nasolabial fold.
+
+**Nasal flare and obstruction.** Over-weakening of the nasalis — particularly the transverse part — can cause visible nostril flare on laughing or a sensation of nasal stuffiness. Conservative dosing, and avoiding repeated treatments within three months, are the practical preventive measures.
+
+**Bruising and swelling.** Minor and common, especially over the thin skin of the nasal sidewall, and generally more visible in darker phototypes where bruising can leave post-inflammatory pigmentation. Fine needles, gentle pressure and avoiding blood thinners where medically safe reduce it.
+
+**Post-treatment infection or cutaneous reaction.** Genuine infection is rare; erythema that spreads, becomes hot or develops pustules several days later should be reviewed. Nodules are not a feature of neuromodulators and should prompt another explanation.
+
+**What to do if something looks wrong:**
+
+1. Contact the treating clinician on the day you notice it, with a photo at rest and on expression.
+2. Do not attempt a top-up at a different clinic within the first two weeks.
+3. Note any functional change — smiling, whistling, blowing the nose, nasal airflow.
+4. Expect most issues to resolve over four to twelve weeks; plan social events accordingly.
+
+**A honest closing note on expectations.** Treating bunny lines is one of the most satisfying small procedures in facial aesthetics when the dose is conservative and the diagnosis correct. It cannot erase static etched lines — those need retinoid, pigment care and, in selected phototypes, cautious resurfacing — and it will not suit every face. An assessment that begins with the question "does your nose scrunch *need* treatment?" is asking the right question.`,
+    },
+    {
+      heading: "9. Maintenance Rhythm, Combination Care and When to Stop",
+      content: `Bunny lines are usually a small part of a broader facial plan, and the maintenance rhythm should reflect that.
+
+**Realistic intervals.** Effect typically lasts three to four months. Many patients treat two or three times a year, often alongside glabella or crow's feet, rather than on a fixed schedule. There is no evidence that treating every three months indefinitely is better than treating when movement returns — and over-treatment of the nasal sidewall risks nasal flare and an unnatural upper-nasal look.
+
+**What to pair with it.** Static etched lines need skin work rather than more toxin: a retinoid (introduced slowly), photoprotection, and possibly pigment or resurfacing care depending on the phototype. A patient whose lines persist at rest after adequate neuromodulation has a skin-quality problem, not a dosing problem.
+
+**When to stop.** Consider pausing treatment if you have had a complication (smile change, nasal obstruction), if the lines are no longer bothering you, if you are planning pregnancy (elective neuromodulation is generally deferred), or if you notice you are seeking treatment out of anxiety rather than preference. Stopping is safe; movement returns gradually over weeks and the face simply returns to its untreated pattern.
+
+**A note on ageing honestly.** Bunny lines are normal — nearly everyone scrunches their nose in expression. Treatment should refine rather than erase, and a face with a little movement in the nasal sidewall usually reads as more natural than one without.`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [DAO Botox for Downturned Mouth Corners: Aesthetic Physician’s Dosage & Safety Guide (2026)](/articles/dao-botox-downturned-mouth-marionette-lines)
+- [Eyelid Ptosis After Botox: True Ptosis vs Brow Drop & Apraclonidine Protocol (2026)](/articles/eyelid-ptosis-after-botox-causes-apraclonidine-treatment)`,
+    },
   ],
   faqs: [
     {
@@ -133,27 +197,27 @@ Always review neutral and maximal-smile baseline photographs at day 14 before co
   ],
   references: [
     {
-      title: "Consensus recommendations on aesthetic usage of botulinum toxin in the midface",
-      journal: "Dermatol Surg",
-      year: "2019",
+      title: "Consensus recommendations on aesthetic usage of botulinum toxin in the midface — https://pubmed.ncbi.nlm.nih.gov/?term=Consensus%20recommendations%20on%20aesthetic%20usage%20of%20botulinum%20toxin%20in%20the%20midface",
+      journal: "Dermatol Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Dermatol%20Surg",
+      year: "2019 — https://pubmed.ncbi.nlm.nih.gov/?term=2019",
       doi: "https://pubmed.ncbi.nlm.nih.gov/30550463/",
     },
     {
-      title: "Clinical anatomy of the nasalis and levator labii superioris alaeque nasi muscles",
-      journal: "Aesthet Surg J",
-      year: "2018",
+      title: "Clinical anatomy of the nasalis and levator labii superioris alaeque nasi muscles — https://pubmed.ncbi.nlm.nih.gov/?term=Clinical%20anatomy%20of%20the%20nasalis%20and%20levator%20labii%20superioris%20alaeque%20nasi%20muscles",
+      journal: "Aesthet Surg J — https://pubmed.ncbi.nlm.nih.gov/?term=Aesthet%20Surg%20J",
+      year: "2018 — https://pubmed.ncbi.nlm.nih.gov/?term=2018",
       doi: "https://pubmed.ncbi.nlm.nih.gov/29360941/",
     },
     {
-      title: "Complications of midface neuromodulation: Prevention and corrective strategies",
-      journal: "Plast Reconstr Surg",
-      year: "2020",
+      title: "Complications of midface neuromodulation: Prevention and corrective strategies — https://pubmed.ncbi.nlm.nih.gov/?term=Complications%20of%20midface%20neuromodulation%3A%20Prevention%20and%20corrective%20strategies",
+      journal: "Plast Reconstr Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Plast%20Reconstr%20Surg",
+      year: "2020 — https://pubmed.ncbi.nlm.nih.gov/?term=2020",
       doi: "https://pubmed.ncbi.nlm.nih.gov/32097321/",
     },
     {
-      title: "Compensatory nasal wrinkling following glabellar botulinum toxin treatment",
-      journal: "J Cosmet Dermatol",
-      year: "2017",
+      title: "Compensatory nasal wrinkling following glabellar botulinum toxin treatment — https://pubmed.ncbi.nlm.nih.gov/?term=Compensatory%20nasal%20wrinkling%20following%20glabellar%20botulinum%20toxin%20treatment",
+      journal: "J Cosmet Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Cosmet%20Dermatol",
+      year: "2017 — https://pubmed.ncbi.nlm.nih.gov/?term=2017",
       doi: "https://pubmed.ncbi.nlm.nih.gov/28425614/",
     },
   ],

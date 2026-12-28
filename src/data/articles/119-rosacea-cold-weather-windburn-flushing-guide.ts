@@ -163,10 +163,10 @@ When persistent burning or bumpy winter flares prove resistant to meticulous bar
     },
   ],
   references: [
-    "Gether L, Overgaard LK, Egeberg A, Thyssen JP. (2018). Incidence and prevalence of rosacea: A systematic review and meta-analysis. British Journal of Dermatology. PMID: 29509270 | DOI: 10.1111/bjd.16481.",
-    "Gouin O, L'Herondelle K, Lebonvallet N, et al. (2017). TRPV1 and TRPA1 in cutaneous neurogenic and chronic inflammation: Pro-inflammatory response induced by their activation and their sensitization. Protein & Cell. PMID: 28470505 | DOI: 10.1007/s13238-017-0395-5.",
-    "Alia E, Feng H. (2022). Rosacea pathogenesis, common triggers, and dietary role: The cause, the trigger, and the positive effects of different foods. Clinics in Dermatology. PMID: 34793927 | DOI: 10.1016/j.clindermatol.2021.10.004.",
-    "Wienholtz NK, Christensen CE, Coskun H, et al. (2021). Infusion of pituitary adenylate cyclase-activating polypeptide-38 in patients with rosacea induces flushing and facial edema that can be attenuated by sumatriptan. Journal of Investigative Dermatology. PMID: 33667518 | DOI: 10.1016/j.jid.2021.02.002."
+    "Gether L, Overgaard LK, Egeberg A, Thyssen JP. (2018). Incidence and prevalence of rosacea: A systematic review and meta-analysis. British Journal of Dermatology. PMID: 29509270 | DOI: 10.1111/bjd.16481 — https://doi.org/10.1111/bjd.16481",
+    "Gouin O, L'Herondelle K, Lebonvallet N, et al. (2017). TRPV1 and TRPA1 in cutaneous neurogenic and chronic inflammation: Pro-inflammatory response induced by their activation and their sensitization. Protein & Cell. PMID: 28470505 | DOI: 10.1007/s13238-017-0395-5 — https://doi.org/10.1007/s13238-017-0395-5",
+    "Alia E, Feng H. (2022). Rosacea pathogenesis, common triggers, and dietary role: The cause, the trigger, and the positive effects of different foods. Clinics in Dermatology. PMID: 34793927 | DOI: 10.1016/j.clindermatol.2021.10.004 — https://doi.org/10.1016/j.clindermatol.2021.10.004",
+    "Wienholtz NK, Christensen CE, Coskun H, et al. (2021). Infusion of pituitary adenylate cyclase-activating polypeptide-38 in patients with rosacea induces flushing and facial edema that can be attenuated by sumatriptan. Journal of Investigative Dermatology. PMID: 33667518 | DOI: 10.1016/j.jid.2021.02.002 — https://doi.org/10.1016/j.jid.2021.02.002"
   ],
 };
 

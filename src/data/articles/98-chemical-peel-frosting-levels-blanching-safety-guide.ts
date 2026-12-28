@@ -9,7 +9,7 @@ const article: Article = {
   slug: "chemical-peel-frosting-levels-blanching-safety-guide",
   title: "Chemical Peel Frosting: Level I, II & III Explained by an Aesthetic Doctor (2026)",
   seoTitle: "Chemical Peel Frosting: Levels, Causes & Dark Skin Safety",
-  excerpt: "A clinical breakdown of chemical peel frosting versus pseudo-frosting and epidermal blanching. Learn the protein denaturation stages of TCA, Jessner, and glycolic peels, post-frosting recovery protocols, and how to prevent post-inflammatory hyperpigmentation.",
+  excerpt: "A clinical breakdown of chemical peel frosting versus pseudo-frosting and epidermal blanching. Learn the protein denaturation stages of TCA, Jessner, and…",
   topic: "Chemical Peels & Clinical Exfoliation",
   category: "Chemical Peels & Skin Resurfacing",
   image: "/images/journal/98-chemical-peel-frosting-levels-blanching-safety-guide.jpeg",
@@ -121,6 +121,13 @@ Blanching occurs when alpha-hydroxy acids (like 70% unbuffered glycolic acid) pe
 * **Rule 2: Physiological Occlusion Over Heavy Fragrance:** Cleanse gently twice daily with sterile thermal water or an ultra-gentle, non-foaming surfactant. Immediately seal the damp skin with a pure ceramide, cholesterol, and petrolatum-based ointment (such as Aquaphor, Cicalfate+, or sterile medical vaseline). Moist wound healing accelerates keratinocyte migration by up to 40%.
 * **Rule 3: Non-Negotiable Broad-Spectrum Mineral Photoprotection:** Immature re-epithelialized skin lacks an intact stratum corneum and has zero endogenous UV defence. Exposure to daylight will cause immediate melanin flooding. Apply pure, micronized zinc oxide (SPF 50+, PA++++) every 2 hours, combined with wide-brimmed physical sun hats.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Chemical Peel Burns & PIH: Clinical Triage Guide (2026)](/articles/chemical-peel-burns-pih-complications-triage)
+- [Chemical Peels vs Microneedling vs Laser: Decision Guide (2026)](/articles/chemical-peels-vs-microneedling-vs-laser-comparison)
+- [Chin Botox for Orange Peel Dimpling: Mentalis Dosage, Cost & Results (2026)](/articles/chin-botox-pebbled-mentalis-orange-peel)`,
+    },
   ],
   faqs: [
     {
@@ -141,10 +148,10 @@ Blanching occurs when alpha-hydroxy acids (like 70% unbuffered glycolic acid) pe
     }
   ],
   references: [
-    "Brody, H. J. (2001). Chemical Peeling and Resurfacing. Mosby/Elsevier. ISBN: 978-0323011402.",
-    "Landau, M. (2008). Chemical Peels. Clinics in Dermatology, 26(2), 200–208. PMID: 18472061; DOI: 10.1016/j.clindermatol.2007.10.017.",
-    "Kastambekar, A., & Budamakuntla, L. (2018). Chemical Peels in Melasma: A Review. Journal of Cutaneous and Aesthetic Surgery, 11(4), 179–187. PMID: 30867582; PMCID: PMC6401529.",
-    "Fischer, T. C., Perosino, E., Poli, F., et al. (2010). Chemical Peels in Aesthetic Dermatology: An Update 2009. Journal of the European Academy of Dermatology and Venereology, 24(3), 281–292. PMID: 19807827; DOI: 10.1111/j.1468-3083.2009.03409.x."
+    "Brody, H. J. (2001). Chemical Peeling and Resurfacing. Mosby/Elsevier. ISBN: 978-0323011402 — https://pubmed.ncbi.nlm.nih.gov/?term=Brody%2C%20H.%20J.%20(2001).%20Chemical%20Peeling%20and%20Resurfacing.%20Mosby%2FElsevier.%20ISBN%3A%20978-0323011402.",
+    "Landau, M. (2008). Chemical Peels. Clinics in Dermatology, 26(2), 200–208. PMID: 18472061; DOI: 10.1016/j.clindermatol.2007.10.017 — https://doi.org/10.1016/j.clindermatol.2007.10.017",
+    "Kastambekar, A., & Budamakuntla, L. (2018). Chemical Peels in Melasma: A Review. Journal of Cutaneous and Aesthetic Surgery, 11(4), 179–187. PMID: 30867582; PMCID: PMC6401529 — https://pubmed.ncbi.nlm.nih.gov/30867582/",
+    "Fischer, T. C., Perosino, E., Poli, F., et al. (2010). Chemical Peels in Aesthetic Dermatology: An Update 2009. Journal of the European Academy of Dermatology and Venereology, 24(3), 281–292. PMID: 19807827; DOI: 10.1111/j.1468-3083.2009.03409.x — https://doi.org/10.1111/j.1468-3083.2009.03409.x"
   ]
 };
 

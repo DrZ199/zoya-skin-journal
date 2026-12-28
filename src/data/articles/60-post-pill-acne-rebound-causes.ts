@@ -9,7 +9,7 @@ const article: Article = {
   slug: "post-pill-acne-rebound-timeline-treatment",
   title: "Post-Pill Acne (2026) — Why Rebound Breakouts Peak at 3 to 6 Months & How to Clear Them Safely",
   seoTitle: "Post-Pill Acne: Causes, Timeline & Treatment Guide (2026)",
-  excerpt: "A comprehensive medical roadmap to managing post-birth control acne. Understand the androgen rebound storm, sex hormone-binding globulin kinetics, nutritional buffering, and prescription triage.",
+  excerpt: "A comprehensive medical roadmap to managing post-birth control acne. Understand the androgen rebound storm, sex hormone-binding globulin kinetics…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/60-post-pill-acne-rebound-causes.jpeg",
@@ -115,6 +115,14 @@ const article: Article = {
         "6. Fasting Insulin & Fasting Glucose: Allows calculation of the HOMA-IR (Homeostatic Model Assessment of Insulin Resistance) to identify hidden metabolic dysfunction."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Slugging Causing Breakouts or Milia? Physician's Acne-Safe Winter Protocol (2026)](/articles/slugging-breakouts-milia-acne-prone-skin)\n- [Subcision for Acne Scars: Cannula vs Nokor Needle & Healing Timeline (2026)](/articles/subcision-for-acne-scars-types-recovery)\n- [Winter Acne: Why Cold Air & Dry Indoor Heat Trigger Breakouts & Doctor's Barrier Protocol (2026)](/articles/winter-acne-causes-barrier-breakout-protocol)",
+      ],
+    },
   ],
   clinicalWarning: "Never start oral isotretinoin (Accutane) during the initial 3 months post-pill without a complete endocrine workup. If post-pill breakouts are driven by underlying unmasked PCOS or an acute transient androgen rebound, isotretinoin will clear the skin temporarily, but relapse rates exceed 40% once the medication is stopped unless the root endocrine and metabolic axis is corrected.",
   keyTakeaways: [
@@ -142,10 +150,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Lortscher, D., et al. (2016). 'Hormonal Contraceptives and Acne: A Retrospective Analysis of Clinical Outcomes.' Journal of the American Academy of Dermatology, 75(3), 642-644.",
-    "2. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033.",
-    "3. Teede, H. J., et al. (2023). 'Recommendations from the international evidence-based guideline for the assessment and management of polycystic ovary syndrome.' Human Reproduction, 38(9), 1655-1679.",
-    "4. Dreno, B., et al. (2018). 'Female adult acne: an update on pathogenesis and management.' Journal of the European Academy of Dermatology and Venereology, 32(s2), 3-14."
+    "1. Lortscher, D., et al. (2016). 'Hormonal Contraceptives and Acne: A Retrospective Analysis of Clinical Outcomes.' Journal of the American Academy of Dermatology, 75(3), 642-644 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Lortscher%2C%20D.%2C%20et%20al.%20(2016).%20Hormonal%20Contraceptives%20and%20Acne%3A%20A%20Retrospective%20Analysis%20of%20Clinical%20Outcomes.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2075(3)%2C%20642-644.",
+    "2. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Zaenglein%2C%20A.%20L.%2C%20et%20al.%20(2024).%20Guidelines%20of%20care%20for%20the%20management%20of%20acne%20vulgaris.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2090(5)%2C%201006-1033.",
+    "3. Teede, H. J., et al. (2023). 'Recommendations from the international evidence-based guideline for the assessment and management of polycystic ovary syndrome.' Human Reproduction, 38(9), 1655-1679 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Teede%2C%20H.%20J.%2C%20et%20al.%20(2023).%20Recommendations%20from%20the%20international%20evidence-based%20guideline%20for%20the%20assessment%20and%20management%20of%20polycystic%20ovary%20syndrome.%20Human%20Reproduction%2C%2038(9)%2C%201655-1679.",
+    "4. Dreno, B., et al. (2018). 'Female adult acne: an update on pathogenesis and management.' Journal of the European Academy of Dermatology and Venereology, 32(s2), 3-14 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Dreno%2C%20B.%2C%20et%20al.%20(2018).%20Female%20adult%20acne%3A%20an%20update%20on%20pathogenesis%20and%20management.%20Journal%20of%20the%20European%20Academy%20of%20Dermatology%20and%20Venereology%2C%2032(s2)%2C%203-14."
   ]
 };
 

@@ -168,10 +168,10 @@ If deep, scarring winter breakouts persist despite eight weeks of disciplined ba
     },
   ],
   references: [
-    "Kim S, Kim J, Lee Y, et al. (2023). Effects of winter indoor environment on the skin. Skin Research and Technology. PMID: 37357654 | PMCID: PMC10264749.",
-    "Thiboutot D, Dréno B, Abanmi A, et al. (2018). Practical management of acne for clinicians: An international consensus from the Global Alliance to Improve Outcomes in Acne. Journal of the American Academy of Dermatology. PMID: 29127053 | DOI: 10.1016/j.jaad.2017.09.078.",
-    "Del Rosso JQ, Zeichner J, Alexis A, Cohen D, Bhatia N. (2016). Understanding the epidermal barrier in healthy and compromised skin: Clinically relevant information for the dermatology practitioner. Journal of Clinical and Aesthetic Dermatology. PMID: 27354886.",
-    "Gether L, Overgaard LK, Egeberg A, Thyssen JP. (2018). Incidence and prevalence of rosacea: A systematic review and meta-analysis. British Journal of Dermatology. PMID: 29509270 | DOI: 10.1111/bjd.16481."
+    "Kim S, Kim J, Lee Y, et al. (2023). Effects of winter indoor environment on the skin. Skin Research and Technology. PMID: 37357654 | PMCID: PMC10264749 — https://pubmed.ncbi.nlm.nih.gov/37357654/",
+    "Thiboutot D, Dréno B, Abanmi A, et al. (2018). Practical management of acne for clinicians: An international consensus from the Global Alliance to Improve Outcomes in Acne. Journal of the American Academy of Dermatology. PMID: 29127053 | DOI: 10.1016/j.jaad.2017.09.078 — https://doi.org/10.1016/j.jaad.2017.09.078",
+    "Del Rosso JQ, Zeichner J, Alexis A, Cohen D, Bhatia N. (2016). Understanding the epidermal barrier in healthy and compromised skin: Clinically relevant information for the dermatology practitioner. Journal of Clinical and Aesthetic Dermatology. PMID: 27354886 — https://pubmed.ncbi.nlm.nih.gov/27354886/",
+    "Gether L, Overgaard LK, Egeberg A, Thyssen JP. (2018). Incidence and prevalence of rosacea: A systematic review and meta-analysis. British Journal of Dermatology. PMID: 29509270 | DOI: 10.1111/bjd.16481 — https://doi.org/10.1111/bjd.16481"
   ],
 };
 

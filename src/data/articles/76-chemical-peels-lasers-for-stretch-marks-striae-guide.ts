@@ -9,7 +9,7 @@ const article: Article = {
   slug: "chemical-peels-lasers-for-stretch-marks-striae-guide",
   title: "Chemical Peels & Lasers for Stretch Marks (2026): Striae Rubrae vs Albae Clinical Guide",
   seoTitle: "Chemical Peels & Lasers for Stretch Marks: Doctor Guide",
-  excerpt: "An aesthetic physician's definitive clinical guide to treating stretch marks. Compare the histological reality of striae rubrae versus striae albae, understand why cosmetic oils fail, and explore evidence-based chemical peels, non-ablative fractional lasers, and RF microneedling.",
+  excerpt: "An aesthetic physician's definitive clinical guide to treating stretch marks. Compare the histological reality of striae rubrae versus striae albae…",
   topic: "Body Treatments & Resurfacing",
   category: "Body Scarring & Stretch Marks",
   image: "/images/journal/76-chemical-peels-lasers-for-stretch-marks-striae-guide.jpeg",
@@ -119,6 +119,14 @@ const article: Article = {
         "Phase 4 — Long-Term Maintenance: Ongoing nocturnal application of gentle retinaldehyde or prescription retinoids combined with consistent, daily broad-spectrum SPF on sun-exposed body zones to protect newly formed procollagen bundles from ultraviolet degradation."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Chemical Peels for Melasma: Protocol, Depth & Safety (2026)](/articles/chemical-peels-for-melasma-pigment-protocol)\n- [Chemical Peels vs Microneedling vs Laser: Decision Guide (2026)](/articles/chemical-peels-vs-microneedling-vs-laser-comparison)\n- [Chemical Peels: Depths, Acids, and Phototype Safety (2026)](/articles/chemical-peels-depths-acids-guide)",
+      ],
+    },
   ],
   faqs: [
     {
@@ -139,10 +147,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Al-Himdani, S., et al. (2014). 'Striae distensae: a comprehensive review and evidence-based evaluation of prophylaxis and treatments.' British Journal of Dermatology, 170(3), 527–547. PMID: 24125059; DOI: 10.1111/bjd.12681.",
-    "Ud-Din, S., et al. (2016). 'Topical management of striae distensae (stretch marks): prevention and therapy of striae rubrae and albae.' Journal of the European Academy of Dermatology and Venereology, 30(2), 211–222. PMID: 26486337; DOI: 10.1111/jdv.13223.",
-    "El-Domyati, M., et al. (2015). 'Fractional versus ablative erbium:YAG laser in the treatment of striae distensae: a histological and clinical study.' Journal of Cosmetic Dermatology, 14(4), 288–297. PMID: 26177112; DOI: 10.1111/jocd.12158.",
-    "Manuskiatti, W., et al. (2009). 'Treatment of striae distensae with a fractional 1540-nm erbium:glass laser: a prospective clinical and histological study.' Dermatologic Surgery, 35(3), 343–353. PMID: 19250302; DOI: 10.1111/j.1524-4725.2008.01073.x."
+    "Al-Himdani, S., et al. (2014). 'Striae distensae: a comprehensive review and evidence-based evaluation of prophylaxis and treatments.' British Journal of Dermatology, 170(3), 527–547. PMID: 24125059; DOI: 10.1111/bjd.12681 — https://doi.org/10.1111/bjd.12681",
+    "Ud-Din, S., et al. (2016). 'Topical management of striae distensae (stretch marks): prevention and therapy of striae rubrae and albae.' Journal of the European Academy of Dermatology and Venereology, 30(2), 211–222. PMID: 26486337; DOI: 10.1111/jdv.13223 — https://doi.org/10.1111/jdv.13223",
+    "El-Domyati, M., et al. (2015). 'Fractional versus ablative erbium:YAG laser in the treatment of striae distensae: a histological and clinical study.' Journal of Cosmetic Dermatology, 14(4), 288–297. PMID: 26177112; DOI: 10.1111/jocd.12158 — https://doi.org/10.1111/jocd.12158",
+    "Manuskiatti, W., et al. (2009). 'Treatment of striae distensae with a fractional 1540-nm erbium:glass laser: a prospective clinical and histological study.' Dermatologic Surgery, 35(3), 343–353. PMID: 19250302; DOI: 10.1111/j.1524-4725.2008.01073.x — https://doi.org/10.1111/j.1524-4725.2008.01073.x"
   ]
 };
 

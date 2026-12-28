@@ -163,10 +163,10 @@ If fissures bleed spontaneously, form yellow honey-coloured crusts, remain stubb
     },
   ],
   references: [
-    "Lugović-Mihić L, Pilipović K, Crnarić I, Šitum M, Duvančić T. (2018). Differential diagnosis of cheilitis – How to classify cheilitis?. Acta Clinica Croatica. PMID: 30431730 | DOI: 10.20471/acc.2018.57.02.16.",
-    "Greenberg SA, Schlosser BJ, Mirowski GW. (2017). Diseases of the lips. Clinics in Dermatology. PMID: 29191367 | DOI: 10.1016/j.clindermatol.2017.08.006.",
-    "Tosti A, Pazzaglia M, Corazza M, Virgili A. (2021). Art of prevention: Practical interventions in lip-licking dermatitis. International Journal of Women's Dermatology. PMCID: PMC8060673 | DOI: 10.1016/j.ijwd.2020.09.007.",
-    "Georgakopoulou E, Loumou P, Grigoraki A, Panagiotopoulos A. (2021). Isolated lip dermatitis (atopic cheilitis), successfully treated with topical tacrolimus 0.03%. Medicina Oral, Patología Oral y Cirugía Bucal. PMID: 33037806 | DOI: 10.4317/medoral.24230."
+    "Lugović-Mihić L, Pilipović K, Crnarić I, Šitum M, Duvančić T. (2018). Differential diagnosis of cheilitis – How to classify cheilitis?. Acta Clinica Croatica. PMID: 30431730 | DOI: 10.20471/acc.2018.57.02.16 — https://doi.org/10.20471/acc.2018.57.02.16",
+    "Greenberg SA, Schlosser BJ, Mirowski GW. (2017). Diseases of the lips. Clinics in Dermatology. PMID: 29191367 | DOI: 10.1016/j.clindermatol.2017.08.006 — https://doi.org/10.1016/j.clindermatol.2017.08.006",
+    "Tosti A, Pazzaglia M, Corazza M, Virgili A. (2021). Art of prevention: Practical interventions in lip-licking dermatitis. International Journal of Women's Dermatology. PMCID: PMC8060673 | DOI: 10.1016/j.ijwd.2020.09.007 — https://doi.org/10.1016/j.ijwd.2020.09.007",
+    "Georgakopoulou E, Loumou P, Grigoraki A, Panagiotopoulos A. (2021). Isolated lip dermatitis (atopic cheilitis), successfully treated with topical tacrolimus 0.03%. Medicina Oral, Patología Oral y Cirugía Bucal. PMID: 33037806 | DOI: 10.4317/medoral.24230 — https://doi.org/10.4317/medoral.24230"
   ],
 };
 

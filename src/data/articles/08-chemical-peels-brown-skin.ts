@@ -26,6 +26,7 @@ const article: Article = {
   date: publishDate,
   category: "Chemical Peels",
   author: authorName,
+  seoTitle: "Chemical Peels for Melanin-Rich Skin (III–VI)",
   reviewedBy: "Dr. Zoya Arshad",
   reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
@@ -121,6 +122,50 @@ const article: Article = {
       paragraphs: [
         "Contact the treating clinic immediately if you experience: increasing pain rather than gradual improvement; spreading redness beyond the treated area; blisters, open skin, or discharge; unexpected darkening that appears within days of the peel; signs of infection including pus or fever; or a cold sore outbreak in the treatment area. If you have a history of cold sores, ask the clinician about preventive antiviral medication before the peel.",
         "If pigmentation gets darker after a peel, contact the clinician and explain when the change appeared. Take a photograph in natural light. Do not add exfoliants or lightening products without clinical guidance — they can worsen the reaction.",
+      ],
+    },
+    {
+      id: "peel-depth-ladder",
+      title: "The peel depth ladder: matching acid strength to melanin-rich skin",
+      paragraphs: [
+        "Peel depth is determined by how far an acid penetrates, which is a function of molecular weight, concentration, pH and how long it stays on the skin. In darker phototypes the aim is to stay shallow enough to avoid melanocyte injury while repeating often enough to produce real change.",
+        "| Depth | Typical agents | Recovery | Suitability in Fitzpatrick III–VI |\n| :--- | :--- | :--- | :--- |\n| Very superficial | Mandelic 20–40%, lactic 20–30%, low-strength glycolic | 0–1 day of tightness | First choice; large molecule, slow penetration |\n| Superficial | Glycolic 30–50%, modified Jessner, salicylic 20–30% | 1–3 days light flaking | Suitable with priming and clinician experience |\n| Medium | TCA 15–25%, combined agents | 5–10 days peeling | Selected cases only, with strict priming |\n| Deep | TCA 30%+, phenol-based | 10–14+ days, real scarring risk | Rarely indicated; high hypopigmentation risk in darker skin |",
+        "The practical message from the ladder is that **depth is not a measure of value**. Three superficial mandelic peels spaced two to three weeks apart often produce more even pigment fall-out with a fraction of the risk of a single medium-depth TCA in Fitzpatrick V–VI skin.",
+        "Patients are frequently offered a stronger chemical peel for one reason — visible peeling feels like progress. In melanin-rich skin the opposite is often true: quiet, repeated, low-depth work gives the most predictable result.",
+      ],
+    },
+    {
+      id: "aftercare-first-week",
+      title: "The first week after a peel: what to do, what to leave alone",
+      paragraphs: [
+        "Most complications that follow a peel come from aftercare decisions made in the first 72 hours rather than from the peel itself.",
+        "**Day 1.** Leave the skin alone. Gentle lukewarm or cool water, pat dry, apply a bland ceramide or petrolatum-based balm. Avoid cleansers with fragrance, foaming agents or exfoliating beads, and avoid hot showers, saunas and gym sessions that raise skin temperature.",
+        "**Days 2–4.** Light flaking usually begins around the nose, chin and mouth. Do not rub, pick or use a flannel or cleansing brush. Keep applying moisturiser frequently so that loosened skin sheds on its own. Make-up is best avoided until the surface is intact; if it is needed, a mineral powder applied lightly is safer than a heavy liquid foundation.",
+        "**Days 5–7.** Peeling finishes in most superficial peels. Sunscreen becomes even more important once fresh skin is exposed — mineral SPF 50+ with iron oxides, reapplied during the day. Resist the urge to restart retinoids, vitamin C or acids early; a week of patience avoids a month of post-inflammatory hyperpigmentation.",
+        "**Red flags that should prompt a call.** Pustules, honey-coloured crusts, spreading redness, heat, increasing pain, blistering, or a pale patch rather than darkening. Any of these needs review before the next scheduled session is even discussed.",
+      ],
+    },
+    {
+      id: "when-peels-are-not-the-answer",
+      title: "When a peel is not the right answer: alternatives worth discussing first",
+      paragraphs: [
+        "Chemical peels are one option among many, and for some presentations they are the wrong first step. Knowing the alternatives makes the consultation more useful.",
+        "**Active, inflamed acne.** Peels can worsen pustular acne and increase inflammation-driven pigmentation. A retinoid-led or benzoyl-peroxide-based plan, or a course of oral treatment where indicated, controls inflammation first; superficial salicylic peels are usually reserved for the comedonal phase.",
+        "**Pregnancy and breastfeeding.** Elective chemical peels are generally deferred. Azelaic acid and gentle photoprotection are the usual topical approach in this period, with clinician guidance.",
+        "**Barrier that stings to water.** No peel should be applied to a compromised barrier. Two to four weeks of barrier repair — ceramides, bland emollient, no actives — comes first, and the peel may end up being unnecessary once the barrier settles.",
+        "**Dermal melasma.** Pigment held deep in the dermis responds poorly to superficial peels and can rebound after heat. Topical tranexamic acid, oral tranexamic acid under supervision, and cautious low-fluence laser work in experienced hands are the usual considerations.",
+        "**Textural scarring.** Atrophic scars need collagen induction — microneedling, radiofrequency microneedling, subcision or fractional lasers — rather than repeated superficial peeling. A peel can improve post-acne pigment but will not fill a depressed scar.",
+        "**Keloid-prone skin.** Deep insults to the dermis carry a risk of hypertrophic scarring on the jawline, chest and shoulders. Superficial peels are safe; medium-depth work on those sites warrants caution.",
+        "A useful question to ask yourself before booking: what exactly am I trying to change, and is a peel the mechanism that changes it? If the answer is pigmentation, texture, or tone in intact skin — a staged superficial peel series is a reasonable choice. If the answer is active acne, scarring or a damaged barrier, another tool will serve you better.",
+      ],
+    },
+    {
+      id: "questions-before-your-peel",
+      title: "Questions to ask before booking a peel on melanin-rich skin",
+      paragraphs: [
+        "A good peel consultation is a conversation about risk as much as result. These questions tend to reveal whether the clinic is tailoring treatment to your skin.",
+        "1. Which acid and what concentration are you proposing for my phototype, and why that one?\n2. Will I need to prime first, and for how long before the appointment?\n3. Who is performing the peel, and what is their experience with Fitzpatrick IV–VI?\n4. What does a normal recovery look like on my skin, day by day?\n5. What is your plan if I develop post-inflammatory hyperpigmentation or a pale patch?\n6. How soon can I have another peel, and how many sessions do you expect in total?\n7. What is the total cost including priming products and review appointments?",
+        "If any answer is vague, or if the clinic proposes a strong peel as a first treatment without priming, consider a second opinion. The right plan for this skin type is usually slower and more conservative than the marketing suggests, and the clinicians who say so are the ones worth returning to.",
       ],
     },
     {

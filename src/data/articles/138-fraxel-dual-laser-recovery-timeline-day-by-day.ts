@@ -123,6 +123,55 @@ Three clinical safeguards keep recovery bright and even:
 
 Patients planning a multi-session Fraxel Dual series should space visits **4 to 6 weeks apart** strictly during low-UV autumn/winter months, monitoring fading tone cleanly between sessions with standardised clinical photography.`,
     },
+  
+    {
+      heading: "7. Fitting Recovery Around Work, Make-up and Social Plans",
+      content: `Fraxel Dual is often chosen for a fast recovery compared with ablative CO2, but "fast" still means five to seven days of visible change. Scheduling around that reality makes the difference between a good experience and a regretful one.
+
+**A practical day planner**
+
+| Day | Visible state | Realistic plan |
+| :--- | :--- | :--- |
+| 0 | Red, warm, shiny, slight swelling | Home; cold compresses; no plans |
+| 1–2 | Sunburn-like redness, mild puffiness | Work from home if possible; mineral tinted SPF for short outings |
+| 3–4 | Bronzed, sandpaper texture begins | Avoid photographs; keep to low-key commitments |
+| 5–7 | Active flaking; brighter skin emerging | Most patients return to work with light mineral make-up |
+| 8–14 | Slight residual pinkness in fairer skins | Normal social activity; resume actives only when comfortable |
+
+**Make-up and work.** Mineral-based formulations applied with clean brushes or fingertips are generally acceptable once the intense heat has settled — often day two or three — provided nothing is rubbed and no flaking skin is disturbed. Heavy liquid foundation and beauty blenders should wait until flaking has finished. If your work involves public speaking, client meetings or photography, schedule the session for a Thursday so that days one and two fall on a weekend.
+
+**Events and weddings.** Do not schedule Fraxel Dual within four weeks of a wedding, a major presentation, or a holiday photograph session. Skin may look excellent by day ten, but residual pinkness in lighter phototypes can show in flash photography for two to three weeks.
+
+**Travel and climate.** Dry cabin air and high-altitude sun both stress freshly treated skin. If you must fly in the first week, carry a bland balm and use mineral stick sunscreen repeatedly. Avoid a sunny holiday within six weeks — post-inflammatory hyperpigmentation in melanin-rich skin rarely appears during the first week and is easiest to prevent before it starts.
+
+**Skincare you can keep.** Gentle cleansing, bland emollient, cool compresses and sunscreen. Everything else waits. The most common cause of a poor recovery is not the laser — it is a patient who restarts a retinoid on day five because the flaking seems to have stopped.`,
+    },
+    {
+      heading: "8. Planning a Series: Spacing, Cost and What Three Sessions Achieve",
+      content: `Fraxel Dual is almost always a series rather than a single treatment. Knowing what each session contributes helps patients budget and set fair expectations.
+
+**How many sessions.** For acne scarring and texture, three to four sessions spaced four to six weeks apart is typical; for pigment and tone, two to three sessions often suffice. Deep acne scars rarely resolve completely with any resurfacing device — the aim is meaningful softening and improved reflectivity of the skin surface.
+
+**Why the interval matters.** Four to six weeks allows MENDs to clear and the collagen-remodelling response to proceed. Shorter intervals layer inflammation on skin that is still recovering, and in darker phototypes that produces cumulative risk of post-inflammatory hyperpigmentation without accelerating the result.
+
+**Cost and seasonal planning.** Because sessions are spaced over three to four months, a course naturally fits into autumn and winter — when UV exposure is lower and the interval to the next sunny season is longest. In Pakistan and internationally, cost per session varies with clinic and device; ask for the total of the course, review appointments, and any aftercare products rather than comparing headline session prices.
+
+**What three sessions typically achieve:**
+
+- **Acne scars:** visible softening of shallow boxcar and rolling scars; deeper scars improved modestly rather than eliminated.
+- **Pore visibility and texture:** smoother surface, better light reflection, usually noticeable by the second session.
+- **Pigment and tone:** more even colour, especially where a tyrosinase inhibitor is maintained between sessions.
+- **Fine lines:** softening of superficial lines on cheeks and forehead.
+
+**Maintenance after a course.** Many patients return once a year for a single session, or use topical retinoid-based maintenance and photoprotection alone. Neither approach is wrong — it depends on how the skin has held its result at the six-month review.
+
+**When to pause the plan.** Active acne, a stinging barrier, unmanaged melasma, pregnancy or a recent sun holiday are all reasons to delay. A clinic willing to postpone is a better clinic than one that insists on filling its diary.`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [Chemical Peel Burns & PIH: Clinical Triage Guide (2026)](/articles/chemical-peel-burns-pih-complications-triage)
+- [Chemical Peels vs Microneedling vs Laser: Decision Guide (2026)](/articles/chemical-peels-vs-microneedling-vs-laser-comparison)`,
+    },
   ],
   faqs: [
     {
@@ -153,27 +202,27 @@ Patients planning a multi-session Fraxel Dual series should space visits **4 to 
   ],
   references: [
     {
-      title: "Nonablative fractional resurfacing with 1550-nm and 1927-nm dual-wavelength laser",
-      journal: "Dermatol Surg",
-      year: "2011",
+      title: "Nonablative fractional resurfacing with 1550-nm and 1927-nm dual-wavelength laser — https://pubmed.ncbi.nlm.nih.gov/?term=Nonablative%20fractional%20resurfacing%20with%201550-nm%20and%201927-nm%20dual-wavelength%20laser",
+      journal: "Dermatol Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Dermatol%20Surg",
+      year: "2011 — https://pubmed.ncbi.nlm.nih.gov/?term=2011",
       doi: "https://pubmed.ncbi.nlm.nih.gov/21208299/",
     },
     {
-      title: "Microscopic epidermal necrotic debris (MENDs) following fractional photothermolysis",
-      journal: "Lasers Surg Med",
-      year: "2004",
+      title: "Microscopic epidermal necrotic debris (MENDs) following fractional photothermolysis — https://pubmed.ncbi.nlm.nih.gov/?term=Microscopic%20epidermal%20necrotic%20debris%20(MENDs)%20following%20fractional%20photothermolysis",
+      journal: "Lasers Surg Med — https://pubmed.ncbi.nlm.nih.gov/?term=Lasers%20Surg%20Med",
+      year: "2004 — https://pubmed.ncbi.nlm.nih.gov/?term=2004",
       doi: "https://pubmed.ncbi.nlm.nih.gov/15593018/",
     },
     {
-      title: "Post-inflammatory hyperpigmentation after fractional laser in darker skin types",
-      journal: "J Am Acad Dermatol",
-      year: "2013",
+      title: "Post-inflammatory hyperpigmentation after fractional laser in darker skin types — https://pubmed.ncbi.nlm.nih.gov/?term=Post-inflammatory%20hyperpigmentation%20after%20fractional%20laser%20in%20darker%20skin%20types",
+      journal: "J Am Acad Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Am%20Acad%20Dermatol",
+      year: "2013 — https://pubmed.ncbi.nlm.nih.gov/?term=2013",
       doi: "https://pubmed.ncbi.nlm.nih.gov/23809299/",
     },
     {
-      title: "Optimal post-laser wound care protocols for fractional devices",
-      journal: "J Clin Aesthet Dermatol",
-      year: "2018",
+      title: "Optimal post-laser wound care protocols for fractional devices — https://pubmed.ncbi.nlm.nih.gov/?term=Optimal%20post-laser%20wound%20care%20protocols%20for%20fractional%20devices",
+      journal: "J Clin Aesthet Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Clin%20Aesthet%20Dermatol",
+      year: "2018 — https://pubmed.ncbi.nlm.nih.gov/?term=2018",
       doi: "https://pubmed.ncbi.nlm.nih.gov/29942423/",
     },
   ],

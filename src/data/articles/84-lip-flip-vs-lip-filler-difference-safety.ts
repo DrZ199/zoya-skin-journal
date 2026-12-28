@@ -9,7 +9,7 @@ const article: Article = {
   slug: "lip-flip-vs-lip-filler-difference-safety",
   title: "Lip Flip vs Lip Filler: Which Is Right for Your Lips? (Pediatric & Aesthetic Physician Guide)",
   seoTitle: "Lip Flip vs Lip Filler: Key Differences & Doctor Safety Guide",
-  excerpt: "An aesthetic physician's objective guide comparing the Botox Lip Flip against Hyaluronic Acid Lip Fillers. Discover the differences in mechanism, cost, longevity, candidate suitability, 'filler mustache' migration risks, and functional drinking/speech trade-offs.",
+  excerpt: "An aesthetic physician's objective guide comparing the Botox Lip Flip against Hyaluronic Acid Lip Fillers. Discover the differences in mechanism, cost…",
   topic: "Injectables & Dermal Fillers",
   category: "Lip Enhancement & Perioral Aesthetics",
   image: "/images/journal/84-lip-flip-vs-lip-filler-difference-safety.jpeg",
@@ -119,6 +119,14 @@ const article: Article = {
         "• Choose Lip Filler if: Your lips are thin even when your face is completely relaxed; you desire structural symmetry or plumper volume; and you want results that last a full year."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Chapped Lips Won't Heal? Exfoliative Cheilitis, Lip Licker's Dermatitis & Medical Treatments (2026)](/articles/chapped-lips-wont-heal-cheilitis-treatment)\n- [Lip Basting Protocol: The Physician's Method for Chronic Peeling, Flaking & Severe Dryness (2026)](/articles/lip-basting-dermatologist-protocol-chapped-lips)\n- [Lip Filler Migration: Causes, 'Filler Moustache' & Physician Dissolving Protocol (2026)](/articles/lip-filler-migration-causes-dissolving-guide)",
+      ],
+    },
   ],
   faqs: [
     {
@@ -139,10 +147,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Sahan, A., & Funda, T. (2018). 'Four-point botulinum toxin type A injection of the upper lip: A reliable technique for gummy smile and lip flip.' Journal of Cosmetic Dermatology, 17(6), 1001–1007. PMID: 29744983; DOI: 10.1111/jocd.12563.",
-    "Cotofana, S., et al. (2020). 'The anatomy of the labial arteries: A multi-center ultrasound study for safe lip filler injections.' Aesthetic Surgery Journal, 40(10), 1104–1112. PMID: 31922543; DOI: 10.1093/asj/sjaa014.",
-    "Swift, A., et al. (2021). 'Facial aesthetics: Principles of beauty and lip rejuvenation using dermal fillers.' Clinics in Plastic Surgery, 48(4), 543–558. PMID: 34503718; DOI: 10.1016/j.cps.2021.05.003.",
-    "DeLorenzi, C. (2014). 'Complications of injectables: Recognition and management of vascular occlusion.' Aesthetic Surgery Journal, 34(4), 584–600. PMID: 24714603; DOI: 10.1177/1090820X14528148."
+    "Sahan, A., & Funda, T. (2018). 'Four-point botulinum toxin type A injection of the upper lip: A reliable technique for gummy smile and lip flip.' Journal of Cosmetic Dermatology, 17(6), 1001–1007. PMID: 29744983; DOI: 10.1111/jocd.12563 — https://doi.org/10.1111/jocd.12563",
+    "Cotofana, S., et al. (2020). 'The anatomy of the labial arteries: A multi-center ultrasound study for safe lip filler injections.' Aesthetic Surgery Journal, 40(10), 1104–1112. PMID: 31922543; DOI: 10.1093/asj/sjaa014 — https://doi.org/10.1093/asj/sjaa014",
+    "Swift, A., et al. (2021). 'Facial aesthetics: Principles of beauty and lip rejuvenation using dermal fillers.' Clinics in Plastic Surgery, 48(4), 543–558. PMID: 34503718; DOI: 10.1016/j.cps.2021.05.003 — https://doi.org/10.1016/j.cps.2021.05.003",
+    "DeLorenzi, C. (2014). 'Complications of injectables: Recognition and management of vascular occlusion.' Aesthetic Surgery Journal, 34(4), 584–600. PMID: 24714603; DOI: 10.1177/1090820X14528148 — https://doi.org/10.1177/1090820X14528148"
   ]
 };
 

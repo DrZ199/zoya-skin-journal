@@ -9,7 +9,7 @@ const article: Article = {
   slug: "stress-cortisol-acne-crh-gut-skin-axis",
   title: "Stress & Cortisol Acne (2026): The CRH-Sebocyte Pathway, Gut Permeability & Clinical Recovery",
   seoTitle: "Stress & Cortisol Acne: CRH Pathway & Gut Axis (2026)",
-  excerpt: "The neuro-endocrinology of stress breakouts explained. Discover how Corticotropin-Releasing Hormone (CRH) binds directly to facial sebocytes, how chronic psychological stress induces intestinal dysbiosis, and targeted clinical interventions to halt cortisol-driven acne flares.",
+  excerpt: "The neuro-endocrinology of stress breakouts explained. Discover how Corticotropin-Releasing Hormone (CRH) binds directly to facial sebocytes, how chronic…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/64-stress-cortisol-acne-gut-skin-axis.jpeg",
@@ -116,6 +116,14 @@ const article: Article = {
         "Barrier Fortification with Multi-Ceramides and Ectoin: Incorporate barrier-restorative serums containing physiological 3:1:1:1 ratios of ceramides, cholesterol, and free fatty acids paired with Ectoin—a natural extremolyte that protects cellular membranes and Langerhans immune cells from stress-induced dehydration and inflammatory cytokine damage."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Dairy & Whey Protein Acne (2026): The IGF-1, Leucine & mTORC1 Molecular Axis Explained](/articles/dairy-whey-protein-acne-igf1-mtorc1-leucine-mechanism)\n- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)\n- [Subcision for Acne Scars: Cannula vs Nokor Needle & Healing Timeline (2026)](/articles/subcision-for-acne-scars-types-recovery)",
+      ],
+    },
   ],
   clinicalWarning: "Never prescribe high-dose oral corticosteroids (such as prednisone) for stress-related acne flares unless managing acute, ulcerating acne fulminans in a hospital setting. Corticosteroids induce a violent, monomorphic follicular eruption known as 'steroid acne' and will profoundly worsen underlying adrenal and gut dysbiosis upon withdrawal.",
   keyTakeaways: [
@@ -143,10 +151,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Zouboulis, C. C., et al. (2002). 'Corticotropin-releasing hormone: an autocrine hormone that promotes lipogenesis in human sebocytes.' Proceedings of the National Academy of Sciences, 99(10), 7144-7149.",
-    "2. Bowe, W. P., & Logan, A. C. (2011). 'Acne vulgaris, probiotics and the gut-brain-skin axis - back to the future?' Gut Pathogens, 3(1), 1.",
-    "3. Chandrasekhar, K., et al. (2012). 'A prospective, randomized double-blind, placebo-controlled study of safety and efficacy of a high-concentration full-spectrum extract of ashwagandha root in reducing stress and anxiety in adults.' Indian Journal of Psychological Medicine, 34(3), 255-262.",
-    "4. Jafferany, M. (2007). 'Psychodermatology: a guide to understanding common psychocutaneous disorders.' Primary Care Companion to The Journal of Clinical Psychiatry, 9(3), 203-213."
+    "1. Zouboulis, C. C., et al. (2002). 'Corticotropin-releasing hormone: an autocrine hormone that promotes lipogenesis in human sebocytes.' Proceedings of the National Academy of Sciences, 99(10), 7144-7149 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Zouboulis%2C%20C.%20C.%2C%20et%20al.%20(2002).%20Corticotropin-releasing%20hormone%3A%20an%20autocrine%20hormone%20that%20promotes%20lipogenesis%20in%20human%20sebocytes.%20Proceedings%20of%20the%20National%20Academy%20of%20Sciences%2C%2099(10)%2C%207144-71",
+    "2. Bowe, W. P., & Logan, A. C. (2011). 'Acne vulgaris, probiotics and the gut-brain-skin axis - back to the future?' Gut Pathogens, 3(1), 1 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Bowe%2C%20W.%20P.%2C%20%26%20Logan%2C%20A.%20C.%20(2011).%20Acne%20vulgaris%2C%20probiotics%20and%20the%20gut-brain-skin%20axis%20-%20back%20to%20the%20future%3F%20Gut%20Pathogens%2C%203(1)%2C%201.",
+    "3. Chandrasekhar, K., et al. (2012). 'A prospective, randomized double-blind, placebo-controlled study of safety and efficacy of a high-concentration full-spectrum extract of ashwagandha root in reducing stress and anxiety in adults.' Indian Journal of Psychological Medicine, 34(3), 255-262 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Chandrasekhar%2C%20K.%2C%20et%20al.%20(2012).%20A%20prospective%2C%20randomized%20double-blind%2C%20placebo-controlled%20study%20of%20safety%20and%20efficacy%20of%20a%20high-concentration%20full-spectrum%20extract%20of%20ashwagandha%20root%20in%20reduci",
+    "4. Jafferany, M. (2007). 'Psychodermatology: a guide to understanding common psychocutaneous disorders.' Primary Care Companion to The Journal of Clinical Psychiatry, 9(3), 203-213 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Jafferany%2C%20M.%20(2007).%20Psychodermatology%3A%20a%20guide%20to%20understanding%20common%20psychocutaneous%20disorders.%20Primary%20Care%20Companion%20to%20The%20Journal%20of%20Clinical%20Psychiatry%2C%209(3)%2C%20203-213."
   ]
 };
 

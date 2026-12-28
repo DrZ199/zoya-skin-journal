@@ -10,7 +10,7 @@ const article: Article = {
   slug: "hyaluronic-acid-in-winter-dry-air-paradox",
   title: "Why Hyaluronic Acid Makes Skin Drier in Winter: The Low-Humidity Paradox (2026)",
   seoTitle: "Hyaluronic Acid in Winter: Why It Dries Skin & Doctor's Fix",
-  excerpt: "An aesthetic physician's clinical explanation of why pure hyaluronic acid serums make facial skin feel tighter, drier, and crepey in cold weather. Learn thermodynamic vapor pressure gradients, molecular weights, and how to buffer HA with glycerin, ectoin, and bio-identical lipids.",
+  excerpt: "An aesthetic physician's clinical explanation of why pure hyaluronic acid serums make facial skin feel tighter, drier, and crepey in cold weather.",
   topic: "Prescription Actives & Humectant Biophysics",
   category: "Prescription Actives & Barrier Science",
   image: "/images/journal/113-hyaluronic-acid-in-winter-dry-air-paradox.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 26, 2026",
   reviewedDate: "December 26, 2026",
   primaryKeyword: "hyaluronic acid in winter",
-  directAnswer: "Hyaluronic acid makes skin drier in winter when ambient outdoor and heated indoor relative humidity drops below 40%. Hyaluronic acid is an indiscriminate, non-discriminating humectant that binds up to 1,000 times its molecular weight in water. Under high ambient humidity, it draws moisture inward from the saturated surrounding air. However, in arid winter atmospheres with low vapor pressure, a chemical potential gradient forces topically applied hyaluronic acid to draw water upward from the viable dermis and deep stratum corneum to the dry surface, where it rapidly flash-evaporates into the room. This process—termed reverse trans-epidermal water loss—induces parchment-like tightness, accentuated fine dehydration lines, and stinging unless the humectant is immediately anchored by occlusive, bio-identical physiological lipids.",
+  directAnswer: "Hyaluronic acid can leave skin drier in winter once indoor and outdoor humidity falls below about 40%. In dry air the humectant draws water upward from deeper skin to the surface, where it evaporates, producing tightness, fine dehydration lines and stinging. In low humidity, always seal hyaluronic acid immediately with an occlusive ceramide moisturiser.",
   clinicalWarning: "Never apply pure, high-concentration hyaluronic acid serums onto bone-dry facial skin in winter without layering an occlusive barrier cream within 60 seconds. Doing so rapidly accelerates dermal water loss, causing transient micro-fissuring of the stratum corneum that can trigger or exacerbate winter contact eczema and retinoid dermatitis.",
   keyTakeaways: [
     "Hyaluronic acid does not contain moisture itself; it is a biochemical sponge whose water-binding direction is dictated entirely by thermodynamic ambient humidity gradients.",
@@ -123,10 +123,10 @@ For deeper insights on barrier protection, read our clinical guides to [damaged 
     }
   ],
   references: [
-    "Papakonstantinou, E., Roth, M., & Karakiulakis, G. (2012). Hyaluronic Acid: A Key Molecule in Skin Aging. Dermato-Endocrinology, 4(3), 253–258. PMID: 23467280; PMCID: PMC3583886.",
-    "Essendoubi, M., Gobinet, C., Reynaud, R., Dionisi, F., Marchand, M., & Manfait, M. (2016). Human Skin Penetration of Hyaluronic Acid of Different Molecular Weights as Probed by Raman Spectroscopy. Skin Research and Technology, 22(1), 55–62. PMID: 25877441.",
-    "Fluhr, J. W., Darlenski, R., & Surber, C. (2008). Glycerol and the Skin: Holistic Approach to Its Functions and Mechanisms. British Journal of Dermatology, 159(1), 23–34. PMID: 18510666.",
-    "Bayer, I. S. (2020). Hyaluronic Acid and Controlled Release: A Review. Molecules, 25(11), 2649. PMID: 32517278."
+    "Papakonstantinou, E., Roth, M., & Karakiulakis, G. (2012). Hyaluronic Acid: A Key Molecule in Skin Aging. Dermato-Endocrinology, 4(3), 253–258. PMID: 23467280; PMCID: PMC3583886 — https://pubmed.ncbi.nlm.nih.gov/23467280/",
+    "Essendoubi, M., Gobinet, C., Reynaud, R., Dionisi, F., Marchand, M., & Manfait, M. (2016). Human Skin Penetration of Hyaluronic Acid of Different Molecular Weights as Probed by Raman Spectroscopy. Skin Research and Technology, 22(1), 55–62. PMID: 25877441 — https://pubmed.ncbi.nlm.nih.gov/25877441/",
+    "Fluhr, J. W., Darlenski, R., & Surber, C. (2008). Glycerol and the Skin: Holistic Approach to Its Functions and Mechanisms. British Journal of Dermatology, 159(1), 23–34. PMID: 18510666 — https://pubmed.ncbi.nlm.nih.gov/18510666/",
+    "Bayer, I. S. (2020). Hyaluronic Acid and Controlled Release: A Review. Molecules, 25(11), 2649. PMID: 32517278 — https://pubmed.ncbi.nlm.nih.gov/32517278/"
   ]
 };
 

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "chemical-peels-depths-acids-guide",
   title: "Chemical Peels: Depths, Acids, and Phototype Safety (2026)",
   seoTitle: "Chemical Peels Guide: Depths & Safety (2026) | Dr. Zoya",
-  excerpt: "A physician's guide to chemical peels across Fitzpatrick phototypes I–VI. Understand acid biochemistry, peel depths, keratolysis, and how to avoid post-inflammatory hyperpigmentation.",
+  excerpt: "A physician's guide to chemical peels across Fitzpatrick phototypes I–VI. Understand acid biochemistry, peel depths, keratolysis, and how to avoid…",
   topic: "Chemical Peels",
   category: "Chemical Peels",
   image: "/images/journal/chemical-peels-depths-acids-guide-hero.webp",

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "tretinoin-purge-vs-breakout-diagnostic-guide",
   title: "Tretinoin Purge vs Breakout (2026) — A Physician's Diagnostic Guide & Timeline",
   seoTitle: "Tretinoin Purge vs Breakout: Diagnostic Guide & Timeline (2026)",
-  excerpt: "A clinical guide to distinguishing a true retinoid purge from barrier-collapse breakouts, vehicle comedogenicity (Skin-A, Retin-A cream), or contact dermatitis, with a week-by-week timeline and Fitzpatrick-specific safeguards.",
+  excerpt: "A clinical guide to distinguishing a true retinoid purge from barrier-collapse breakouts, vehicle comedogenicity (Skin-A, Retin-A cream), or contact…",
   topic: "Prescription Actives & Retinoids",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/IMG_6296.jpeg",

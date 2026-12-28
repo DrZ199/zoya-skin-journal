@@ -9,7 +9,7 @@ const article: Article = {
   slug: "minoxidil-dread-shed-timeline-hair-loss",
   title: "Minoxidil Dread Shed: How Long It Lasts & Week-by-Week Survival Guide (2026)",
   seoTitle: "Minoxidil Dread Shed: Timeline, Causes & Survival Guide",
-  excerpt: "An aesthetic physician's clinical triage of the initial minoxidil shedding phase. Understanding follicular synchronisation, sulfotransferase SULT1A1 conversion, normal hair shedding timelines, and evidence-based ways to protect hair density.",
+  excerpt: "An aesthetic physician's clinical triage of the initial minoxidil shedding phase. Understanding follicular synchronisation, sulfotransferase SULT1A1…",
   topic: "Hair Restoration & Scalp Health",
   category: "Hormonal Health, Hair & Clinical Nutrition",
   image: "/images/journal/66-minoxidil-dread-shed-timeline-hair-loss.jpeg",
@@ -139,6 +139,13 @@ When inflammatory dermatitis takes hold, it triggers an inflammatory telogen eff
 3. **Gentle Mechanical Handling:** During weeks 3 to 6, avoid vigorous towel-drying, tight traction hairstyles (sleek ponytails, extensions), and scalding hot water. Detangle exclusively with wide-tooth combs on damp hair primed with leave-in silicone or squalane conditioners.
 4. **Do Not Layer High-Concentration Retinoids Concurrently Without Guidance:** While low-dose topical tretinoin (0.01%) can upregulate SULT1A1 expression, aggressive 0.05% or 0.1% retinoic acid destroys the scalp stratum corneum, creating massive erythema that halts hair growth.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [How to Prepare for Laser Hair Removal: 4-Week Checklist (2026)](/articles/how-to-prepare-for-laser-hair-removal-shaving-guide)
+- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)
+- [Rosemary Oil vs 5% Minoxidil (2026): What the 2015 Comparative Trial Actually Proved](/articles/rosemary-oil-vs-minoxidil-hair-loss-clinical-evidence)`,
+    },
   ],
   faqs: [
     {
@@ -159,10 +166,10 @@ When inflammatory dermatitis takes hold, it triggers an inflammatory telogen eff
     }
   ],
   references: [
-    "Messenger, A. G., & Rundegren, J. (2004). Minoxidil: mechanisms of action on hair growth. British Journal of Dermatology, 150(2), 186–194. PMID: 14871212; DOI: 10.1111/j.1365-2133.2004.05785.x.",
-    "Goren, A., Shapiro, J., Roberts, J., et al. (2015). Clinical utility and validity of minoxidil response testing in androgenetic alopecia. Dermatologic Therapy, 28(1), 13–16. PMID: 25424434; DOI: 10.1111/dth.12185.",
-    "Randolph, M., & Tosti, A. (2021). Oral minoxidil treatment for hair loss: A review of efficacy and safety. Journal of the American Academy of Dermatology, 84(3), 737–746. PMID: 32622886; DOI: 10.1016/j.jaad.2020.06.1009.",
-    "Sharma, A. N., Michelle, L., Juhasz, M., et al. (2020). Low-dose oral minoxidil for the treatment of androgenetic alopecia: A comprehensive review of efficacy, safety, and patient selection. Journal of Cosmetic Dermatology, 19(12), 3169–3180. PMID: 32743846; DOI: 10.1111/jocd.13657."
+    "Messenger, A. G., & Rundegren, J. (2004). Minoxidil: mechanisms of action on hair growth. British Journal of Dermatology, 150(2), 186–194. PMID: 14871212; DOI: 10.1111/j.1365-2133.2004.05785.x — https://doi.org/10.1111/j.1365-2133.2004.05785.x",
+    "Goren, A., Shapiro, J., Roberts, J., et al. (2015). Clinical utility and validity of minoxidil response testing in androgenetic alopecia. Dermatologic Therapy, 28(1), 13–16. PMID: 25424434; DOI: 10.1111/dth.12185 — https://doi.org/10.1111/dth.12185",
+    "Randolph, M., & Tosti, A. (2021). Oral minoxidil treatment for hair loss: A review of efficacy and safety. Journal of the American Academy of Dermatology, 84(3), 737–746. PMID: 32622886; DOI: 10.1016/j.jaad.2020.06.1009 — https://doi.org/10.1016/j.jaad.2020.06.1009",
+    "Sharma, A. N., Michelle, L., Juhasz, M., et al. (2020). Low-dose oral minoxidil for the treatment of androgenetic alopecia: A comprehensive review of efficacy, safety, and patient selection. Journal of Cosmetic Dermatology, 19(12), 3169–3180. PMID: 32743846; DOI: 10.1111/jocd.13657 — https://doi.org/10.1111/jocd.13657"
   ]
 };
 

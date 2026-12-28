@@ -9,7 +9,7 @@ const article: Article = {
   slug: "acne-cosmetica-pore-clogging-ingredients-comedogenic-scale",
   title: "Acne Cosmetica (2026): Pore-Clogging Ingredients, Rabbit Ear Assay Flaws & The Real Comedogenic Scale",
   seoTitle: "Acne Cosmetica: Comedogenic Scale Flaws & Ingredients (2026)",
-  excerpt: "A critical dermatological review of acne cosmetica. Understand why the 1970s rabbit ear comedogenic scale misleads consumers, the chemistry of follicular retention hyperkeratosis, and which cosmetic esters, emulsifiers, and silicones truly block pores in acne-prone skin.",
+  excerpt: "A critical dermatological review of acne cosmetica. Understand why the 1970s rabbit ear comedogenic scale misleads consumers, the chemistry of follicular…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/63-acne-cosmetica-pore-clogging-comedogenic-scale.jpeg",
@@ -116,6 +116,14 @@ const article: Article = {
         "Phase 3: Morning Micro-Exfoliation: Apply 2% lipophilic salicylic acid or 15% azelaic acid on alternate mornings. Salicylic acid is uniquely capable of penetrating through lipid sebum into the pore canal to dissolve cellular debris, while azelaic acid prevents secondary microbial inflammation and stops resolving comedones from leaving dark post-inflammatory hyperpigmentation marks."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Buttock Folliculitis vs 'Butt Acne' (2026): The Diagnostic Difference & Clearing Protocol](/articles/buttock-folliculitis-vs-butt-acne-treatment-guide)\n- [Microneedling for Acne Scars: How Many Sessions Do You Need?](/articles/microneedling-for-acne-scars-how-many-sessions)\n- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)",
+      ],
+    },
   ],
   clinicalWarning: "Never attempt to physically squeeze, pick, or extract uniform closed microcomedones at home with metal comedone extractors. Acne cosmetica lesions lack an open follicular orifice; aggressive manual manipulation ruptures the follicular infundibulum below the surface, converting a minor non-inflammatory keratin plug into a deep, scarring inflammatory foreign-body granuloma.",
   keyTakeaways: [
@@ -143,10 +151,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Kligman, A. M., & Mills, O. H. (1972). 'Acne cosmetica.' Archives of Dermatology, 106(6), 843-850.",
-    "2. Fulton, J. E., et al. (1976). 'Comedogenicity of current therapeutic products, cosmetics, and ingredients in the rabbit ear.' Journal of the American Academy of Dermatology, 10(1), 96-105.",
-    "3. Draelos, Z. D., & DiNardo, J. C. (2006). 'A re-evaluation of the comedogenicity concept.' Journal of the American Academy of Dermatology, 54(3), 507-512.",
-    "4. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033."
+    "1. Kligman, A. M., & Mills, O. H. (1972). 'Acne cosmetica.' Archives of Dermatology, 106(6), 843-850 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Kligman%2C%20A.%20M.%2C%20%26%20Mills%2C%20O.%20H.%20(1972).%20Acne%20cosmetica.%20Archives%20of%20Dermatology%2C%20106(6)%2C%20843-850.",
+    "2. Fulton, J. E., et al. (1976). 'Comedogenicity of current therapeutic products, cosmetics, and ingredients in the rabbit ear.' Journal of the American Academy of Dermatology, 10(1), 96-105 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Fulton%2C%20J.%20E.%2C%20et%20al.%20(1976).%20Comedogenicity%20of%20current%20therapeutic%20products%2C%20cosmetics%2C%20and%20ingredients%20in%20the%20rabbit%20ear.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2010(1)%2C%2096-105.",
+    "3. Draelos, Z. D., & DiNardo, J. C. (2006). 'A re-evaluation of the comedogenicity concept.' Journal of the American Academy of Dermatology, 54(3), 507-512 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Draelos%2C%20Z.%20D.%2C%20%26%20DiNardo%2C%20J.%20C.%20(2006).%20A%20re-evaluation%20of%20the%20comedogenicity%20concept.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2054(3)%2C%20507-512.",
+    "4. Zaenglein, A. L., et al. (2024). 'Guidelines of care for the management of acne vulgaris.' Journal of the American Academy of Dermatology, 90(5), 1006-1033 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Zaenglein%2C%20A.%20L.%2C%20et%20al.%20(2024).%20Guidelines%20of%20care%20for%20the%20management%20of%20acne%20vulgaris.%20Journal%20of%20the%20American%20Academy%20of%20Dermatology%2C%2090(5)%2C%201006-1033."
   ]
 };
 

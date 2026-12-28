@@ -10,7 +10,7 @@ const article: Article = {
   title: "Pre-Peel Priming & Tyrosinase Inhibitors: Clinical Protocol (2026)",
   seoTitle: "Pre-Peel Priming & Tyrosinase Guide (2026) | Dr. Zoya",
   primaryKeyword: "pre peel priming tyrosinase inhibitors",
-  excerpt: "A physician-authored protocol on pre-peel cutaneous conditioning: tyrosinase inhibition mechanisms, barrier preparation, retinoid cycling, and post-inflammatory pigment prevention.",
+  excerpt: "A physician-authored protocol on pre-peel cutaneous conditioning: tyrosinase inhibition mechanisms, barrier preparation, retinoid cycling, and…",
   topic: "Chemical Peels & Resurfacing",
   category: "Treatments",
   image: "/images/journal/pre-peel-priming-tyrosinase-inhibitors-protocol-hero.webp",
@@ -134,7 +134,7 @@ const article: Article = {
   ],
   references: [
     "Vashi NA, Kundu RV. Facial hyperpigmentation: causes and treatment. Br J Dermatol. 2013;169(Suppl 3):41-56. https://doi.org/10.1111/bjd.12536",
-    "Davis EC, Callender VD. Postinflammatory hyperpigmentation: a review of the epidemiology, clinical features, and treatment options in skin of color. J Clin Aesthet Dermatol. 2010;3(7):20-31.",
+    "Davis EC, Callender VD. Postinflammatory hyperpigmentation: a review of the epidemiology, clinical features, and treatment options in skin of color. J Clin Aesthet Dermatol. 2010;3(7):20-31 — https://pubmed.ncbi.nlm.nih.gov/?term=Davis%20EC%2C%20Callender%20VD.%20Postinflammatory%20hyperpigmentation%3A%20a%20review%20of%20the%20epidemiology%2C%20clinical%20features%2C%20and%20treatment%20options%20in%20skin%20of%20color.%20J%20Clin%20Aesthet%20Dermatol.%202010%3B3(7)%3A20-31.",
     "Bandyopadhyay D. Topical anti-melanogenic agents: an empirical review. Indian J Dermatol. 2012;57(5):368-374. https://doi.org/10.4103/0019-5154.100481",
     "Sarkar R, Arora P, Garg VK, Sonthalia S, Gokhale N. Melasma update. Indian Dermatol Online J. 2014;5(4):426-435. https://doi.org/10.4103/2229-5178.142484"
   ]

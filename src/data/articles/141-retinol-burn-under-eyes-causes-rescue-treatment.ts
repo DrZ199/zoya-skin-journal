@@ -107,6 +107,55 @@ Once completely healed (minimum 14 days sting-free), protect your eyes permanent
 
 If persistent burning, itching, or eyelash-line crusting continues despite halting retinoids completely, evaluate alternative mimics such as allergic nail-polish transfer dermatitis or *Demodex*/seborrhoeic blepharitis with your physician or ophthalmologist.`,
     },
+  
+    {
+      heading: "7. Dry Eye, Contact Lenses and Screen Work: Practical Adjustments During Recovery",
+      content: `Periocular retinoid burn is not only a skin problem. The tear film and eyelid margin are frequently involved, which is why recovery has to think about comfort across the working day.
+
+**What is happening to the tear film.** Eyelid skin is under half a millimetre thick and closely applied to orbicularis and the terminal ducts of the meibomian glands. When a retinoid reaches that skin, the resulting inflammation reduces blink quality and can transiently impair meibum flow — the oil layer that stops tears evaporating. The result is evaporative dryness, paradoxically alongside watering eyes.
+
+**Practical adjustments for two to four weeks:**
+
+- **Pause contact lenses** if you can, or limit wear to a few hours and use daily disposable lenses. A dry, inflamed ocular surface tolerates lens material poorly and lenses can trap irritant residue.
+- **Reduce screen time where possible** and use deliberate blinking breaks — the blink rate drops markedly during focused screen work, worsening discomfort.
+- **Use preservative-free lubricants** during the day and, in some cases, a thicker nighttime ointment. Check with your pharmacist or clinician before starting anything, particularly if you use other eye drops.
+- **Avoid hot, smoky or air-conditioned environments** where evaporation is fastest. A humidifier at the desk helps many patients.
+- **Stop eye make-up and lash serums** until the lid skin is intact; lash serums frequently contain prostaglandin analogues that irritate the margin further.
+
+**What needs ophthalmology.** Pain that persists, marked light sensitivity, a gritty foreign-body sensation that does not settle with lubricants, sudden visual change, or persistent redness and crusting along the lash line. These are reasons to see an eye specialist rather than to try another cream.
+
+**A note on lash and brow products.** Many patients apply retinoids and lash serums in the same routine. That combination is a common cause of marginal blepharitis and periocular dermatitis and should be separated — or paused — while the skin recovers.`,
+    },
+    {
+      heading: "8. Diagnosing the Mimics: Eczema, Contact Dermatitis and Blepharitis",
+      content: `Periocular redness is not always a retinoid burn, and treating the wrong diagnosis prolongs the problem.
+
+**Irritant retinoid dermatitis.** Onset within days of starting or escalating a retinoid; dry, finely wrinkled, sometimes shiny skin with stinging rather than itch; usually symmetrical and confined to where the product was applied or migrated. It settles when the product stops and a bland emollient is used.
+
+**Allergic contact dermatitis.** Itch rather than sting, spreading beyond the original area, possibly with swelling of the eyelid and tiny vesicles; often caused by a fragrance, preservative or lanolin in the moisturiser used to treat the original irritation. Patch testing can confirm. This is the pattern that gets better with nothing and worse with each new product.
+
+**Atopic and irritant eyelid eczema.** Chronic, recurrent, frequent history of atopy, often with perioral eczema or hand eczema. Responds to emollients and, where prescribed, a short course of a weak topical anti-inflammatory. Frequent relapses point to eczema rather than to any single product.
+
+**Blepharitis and ocular rosacea.** Crusting along the lash line, a gritty eye, transient blurring of vision, and often flushing. Requires lid hygiene and ophthalmic care rather than skincare.
+
+**Xerosis and simple dryness.** Fine scaling without redness, usually worse in winter or low humidity, improved by emollient and humidification.
+
+| Feature | Retinoid irritant burn | Allergic contact dermatitis | Eyelid eczema | Blepharitis |
+| :--- | :--- | :--- | :--- | :--- |
+| Main symptom | Stinging | Itching | Itch and dryness | Gritty eye, crusting |
+| Onset | Days after product | Hours to days | Recurrent over years | Gradual, persistent |
+| Distribution | Where applied | Spreading | Both lids, often symmetrical | Lash line |
+| Trigger | Retinoid | Fragrance or preservative | Atopy, irritants | Sebum, Demodex, rosacea |
+| First step | Stop retinoid, emollient | Stop suspect product | Emollient, prescribed anti-inflammatory | Lid hygiene, eye review |
+
+**Why this matters for darker phototypes.** Any of these inflammatory patterns can leave post-inflammatory hyperpigmentation on the eyelid — thin skin that pigments readily. Prompt diagnosis and gentle care protect against a longer-lasting cosmetic problem than the original irritation.`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [Tretinoin Under Eyes: Can You Use It Safely? (Doctor Review on Dry Eyes & Wrinkles)](/articles/tretinoin-under-eyes-wrinkles-dry-eye-safety)
+- [The Tretinoin Sandwich Method (2026) — Does Buffering Reduce Retinoid Efficacy?](/articles/tretinoin-sandwich-method-retinoid-tolerance)
+- [How to Use Tretinoin in Winter Without Peeling: Physician's Tolerance Protocol (2026)](/articles/tretinoin-in-winter-preventing-peeling-burn)`,
+    },
   ],
   faqs: [
     {
@@ -137,27 +186,27 @@ If persistent burning, itching, or eyelash-line crusting continues despite halti
   ],
   references: [
     {
-      title: "The impact of topical retinoids on meibomian gland epithelial cells",
-      journal: "Ocul Surf",
-      year: "2016",
+      title: "The impact of topical retinoids on meibomian gland epithelial cells — https://pubmed.ncbi.nlm.nih.gov/?term=The%20impact%20of%20topical%20retinoids%20on%20meibomian%20gland%20epithelial%20cells",
+      journal: "Ocul Surf — https://pubmed.ncbi.nlm.nih.gov/?term=Ocul%20Surf",
+      year: "2016 — https://pubmed.ncbi.nlm.nih.gov/?term=2016",
       doi: "https://pubmed.ncbi.nlm.nih.gov/27060722/",
     },
     {
-      title: "The treatment of refractory periorbital dermatitis",
-      journal: "Indian J Ophthalmol",
-      year: "2023",
+      title: "The treatment of refractory periorbital dermatitis — https://pubmed.ncbi.nlm.nih.gov/?term=The%20treatment%20of%20refractory%20periorbital%20dermatitis",
+      journal: "Indian J Ophthalmol — https://pubmed.ncbi.nlm.nih.gov/?term=Indian%20J%20Ophthalmol",
+      year: "2023 — https://pubmed.ncbi.nlm.nih.gov/?term=2023",
       doi: "https://pubmed.ncbi.nlm.nih.gov/37803806/",
     },
     {
-      title: "Topical corticosteroids around the eye: Intraocular pressure and glaucoma risks",
-      journal: "Br J Ophthalmol",
-      year: "2018",
+      title: "Topical corticosteroids around the eye: Intraocular pressure and glaucoma risks — https://pubmed.ncbi.nlm.nih.gov/?term=Topical%20corticosteroids%20around%20the%20eye%3A%20Intraocular%20pressure%20and%20glaucoma%20risks",
+      journal: "Br J Ophthalmol — https://pubmed.ncbi.nlm.nih.gov/?term=Br%20J%20Ophthalmol",
+      year: "2018 — https://pubmed.ncbi.nlm.nih.gov/?term=2018",
       doi: "https://pubmed.ncbi.nlm.nih.gov/29352052/",
     },
     {
-      title: "Pimecrolimus in atopic eyelid eczema: Steroid-sparing safety review",
-      journal: "Expert Opin Drug Metab Toxicol",
-      year: "2013",
+      title: "Pimecrolimus in atopic eyelid eczema: Steroid-sparing safety review — https://pubmed.ncbi.nlm.nih.gov/?term=Pimecrolimus%20in%20atopic%20eyelid%20eczema%3A%20Steroid-sparing%20safety%20review",
+      journal: "Expert Opin Drug Metab Toxicol — https://pubmed.ncbi.nlm.nih.gov/?term=Expert%20Opin%20Drug%20Metab%20Toxicol",
+      year: "2013 — https://pubmed.ncbi.nlm.nih.gov/?term=2013",
       doi: "https://pubmed.ncbi.nlm.nih.gov/23876065/",
     },
   ],

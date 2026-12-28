@@ -14,7 +14,7 @@ const article: Article = {
   referencesHeading: "Clinical & Pharmacological References",
   primaryKeyword: "azelaic acid for melasma",
   excerpt:
-    "A clinical comparative guide to azelaic acid for melasma, post-inflammatory hyperpigmentation (PIH), and acne: evaluating 15% gel vs 20% cream vs 10% OTC serums, vehicle bioavailability, and phototype safety.",
+    "A clinical comparative guide to azelaic acid for melasma, post-inflammatory hyperpigmentation (PIH), and acne: evaluating 15% gel vs 20% cream vs 10% OTC…",
   topic: "Prescription Actives & Barrier Rehabilitation",
   image: "/images/journal/IMG_6294.jpeg",
   imageAlt: "Illustrative portrait showing subtle facial hyperpigmentation and natural skin texture",

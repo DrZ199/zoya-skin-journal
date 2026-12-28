@@ -10,7 +10,7 @@ const article: Article = {
   slug: "azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide",
   title: "Azelaic Acid vs Benzoyl Peroxide for Acne: Purging, Redness & Skin Type Guide (2026)",
   seoTitle: "Azelaic Acid vs Benzoyl Peroxide: Acne, Purging & Results",
-  excerpt: "A clinical dermatology comparison of prescription 15%–20% azelaic acid and 2.5%–10% benzoyl peroxide. Discover bactericidal ROS generation vs competitive tyrosinase inhibition, post-inflammatory erythema (PIE) clearance, and barrier tolerability.",
+  excerpt: "A clinical dermatology comparison of prescription 15%–20% azelaic acid and 2.5%–10% benzoyl peroxide. Discover bactericidal ROS generation vs competitive…",
   topic: "Medical Topicals & Barrier Science",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/107-azelaic-acid-vs-benzoyl-peroxide-acne-types-purging-guide.jpeg",
@@ -194,10 +194,10 @@ To go deeper into post-acne care, read our guides to [PIE vs PIH post-acne marks
     }
   ],
   references: [
-    "Mills, O. H. Jr., Kligman, A. M., Pochi, P., & Sydnor, H. (1986). Comparing 2.5%, 5%, and 10% Benzoyl Peroxide on Inflammatory Acne Vulgaris. International Journal of Dermatology, 25(10), 664–667. PMID: 2948899; DOI: 10.1111/j.1365-4362.1986.tb04534.x.",
-    "Sieber, M. A., & Hegel, J. K. (2014). Azelaic Acid: Properties and Mode of Action in Skin Diseases. Skin Pharmacology and Physiology, 27(s1), 9–17. PMID: 24281144; DOI: 10.1159/000355887.",
-    "Zaenglein, A. L., Pathy, A. L., Schlosser, B. J., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973.e33. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029.",
-    "Thiboutot, D. (2008). Versatility of Azelaic Acid 15% Gel in Treatment of Inflammatory Acne and Rosacea. Journal of Drugs in Dermatology, 7(1), 13–16. PMID: 18246688."
+    "Mills, O. H. Jr., Kligman, A. M., Pochi, P., & Sydnor, H. (1986). Comparing 2.5%, 5%, and 10% Benzoyl Peroxide on Inflammatory Acne Vulgaris. International Journal of Dermatology, 25(10), 664–667. PMID: 2948899; DOI: 10.1111/j.1365-4362.1986.tb04534.x — https://doi.org/10.1111/j.1365-4362.1986.tb04534.x",
+    "Sieber, M. A., & Hegel, J. K. (2014). Azelaic Acid: Properties and Mode of Action in Skin Diseases. Skin Pharmacology and Physiology, 27(s1), 9–17. PMID: 24281144; DOI: 10.1159/000355887 — https://doi.org/10.1159/000355887",
+    "Zaenglein, A. L., Pathy, A. L., Schlosser, B. J., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973.e33. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029 — https://doi.org/10.1016/j.jaad.2015.12.029",
+    "Thiboutot, D. (2008). Versatility of Azelaic Acid 15% Gel in Treatment of Inflammatory Acne and Rosacea. Journal of Drugs in Dermatology, 7(1), 13–16. PMID: 18246688 — https://pubmed.ncbi.nlm.nih.gov/18246688/"
   ]
 };
 

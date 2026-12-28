@@ -3,6 +3,7 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  seoTitle: "Laser for Ingrown Hairs & Pseudofolliculitis",
   reviewedBy: "Dr. Zoya Arshad",
   reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
@@ -136,7 +137,9 @@ const article: Article = {
   ],
   "references": [
     "DermNet · Pseudofolliculitis barbae — https://dermnetnz.org/topics/pseudofolliculitis-barbae",
-    "American Academy of Dermatology · Laser hair removal FAQs — https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs"
+    "American Academy of Dermatology · Laser hair removal FAQs — https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs",
+    "Laser treatment in hirsutism: parameters and clinical considerations — https://pmc.ncbi.nlm.nih.gov/articles/PMC7190465/",
+    "Laser therapy in ethnic populations — https://pmc.ncbi.nlm.nih.gov/articles/PMC2884928/"
   ]
 };
 

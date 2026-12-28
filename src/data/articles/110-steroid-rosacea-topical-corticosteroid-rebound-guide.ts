@@ -10,7 +10,7 @@ const article: Article = {
   slug: "steroid-rosacea-topical-corticosteroid-rebound-guide",
   title: "Steroid Rosacea & Topical Steroid Rebound: Symptoms, Tapering & Skin Recovery (2026)",
   seoTitle: "Steroid Rosacea & Rebound: Symptoms, Tapering & Doctor's Protocol",
-  excerpt: "An aesthetic physician's clinical protocol for diagnosing and reversing steroid-induced rosacea, perioral steroid dermatitis, and topical steroid withdrawal. Learn the vasoconstriction rebound cycle, non-steroidal tapering protocols, calcineurin inhibitors, and long-term barrier repair.",
+  excerpt: "An aesthetic physician's clinical protocol for diagnosing and reversing steroid-induced rosacea, perioral steroid dermatitis, and topical steroid withdrawal.",
   topic: "Clinical Dermatology & Corticosteroid Rebound",
   category: "Prescription Actives & Retinoids",
   image: "/images/journal/110-steroid-rosacea-topical-corticosteroid-rebound-guide.jpeg",
@@ -21,7 +21,7 @@ const article: Article = {
   date: "December 20, 2026",
   reviewedDate: "December 20, 2026",
   primaryKeyword: "steroid rosacea",
-  directAnswer: "Steroid rosacea (corticosteroid-induced rosacea) is a severe, iatrogenic facial dermatosis caused by prolonged or inappropriate application of topical corticosteroids—including over-the-counter hydrocortisone or unregulated whitening and fairness creams containing potent steroids like clobetasol or betamethasone. While steroids initially suppress inflammation via intense vasoconstriction, they induce severe dermal atrophy, suppress local cutaneous immunity, encourage Demodex mite proliferation, and paralyze endothelial vascular tone. Discontinuing the steroid triggers a vicious 'rebound flare' of burning erythema, follicular pustules, and telangiectasias that requires medically supervised non-steroidal tapering using topical calcineurin inhibitors (tacrolimus/pimecrolimus), oral anti-inflammatory tetracyclines, and intensive physiological lipid barrier rehabilitation.",
+  directAnswer: "Steroid rosacea is an iatrogenic facial eruption caused by prolonged or inappropriate topical corticosteroid use, including over-the-counter hydrocortisone and unregulated fairness creams. Steroids thin the dermis, suppress local immunity and impair vascular tone, so stopping them triggers rebound redness, pustules and telangiectasia. Recovery needs supervised non-steroidal tapering and barrier rehabilitation.",
   clinicalWarning: "Never stop high-potency facial corticosteroids abruptly ('cold turkey') without medical supervision if used for several consecutive months; doing so can precipitate an acute, incapacitating rebound flare with secondary bacterial infection. Furthermore, applying fluorinated topical steroids around the eyes poses grave risks of ocular hypertension, open-angle glaucoma, and posterior subcapsular cataracts.",
   keyTakeaways: [
     "Steroid rosacea develops when facial skin becomes biologically addicted to the vasoconstrictive properties of topical corticosteroids.",
@@ -122,10 +122,10 @@ For related barrier and prescription-active guidance, read our guides to [topica
     }
   ],
   references: [
-    "Coondoo, A., Phiske, M., Verma, S., & Lahiri, K. (2014). Adverse Effects of Topical Corticosteroids: An Overview. Indian Dermatology Online Journal, 5(4), 416–425. PMID: 25396122; PMCID: PMC4228634.",
-    "Hajar, T., Leshem, Y. A., Hanifin, J. M., et al. (2015). A Systematic Review of Topical Corticosteroid Withdrawal ('Steroid Addiction') in Patients with Atopic Dermatitis and Other Dermatoses. Journal of the American Academy of Dermatology, 72(3), 541–549. PMID: 25592622; DOI: 10.1016/j.jaad.2014.11.024.",
-    "Luu, M., & Nedorost, S. (2018). Steroid Rosacea and Perioral Dermatitis: Recognition and Management. Dermatologic Clinics, 36(2), 111–117. PMID: 29499794.",
-    "Rathi, S. K., & D'Souza, P. (2012). Rational and Ethical Use of Topical Corticosteroids Based on Safety and Efficacy. Indian Journal of Dermatology, 57(4), 251–259. PMID: 22837556; PMCID: PMC3401837."
+    "Coondoo, A., Phiske, M., Verma, S., & Lahiri, K. (2014). Adverse Effects of Topical Corticosteroids: An Overview. Indian Dermatology Online Journal, 5(4), 416–425. PMID: 25396122; PMCID: PMC4228634 — https://pubmed.ncbi.nlm.nih.gov/25396122/",
+    "Hajar, T., Leshem, Y. A., Hanifin, J. M., et al. (2015). A Systematic Review of Topical Corticosteroid Withdrawal ('Steroid Addiction') in Patients with Atopic Dermatitis and Other Dermatoses. Journal of the American Academy of Dermatology, 72(3), 541–549. PMID: 25592622; DOI: 10.1016/j.jaad.2014.11.024 — https://doi.org/10.1016/j.jaad.2014.11.024",
+    "Luu, M., & Nedorost, S. (2018). Steroid Rosacea and Perioral Dermatitis: Recognition and Management. Dermatologic Clinics, 36(2), 111–117. PMID: 29499794 — https://pubmed.ncbi.nlm.nih.gov/29499794/",
+    "Rathi, S. K., & D'Souza, P. (2012). Rational and Ethical Use of Topical Corticosteroids Based on Safety and Efficacy. Indian Journal of Dermatology, 57(4), 251–259. PMID: 22837556; PMCID: PMC3401837 — https://pubmed.ncbi.nlm.nih.gov/22837556/"
   ]
 };
 

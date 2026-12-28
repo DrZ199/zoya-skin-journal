@@ -108,6 +108,56 @@ When high-dose toxin (e.g., 30–40 units/side) shrinks that muscular pole rapid
 
 Document calm frontal, 45-degree oblique, and lateral profile photographs before treatment and again at week 12 once muscle slimming reaches full equilibrium.`,
     },
+  
+    {
+      heading: "7. Recovery, Side Effects and the Honest Timeline for Each Option",
+      content: `Contouring decisions are made on the result, but most patients judge the experience on the recovery and the side effects. The two treatments differ sharply here.
+
+**Masseter neuromodulation recovery.** Injections take minutes, with no meaningful downtime. Expect mild chewing fatigue for a few days and, occasionally, a dull ache at the injection sites. Visible slimming is **not** immediate: the muscle weakens within one to two weeks, but the contour change depends on muscle volume reducing, which typically becomes apparent at weeks four to six and continues to month three. Beginners often interpret the slow onset as failure and request repeat treatment far too early — repeat dosing before three months risks over-weakening and doesn't accelerate the result.
+
+**Filler recovery and early events.** Jawline filler involves small volumes placed deeply along bone, usually with a cannula. Swelling peaks at 24–72 hours and settles over one to two weeks, with occasional bruising at entry points. Deep placement makes visible lumps uncommon, but two events deserve respect: **vascular occlusion** — recognised by blanching, severe disproportionate pain, or a mottled purple pattern — is an emergency requiring immediate hyaluronidase, and **injection-related infection** presents as delayed redness, swelling and tenderness days to weeks later, which needs prompt assessment and sometimes drainage or antimicrobials.
+
+**What "settling" really means.** HA filler integrates and softens over four to six weeks; judgement before then is premature. If a contour looks slightly heavy at week two, the correct response is usually to wait rather than to add more product — the most common cause of over-filled jawlines is early topping up.
+
+**A side-effect comparison that is often overlooked:**
+
+| Effect | Masseter neuromodulation | Jawline filler |
+| :--- | :--- | :--- |
+| Swelling | Minimal | Present 24–72 hours, settles over 1–2 weeks |
+| Bruising | Occasional pinpoint | Possible at cannula entry |
+| Functional effects | Chewing fatigue, rarely smile change | None when placed deeply along bone |
+| Timing of visible change | 4–6 weeks | Immediate, refined by 4–6 weeks |
+| Durability | 3–6 months, returns gradually | 9–18 months, dissolves over time |
+| Reversal | Wait for recovery, or physically undo | Hyaluronidase |
+| Serious risks | Diffusion-related weakness (rare) | Vascular occlusion, nodules, infection (rare) |
+
+**Phototype-specific aftercare (Fitzpatrick IV–VI).** Bruising is a visible event in darker skin and can leave post-inflammatory hyperpigmentation. Fine needles, careful haemostasis, arnica-free bland care and daily SPF help, and patients should be prepared for two or three small dark marks at cannula sites rather than being surprised by them. Both treatments steer clear of pigment risk otherwise — neuromodulator has no effect on melanin at all, and deep HA filler with a cannula causes less surface trauma than repeated serial needle passes.`,
+    },
+    {
+      heading: "8. Choosing Well Over Time: Repeat Cycles, Combination Reality and Cost Planning",
+      content: `Both treatments are repeat purchases, so the sensible question is not "which is better" but "what will the next two years look like".
+
+**Repeat cycles for masseter treatment.** Typical intervals are four to six months. Some clinics step down to a lower dose or longer interval after the first two or three cycles to avoid unnecessary cumulative weakening, and a small proportion of patients find that the slimming effect holds longer than expected. If you bruxism suffers at night, a night guard remains a useful adjunct because it protects teeth and jaw joints while the muscle weakness settles.
+
+**Repeat cycles for jawline filler.** HA along the mandible is usually repeated at twelve to eighteen months, often with a top-up rather than a full re-treatment. The decision should be driven by the patient's own assessment of the contour, not by a schedule. Biostimulatory options — poly-L-lactic acid or calcium hydroxylapatite in dilute form — can lengthen the interval, but they introduce the risk of nodules if mixed or placed incorrectly, so the technique matters more than the product name.
+
+**Cost realism.** In Pakistan and internationally, cost per visit varies widely with product, practitioner and city. A useful budgeting rule is to calculate the annual cost including repeats rather than the price of one session, and to ask in advance what the clinic charges for follow-up assessment, for dissolving, and for imaging if a complication occurs. A cheap first session with expensive complication management is not cheap.
+
+**The combination conversation.** The two treatments address different tissues, so combining them is not inherently risky. It is the **sequencing** that carries risk: relaxing the muscle before supporting the border is usually the safer order, and treating with filler in a heavy, well-developed masseter can produce a wider-looking lower face. Clinicians commonly stage the two by two to four weeks so that each result can be assessed on its own, and patients should feel comfortable to ask why a proposed order is being recommended.
+
+**Questions worth asking before you commit:**
+
+1. What are you treating — the bone border, the muscle bulk, or both?
+2. What result is realistic for my face and my phototype, and what would make it worse?
+3. Which product and how much, and what is the evidence for that dose?
+4. What is the emergency plan for occlusion, and do you stock hyaluronidase?
+5. When will we reassess, and what is the maintenance plan for the next year?`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [Masseter Botox Smile Change (2026): Risorius Diffusion, Asymmetry & Recovery Timeline](/articles/masseter-botox-smile-change-risorius-diffusion-recovery)
+- [Nefertiti Neck Lift Botox (2026): Platysmal Band Relaxation & Jawline Contouring](/articles/nefertiti-lift-botox-platysma-neck-jawline-contouring)`,
+    },
   ],
   faqs: [
     {
@@ -138,27 +188,27 @@ Document calm frontal, 45-degree oblique, and lateral profile photographs before
   ],
   references: [
     {
-      title: "Botulinum toxin type A for masseteric hypertrophy: Consensus dosing and safety",
-      journal: "Dermatol Surg",
-      year: "2019",
+      title: "Botulinum toxin type A for masseteric hypertrophy: Consensus dosing and safety — https://pubmed.ncbi.nlm.nih.gov/?term=Botulinum%20toxin%20type%20A%20for%20masseteric%20hypertrophy%3A%20Consensus%20dosing%20and%20safety",
+      journal: "Dermatol Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Dermatol%20Surg",
+      year: "2019 — https://pubmed.ncbi.nlm.nih.gov/?term=2019",
       doi: "https://pubmed.ncbi.nlm.nih.gov/30550463/",
     },
     {
-      title: "Lower face and jawline contouring using high G-prime hyaluronic acid fillers",
-      journal: "Plast Reconstr Surg",
-      year: "2020",
+      title: "Lower face and jawline contouring using high G-prime hyaluronic acid fillers — https://pubmed.ncbi.nlm.nih.gov/?term=Lower%20face%20and%20jawline%20contouring%20using%20high%20G-prime%20hyaluronic%20acid%20fillers",
+      journal: "Plast Reconstr Surg — https://pubmed.ncbi.nlm.nih.gov/?term=Plast%20Reconstr%20Surg",
+      year: "2020 — https://pubmed.ncbi.nlm.nih.gov/?term=2020",
       doi: "https://pubmed.ncbi.nlm.nih.gov/32097319/",
     },
     {
-      title: "Anatomical evaluation of the facial artery along the mandibular border",
-      journal: "Aesthet Surg J",
-      year: "2018",
+      title: "Anatomical evaluation of the facial artery along the mandibular border — https://pubmed.ncbi.nlm.nih.gov/?term=Anatomical%20evaluation%20of%20the%20facial%20artery%20along%20the%20mandibular%20border",
+      journal: "Aesthet Surg J — https://pubmed.ncbi.nlm.nih.gov/?term=Aesthet%20Surg%20J",
+      year: "2018 — https://pubmed.ncbi.nlm.nih.gov/?term=2018",
       doi: "https://pubmed.ncbi.nlm.nih.gov/29360941/",
     },
     {
-      title: "Calcium hydroxylapatite for mandibular border definition: Clinical review",
-      journal: "J Cosmet Dermatol",
-      year: "2021",
+      title: "Calcium hydroxylapatite for mandibular border definition: Clinical review — https://pubmed.ncbi.nlm.nih.gov/?term=Calcium%20hydroxylapatite%20for%20mandibular%20border%20definition%3A%20Clinical%20review",
+      journal: "J Cosmet Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Cosmet%20Dermatol",
+      year: "2021 — https://pubmed.ncbi.nlm.nih.gov/?term=2021",
       doi: "https://pubmed.ncbi.nlm.nih.gov/33421275/",
     },
   ],

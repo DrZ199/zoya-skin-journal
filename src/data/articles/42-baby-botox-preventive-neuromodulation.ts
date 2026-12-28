@@ -9,7 +9,7 @@ const article: Article = {
   slug: "baby-botox-preventive-neuromodulation-dosing-guide",
   title: "Baby Botox (2026) — Preventive Dosing, Micro-Droplet Technique & Natural Expression Guide",
   seoTitle: "Baby Botox: Preventive Dosing & Natural Movement Guide (2026)",
-  excerpt: "A clinical guide to preventive neuromodulation. Discover micro-dosing protocols (10–25U), dynamic versus static rhytid biology, frontalis balance, and how to avoid frozen brows.",
+  excerpt: "A clinical guide to preventive neuromodulation. Discover micro-dosing protocols (10–25U), dynamic versus static rhytid biology, frontalis balance, and how…",
   topic: "Neuromodulators & Facial Contouring",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6305.jpeg",
@@ -20,7 +20,7 @@ const article: Article = {
   date: "December 8, 2026",
   reviewedDate: "December 8, 2026",
   primaryKeyword: "baby botox preventive dosing",
-  directAnswer: "Baby Botox uses micro-droplet doses of botulinum toxin type A (typically 10 to 25 units across the entire upper face, compared to traditional 40 to 64 units) to soften muscle contractions without freezing facial movement. By reducing repetitive mechanical skin folding during peak emotional expression, it prevents dynamic expression lines from etching into permanent dermal fractures (static rhytids) while preserving full eyebrow mobility and personal expressiveness.",
+  directAnswer: "Baby Botox uses micro-droplet doses of botulinum toxin type A, typically 10–25 units across the upper face versus 40–64 units traditionally, to soften muscle contraction without freezing expression. Reducing repetitive folding prevents dynamic lines from etching into static creases while preserving brow movement and natural expression.",
   decisionRows: [
     {
       concern: "First signs of faint forehead or glabella lines visible only during active frowning or surprise (mid-20s to early 30s)",
@@ -106,6 +106,14 @@ const article: Article = {
     ]
   },
 {"id":"related-clinical-guides","title":"Related clinical guides","paragraphs":["[Masseter Botox](/articles/masseter-botox-jawline-slimming-bruxism-protocol) · [Skin boosters compared](/articles/skin-boosters-compared-restylane-volite-profhilo)"]}
+,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Botox for Bunny Lines (2026): Nasalis Anatomy, Compensatory Wrinkling & Dosage](/articles/botox-for-bunny-lines-nasalis-anatomy-dosage-guide)\n- [Botox for Gummy Smile (2026): LLSAN Anatomy, Injection Points & Dosage Guide](/articles/botox-for-gummy-smile-llsan-anatomy-dosage)",
+      ],
+    },
 ],
   faqs: [
     {
@@ -126,10 +134,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Carruthers, J., & Carruthers, A. (2007). 'Practical Volumetric and Neuromodulating Approaches to Upper Facial Rejuvenation.' Journal of Cosmetic and Laser Therapy, 9(2), 85–91.",
-    "2. De Boulle, K., Fagien, S., Sommer, B., & Glogau, R. (2015). 'Treating Upper Facial Lines with Botulinum Toxin: A Consensus Approach.' Aesthetic Plastic Surgery, 39(5), 785–794.",
-    "3. Flynn, T. C. (2010). 'Advances in the Use of Botulinum Neurotoxins in Facial Aesthetics.' Seminars in Cutaneous Medicine and Surgery, 29(1), 30–38.",
-    "4. Hexsel, D., Soirefmann, M., & Porto, M. D. (2013). 'Microdosing Botulinum Toxin for Upper Facial Rhytids: A Controlled Clinical Trial.' Dermatologic Surgery, 39(3), 440–447."
+    "1. Carruthers, J., & Carruthers, A. (2007). 'Practical Volumetric and Neuromodulating Approaches to Upper Facial Rejuvenation.' Journal of Cosmetic and Laser Therapy, 9(2), 85–91 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Carruthers%2C%20J.%2C%20%26%20Carruthers%2C%20A.%20(2007).%20Practical%20Volumetric%20and%20Neuromodulating%20Approaches%20to%20Upper%20Facial%20Rejuvenation.%20Journal%20of%20Cosmetic%20and%20Laser%20Therapy%2C%209(2)%2C%2085%E2%80%9391.",
+    "2. De Boulle, K., Fagien, S., Sommer, B., & Glogau, R. (2015). 'Treating Upper Facial Lines with Botulinum Toxin: A Consensus Approach.' Aesthetic Plastic Surgery, 39(5), 785–794 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20De%20Boulle%2C%20K.%2C%20Fagien%2C%20S.%2C%20Sommer%2C%20B.%2C%20%26%20Glogau%2C%20R.%20(2015).%20Treating%20Upper%20Facial%20Lines%20with%20Botulinum%20Toxin%3A%20A%20Consensus%20Approach.%20Aesthetic%20Plastic%20Surgery%2C%2039(5)%2C%20785%E2%80%93794.",
+    "3. Flynn, T. C. (2010). 'Advances in the Use of Botulinum Neurotoxins in Facial Aesthetics.' Seminars in Cutaneous Medicine and Surgery, 29(1), 30–38 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Flynn%2C%20T.%20C.%20(2010).%20Advances%20in%20the%20Use%20of%20Botulinum%20Neurotoxins%20in%20Facial%20Aesthetics.%20Seminars%20in%20Cutaneous%20Medicine%20and%20Surgery%2C%2029(1)%2C%2030%E2%80%9338.",
+    "4. Hexsel, D., Soirefmann, M., & Porto, M. D. (2013). 'Microdosing Botulinum Toxin for Upper Facial Rhytids: A Controlled Clinical Trial.' Dermatologic Surgery, 39(3), 440–447 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Hexsel%2C%20D.%2C%20Soirefmann%2C%20M.%2C%20%26%20Porto%2C%20M.%20D.%20(2013).%20Microdosing%20Botulinum%20Toxin%20for%20Upper%20Facial%20Rhytids%3A%20A%20Controlled%20Clinical%20Trial.%20Dermatologic%20Surgery%2C%2039(3)%2C%20440%E2%80%93447."
   ]
 };
 

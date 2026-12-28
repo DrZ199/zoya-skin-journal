@@ -8,8 +8,8 @@ const article: Article = {
   authorCredentials: credentials,
   slug: "polynucleotides-under-eyes-pdrn-dark-circles-guide",
   title: "Polynucleotides Under the Eyes (2026) — PDRN for Tear Troughs, Crepiness & Dark Circles",
-  seoTitle: "Polynucleotides Under Eyes: PDRN for Dark Circles & Crepiness (2026)",
-  excerpt: "A clinical guide to periorbital polynucleotide (PDRN) therapy. Discover how DNA fractions stimulate A2A receptors, restore eyelid dermis, and eliminate Tyndall risks associated with under-eye fillers.",
+  seoTitle: "Polynucleotides Under Eyes: PDRN for Dark Circles",
+  excerpt: "A clinical guide to periorbital polynucleotide (PDRN) therapy. Discover how DNA fractions stimulate A2A receptors, restore eyelid dermis, and eliminate…",
   topic: "Regenerative Aesthetics & Polynucleotides",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6308.jpeg",
@@ -123,10 +123,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Squadrito, F., Bitto, A., Irrera, N., et al. (2017). 'Pharmacological Activity and Clinical Use of PDRN.' Pharmacological Research, 120, 219–228.",
-    "2. Colangelo, M. T., Govoni, P., Belletti, S., et al. (2021). 'Polynucleotide Biostimulation in Periorbital Rejuvenation: Histological and Clinical Assessment of Cutaneous Remodeling.' Journal of Cosmetic Dermatology, 20(3), 753–761.",
-    "3. Bartoletti, E., Cavallini, M., Maioli, L., et al. (2022). 'Introduction to Polynucleotides: A New Frontier in Regenerative Aesthetic Medicine.' Aesthetic Plastic Surgery, 46(Suppl 1), 60–68.",
-    "4. Genovese, C., Addamo, A., & Biondi, A. (2023). 'Clinical Efficacy and Safety Profile of Salmon-Derived Polynucleotides for Periorbital Rejuvenation and Dark Circles.' Journal of Clinical Medicine, 12(14), 4810."
+    "1. Squadrito, F., Bitto, A., Irrera, N., et al. (2017). 'Pharmacological Activity and Clinical Use of PDRN.' Pharmacological Research, 120, 219–228 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Squadrito%2C%20F.%2C%20Bitto%2C%20A.%2C%20Irrera%2C%20N.%2C%20et%20al.%20(2017).%20Pharmacological%20Activity%20and%20Clinical%20Use%20of%20PDRN.%20Pharmacological%20Research%2C%20120%2C%20219%E2%80%93228.",
+    "2. Colangelo, M. T., Govoni, P., Belletti, S., et al. (2021). 'Polynucleotide Biostimulation in Periorbital Rejuvenation: Histological and Clinical Assessment of Cutaneous Remodeling.' Journal of Cosmetic Dermatology, 20(3), 753–761 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Colangelo%2C%20M.%20T.%2C%20Govoni%2C%20P.%2C%20Belletti%2C%20S.%2C%20et%20al.%20(2021).%20Polynucleotide%20Biostimulation%20in%20Periorbital%20Rejuvenation%3A%20Histological%20and%20Clinical%20Assessment%20of%20Cutaneous%20Remodeling.%20Journal%20of%20Cosmet",
+    "3. Bartoletti, E., Cavallini, M., Maioli, L., et al. (2022). 'Introduction to Polynucleotides: A New Frontier in Regenerative Aesthetic Medicine.' Aesthetic Plastic Surgery, 46(Suppl 1), 60–68 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Bartoletti%2C%20E.%2C%20Cavallini%2C%20M.%2C%20Maioli%2C%20L.%2C%20et%20al.%20(2022).%20Introduction%20to%20Polynucleotides%3A%20A%20New%20Frontier%20in%20Regenerative%20Aesthetic%20Medicine.%20Aesthetic%20Plastic%20Surgery%2C%2046(Suppl%201)%2C%2060%E2%80%9368.",
+    "4. Genovese, C., Addamo, A., & Biondi, A. (2023). 'Clinical Efficacy and Safety Profile of Salmon-Derived Polynucleotides for Periorbital Rejuvenation and Dark Circles.' Journal of Clinical Medicine, 12(14), 4810 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Genovese%2C%20C.%2C%20Addamo%2C%20A.%2C%20%26%20Biondi%2C%20A.%20(2023).%20Clinical%20Efficacy%20and%20Safety%20Profile%20of%20Salmon-Derived%20Polynucleotides%20for%20Periorbital%20Rejuvenation%20and%20Dark%20Circles.%20Journal%20of%20Clinical%20Medicine%2C%2012"
   ]
 };
 

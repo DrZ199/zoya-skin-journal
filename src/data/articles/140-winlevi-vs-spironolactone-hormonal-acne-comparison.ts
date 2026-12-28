@@ -111,6 +111,48 @@ Compare oral spironolactone against systemic isotretinoin inside our [spironolac
 
 Document baseline jawline photographs every 4 weeks under identical lighting to objectively track slow endocrine clearing across the essential 12-week evaluation window.`,
     },
+  
+    {
+      heading: "7. What Response Looks Like: Week-by-Week Expectations for Each Route",
+      content: `Hormonal acne treatments are judged on the wrong timetable more often than on the wrong molecule. Both routes need eight to twelve weeks before a fair verdict, and each has its own pattern of early change.
+
+**Topical clascoterone (Winlevi).** Because it acts on the sebocyte and the follicular androgen receptor locally, the earliest change is usually in **sebum quality and skin feel** — less greasy shine, fewer new inflammatory papules — rather than in comedones. Patients often notice at weeks three to four that their skin is less reactive, and only see measurable lesion reduction around weeks eight to twelve. Apply a thin film to the whole affected area rather than to individual spots; the target is the follicle. Expect the vehicle to feel slightly tacky, which is why most clinicians suggest it as the first layer at night, before moisturiser.
+
+**Oral spironolactone.** The sequence is different and typically earlier for severe hormonal papules: sebum output drops over weeks two to four, and inflammatory lesion counts follow. Cyclical premenstrual flares often soften by the second or third cycle. Because its onset depends on cumulative receptor blockade, doses are adjusted gradually and response is judged after at least twelve weeks at a stable dose.
+
+| Timeframe | Topical clascoterone | Oral spironolactone |
+| :--- | :--- | :--- |
+| Weeks 1–4 | Tolerance settles; oiliness begins to reduce | Early sebum reduction; possible fatigue, dizziness, breast tenderness |
+| Weeks 4–8 | Fewer new inflammatory papules; comedones unchanged | Clear softening of cyclical flares in many patients |
+| Weeks 8–12 | First fair assessment of efficacy | First fair assessment of efficacy; dose may be reviewed |
+| Month 4+ | Continue as maintenance, often with a retinoid | Continue maintenance; review monitoring and pregnancy plans |
+
+**Why adding a retinoid matters for both.** Androgen blockade reduces the inflammatory and sebum component of hormonal acne but does not clear established comedones or remodel post-acne marks. A topical retinoid — adapalene or tretinoin, introduced slowly — addresses the microcomedone that starts each lesion. In melanin-rich skin, adding azelaic acid alongside gives an anti-inflammatory and pigment-directed layer that is particularly useful for jawline post-inflammatory hyperpigmentation.
+
+**A note on honesty about "hormonal" acne.** The label is often used loosely. Cyclical jawline papules with premenstrual worsening, seborrhoea, hirsutism, or a history of irregular cycles support a hormonal contribution; isolated comedonal acne on the forehead or closed comedones along the jaw in a regular cycle does not, and those patients often do better with retinoid-led care than with any androgen blocker.`,
+    },
+    {
+      heading: "8. Cost, Access and Practical Decision-Making in Pakistan and Internationally",
+      content: `Two very different practical realities sit behind this comparison: one product is widely available and inexpensive, the other is newer, patented and often unavailable outside specialist channels.
+
+**Oral spironolactone.** Generic spironolactone is inexpensive and stocked in virtually every pharmacy in Pakistan and internationally. A month of treatment costs a small fraction of most prescription skincare routines, and blood monitoring for potassium and renal function is widely available. The real costs are time, monitoring and the need for reliable contraception in patients of reproductive potential.
+
+**Topical clascoterone.** Availability is limited in many markets, and where it is available, cost is the limiting factor. Patients should be wary of unlabelled products marketed as "androgen blockers" or "hormone creams" through social media: without a regulated supply chain there is no way to confirm the active ingredient, and some contain corticosteroids that temporarily blanch acne while producing dependence.
+
+**A pragmatic decision framework:**
+
+1. **Mild-to-moderate hormonal acne, patient prefers to avoid oral medication** → topical clascoterone is a sensible first step, with a retinoid and azelaic acid if PIH is a concern.
+2. **Moderate-to-severe cyclical jawline acne, contraception already in place** → oral spironolactone remains the workhorse and is usually the more effective route.
+3. **Pregnancy planned within twelve months** → neither androgen blocker is a good choice; plan a washout conversation and consider azelaic acid with retinoid-free topical care.
+4. **Clascoterone unavailable or unaffordable** → don't substitute an unregulated cream; move to the oral route with monitoring, or use retinoid plus BPO with azelaic acid and a longer timeline.
+
+**What to ask before starting either route:** how long until I can expect change; what monitoring is needed; what the plan is if I miss a period or find I am pregnant; what I should stop if my skin becomes irritated; and what the maintenance plan looks like once the acne is controlled. A treatment that clears the jawline but has no plan for the following year usually ends in relapse rather than remission.`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)
+- [Spironolactone Breast Tenderness (2026): Estrogen Receptor Modulation & Management](/articles/spironolactone-breast-tenderness-hormonal-acne-causes)`,
+    },
   ],
   faqs: [
     {
@@ -141,27 +183,27 @@ Document baseline jawline photographs every 4 weeks under identical lighting to 
   ],
   references: [
     {
-      title: "Clascoterone cream 1% for the treatment of acne vulgaris: Two phase 3 randomized trials",
-      journal: "JAMA Dermatol",
-      year: "2020",
+      title: "Clascoterone cream 1% for the treatment of acne vulgaris: Two phase 3 randomized trials — https://pubmed.ncbi.nlm.nih.gov/?term=Clascoterone%20cream%201%25%20for%20the%20treatment%20of%20acne%20vulgaris%3A%20Two%20phase%203%20randomized%20trials",
+      journal: "JAMA Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=JAMA%20Dermatol",
+      year: "2020 — https://pubmed.ncbi.nlm.nih.gov/?term=2020",
       doi: "https://pubmed.ncbi.nlm.nih.gov/32320027/",
     },
     {
-      title: "Safety and efficacy of spironolactone for adult female acne: Systematic review",
-      journal: "J Am Acad Dermatol",
-      year: "2017",
+      title: "Safety and efficacy of spironolactone for adult female acne: Systematic review — https://pubmed.ncbi.nlm.nih.gov/?term=Safety%20and%20efficacy%20of%20spironolactone%20for%20adult%20female%20acne%3A%20Systematic%20review",
+      journal: "J Am Acad Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=J%20Am%20Acad%20Dermatol",
+      year: "2017 — https://pubmed.ncbi.nlm.nih.gov/?term=2017",
       doi: "https://pubmed.ncbi.nlm.nih.gov/28215763/",
     },
     {
-      title: "Topical androgen receptor inhibition in acne vulgaris: Clinical pharmacology of clascoterone",
-      journal: "Drugs",
-      year: "2021",
+      title: "Topical androgen receptor inhibition in acne vulgaris: Clinical pharmacology of clascoterone — https://pubmed.ncbi.nlm.nih.gov/?term=Topical%20androgen%20receptor%20inhibition%20in%20acne%20vulgaris%3A%20Clinical%20pharmacology%20of%20clascoterone",
+      journal: "Drugs — https://pubmed.ncbi.nlm.nih.gov/?term=Drugs",
+      year: "2021 — https://pubmed.ncbi.nlm.nih.gov/?term=2021",
       doi: "https://pubmed.ncbi.nlm.nih.gov/33772462/",
     },
     {
-      title: "Hyperkalaemia monitoring in young healthy women taking spironolactone for acne",
-      journal: "JAMA Dermatol",
-      year: "2015",
+      title: "Hyperkalaemia monitoring in young healthy women taking spironolactone for acne — https://pubmed.ncbi.nlm.nih.gov/?term=Hyperkalaemia%20monitoring%20in%20young%20healthy%20women%20taking%20spironolactone%20for%20acne",
+      journal: "JAMA Dermatol — https://pubmed.ncbi.nlm.nih.gov/?term=JAMA%20Dermatol",
+      year: "2015 — https://pubmed.ncbi.nlm.nih.gov/?term=2015",
       doi: "https://pubmed.ncbi.nlm.nih.gov/25796182/",
     },
   ],

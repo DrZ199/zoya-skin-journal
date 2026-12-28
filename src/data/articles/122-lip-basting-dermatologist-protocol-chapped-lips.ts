@@ -159,10 +159,10 @@ If stubborn, thick lip crusts persist past four weeks despite gentle weekly bast
     },
   ],
   references: [
-    "Greenberg SA, Schlosser BJ, Mirowski GW. (2017). Diseases of the lips. Clinics in Dermatology. PMID: 29191367 | DOI: 10.1016/j.clindermatol.2017.08.006.",
-    "Grether-Beck S, Felsner I, Brenden H, et al. (2012). Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression. Journal of Investigative Dermatology. PMID: 22418868 | DOI: 10.1038/jid.2012.42.",
-    "Lugović-Mihić L, Pilipović K, Crnarić I, Šitum M, Duvančić T. (2018). Differential diagnosis of cheilitis – How to classify cheilitis?. Acta Clinica Croatica. PMID: 30431730 | DOI: 10.20471/acc.2018.57.02.16.",
-    "Kornhauser A, Coelho SG, Hearing VJ. (2010). Applications of hydroxy acids: Classification, mechanisms, and photoactivity. Clinical, Cosmetic and Investigational Dermatology. PMID: 21437068 | DOI: 10.2147/CCID.S9042."
+    "Greenberg SA, Schlosser BJ, Mirowski GW. (2017). Diseases of the lips. Clinics in Dermatology. PMID: 29191367 | DOI: 10.1016/j.clindermatol.2017.08.006 — https://doi.org/10.1016/j.clindermatol.2017.08.006",
+    "Grether-Beck S, Felsner I, Brenden H, et al. (2012). Urea uptake enhances barrier function and antimicrobial defense in humans by regulating epidermal gene expression. Journal of Investigative Dermatology. PMID: 22418868 | DOI: 10.1038/jid.2012.42 — https://doi.org/10.1038/jid.2012.42",
+    "Lugović-Mihić L, Pilipović K, Crnarić I, Šitum M, Duvančić T. (2018). Differential diagnosis of cheilitis – How to classify cheilitis?. Acta Clinica Croatica. PMID: 30431730 | DOI: 10.20471/acc.2018.57.02.16 — https://doi.org/10.20471/acc.2018.57.02.16",
+    "Kornhauser A, Coelho SG, Hearing VJ. (2010). Applications of hydroxy acids: Classification, mechanisms, and photoactivity. Clinical, Cosmetic and Investigational Dermatology. PMID: 21437068 | DOI: 10.2147/CCID.S9042 — https://doi.org/10.2147/CCID.S9042"
   ],
 };
 

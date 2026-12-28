@@ -9,7 +9,7 @@ const article: Article = {
   slug: "lip-filler-migration-causes-dissolving-guide",
   title: "Lip Filler Migration: Causes, 'Filler Moustache' & Physician Dissolving Protocol (2026)",
   seoTitle: "Lip Filler Migration: Signs, Causes & How to Dissolve Safely",
-  excerpt: "An aesthetic physician's guide to lip filler migration, the dreaded 'filler moustache', and vermilion border displacement. Learn why hyaluronic acid migrates, how to distinguish swelling from displacement, and the exact hyaluronidase ultrasound-guided dissolving protocol.",
+  excerpt: "An aesthetic physician's guide to lip filler migration, the dreaded 'filler moustache', and vermilion border displacement. Learn why hyaluronic acid…",
   topic: "Injectable Safety & Complication Management",
   category: "Injectables & Dermal Fillers",
   image: "/images/journal/91-lip-filler-migration-causes-dissolving-guide.jpeg",
@@ -121,6 +121,50 @@ Patients must be strictly counselled **never to refill lips within 14 days of di
 3. **Select Dynamic, High-Cohesivity Fillers:** Demand resilient, highly cohesive hyaluronic acid gels (such as Teoxane RHA 2/3, Restylane Kysse, or Belotero Lips) that stretch and flex seamlessly with the orbicularis oris muscle rather than migrating under pressure.
 4. **Choose Cannula Techniques for Vermilion Support:** Experienced physicians use a blunt 25G or 27G micro-cannula from a single lateral oral commissure entry point. This deposits a smooth, unbroken ribbon of gel deep in the submucosa without perforating the delicate white border.`
     }
+  ,
+    {
+      heading: "7. Hyaluronidase in Practice: Sensation, Limits and Incomplete Reversal",
+      content: `Dissolving is straightforward in principle and nuanced in practice. Patients do better when they know what the process involves.
+
+**What the appointment feels like.** A test dose is usual where allergy risk is a concern, followed by small injections of hyaluronidase into and around the migrated product. The enzyme is reconstituted immediately before use. It stings for a few minutes and the area swells; local anaesthetic cream and cold packs help. Most protocols use repeated small aliquots rather than a single large dose, reassessed every few days to a week.
+
+**What hyaluronidase can and cannot do.** It cleaves hyaluronic acid, including your own endogenous HA in the treated area. It cannot remove a non-HA product, and it will not dissolve fibrous encapsulation or scar tissue that formed around old filler. Where filler has been present for years, dissolving often removes volume but leaves an uneven contour that needs time — sometimes months — before re-treatment is sensible.
+
+**Allergic reaction and its management.** True allergy is rare, mostly to animal-derived enzyme preparations, and ranges from local redness to urticaria and, exceptionally, systemic reaction. This is why test dosing and an emergency plan matter. Patients with known hyaluronidase hypersensitivity, or with significant atopy, should discuss alternatives.
+
+**Loss of your own HA and "empty lips".** After dissolving, lips can look deflated, softer and older overnight, which is often distressing. This is temporary: endogenous hyaluronan re-accumulates over two to four weeks. Booking a refill immediately is usually a mistake — the tissue needs to settle, and rushing to re-volumise is one of the ways migration recurs.
+
+**When reversal is incomplete.** Nodules that remain after adequate dissolving usually represent non-HA material, fibrosis or encapsulated old product; they need examination, sometimes ultrasound, and occasionally intralesional steroid rather than more enzyme. Persistent asymmetry after complete dissolving usually reflects the underlying anatomy rather than retained filler.
+
+**Aftercare for a week.** Avoid strenuous exercise, heat and alcohol for 48 hours, avoid dental treatment for a week, and watch for spreading redness, fever or persistent swelling — rare but warranting prompt review.`,
+    },
+    {
+      heading: "8. Choosing a Practitioner, Cost and What 'Permanent' Really Means",
+      content: `Aesthetic medicine is not a commodity, and lips are the least forgiving area in which to shop on price.
+
+**Questions worth asking before a first lip appointment:**
+
+1. What product, and is it licensed in this jurisdiction for lips?
+2. What total volume do you propose for me, and why?
+3. Will you use a cannula or a needle, and at what depth?
+4. What is your protocol if filler enters a vessel, and do you stock hyaluronidase on site?
+5. How will you handle a complication at 48 hours, at two weeks, at six months?
+6. What is your revision and dissolving policy, and what does it cost?
+
+**Cost realities.** In Pakistan and internationally, lip filler prices vary widely and rarely reflect product alone — consultation, cannula technique, aftercare, revision policy and complication cover all sit inside the fee. Any clinic offering a heavily discounted "lips only" package is likely to be compensating with volume or a cheaper product. A useful rule is to budget for the total of filling, any revision, and possible dissolving, rather than for the first appointment.
+
+**Why "permanent" is a red flag.** Hyaluronic acid fillers are reversible precisely because permanence carries unacceptable risk: permanent nodules, migration that cannot be undone, and disfigurement. Products marketed as "permanent lip filler" or "semi-permanent" are frequently non-HA, unapproved or of unclear provenance.
+
+**Maintenance and the long view.** Modern practice favours **small, infrequent top-ups** — often 0.5 mL or less, spaced a year or more apart — over repeated full-syringe treatments. Lips stretched repeatedly with large volumes, especially at the vermilion border, lose definition over time and become the most frequent candidates for migration and for dissolving. The marketing phrase "less is more" is a clinical principle rather than an aesthetic taste.
+
+**Documentation.** Keep the batch sticker and the brand, and photograph your lips before and after each appointment. If migration is ever suspected, those records tell the next clinician what was placed, where and when — which is most of the diagnostic work, done in advance.`,
+    },
+    {
+      heading: "Further clinical reading",
+      content: `- [Chin Filler Migration (2026): Mentalis Muscle Displacement & Dissolving Guide](/articles/chin-filler-migration-mentalis-displacement-dissolving)
+- [Lip Flip vs Lip Filler: Which Is Right for Your Lips? (Pediatric & Aesthetic Physician Guide)](/articles/lip-flip-vs-lip-filler-difference-safety)
+- [Under-Eye Tyndall Effect from Filler: Symptoms, Dissolving & Ultrasound Reversal (2026)](/articles/under-eye-tyndall-effect-filler-dissolving)`,
+    },
   ],
   faqs: [
     {
@@ -141,10 +185,10 @@ Patients must be strictly counselled **never to refill lips within 14 days of di
     }
   ],
   references: [
-    "DeLorenzi, C. (2014). Complications of Injectable Fillers, Part 2: Vascular Complications and Hyaluronidase. Aesthetic Surgery Journal, 34(4), 584–600. PMID: 24706596; DOI: 10.1177/1090820X14525035.",
-    "Heydenrych, I., De Boulle, K., Kapoor, K. M., & Bertossi, D. (2020). The 10-Point Plan 2.0: An Updated Approach to Preventing and Managing Complications in Facial Injectable Treatments. Clinical, Cosmetic and Investigational Dermatology, 13, 771–781. PMID: 33116744; PMCID: PMC7585885.",
-    "Sattler, G., & Gout, U. (2017). Illustrated Guide to Injectable Fillers: Basics, Indications, Uses. Quintessence Publishing. ISBN: 978-1850972518.",
-    "Signorini, M., Liew, S., Sundaram, H., et al. (2016). Global Aesthetics Consensus: Avoidance and Management of Complications from Hyaluronic Acid Fillers. Plastic and Reconstructive Surgery, 137(6), 961e–971e. PMID: 27219266; DOI: 10.1097/PRS.0000000000002184."
+    "DeLorenzi, C. (2014). Complications of Injectable Fillers, Part 2: Vascular Complications and Hyaluronidase. Aesthetic Surgery Journal, 34(4), 584–600. PMID: 24706596; DOI: 10.1177/1090820X14525035 — https://doi.org/10.1177/1090820X14525035",
+    "Heydenrych, I., De Boulle, K., Kapoor, K. M., & Bertossi, D. (2020). The 10-Point Plan 2.0: An Updated Approach to Preventing and Managing Complications in Facial Injectable Treatments. Clinical, Cosmetic and Investigational Dermatology, 13, 771–781. PMID: 33116744; PMCID: PMC7585885 — https://pubmed.ncbi.nlm.nih.gov/33116744/",
+    "Sattler, G., & Gout, U. (2017). Illustrated Guide to Injectable Fillers: Basics, Indications, Uses. Quintessence Publishing. ISBN: 978-1850972518 — https://pubmed.ncbi.nlm.nih.gov/?term=Sattler%2C%20G.%2C%20%26%20Gout%2C%20U.%20(2017).%20Illustrated%20Guide%20to%20Injectable%20Fillers%3A%20Basics%2C%20Indications%2C%20Uses.%20Quintessence%20Publishing.%20ISBN%3A%20978-1850972518.",
+    "Signorini, M., Liew, S., Sundaram, H., et al. (2016). Global Aesthetics Consensus: Avoidance and Management of Complications from Hyaluronic Acid Fillers. Plastic and Reconstructive Surgery, 137(6), 961e–971e. PMID: 27219266; DOI: 10.1097/PRS.0000000000002184 — https://doi.org/10.1097/PRS.0000000000002184"
   ]
 };
 

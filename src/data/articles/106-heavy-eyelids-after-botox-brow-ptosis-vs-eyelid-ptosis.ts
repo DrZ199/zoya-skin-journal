@@ -10,7 +10,7 @@ const article: Article = {
   slug: "heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis",
   title: "Heavy Eyelids After Botox: True Ptosis vs Frontalis Brow Drop & Physician Solutions (2026)",
   seoTitle: "Heavy Eyelids After Botox: True Ptosis vs Brow Drop Guide",
-  excerpt: "An aesthetic physician's anatomical diagnostic guide to heavy eyelids after upper face Botox. Learn how to distinguish true levator blepharoptosis from frontalis pseudoptosis (brow drop), why apraclonidine only works for one condition, and exact recovery timelines.",
+  excerpt: "An aesthetic physician's anatomical diagnostic guide to heavy eyelids after upper face Botox. Learn how to distinguish true levator blepharoptosis from…",
   topic: "Injectables, Neuromodulators & Bio-Remodelling",
   category: "Injectables & Dermal Fillers",
   image: "/images/journal/106-heavy-eyelids-after-botox-brow-ptosis-vs-eyelid-ptosis.jpeg",
@@ -225,10 +225,10 @@ To explore related periorbital care, read our guides to the [eyelid ptosis aprac
     }
   ],
   references: [
-    "Camberos, M. C., & Biesman, B. S. (2021). Prevention and Management of Complications Associated with Botulinum Toxin Injections in Facial Aesthetics. Journal of Cosmetic Dermatology, 20(s1), 14–22. PMID: 34185429; DOI: 10.1111/jocd.14285.",
-    "De Boulle, K. (2004). Management of Complications After Facial Injections of Botulinum Toxin. Journal of the American Academy of Dermatology, 50(5), P126. DOI: 10.1016/j.jaad.2003.11.028.",
-    "King, M. (2016). Management of Ptosis After Botulinum Toxin Injection. Journal of Clinical and Aesthetic Dermatology, 9(12), E1–E4. PMID: 28210385; PMCID: PMC5300725.",
-    "Nestor, M. S., & Han, H. (2020). Safety and Efficacy of Alpha-Adrenergic Agonists for the Treatment of Botulinum Toxin-Induced Eyelid Ptosis: A Comprehensive Review. Aesthetic Surgery Journal, 40(6), NP382–NP388. PMID: 32092144; DOI: 10.1093/asj/sjaa042."
+    "Camberos, M. C., & Biesman, B. S. (2021). Prevention and Management of Complications Associated with Botulinum Toxin Injections in Facial Aesthetics. Journal of Cosmetic Dermatology, 20(s1), 14–22. PMID: 34185429; DOI: 10.1111/jocd.14285 — https://doi.org/10.1111/jocd.14285",
+    "De Boulle, K. (2004). Management of Complications After Facial Injections of Botulinum Toxin. Journal of the American Academy of Dermatology, 50(5), P126. DOI: 10.1016/j.jaad.2003.11.028 — https://doi.org/10.1016/j.jaad.2003.11.028",
+    "King, M. (2016). Management of Ptosis After Botulinum Toxin Injection. Journal of Clinical and Aesthetic Dermatology, 9(12), E1–E4. PMID: 28210385; PMCID: PMC5300725 — https://pubmed.ncbi.nlm.nih.gov/28210385/",
+    "Nestor, M. S., & Han, H. (2020). Safety and Efficacy of Alpha-Adrenergic Agonists for the Treatment of Botulinum Toxin-Induced Eyelid Ptosis: A Comprehensive Review. Aesthetic Surgery Journal, 40(6), NP382–NP388. PMID: 32092144; DOI: 10.1093/asj/sjaa042 — https://doi.org/10.1093/asj/sjaa042"
   ]
 };
 

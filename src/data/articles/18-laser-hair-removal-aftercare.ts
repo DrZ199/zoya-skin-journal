@@ -3,6 +3,7 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  seoTitle: "Laser Hair Removal Aftercare: First 48 Hours",
   reviewedBy: "Dr. Zoya Arshad",
   reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
@@ -20,6 +21,36 @@ const article: Article = {
   "reviewedDate": "December 2026",
   "primaryKeyword": "laser hair removal aftercare",
   "directAnswer": "For the first 24–48 hours, keep the treated area cool, avoid hot baths, saunas and strenuous exercise, and minimise rubbing. Use simple products only on intact skin when your clinic permits. Protect exposed areas from sunlight. Worsening burning pain, blistering or raw skin needs prompt medical assessment.",
+  decisionRows: [
+    {
+      concern: "First 24 hours after laser hair removal",
+      typicalPlan:
+        "Cool the area, avoid hot showers, saunas, exercise and friction, and cleanse gently only once your clinic permits.",
+      clinicalNote:
+        "Perifollicular redness and goosebump-like bumps are expected. Escalating burning pain, blistering or weeping needs same-day review.",
+    },
+    {
+      concern: "Days 2–7: shedding and return to routine",
+      typicalPlan:
+        "Lukewarm showers, a bland moisturiser on intact skin, SPF 50+ on exposed sites, and no exfoliation, retinoids or scrubs.",
+      clinicalNote:
+        "Shedding hairs can look like regrowth for one to three weeks; this is expected and does not mean the session failed.",
+    },
+    {
+      concern: "Bruising, redness or suspected pigmentation",
+      typicalPlan:
+        "Protect from UV, pause actives, and arrange review at two to four weeks; start pigment-directed care if darkening appears.",
+      clinicalNote:
+        "In Fitzpatrick IV–VI, early tyrosinase inhibition and prompt treatment of post-inflammatory hyperpigmentation reduce long-term shadowing.",
+    },
+    {
+      concern: "Swimming, gym, sauna and heat exposure",
+      typicalPlan:
+        "Wait until redness and tenderness settle, usually about 48 hours, then reintroduce heat and friction gradually.",
+      clinicalNote:
+        "Heat and friction aggravate follicular irritation, and chlorinated pools may sting freshly treated skin.",
+    },
+  ],
   "clinicalWarning": "Contact the treating clinic promptly for blisters, increasing pain, weeping or a marked colour change. Seek urgent care for severe pain, extensive injury, eye pain or changes in vision.",
   "faqs": [
     {

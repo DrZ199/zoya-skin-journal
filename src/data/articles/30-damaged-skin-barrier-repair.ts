@@ -9,7 +9,7 @@ const article: Article = {
   slug: "damaged-skin-barrier-repair-protocol",
   title: "How to Repair a Damaged Skin Barrier (2026) — A Physician's 4-Phase Protocol",
   seoTitle: "How to Repair a Damaged Skin Barrier: 4-Phase Protocol (2026)",
-  excerpt: "A clinical guide to diagnosing and repairing a compromised stratum corneum. Understand lipid depletion, transepidermal water loss (TEWL), and how climate, pollution, and over-exfoliation alter barrier recovery.",
+  excerpt: "A clinical guide to diagnosing and repairing a compromised stratum corneum. Understand lipid depletion, transepidermal water loss (TEWL), and how climate…",
   topic: "Barrier Rehabilitation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/IMG_6297.jpeg",

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "profhilo-vs-dermal-fillers-bio-remodelling-guide",
   title: "Profhilo vs Dermal Fillers (2026) — A Physician's Guide to Bio-Remodelling vs Volume",
   seoTitle: "Profhilo vs Dermal Fillers: Bio-Remodelling vs Volume (2026)",
-  excerpt: "A clinical comparison of thermally stabilized hybrid hyaluronic acid complexes (Profhilo) versus BDDE-crosslinked dermal fillers. Understand rheology, cellular bio-remodelling, and tissue integration.",
+  excerpt: "A clinical comparison of thermally stabilized hybrid hyaluronic acid complexes (Profhilo) versus BDDE-crosslinked dermal fillers. Understand rheology…",
   topic: "Injectables & Bio-Remodelling",
   category: "Injectables & Skin Boosters",
   image: "/images/journal/IMG_6309.jpeg",
@@ -123,10 +123,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Stellavato, A., Corsuto, L., D'Agostino, A., et al. (2016). 'Hyaluronan Hybrid Complexes as a Novel Approach in Skin Anti-Aging: Evaluation of Cellular Mechanisms in Human Dermal Fibroblasts.' PLoS ONE, 11(10): e0163510.",
-    "2. Beatini, A., Schiraldi, C., & Sparavigna, A. (2016). 'Hyaluronic Acid Hybrid Cooperative Complexes (NAHYCO®) in the Treatment of Facial Skin Laxity: A Multicenter Clinical Study.' Aesthetic Medicine, 2(2), 45-51.",
-    "3. Sparavigna, A., & Tenconi, B. (2016). 'Efficacy and Tolerance of an Injectable Medical Device Containing Stable Hybrid Cooperative Complexes of High- and Low-Molecular-Weight Hyaluronic Acid: A Monocentric 16-Week Study.' Clinical, Cosmetic and Investigational Dermatology, 9, 297–305.",
-    "4. Rohrich, R. J., Bartlett, E. L., & Dayan, E. (2021). 'Practical Approach and Safety Considerations in Dermal Fillers and Facial Bio-Remodelling.' Plastic and Reconstructive Surgery – Global Open, 9(6): e3628."
+    "1. Stellavato, A., Corsuto, L., D'Agostino, A., et al. (2016). 'Hyaluronan Hybrid Complexes as a Novel Approach in Skin Anti-Aging: Evaluation of Cellular Mechanisms in Human Dermal Fibroblasts.' PLoS ONE, 11(10): e0163510 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Stellavato%2C%20A.%2C%20Corsuto%2C%20L.%2C%20DAgostino%2C%20A.%2C%20et%20al.%20(2016).%20Hyaluronan%20Hybrid%20Complexes%20as%20a%20Novel%20Approach%20in%20Skin%20Anti-Aging%3A%20Evaluation%20of%20Cellular%20Mechanisms%20in%20Human%20Dermal%20Fibroblasts.%20PLoS%20ON",
+    "2. Beatini, A., Schiraldi, C., & Sparavigna, A. (2016). 'Hyaluronic Acid Hybrid Cooperative Complexes (NAHYCO®) in the Treatment of Facial Skin Laxity: A Multicenter Clinical Study.' Aesthetic Medicine, 2(2), 45-51 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Beatini%2C%20A.%2C%20Schiraldi%2C%20C.%2C%20%26%20Sparavigna%2C%20A.%20(2016).%20Hyaluronic%20Acid%20Hybrid%20Cooperative%20Complexes%20(NAHYCO%C2%AE)%20in%20the%20Treatment%20of%20Facial%20Skin%20Laxity%3A%20A%20Multicenter%20Clinical%20Study.%20Aesthetic%20Medicine%2C",
+    "3. Sparavigna, A., & Tenconi, B. (2016). 'Efficacy and Tolerance of an Injectable Medical Device Containing Stable Hybrid Cooperative Complexes of High- and Low-Molecular-Weight Hyaluronic Acid: A Monocentric 16-Week Study.' Clinical, Cosmetic and Investigational Dermatology, 9, 297–305 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Sparavigna%2C%20A.%2C%20%26%20Tenconi%2C%20B.%20(2016).%20Efficacy%20and%20Tolerance%20of%20an%20Injectable%20Medical%20Device%20Containing%20Stable%20Hybrid%20Cooperative%20Complexes%20of%20High-%20and%20Low-Molecular-Weight%20Hyaluronic%20Acid%3A%20A%20Mono",
+    "4. Rohrich, R. J., Bartlett, E. L., & Dayan, E. (2021). 'Practical Approach and Safety Considerations in Dermal Fillers and Facial Bio-Remodelling.' Plastic and Reconstructive Surgery – Global Open, 9(6): e3628 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Rohrich%2C%20R.%20J.%2C%20Bartlett%2C%20E.%20L.%2C%20%26%20Dayan%2C%20E.%20(2021).%20Practical%20Approach%20and%20Safety%20Considerations%20in%20Dermal%20Fillers%20and%20Facial%20Bio-Remodelling.%20Plastic%20and%20Reconstructive%20Surgery%20%E2%80%93%20Global%20Open%2C%209(6"
   ]
 };
 

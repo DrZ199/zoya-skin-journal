@@ -9,7 +9,7 @@ const article: Article = {
   slug: "crepey-skin-on-arms-treatment-guide",
   title: "Crepey Skin on Arms (2026) — Elastin Loss, Retinol Body Balms & Injectable Biostimulators",
   seoTitle: "Crepey Skin on Arms: Causes & Clinical Treatments (2026)",
-  excerpt: "A clinical guide to reversing crepey skin on the arms and body. Understand dermal elastin fragmentation, high-strength ammonium lactate, encapsulated retinol, and biostimulator protocols.",
+  excerpt: "A clinical guide to reversing crepey skin on the arms and body. Understand dermal elastin fragmentation, high-strength ammonium lactate, encapsulated…",
   topic: "Melasma, Pigmentation & Body Discolouration",
   category: "Melasma, Pigmentation & Body Discolouration",
   image: "/images/journal/55-crepey-skin-on-arms.jpeg",
@@ -88,6 +88,14 @@ const article: Article = {
         "However, it is crucial to establish realistic clinical boundaries. When a patient presents with significant redundant skin aprons following massive weight loss (e.g., 30+ kg), non-surgical energy devices and biostimulators cannot retract large volumes of loose tissue. In such cases, an honest physician must refer the patient for surgical brachioplasty (arm lift) to excise excess tissue, using biostimulators post-operatively to optimize skin quality across remaining areas."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Dark Inner Thighs (2026) — Friction, Insulin Resistance & Physician-Led Treatment Protocols](/articles/dark-inner-thighs-friction-acanthosis-treatment)\n- [Glycolic Acid for Dark Underarms (2026) — The TikTok Deodorant Hack vs Clinical Reality](/articles/glycolic-acid-dark-underarms-deodorant-guide)\n- [Chemical Peels & Lasers for Stretch Marks (2026): Striae Rubrae vs Albae Clinical Guide](/articles/chemical-peels-lasers-for-stretch-marks-striae-guide)",
+      ],
+    },
   ],
   clinicalWarning: "Avoid applying aggressive 70% unbuffered glycolic acid peels or deep chemical resurfacing to the inner arms. The inner arm possesses a thin dermal layer with minimal pilosebaceous density; deep chemical injuries heal poorly and carry a severe risk of hypertrophic scarring and intractable dyschromia.",
   keyTakeaways: [
@@ -115,10 +123,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Goldie, K., Peeters, W., Alghoul, M., et al. (2020). 'Global Consensus Guidelines for the Injection of Diluted and Hyperdiluted Calcium Hydroxylapatite for Skin Tightening.' Dermatologic Surgery, 46(1), S13-S21.",
-    "2. Rawlings, A. V., & Harding, C. R. (2004). 'Moisturization and skin barrier function: the role of urea and ammonium lactate.' Dermatologic Therapy, 17(s1), 43-48.",
-    "3. Fabi, S. G., & Goldman, M. P. (2014). 'The safety and efficacy of microfocused ultrasound with visualization for tightening of the upper arms.' Dermatologic Surgery, 40(7), 748-756.",
-    "4. Fisher, G. J., Kang, S., Varani, J., et al. (2002). 'Mechanisms of photoaging and chronological skin aging.' Archives of Dermatology, 138(11), 1462-1470."
+    "1. Goldie, K., Peeters, W., Alghoul, M., et al. (2020). 'Global Consensus Guidelines for the Injection of Diluted and Hyperdiluted Calcium Hydroxylapatite for Skin Tightening.' Dermatologic Surgery, 46(1), S13-S21 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Goldie%2C%20K.%2C%20Peeters%2C%20W.%2C%20Alghoul%2C%20M.%2C%20et%20al.%20(2020).%20Global%20Consensus%20Guidelines%20for%20the%20Injection%20of%20Diluted%20and%20Hyperdiluted%20Calcium%20Hydroxylapatite%20for%20Skin%20Tightening.%20Dermatologic%20Surgery%2C%2046(",
+    "2. Rawlings, A. V., & Harding, C. R. (2004). 'Moisturization and skin barrier function: the role of urea and ammonium lactate.' Dermatologic Therapy, 17(s1), 43-48 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Rawlings%2C%20A.%20V.%2C%20%26%20Harding%2C%20C.%20R.%20(2004).%20Moisturization%20and%20skin%20barrier%20function%3A%20the%20role%20of%20urea%20and%20ammonium%20lactate.%20Dermatologic%20Therapy%2C%2017(s1)%2C%2043-48.",
+    "3. Fabi, S. G., & Goldman, M. P. (2014). 'The safety and efficacy of microfocused ultrasound with visualization for tightening of the upper arms.' Dermatologic Surgery, 40(7), 748-756 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Fabi%2C%20S.%20G.%2C%20%26%20Goldman%2C%20M.%20P.%20(2014).%20The%20safety%20and%20efficacy%20of%20microfocused%20ultrasound%20with%20visualization%20for%20tightening%20of%20the%20upper%20arms.%20Dermatologic%20Surgery%2C%2040(7)%2C%20748-756.",
+    "4. Fisher, G. J., Kang, S., Varani, J., et al. (2002). 'Mechanisms of photoaging and chronological skin aging.' Archives of Dermatology, 138(11), 1462-1470 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Fisher%2C%20G.%20J.%2C%20Kang%2C%20S.%2C%20Varani%2C%20J.%2C%20et%20al.%20(2002).%20Mechanisms%20of%20photoaging%20and%20chronological%20skin%20aging.%20Archives%20of%20Dermatology%2C%20138(11)%2C%201462-1470."
   ]
 };
 

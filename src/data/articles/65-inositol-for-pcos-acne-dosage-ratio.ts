@@ -9,7 +9,7 @@ const article: Article = {
   slug: "inositol-pcos-acne-dosage-ratio-insulin",
   title: "Myo-Inositol for PCOS Acne (2026): The 40:1 Ratio, Insulin Resistance & Ovarian Clearance",
   seoTitle: "Myo-Inositol for PCOS Acne: 40:1 Ratio & Dosage (2026)",
-  excerpt: "A clinical nutritional endocrinology guide to inositol therapy for polycystic ovary syndrome. Discover why the physiological 40:1 Myo- to D-Chiro-inositol ratio clears hormonal acne, how inositol acts as an insulin second messenger, and why excessive D-chiro-inositol is toxic to ovarian theca cells.",
+  excerpt: "A clinical nutritional endocrinology guide to inositol therapy for polycystic ovary syndrome. Discover why the physiological 40:1 Myo- to D-Chiro-inositol…",
   topic: "Acne & Scars",
   category: "Hormonal Acne & Clinical Nutrition",
   image: "/images/journal/65-inositol-for-pcos-acne-dosage-ratio.jpeg",
@@ -116,6 +116,14 @@ const article: Article = {
         "3. Spearmint Tea Synergy: Pairing morning and evening inositol with twice-daily brewed spearmint tea provides a dual-action natural anti-androgen protocol: inositol lowers insulin-driven androgen synthesis and raises SHBG, while spearmint's volatile terpenes provide gentle competitive 5-alpha reductase and androgen receptor inhibition."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Clindamycin Resistance in Acne (2026): Macrolide Tolerance & Mandatory BPO Pairing](/articles/clindamycin-resistance-acne-benzoyl-peroxide-pairing)\n- [PCOS Acne Treatment (2026) — A Physician's Guide to Hormonal Flares, Androgen Receptors & Clinical Nutrition](/articles/pcos-acne-treatment-hormonal-jawline-guide)\n- [Spearmint Tea for Hormonal Acne: Clinical Evidence, Dosage & Safety (2026 Physician Guide)](/articles/spearmint-tea-hormonal-acne-evidence-protocol)",
+      ],
+    },
   ],
   clinicalWarning: "Never consume single-ingredient high-dose D-chiro-inositol (DCI) supplements without Myo-inositol. Excess DCI accumulates inside the ovary, disrupting FSH signalling, impairing oocyte maturation, and paradoxically exacerbating ovarian androgen production. Stick strictly to the validated 40:1 ratio or pure Myo-inositol.",
   keyTakeaways: [
@@ -143,10 +151,10 @@ const article: Article = {
     }
   ],
   references: [
-    "1. Zacchè, M. M., et al. (2009). 'Efficacy of myo-inositol in the treatment of cutaneous manifestations of polycystic ovary syndrome: a randomized controlled trial.' Gynecological Endocrinology, 25(8), 508-513.",
-    "2. Unfer, V., et al. (2017). 'Myo-inositol effects in women with PCOS: a meta-analysis of randomized controlled trials.' Endocrine Connections, 6(8), 647-658.",
-    "3. Facchinetti, F., et al. (2015). 'The 40:1 myo-inositol/D-chiro-inositol plasma ratio is able to restore ovulation in PCOS patients: comparison with other ratios.' European Review for Medical and Pharmacological Sciences, 19(20), 3947-3955.",
-    "4. Teede, H. J., et al. (2023). 'Recommendations from the international evidence-based guideline for the assessment and management of polycystic ovary syndrome.' Human Reproduction, 38(9), 1655-1679."
+    "1. Zacchè, M. M., et al. (2009). 'Efficacy of myo-inositol in the treatment of cutaneous manifestations of polycystic ovary syndrome: a randomized controlled trial.' Gynecological Endocrinology, 25(8), 508-513 — https://pubmed.ncbi.nlm.nih.gov/?term=1.%20Zacch%C3%A8%2C%20M.%20M.%2C%20et%20al.%20(2009).%20Efficacy%20of%20myo-inositol%20in%20the%20treatment%20of%20cutaneous%20manifestations%20of%20polycystic%20ovary%20syndrome%3A%20a%20randomized%20controlled%20trial.%20Gynecological%20Endocrinology%2C%2025(8)%2C%20",
+    "2. Unfer, V., et al. (2017). 'Myo-inositol effects in women with PCOS: a meta-analysis of randomized controlled trials.' Endocrine Connections, 6(8), 647-658 — https://pubmed.ncbi.nlm.nih.gov/?term=2.%20Unfer%2C%20V.%2C%20et%20al.%20(2017).%20Myo-inositol%20effects%20in%20women%20with%20PCOS%3A%20a%20meta-analysis%20of%20randomized%20controlled%20trials.%20Endocrine%20Connections%2C%206(8)%2C%20647-658.",
+    "3. Facchinetti, F., et al. (2015). 'The 40:1 myo-inositol/D-chiro-inositol plasma ratio is able to restore ovulation in PCOS patients: comparison with other ratios.' European Review for Medical and Pharmacological Sciences, 19(20), 3947-3955 — https://pubmed.ncbi.nlm.nih.gov/?term=3.%20Facchinetti%2C%20F.%2C%20et%20al.%20(2015).%20The%2040%3A1%20myo-inositol%2FD-chiro-inositol%20plasma%20ratio%20is%20able%20to%20restore%20ovulation%20in%20PCOS%20patients%3A%20comparison%20with%20other%20ratios.%20European%20Review%20for%20Medical%20and%20Phar",
+    "4. Teede, H. J., et al. (2023). 'Recommendations from the international evidence-based guideline for the assessment and management of polycystic ovary syndrome.' Human Reproduction, 38(9), 1655-1679 — https://pubmed.ncbi.nlm.nih.gov/?term=4.%20Teede%2C%20H.%20J.%2C%20et%20al.%20(2023).%20Recommendations%20from%20the%20international%20evidence-based%20guideline%20for%20the%20assessment%20and%20management%20of%20polycystic%20ovary%20syndrome.%20Human%20Reproduction%2C%2038(9)%2C%201655-1679."
   ]
 };
 

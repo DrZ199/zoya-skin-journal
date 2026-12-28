@@ -9,7 +9,7 @@ const article: Article = {
   slug: "dark-knuckles-causes-acanthosis-treatment",
   title: "Dark Knuckles: Medical Causes, Acanthosis Nigricans & Safe Lightening Guide (2026)",
   seoTitle: "Dark Knuckles Treatment: Causes, Acanthosis & Doctor Protocol",
-  excerpt: "An aesthetic physician's diagnostic guide to hyperpigmentation over finger joints. Differentiating metabolic Acanthosis Nigricans, vitamin B12 deficiency, frictional trauma, and dangerous steroid bleaching creams, with evidence-based keratolytics and tyrosinase blockers.",
+  excerpt: "An aesthetic physician's diagnostic guide to hyperpigmentation over finger joints. Differentiating metabolic Acanthosis Nigricans, vitamin B12 deficiency…",
   topic: "Pigmentation & Melasma",
   category: "Body Dermatology & Hormonal Health",
   image: "/images/journal/88-dark-knuckles-causes-acanthosis-treatment.jpeg",
@@ -112,6 +112,14 @@ const article: Article = {
         "3. Mechanical Habit Modification: Patients must be counseled to wear padded gloves during gym workouts, avoid leaning on their knuckles while working at desks, and switch to gentle, syndet pH-neutral hand cleansers that preserve the acid mantle."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Acanthosis Nigricans vs 'Dirty Neck' (2026) — Stigma, Insulin Resistance & Medical Triage](/articles/acanthosis-nigricans-vs-dirty-neck-diagnosis)\n- [Dark Inner Thighs (2026) — Friction, Insulin Resistance & Physician-Led Treatment Protocols](/articles/dark-inner-thighs-friction-acanthosis-treatment)\n- [Dark Neck (2026) — Friction Melanosis, Acanthosis Nigricans & Medical Solutions](/articles/dark-neck-causes-and-treatments-guide)",
+      ],
+    },
   ],
   warning: {
     title: "Clinical Warning: Avoid Illicit 'Fast-Action' Bleaching Pastes",
@@ -136,10 +144,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Patel, N. U., et al. (2018). 'Cutaneous manifestations of insulin resistance: Acanthosis nigricans, skin tags, and beyond.' Journal of the American Academy of Dermatology, 79(2), 203–211. PMID: 29501712; DOI: 10.1016/j.jaad.2018.02.043.",
-    "Baker, S. J., et al. (1963). 'Hyperpigmentation of the skin in vitamin B12 deficiency.' British Medical Journal, 1(5347), 1713–1715. PMID: 13969132; PMCID: PMC2124316.",
-    "Rao, G. S., et al. (2015). 'Cutaneous changes in nutritional deficiency states.' Indian Journal of Dermatology, Venereology and Leprology, 81(1), 12–19. PMID: 25560824; DOI: 10.4103/0378-6323.148560.",
-    "Bhat, R. M., et al. (2014). 'Exogenous ochronosis: A clinical and histopathological study of 12 cases.' Indian Journal of Dermatology, 59(1), 41–46. PMID: 24470659; PMCID: PMC3884928."
+    "Patel, N. U., et al. (2018). 'Cutaneous manifestations of insulin resistance: Acanthosis nigricans, skin tags, and beyond.' Journal of the American Academy of Dermatology, 79(2), 203–211. PMID: 29501712; DOI: 10.1016/j.jaad.2018.02.043 — https://doi.org/10.1016/j.jaad.2018.02.043",
+    "Baker, S. J., et al. (1963). 'Hyperpigmentation of the skin in vitamin B12 deficiency.' British Medical Journal, 1(5347), 1713–1715. PMID: 13969132; PMCID: PMC2124316 — https://pubmed.ncbi.nlm.nih.gov/13969132/",
+    "Rao, G. S., et al. (2015). 'Cutaneous changes in nutritional deficiency states.' Indian Journal of Dermatology, Venereology and Leprology, 81(1), 12–19. PMID: 25560824; DOI: 10.4103/0378-6323.148560 — https://doi.org/10.4103/0378-6323.148560",
+    "Bhat, R. M., et al. (2014). 'Exogenous ochronosis: A clinical and histopathological study of 12 cases.' Indian Journal of Dermatology, 59(1), 41–46. PMID: 24470659; PMCID: PMC3884928 — https://pubmed.ncbi.nlm.nih.gov/24470659/"
   ]
 };
 

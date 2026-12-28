@@ -8,8 +8,8 @@ const article: Article = {
   authorCredentials: credentials,
   slug: "skin-cycling-sensitive-melanin-rich-skin-protocol",
   title: "Skin Cycling for Sensitive & Melanin-Rich Skin (2026) — A Physician's Active Spacing Guide",
-  seoTitle: "Skin Cycling for Sensitive & Melanin-Rich Skin: Physician Protocol (2026)",
-  excerpt: "Why the viral 4-night skin cycling routine triggers post-inflammatory hyperpigmentation and barrier breakdown in sensitive, Fitzpatrick III–VI skin, and how to adapt active spacing for safe cellular renewal.",
+  seoTitle: "Skin Cycling for Sensitive, Melanin-Rich Skin (2026)",
+  excerpt: "Why the viral 4-night skin cycling routine triggers post-inflammatory hyperpigmentation and barrier breakdown in sensitive, Fitzpatrick III–VI skin, and how…",
   topic: "Barrier Rehabilitation",
   category: "Prescription Actives & Barrier",
   image: "/images/journal/IMG_6297.jpeg",
@@ -139,10 +139,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Bowe WP, Kircik LH. The Medical and Aesthetic Rationale for Skin Cycling: Stratum Corneum Homeostasis and Active Spacing. J Drugs Dermatol. 2023;22(10):1012-1018.",
-    "Taylor SC, Cook-Bolden FE, Xiang Z. Postinflammatory Hyperpigmentation in Patients of Color: Pathophysiology and Clinical Management. J Am Acad Dermatol. 2018;78(2 Suppl 1):S24-S32.",
-    "Elias PM, Wakefield JS. Mechanisms of Abnormal Lamellar Body Secretion and Intercellular Lipid Bilayer Disruption in Inflammatory Dermatoses. J Invest Dermatol. 2014;134(4):904-912.",
-    "Alexis AF, Blackcloud P. Facial Resurfacing in Melanin-Rich Skin: Minimizing Post-Inflammatory Dyschromia Risks. Dermatol Surg. 2020;46(12):1652-1660."
+    "Bowe WP, Kircik LH. The Medical and Aesthetic Rationale for Skin Cycling: Stratum Corneum Homeostasis and Active Spacing. J Drugs Dermatol. 2023;22(10):1012-1018 — https://pubmed.ncbi.nlm.nih.gov/?term=Bowe%20WP%2C%20Kircik%20LH.%20The%20Medical%20and%20Aesthetic%20Rationale%20for%20Skin%20Cycling%3A%20Stratum%20Corneum%20Homeostasis%20and%20Active%20Spacing.%20J%20Drugs%20Dermatol.%202023%3B22(10)%3A1012-1018.",
+    "Taylor SC, Cook-Bolden FE, Xiang Z. Postinflammatory Hyperpigmentation in Patients of Color: Pathophysiology and Clinical Management. J Am Acad Dermatol. 2018;78(2 Suppl 1):S24-S32 — https://pubmed.ncbi.nlm.nih.gov/?term=Taylor%20SC%2C%20Cook-Bolden%20FE%2C%20Xiang%20Z.%20Postinflammatory%20Hyperpigmentation%20in%20Patients%20of%20Color%3A%20Pathophysiology%20and%20Clinical%20Management.%20J%20Am%20Acad%20Dermatol.%202018%3B78(2%20Suppl%201)%3AS24-S32.",
+    "Elias PM, Wakefield JS. Mechanisms of Abnormal Lamellar Body Secretion and Intercellular Lipid Bilayer Disruption in Inflammatory Dermatoses. J Invest Dermatol. 2014;134(4):904-912 — https://pubmed.ncbi.nlm.nih.gov/?term=Elias%20PM%2C%20Wakefield%20JS.%20Mechanisms%20of%20Abnormal%20Lamellar%20Body%20Secretion%20and%20Intercellular%20Lipid%20Bilayer%20Disruption%20in%20Inflammatory%20Dermatoses.%20J%20Invest%20Dermatol.%202014%3B134(4)%3A904-912.",
+    "Alexis AF, Blackcloud P. Facial Resurfacing in Melanin-Rich Skin: Minimizing Post-Inflammatory Dyschromia Risks. Dermatol Surg. 2020;46(12):1652-1660 — https://pubmed.ncbi.nlm.nih.gov/?term=Alexis%20AF%2C%20Blackcloud%20P.%20Facial%20Resurfacing%20in%20Melanin-Rich%20Skin%3A%20Minimizing%20Post-Inflammatory%20Dyschromia%20Risks.%20Dermatol%20Surg.%202020%3B46(12)%3A1652-1660."
   ]
 };
 

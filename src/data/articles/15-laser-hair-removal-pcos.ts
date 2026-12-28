@@ -3,6 +3,7 @@ import { authorName, credentials } from "@/data/article-shared";
 
 const article: Article = {
   author: authorName,
+  seoTitle: "Laser Hair Removal for PCOS Hirsutism (2026)",
   reviewedBy: "Dr. Zoya Arshad",
   reviewedByTitle: "MBBS, RMP | UK-Certified Aesthetic Physician",
   authorCredentials: credentials,
@@ -136,7 +137,7 @@ const article: Article = {
   ],
   "references": [
     "Teede HJ et al. Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome. J Clin Endocrinol Metab. 2023;108:2447–2469. https://doi.org/10.1210/clinem/dgad463",
-    "American College of Obstetricians and Gynecologists. Practice Bulletin No. 194: Polycystic Ovary Syndrome. Obstet Gynecol. 2018;131:e157–e171.",
+    "American College of Obstetricians and Gynecologists. Practice Bulletin No. 194: Polycystic Ovary Syndrome. Obstet Gynecol. 2018;131:e157–e171 — https://pubmed.ncbi.nlm.nih.gov/?term=American%20College%20of%20Obstetricians%20and%20Gynecologists.%20Practice%20Bulletin%20No.%20194%3A%20Polycystic%20Ovary%20Syndrome.%20Obstet%20Gynecol.%202018%3B131%3Ae157%E2%80%93e171.",
     "American Academy of Dermatology · Laser hair removal FAQs — https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs",
     "Insulin and theca cell androgen production — https://doi.org/10.1111/cen.14421",
     "Snast et al. Systematic review of paradoxical hypertrichosis — https://pubmed.ncbi.nlm.nih.gov/34057666/"

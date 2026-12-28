@@ -9,7 +9,7 @@ const article: Article = {
   slug: "prp-under-eyes-swelling-timeline-malar-edema",
   title: "PRP Under Eyes Swelling (2026): Malar Edema, Recovery Timeline & Safety Guide",
   seoTitle: "PRP Under Eyes Swelling: Doctor Recovery & Safety Guide",
-  excerpt: "An aesthetic physician's guide to managing swelling, bruising, and malar edema after under-eye Platelet-Rich Plasma (PRP) injections. Understand periorbital lymphatic anatomy, the normal 72-hour inflammatory cascade, injection depth techniques, and how to prevent persistent festoons.",
+  excerpt: "An aesthetic physician's guide to managing swelling, bruising, and malar edema after under-eye Platelet-Rich Plasma (PRP) injections. Understand periorbital…",
   topic: "Injectables & Neuromodulators",
   category: "Regenerative Aesthetics & Periorbital Treatments",
   image: "/images/journal/79-prp-under-eyes-swelling-timeline-malar-edema.jpeg",
@@ -124,6 +124,14 @@ const article: Article = {
         "4. Sodium and Alcohol Restriction: Eliminate alcohol and high-sodium foods (processed meals, soy sauce, fast foods) for 3 days post-procedure to prevent generalized osmotic water retention."
       ]
     }
+  ,
+    {
+      id: "further-clinical-reading",
+      title: "Further clinical reading",
+      paragraphs: [
+        "- [Polynucleotides Under the Eyes (2026) — PDRN for Tear Troughs, Crepiness & Dark Circles](/articles/polynucleotides-under-eyes-pdrn-dark-circles-guide)\n- [PRP vs PRF: The Medical Difference for Under Eyes & Hair Loss (2026)](/articles/prp-vs-prf-under-eyes-hair-loss-difference)\n- [Retinol Burn Under Eyes (2026): Periocular Eczema, MGD Risks & 5-Step Rescue](/articles/retinol-burn-under-eyes-causes-rescue-treatment)",
+      ],
+    },
   ],
   faqs: [
     {
@@ -144,10 +152,10 @@ const article: Article = {
     }
   ],
   references: [
-    "Aust, M. C., et al. (2010). 'Platelet-rich plasma for skin rejuvenation: facts, fiction, and clinical reality.' Facial Plastic Surgery Clinics of North America, 18(4), 547–554. PMID: 20951336; DOI: 10.1016/j.fsc.2010.06.008.",
-    "Muccini, J. A., et al. (2020). 'Platelet-Rich Plasma in periorbital and facial rejuvenation: A systematic review of clinical trials.' Dermatologic Surgery, 46(12), 1544–1553. PMID: 32675765; DOI: 10.1097/DSS.0000000000002598.",
-    "Haddock, N. T., et al. (2009). 'Lower eyelid and midface anatomy: relevance to aesthetic surgery.' Clinics in Plastic Surgery, 36(3), 393–404. PMID: 19515367; DOI: 10.1016/j.cps.2009.02.004.",
-    "Doi, K., et al. (2017). 'Periorbital fat grafting and Platelet-Rich Plasma for tear trough deformity correction: anatomical considerations.' Aesthetic Plastic Surgery, 41(5), 1184–1193. PMID: 28623403; DOI: 10.1007/s00266-017-0906-8."
+    "Aust, M. C., et al. (2010). 'Platelet-rich plasma for skin rejuvenation: facts, fiction, and clinical reality.' Facial Plastic Surgery Clinics of North America, 18(4), 547–554. PMID: 20951336; DOI: 10.1016/j.fsc.2010.06.008 — https://doi.org/10.1016/j.fsc.2010.06.008",
+    "Muccini, J. A., et al. (2020). 'Platelet-Rich Plasma in periorbital and facial rejuvenation: A systematic review of clinical trials.' Dermatologic Surgery, 46(12), 1544–1553. PMID: 32675765; DOI: 10.1097/DSS.0000000000002598 — https://doi.org/10.1097/DSS.0000000000002598",
+    "Haddock, N. T., et al. (2009). 'Lower eyelid and midface anatomy: relevance to aesthetic surgery.' Clinics in Plastic Surgery, 36(3), 393–404. PMID: 19515367; DOI: 10.1016/j.cps.2009.02.004 — https://doi.org/10.1016/j.cps.2009.02.004",
+    "Doi, K., et al. (2017). 'Periorbital fat grafting and Platelet-Rich Plasma for tear trough deformity correction: anatomical considerations.' Aesthetic Plastic Surgery, 41(5), 1184–1193. PMID: 28623403; DOI: 10.1007/s00266-017-0906-8 — https://doi.org/10.1007/s00266-017-0906-8"
   ]
 };
 

@@ -9,7 +9,7 @@ const article: Article = {
   slug: "sebaceous-filaments-vs-blackheads-extraction",
   title: "Sebaceous Filaments vs Blackheads: Extraction Damage & Pore Refining Protocol (2026)",
   seoTitle: "Sebaceous Filaments vs Blackheads: Differences & Pore Care",
-  excerpt: "An aesthetic physician's guide to differentiating physiological sebaceous filaments from pathological open comedones. Learn why pore strips and metal extractors cause permanent follicular scarring, and discover the evidence-based protocol to dissolve sebum plugs safely.",
+  excerpt: "An aesthetic physician's guide to differentiating physiological sebaceous filaments from pathological open comedones. Learn why pore strips and metal…",
   topic: "Acne, Pores & Follicular Health",
   category: "Clinical Dermatology & Sebum Regulation",
   image: "/images/journal/93-sebaceous-filaments-vs-blackheads-extraction.jpeg",
@@ -172,6 +172,14 @@ The nasal bridge and alar margins are high-friction zones. When metal comedone e
 2. **Buffering Retinoids:** When introducing adapalene or tretinoin, apply a barrier-repair moisturizer containing ceramides and 3% to 5% niacinamide first to prevent retinoid dermatitis and subsequent PIH.
 3. **Daily Sun Protection:** Oxidized sebum appears significantly darker when exposed to ultraviolet radiation. Applying an oil-free, non-comedogenic SPF 50+ mineral or broad-spectrum fluid daily prevents UV-induced squalene peroxidation.`
     }
+  ,
+    {
+      heading: "Further clinical reading",
+      content: `- [Acne Cosmetica (2026): Pore-Clogging Ingredients, Rabbit Ear Assay Flaws & The Real Comedogenic Scale](/articles/acne-cosmetica-pore-clogging-ingredients-comedogenic-scale)
+- [Fungal Acne vs Closed Comedones (2026) — A Physician's Guide to Diagnosing Stubborn Forehead & Jawline Bumps](/articles/fungal-acne-vs-closed-comedones-triage)
+- [Niacinamide Causing Breakouts (2026): The Concentration Trap, Flushing & Allergic Triage](/articles/niacinamide-causing-breakouts-concentration-purging-guide)
+- [Salicylic Acid vs Benzoyl Peroxide for Acne: Purging, Layering & Skin Type Guide (2026)](/articles/salicylic-acid-vs-benzoyl-peroxide-acne)`,
+    },
   ],
   faqs: [
     {
@@ -192,10 +200,10 @@ The nasal bridge and alar margins are high-friction zones. When metal comedone e
     }
   ],
   references: [
-    "Plewig, G., & Kligman, A. M. (2000). Sebaceous Filaments. In: Acne and Rosacea. Springer, Berlin, Heidelberg. DOI: 10.1007/978-3-642-59715-2_6.",
-    "Bremmer, S., & Berson, D. (2014). An Overview of Salicylic Acid and Its Role in Dermatology. Journal of Clinical and Aesthetic Dermatology, 7(4), 18–25. PMID: 24782845.",
-    "Zaenglein, A. L., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029.",
-    "Kafi, R., et al. (2007). Improvement of Naturally Aged Skin With Vitamin A (Retinol). Archives of Dermatology, 143(5), 606–612. PMID: 17515510; DOI: 10.1001/archderm.143.5.606."
+    "Plewig, G., & Kligman, A. M. (2000). Sebaceous Filaments. In: Acne and Rosacea. Springer, Berlin, Heidelberg. DOI: 10.1007/978-3-642-59715-2_6 — https://doi.org/10.1007/978-3-642-59715-2_6",
+    "Bremmer, S., & Berson, D. (2014). An Overview of Salicylic Acid and Its Role in Dermatology. Journal of Clinical and Aesthetic Dermatology, 7(4), 18–25. PMID: 24782845 — https://pubmed.ncbi.nlm.nih.gov/24782845/",
+    "Zaenglein, A. L., et al. (2016). Guidelines of Care for the Management of Acne Vulgaris. Journal of the American Academy of Dermatology, 74(5), 945–973. PMID: 26897386; DOI: 10.1016/j.jaad.2015.12.029 — https://doi.org/10.1016/j.jaad.2015.12.029",
+    "Kafi, R., et al. (2007). Improvement of Naturally Aged Skin With Vitamin A (Retinol). Archives of Dermatology, 143(5), 606–612. PMID: 17515510; DOI: 10.1001/archderm.143.5.606 — https://doi.org/10.1001/archderm.143.5.606"
   ]
 };
 
