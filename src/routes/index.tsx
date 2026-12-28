@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Check, Beaker, Pause, Play, ScanLine } from "lucide-react";
+import { ArrowRight, Check, Beaker, ScanLine } from "lucide-react";
 import { useEffect, useState } from "react";
 import portraitCover from "@/assets/home-cover-portrait.webp";
 import studioCover from "@/assets/home-cover-studio.webp";
@@ -86,7 +86,6 @@ const heroImages = [
 
 function HeroImageSequence() {
   const [active, setActive] = useState(0);
-  const [playing, setPlaying] = useState(true);
   const [canAnimate, setCanAnimate] = useState(false);
 
   useEffect(() => {
@@ -102,15 +101,15 @@ function HeroImageSequence() {
   }, []);
 
   useEffect(() => {
-    if (!playing || !canAnimate) return;
+    if (!canAnimate) return;
     const timer = window.setInterval(() => {
       setActive((previous) => (previous + 1) % heroImages.length);
     }, 6000);
     return () => window.clearInterval(timer);
-  }, [playing, canAnimate]);
+  }, [canAnimate]);
 
   return (
-    <div className="ph-hero-photo" role="group" aria-label="Homepage images">
+    <div className="ph-hero-photo">
       {heroImages.map((image, index) => (
         <img
           key={image.src}
@@ -124,29 +123,6 @@ function HeroImageSequence() {
           decoding="async"
         />
       ))}
-      <div className="ph-hero-controls">
-        {heroImages.map((image, index) => (
-          <button
-            key={image.src}
-            type="button"
-            className="ph-hero-step"
-            aria-label={`Image ${index + 1} of ${heroImages.length}: ${image.label}`}
-            aria-pressed={active === index}
-            onClick={() => {
-              setActive(index);
-              setPlaying(false);
-            }}
-          />
-        ))}
-        <button
-          type="button"
-          className="ph-hero-play"
-          aria-label={playing ? "Pause image rotation" : "Play image rotation"}
-          onClick={() => setPlaying(!playing)}
-        >
-          {playing ? <Pause size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />}
-        </button>
-      </div>
     </div>
   );
 }

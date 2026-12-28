@@ -1630,22 +1630,9 @@ body {
 /* ── Responsive tuning ──────────────────────────────────────────────── */
 
 @media (max-width: 480px) {
-  .premium-home .ph-hero-controls {
-    right: 12px;
-    bottom: 14px;
-    gap: 0;
-    padding: 2px;
-  }
-
-  .premium-home .ph-hero-controls button {
-    width: 34px;
-    height: 34px;
-  }
-
-  .premium-home .ph-hero-step::before {
-    width: 7px;
-    height: 7px;
-    border-width: 1.5px;
+  .premium-home .ph-hero-caption {
+    left: 1.25rem;
+    bottom: 1.25rem;
   }
 }
 
@@ -2483,4 +2470,116 @@ body {
 .treatment-detail .treatment-cta {
   max-width: 900px;
   margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   HOMEPAGE SCROLL MOTION — staggered reveals and settling imagery
+   The hero rotates automatically with a slow cinematic zoom per frame and
+   intentionally renders no pagination or pause controls.
+   ══════════════════════════════════════════════════════════════════════ */
+
+.premium-home .ph-hero-photo img {
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .premium-home .ph-hero-photo img {
+    animation: none;
+    transition: none;
+    opacity: 0;
+  }
+
+  .premium-home .ph-hero-photo img.is-current {
+    opacity: 1;
+  }
+}
+
+/* Section reveals: soft rise, slower settle */
+
+.premium-home.has-reveals [data-reveal] {
+  opacity: 0;
+  transform: none;
+  translate: 0 26px;
+  transition: opacity 780ms cubic-bezier(0.2, 0.7, 0.1, 1),
+    translate 780ms cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+.premium-home.has-reveals [data-reveal].is-revealed {
+  opacity: 1;
+  transform: none;
+  translate: 0 0;
+}
+
+/* Staggered children inside revealed sections */
+
+.premium-home.has-reveals [data-reveal] :is(.ph-concerns > a, .ph-treatment-card, .ph-values article, .ph-stories .article-card, .ph-tools > a, .ph-approach .ph-values > article) {
+  opacity: 0;
+  translate: 0 22px;
+  transition: opacity 700ms cubic-bezier(0.2, 0.7, 0.1, 1),
+    translate 700ms cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+.premium-home.has-reveals [data-reveal].is-revealed :is(.ph-concerns > a, .ph-treatment-card, .ph-values article, .ph-stories .article-card, .ph-tools > a, .ph-approach .ph-values > article) {
+  opacity: 1;
+  translate: 0 0;
+}
+
+.premium-home.has-reveals [data-reveal] :is(.ph-concerns > a, .ph-treatment-card, .ph-values article, .ph-stories .article-card, .ph-tools > a):nth-child(2) {
+  transition-delay: 90ms;
+}
+
+.premium-home.has-reveals [data-reveal] :is(.ph-concerns > a, .ph-treatment-card, .ph-values article, .ph-stories .article-card, .ph-tools > a):nth-child(3) {
+  transition-delay: 180ms;
+}
+
+.premium-home.has-reveals [data-reveal] :is(.ph-concerns > a, .ph-treatment-card, .ph-values article, .ph-stories .article-card, .ph-tools > a):nth-child(4) {
+  transition-delay: 270ms;
+}
+
+/* Section eyebrows arrive slightly first */
+
+.premium-home.has-reveals [data-reveal] .ph-kicker {
+  opacity: 0;
+  translate: 0 10px;
+  transition: opacity 560ms cubic-bezier(0.2, 0.7, 0.1, 1),
+    translate 560ms cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+.premium-home.has-reveals [data-reveal].is-revealed .ph-kicker {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Imagery settles as it scrolls through the viewport */
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .premium-home .ph-concerns img,
+    .premium-home .ph-treatment-card img,
+    .premium-home .ph-stories .article-card img,
+    .premium-home .ph-doctor-photo img {
+      animation: image-settle linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 46%;
+    }
+
+    @keyframes image-settle {
+      from {
+        scale: 1.07;
+      }
+      to {
+        scale: 1;
+      }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .premium-home [data-reveal],
+  .premium-home [data-reveal] :is(.ph-concerns > a, .ph-treatment-card, .ph-values article, .ph-stories .article-card, .ph-tools > a),
+  .premium-home [data-reveal] .ph-kicker {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
 }
