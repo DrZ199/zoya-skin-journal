@@ -1629,6 +1629,26 @@ body {
 
 /* ── Responsive tuning ──────────────────────────────────────────────── */
 
+@media (max-width: 480px) {
+  .premium-home .ph-hero-controls {
+    right: 12px;
+    bottom: 14px;
+    gap: 0;
+    padding: 2px;
+  }
+
+  .premium-home .ph-hero-controls button {
+    width: 34px;
+    height: 34px;
+  }
+
+  .premium-home .ph-hero-step::before {
+    width: 7px;
+    height: 7px;
+    border-width: 1.5px;
+  }
+}
+
 .announcement-short {
   display: none;
 }
